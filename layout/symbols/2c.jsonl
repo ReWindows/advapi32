@@ -1,3 +1,14 @@
-{"/rva":11088,"/size":0,"/vaddr":6442462032,"@id":"IsCloseEventLogPresent"}
-{"/rva":55438,"/size":0,"/vaddr":6442506382,"@id":"QueryServiceDynamicInformation"}
-{"/rva":58922,"/size":0,"/vaddr":6442509866,"@id":"RegOpenKeyA"}
+{"/rva":100032,"/size":16,"/vaddr":6442550976,"@id":"AddAccessAllowedAceStub"}
+{"/rva":188240,"/size":16,"/vaddr":6442639184,"@id":"CredFindBestCredentialAStub"}
+{"/rva":111180,"/size":84,"/vaddr":6442562124,"@id":"ElfGetTheRpcHandle"}
+{"/rva":100080,"/size":16,"/vaddr":6442551024,"@id":"FreeSidStub"}
+{"/rva":306828,"/size":400,"/vaddr":6442757772,"@id":"GetOperatorIndexByName"}
+{"/rva":594844,"/size":0,"/vaddr":6443045788,"@id":"I_QueryTagInformation"}
+{"/rva":470816,"/size":0,"/vaddr":6442921760,"@id":"Operators"}
+{"/rva":38896,"/size":3372,"/vaddr":6442489840,"@id":"PerflibciBuildCounterSet"}
+{"/rva":190560,"/size":0,"/vaddr":6442641504,"@id":"QueryServiceDynamicInformation"}
+{"/rva":116064,"/size":80,"/vaddr":6442567008,"@id":"RegOpenKeyA"}
+{"/rva":101792,"/size":16,"/vaddr":6442552736,"@id":"SetThreadTokenStub"}
+{"/rva":642648,"/size":0,"/vaddr":6443093592,"@id":"__hmod__api_ms_win_security_lsalookup_l1_1_1_dll"}
+{"/rva":672832,"/size":0,"/vaddr":6443123776,"@id":"__imp_BCryptGenerateSymmetricKey"}
+{"/rva":472616,"/size":0,"/vaddr":6442923560,"@id":"__imp_GetComputerNameW"}
