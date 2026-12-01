@@ -1,0 +1,12 @@
+{"/rva":622568,"/size":0,"/vaddr":6443073512,"@id":"?pfnLoadStringW@@3P6AHPEAUHINSTANCE__@@IPEAGH@ZEA"}
+{"/rva":621320,"/size":0,"/vaddr":6443072264,"@id":"?pfnPeekMessageW@@3P6AHPEAUtagMSG@@PEAUHWND__@@III@ZEA"}
+{"/rva":113344,"/size":16,"/vaddr":6442564288,"@id":"AddAceStub"}
+{"/rva":187792,"/size":0,"/vaddr":6442638736,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":466624,"/size":0,"/vaddr":6442917568,"@id":"DisablePerformanceCounters"}
+{"/rva":189552,"/size":0,"/vaddr":6442640496,"@id":"EnumDependentServicesW"}
+{"/rva":189760,"/size":16,"/vaddr":6442640704,"@id":"GetServiceKeyNameWStub"}
+{"/rva":114352,"/size":112,"/vaddr":6442565296,"@id":"MakeAbsoluteSDStub"}
+{"/procedure_size":43,"/rva":131400,"/size":43,"/vaddr":6442582344,"@id":"OpenExtObjectLibrary$filt$0"}
+{"/rva":455368,"/size":0,"/vaddr":6442906312,"@id":"__imp_RegDeleteKeyExInternalW"}
+{"/rva":458744,"/size":0,"/vaddr":6442909688,"@id":"__imp_RtlInitAnsiStringEx"}
+{"/rva":455216,"/size":0,"/vaddr":6442906160,"@id":"__imp_SetErrorMode"}

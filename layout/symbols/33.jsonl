@@ -1,0 +1,16 @@
+{"/rva":517080,"/size":0,"/vaddr":6442968024,"@id":"??_C@_0BH@KNEMDPKF@AccProvIsAccessAudited?$AA@"}
+{"/rva":261008,"/size":64,"/vaddr":6442711952,"@id":"BaseRegDeleteKeyEx"}
+{"/rva":188912,"/size":16,"/vaddr":6442639856,"@id":"CredProtectAStub"}
+{"/rva":189232,"/size":16,"/vaddr":6442640176,"@id":"CredpEncodeSecretStub"}
+{"/rva":115568,"/size":16,"/vaddr":6442566512,"@id":"CryptSetHashParamStub"}
+{"/rva":466240,"/size":0,"/vaddr":6442917184,"@id":"GLOBAL_STRING"}
+{"/rva":277372,"/size":628,"/vaddr":6442728316,"@id":"LookupAccountNameInternal"}
+{"/rva":198480,"/size":368,"/vaddr":6442649424,"@id":"LsaLookupNames"}
+{"/rva":191488,"/size":16,"/vaddr":6442642432,"@id":"SetPrivateObjectSecurityStub"}
+{"/rva":582895,"/size":0,"/vaddr":6443033839,"@id":"SystemFunction022"}
+{"/rva":96224,"/size":64,"/vaddr":6442547168,"@id":"__delayLoadHelper2"}
+{"/rva":648232,"/size":0,"/vaddr":6443099176,"@id":"__imp_BCryptFinishHash"}
+{"/rva":457360,"/size":0,"/vaddr":6442908304,"@id":"__imp_ObjectOpenAuditAlarmW"}
+{"/rva":458248,"/size":0,"/vaddr":6442909192,"@id":"__imp_RtlLengthSid"}
+{"/rva":647696,"/size":0,"/vaddr":6443098640,"@id":"__imp_WTHelperGetProvSignerFromChain"}
+{"/rva":616536,"/size":0,"/vaddr":6443067480,"@id":"g_hKeyCustomRoot"}

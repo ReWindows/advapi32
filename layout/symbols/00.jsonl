@@ -1,0 +1,17 @@
+{"/rva":361912,"/size":64,"/vaddr":6442812856,"@id":"?WctFreeClient@@YAXPEAU_WCT_CLIENT_HANDLE@@@Z"}
+{"/rva":363500,"/size":276,"/vaddr":6442814444,"@id":"?WctGetCritSecInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXKPEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"}
+{"/rva":187856,"/size":0,"/vaddr":6442638800,"@id":"AuditQueryGlobalSaclW"}
+{"/rva":239744,"/size":48,"/vaddr":6442690688,"@id":"BuildImpersonateExplicitAccessWithNameW"}
+{"/rva":242784,"/size":80,"/vaddr":6442693728,"@id":"BuildTrusteeWithObjectsAndNameW"}
+{"/rva":333192,"/size":256,"/vaddr":6442784136,"@id":"GetAccountName"}
+{"/rva":575723,"/size":0,"/vaddr":6443026667,"@id":"MD4Final"}
+{"/rva":577197,"/size":0,"/vaddr":6443028141,"@id":"PerfIncrementULongLongCounterValue"}
+{"/rva":126272,"/size":16,"/vaddr":6442577216,"@id":"QueryAllTracesA"}
+{"/rva":99536,"/size":36,"/vaddr":6442550480,"@id":"RegDisablePredefinedCache"}
+{"/rva":99392,"/size":96,"/vaddr":6442550336,"@id":"_TlgEnableCallback"}
+{"/rva":218764,"/size":788,"/vaddr":6442669708,"@id":"__CodeAuthzpQuerySingleIdentification"}
+{"/rva":456648,"/size":0,"/vaddr":6442907592,"@id":"__imp_GetPrivateObjectSecurity"}
+{"/rva":455808,"/size":0,"/vaddr":6442906752,"@id":"__imp_OpenThreadToken"}
+{"/rva":458656,"/size":0,"/vaddr":6442909600,"@id":"__imp_RtlPrefixUnicodeString"}
+{"/rva":128384,"/size":32,"/vaddr":6442579328,"@id":"__imp_load_CredGetSessionTypes"}
+{"/rva":124688,"/size":32,"/vaddr":6442575632,"@id":"__imp_load_CryptSignHashW"}

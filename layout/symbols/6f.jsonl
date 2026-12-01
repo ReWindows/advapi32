@@ -1,0 +1,17 @@
+{"/rva":517896,"/size":0,"/vaddr":6442968840,"@id":"??_C@_0BD@GMPFPPBN@ldap_search_ext_sA?$AA@"}
+{"/rva":514544,"/size":0,"/vaddr":6442965488,"@id":"??_C@_1CI@FJHLHLLM@?$AA?$CF?$AAH?$AAK?$AAE?$AAY?$AA_?$AAL?$AAO?$AAC?$AAA?$AAL?$AA_?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?$AA@"}
+{"/rva":466272,"/size":0,"/vaddr":6442917216,"@id":"??_C@_1GK@EDCNPJHK@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
+{"/rva":261152,"/size":48,"/vaddr":6442712096,"@id":"BaseRegGetVersion"}
+{"/rva":99920,"/size":0,"/vaddr":6442550864,"@id":"CreateWellKnownSid"}
+{"/rva":95696,"/size":16,"/vaddr":6442546640,"@id":"CryptCreateHashStub"}
+{"/rva":121312,"/size":16,"/vaddr":6442572256,"@id":"CryptGetKeyParamStub"}
+{"/rva":622464,"/size":0,"/vaddr":6443073408,"@id":"FeClientInfo"}
+{"/rva":113112,"/size":88,"/vaddr":6442564056,"@id":"LocalOpenLocalMachine"}
+{"/rva":271056,"/size":64,"/vaddr":6442722000,"@id":"RegDeleteKeyTransactedW"}
+{"/rva":191344,"/size":16,"/vaddr":6442642288,"@id":"RegSaveKeyExAStub"}
+{"/rva":191456,"/size":0,"/vaddr":6442642400,"@id":"SetAclInformation"}
+{"/rva":186528,"/size":160,"/vaddr":6442637472,"@id":"UsePinForEncryptedFilesW"}
+{"/rva":647336,"/size":0,"/vaddr":6443098280,"@id":"__imp_CryptDecrypt"}
+{"/rva":458216,"/size":0,"/vaddr":6442909160,"@id":"__imp_NtClose"}
+{"/rva":459208,"/size":0,"/vaddr":6442910152,"@id":"__imp_RtlQueryPerformanceCounter"}
+{"/rva":647712,"/size":0,"/vaddr":6443098656,"@id":"__imp_WTHelperIsChainedToMicrosoftFromStateData"}

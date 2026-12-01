@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":254112,"/size":208,"@id":"?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188656,"/size":16,"@id":"CredEnumerateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188832,"/size":16,"@id":"CredMarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185024,"/size":144,"@id":"FlushEfsCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190336,"/size":128,"@id":"LsaICLookupSidsWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131805,"/size":50,"@id":"WsdpBindClient$fin$0"}

@@ -1,0 +1,17 @@
+{"/rva":465168,"/size":0,"/vaddr":6442916112,"@id":"??_C@_1BK@KDEBHAFE@?$AAL?$AAa?$AAs?$AAt?$AA?5?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
+{"/rva":97936,"/size":332,"/vaddr":6442548880,"@id":"AccProvpLoadMartaFunctions"}
+{"/rva":99936,"/size":0,"/vaddr":6442550880,"@id":"CloseTrace"}
+{"/rva":245216,"/size":64,"/vaddr":6442696160,"@id":"ConvertSecurityDescriptorToAccessNamedA"}
+{"/rva":279328,"/size":416,"/vaddr":6442730272,"@id":"LookupPrivilegeDisplayNameA"}
+{"/rva":190496,"/size":0,"/vaddr":6442641440,"@id":"LsaOpenSecret#1"}
+{"/rva":377764,"/size":160,"/vaddr":6442828708,"@id":"MapSDToRpcSD"}
+{"/rva":464264,"/size":0,"/vaddr":6442915208,"@id":"OpenProcedureWaitTime"}
+{"/rva":193040,"/size":224,"/vaddr":6442643984,"@id":"OperationEnd"}
+{"/rva":115360,"/size":0,"/vaddr":6442566304,"@id":"QueryServiceStatusEx"}
+{"/rva":223312,"/size":492,"/vaddr":6442674256,"@id":"SaferiRecordEventLogEntry"}
+{"/rva":322580,"/size":60,"/vaddr":6442773524,"@id":"WPP_SF_d"}
+{"/rva":357432,"/size":324,"/vaddr":6442808376,"@id":"WmipEnumRegGuids"}
+{"/rva":454928,"/size":0,"/vaddr":6442905872,"@id":"__imp_GetFileAttributesW"}
+{"/rva":458176,"/size":0,"/vaddr":6442909120,"@id":"__imp_RtlAllocateHandle"}
+{"/rva":458384,"/size":0,"/vaddr":6442909328,"@id":"__imp_RtlGetLastNtStatus"}
+{"/rva":554608,"/size":0,"/vaddr":6443005552,"@id":"bcrypt_NULL_THUNK_DATA_DLB"}
