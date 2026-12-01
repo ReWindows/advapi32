@@ -1,3 +1,12 @@
-{"/rva":29766,"/size":0,"/vaddr":6442480710,"@id":"AuditEnumeratePerUserPolicy"}
-{"/rva":5760,"/size":80,"/vaddr":6442456704,"@id":"BackupEventLogA_Forwarder"}
-{"/rva":40891,"/size":0,"/vaddr":6442491835,"@id":"EnumDependentServicesW"}
+{"/rva":622568,"/size":0,"/vaddr":6443073512,"@id":"?pfnLoadStringW@@3P6AHPEAUHINSTANCE__@@IPEAGH@ZEA"}
+{"/rva":621320,"/size":0,"/vaddr":6443072264,"@id":"?pfnPeekMessageW@@3P6AHPEAUtagMSG@@PEAUHWND__@@III@ZEA"}
+{"/rva":113680,"/size":16,"/vaddr":6442564624,"@id":"AddAceStub"}
+{"/rva":187648,"/size":0,"/vaddr":6442638592,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":466608,"/size":0,"/vaddr":6442917552,"@id":"DisablePerformanceCounters"}
+{"/rva":189408,"/size":0,"/vaddr":6442640352,"@id":"EnumDependentServicesW"}
+{"/rva":189600,"/size":16,"/vaddr":6442640544,"@id":"GetServiceKeyNameWStub"}
+{"/rva":114688,"/size":112,"/vaddr":6442565632,"@id":"MakeAbsoluteSDStub"}
+{"/procedure_size":43,"/rva":131736,"/size":43,"/vaddr":6442582680,"@id":"OpenExtObjectLibrary$filt$0"}
+{"/rva":455352,"/size":0,"/vaddr":6442906296,"@id":"__imp_RegDeleteKeyExInternalW"}
+{"/rva":458728,"/size":0,"/vaddr":6442909672,"@id":"__imp_RtlInitAnsiStringEx"}
+{"/rva":455200,"/size":0,"/vaddr":6442906144,"@id":"__imp_SetErrorMode"}

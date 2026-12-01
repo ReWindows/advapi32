@@ -1,2 +1,4 @@
-{"@id":"OpenEventLogA#1","symbol_ids":["OpenEventLogA"]}
-{"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_1_dll","symbol_ids":["__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_1_dll"]}
+{"@id":"CreateServiceW","symbol_ids":["CreateServiceW","CreateServiceWStub"]}
+{"@id":"LsaRemoveAccountRights","symbol_ids":["LsaRemoveAccountRights","LsaRemoveAccountRightsStub"]}
+{"@id":"SaferIdentifyLevel2","symbol_ids":["SaferIdentifyLevel2"]}
+{"@id":"SaferiPopulateDefaultsInRegistry","symbol_ids":["SaferiPopulateDefaultsInRegistry"]}
