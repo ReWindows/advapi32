@@ -1,10 +1,4 @@
-{"/rva":636661,"/size":0,"/vaddr":6443087605,"@id":"CreateTraceInstanceId"}
-{"/rva":272976,"/size":32,"/vaddr":6442723920,"@id":"CredProtectWStub"}
-{"/rva":238112,"/size":0,"/vaddr":6442689056,"@id":"GetKernelObjectSecurity"}
-{"/rva":345088,"/size":160,"/vaddr":6442796032,"@id":"GetServiceDisplayNameA"}
-{"/procedure_size":84,"/rva":443133,"/size":84,"/vaddr":6442894077,"@id":"ItCliUnregisterIdleTask$filt$0"}
-{"/rva":520344,"/size":0,"/vaddr":6442971288,"@id":"__imp_AddAccessAllowedObjectAce"}
-{"/rva":713024,"/size":0,"/vaddr":6443163968,"@id":"__imp_CryptSetProviderExW"}
-{"/rva":518752,"/size":0,"/vaddr":6442969696,"@id":"__imp_GetStagedPackagePathByFullName"}
-{"/rva":522824,"/size":0,"/vaddr":6442973768,"@id":"__imp_RtlDestroyQueryDebugBuffer"}
-{"/rva":520992,"/size":0,"/vaddr":6442971936,"@id":"__imp_SetServiceObjectSecurity"}
+{"/rva":33904,"/size":0,"/vaddr":6442484848,"@id":"??_C@_1CG@OMPBNKJB@?$AAU?$AAn?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAI?$AAd?$AAl?$AAe?$AAT@"}
+{"/rva":69118,"/size":0,"/vaddr":6442520062,"@id":"GetKernelObjectSecurity"}
+{"/rva":70233,"/size":0,"/vaddr":6442521177,"@id":"GetServiceDisplayNameA"}
+{"/procedure_size":18,"/rva":22076,"/size":18,"/vaddr":6442473020,"@id":"__DllMainCRTStartup$filt$0"}

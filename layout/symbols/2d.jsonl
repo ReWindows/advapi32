@@ -1,10 +1,2 @@
-{"/rva":558408,"/size":0,"/vaddr":6443009352,"@id":"??_C@_0N@IHCDPDIF@ldap_msgfree@"}
-{"/rva":531096,"/size":0,"/vaddr":6442982040,"@id":"??_C@_15OEMMNBIC@?$AA0?$AAx@"}
-{"/rva":550256,"/size":0,"/vaddr":6443001200,"@id":"??_C@_1BG@EDDCLAEJ@?$AAD?$AAi?$AAs?$AAa?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd@"}
-{"/rva":273424,"/size":32,"/vaddr":6442724368,"@id":"CredpEncodeCredentialStub"}
-{"/rva":274688,"/size":16,"/vaddr":6442725632,"@id":"LsaLookupSids2Stub"}
-{"/rva":194240,"/size":80,"/vaddr":6442645184,"@id":"RegEnumKeyExAStub"}
-{"/rva":518584,"/size":0,"/vaddr":6442969528,"@id":"__imp_RegKrnGetHKEY_ClassesRootAddress"}
-{"/rva":522696,"/size":0,"/vaddr":6442973640,"@id":"__imp_RtlWaitOnAddress"}
-{"/rva":521232,"/size":0,"/vaddr":6442972176,"@id":"__imp_StartServiceCtrlDispatcherA"}
-{"/procedure_size":12,"/rva":444661,"/size":12,"/vaddr":6442895605,"@id":"`WctGetCOMServerInfo'::`1'::dtor$0"}
+{"/rva":6391,"/size":21,"/vaddr":6442457335,"@id":"__imp_load_DecryptFileW"}
+{"/rva":6373,"/size":18,"/vaddr":6442457317,"@id":"__imp_load_FreeEncryptionCertificateHashList"}

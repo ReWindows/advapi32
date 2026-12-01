@@ -1,9 +1,2 @@
-{"@id":"?PerflibciIsDisabled@@YAEXZ","symbol_ids":["?PerflibciIsDisabled@@YAEXZ"]}
-{"@id":"CodeAuthzpExpandWildcardList","symbol_ids":["CodeAuthzpExpandWildcardList"]}
-{"@id":"EqualPrefixSid","symbol_ids":["EqualPrefixSid","EqualPrefixSidStub"]}
-{"@id":"FreeEncryptionCertificateHashList","symbol_ids":["FreeEncryptionCertificateHashList"]}
-{"@id":"PerflibciBuildPerfObjectType","symbol_ids":["PerflibciBuildPerfObjectType"]}
-{"@id":"RegLoadAppKeyW","symbol_ids":["RegLoadAppKeyW","RegLoadAppKeyWStub"]}
-{"@id":"SaferSetLevelInformation","symbol_ids":["SaferSetLevelInformation","SetInformationCodeAuthzLevelW"]}
-{"@id":"__CodeAuthzpComputeAccessTokenFromCodeAuthzObject","symbol_ids":["__CodeAuthzpComputeAccessTokenFromCodeAuthzObject"]}
-{"@id":"`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$0","symbol_ids":["`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$0","`WctCalibrateWFSOSyscallNumber'::`1'::dtor$0"]}
+{"@id":"FreeEncryptionCertificateHashList","symbol_ids":["FreeEncryptionCertificateHashList","FreeEncryptionCertificateHashList_Forwarder"]}
+{"@id":"SaferSetLevelInformation","symbol_ids":["SaferSetLevelInformation","SaferSetLevelInformation_Forwarder"]}

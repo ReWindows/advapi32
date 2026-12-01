@@ -1,10 +1,4 @@
-{"/rva":542384,"/size":0,"/vaddr":6442993328,"@id":"??_C@_0BL@BJIODDPH@GetMartaExtensionInterface@"}
-{"/rva":542192,"/size":0,"/vaddr":6442993136,"@id":"?HelpValue@@3QBGB"}
-{"/rva":273616,"/size":0,"/vaddr":6442724560,"@id":"CryptSetProviderA"}
-{"/rva":202784,"/size":32,"/vaddr":6442653728,"@id":"InitializeSidStub"}
-{"/rva":651332,"/size":0,"/vaddr":6443102276,"@id":"SystemFunction004"}
-{"/rva":651820,"/size":0,"/vaddr":6443102764,"@id":"SystemFunction015"}
-{"/rva":519720,"/size":0,"/vaddr":6442970664,"@id":"__imp_EnumDynamicTimeZoneInformation"}
-{"/rva":265907,"/size":18,"/vaddr":6442716851,"@id":"__imp_load_CredIsMarshaledCredentialW"}
-{"/rva":266154,"/size":18,"/vaddr":6442717098,"@id":"__imp_load_CredpDecodeCredential"}
-{"/rva":692864,"/size":0,"/vaddr":6443143808,"@id":"g_DefaultCodeLevelMachine"}
+{"/rva":64716,"/size":0,"/vaddr":6442515660,"@id":"CryptSetProviderA"}
+{"/rva":15728,"/size":256,"/vaddr":6442466672,"@id":"GetCurrentHwProfileA_Forwarder"}
+{"/rva":95467,"/size":0,"/vaddr":6442546411,"@id":"SystemFunction004"}
+{"/rva":95955,"/size":0,"/vaddr":6442546899,"@id":"SystemFunction015"}

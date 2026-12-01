@@ -1,6 +1,1 @@
-{"@id":"?WctAddEntry@@YAXPEAUWCT_ENTRY@@@Z","symbol_ids":["?WctAddEntry@@YAXPEAUWCT_ENTRY@@@Z"]}
-{"@id":"CredUnmarshalCredentialW","symbol_ids":["CredUnmarshalCredentialW","CredUnmarshalCredentialWStub"]}
-{"@id":"LocalpGetStringForCondition","symbol_ids":["LocalpGetStringForCondition"]}
-{"@id":"LsaGetUserName$filt$0","symbol_ids":["LsaGetUserName$filt$0"]}
-{"@id":"SetThreadToken","symbol_ids":["SetThreadToken","SetThreadTokenStub"]}
-{"@id":"UnregisterIdleTask","symbol_ids":["UnregisterIdleTask"]}
+{"@id":"UnregisterIdleTask","symbol_ids":["UnregisterIdleTask","UnregisterIdleTask_Forwarder"]}
