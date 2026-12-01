@@ -1,8 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31356,"/size":708,"@id":"CodeAuthzPol_GetInfoRegistry_MachineDword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316720,"/size":144,"@id":"ConvertSDToStringSDDomainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195088,"/size":32,"@id":"CryptGenKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287056,"/size":112,"@id":"RegOverridePredefKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290384,"/size":432,"@id":"RegSaveKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252928,"/size":48,"@id":"SaferpGenericTableFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108340,"/size":444,"@id":"_WsdpInitiateShutdownHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233584,"/size":200,"@id":"__CodeAuthzpFetchIdentsForLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317568,"/size":144,"@id":"ConvertSDToStringSDDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195936,"/size":32,"@id":"CryptGenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287904,"/size":112,"@id":"RegOverridePredefKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291232,"/size":432,"@id":"RegSaveKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253776,"/size":48,"@id":"SaferpGenericTableFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108900,"/size":444,"@id":"_WsdpInitiateShutdownHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234432,"/size":200,"@id":"__CodeAuthzpFetchIdentsForLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419304,"/size":240,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

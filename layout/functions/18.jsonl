@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":110320,"/size":32,"@id":"AuditQueryPerUserPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130272,"/size":32,"@id":"CryptSetKeyParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321228,"/size":464,"@id":"DecodeAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70672,"/size":464,"@id":"LsaOpenPolicy#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416864,"/size":136,"@id":"LsapCreateNullTerminatedServerName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110880,"/size":32,"@id":"AuditQueryPerUserPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130944,"/size":32,"@id":"CryptSetKeyParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322076,"/size":464,"@id":"DecodeAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71296,"/size":672,"@id":"LsaOpenPolicy#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417712,"/size":136,"@id":"LsapCreateNullTerminatedServerName"}
