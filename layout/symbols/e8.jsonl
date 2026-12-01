@@ -1,10 +1,10 @@
-{"/rva":246928,"/size":96,"/vaddr":6442697872,"@id":"AipFreeFileSignature"}
-{"/rva":189632,"/size":16,"/vaddr":6442640576,"@id":"LsaEnumerateAccountRightsStub"}
-{"/rva":114320,"/size":32,"/vaddr":6442565264,"@id":"QueryServiceConfig2WStub"}
-{"/rva":222256,"/size":208,"/vaddr":6442673200,"@id":"SaferGetLevelInformation"}
-{"/rva":229032,"/size":196,"/vaddr":6442679976,"@id":"StringCchCatW"}
+{"/rva":246800,"/size":96,"/vaddr":6442697744,"@id":"AipFreeFileSignature"}
+{"/rva":189504,"/size":16,"/vaddr":6442640448,"@id":"LsaEnumerateAccountRightsStub"}
+{"/rva":114496,"/size":32,"/vaddr":6442565440,"@id":"QueryServiceConfig2WStub"}
+{"/rva":222128,"/size":208,"/vaddr":6442673072,"@id":"SaferGetLevelInformation"}
+{"/rva":228904,"/size":196,"/vaddr":6442679848,"@id":"StringCchCatW"}
 {"/rva":493768,"/size":0,"/vaddr":6442944712,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
 {"/rva":493952,"/size":0,"/vaddr":6442944896,"@id":"__imp_RtlSubAuthorityCountSid"}
-{"/rva":509248,"/size":0,"/vaddr":6442960192,"@id":"__sz_USER32_dll"}
+{"/rva":509152,"/size":0,"/vaddr":6442960096,"@id":"__sz_USER32_dll"}
 {"/rva":660664,"/size":0,"/vaddr":6443111608,"@id":"g_pAdminSid"}
 {"/rva":660680,"/size":0,"/vaddr":6443111624,"@id":"g_pServiceSid"}

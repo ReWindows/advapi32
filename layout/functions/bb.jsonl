@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":386764,"/size":160,"@id":"?WctAddEntry@@YAXPEAU_WCT_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185712,"/size":32,"@id":"AuditSetPerUserPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37884,"/size":148,"@id":"EVENTLOG_HANDLE_W_bind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198016,"/size":85,"@id":"LsaEnableUserArso"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36816,"/size":32,"@id":"SetServiceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386636,"/size":160,"@id":"?WctAddEntry@@YAXPEAU_WCT_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185584,"/size":32,"@id":"AuditSetPerUserPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30380,"/size":292,"@id":"EVENTLOG_HANDLE_W_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197888,"/size":85,"@id":"LsaEnableUserArso"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37168,"/size":32,"@id":"SetServiceStatus"}
