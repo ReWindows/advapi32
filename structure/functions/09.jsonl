@@ -1,11 +1,1 @@
-{"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z","symbol_ids":["?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Mcp_Wave3_Docked@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Mcp_Wave3_Docked@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z","symbol_ids":["?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"]}
-{"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleA","symbol_ids":["AccessCheckByTypeResultListAndAuditAlarmByHandleA"]}
-{"@id":"GetServiceKeyNameA","symbol_ids":["GetServiceKeyNameA"]}
-{"@id":"GetStringOperandValue","symbol_ids":["GetStringOperandValue"]}
-{"@id":"LsaQuerySecret#1","symbol_ids":["LsaQuerySecret"]}
-{"@id":"LsaSetInformationPolicy#1","symbol_ids":["LsaSetInformationPolicy"]}
-{"@id":"LsapSetSecretAes","symbol_ids":["LsapSetSecretAes"]}
-{"@id":"ReadEventLogW","symbol_ids":["ReadEventLogW"]}
-{"@id":"WPP_SF_Ssd","symbol_ids":["WPP_SF_Ssd"]}
+{"@id":"ReadEventLogW","symbol_ids":["ReadEventLogW","ReadEventLogW_Forwarder"]}
