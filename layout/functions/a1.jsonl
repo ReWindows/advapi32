@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21996,"/size":264,"@id":"?SetupLocalRPCSecurity@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400280,"/size":204,"@id":"?WctCheckChain@@YAHPEAU_SYSTEM_PROCESS_INFORMATION@@PEAKPEAU_WAITCHAIN_NODE_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355304,"/size":350,"@id":"CleanupV2Resources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200112,"/size":128,"@id":"CreateProcessAsUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200560,"/size":32,"@id":"CredDeleteA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271248,"/size":624,"@id":"GetSecurityInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422564,"/size":118,"@id":"LsaAddAccountRights#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203728,"/size":96,"@id":"LsaICLookupNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140268,"/size":34,"@id":"LsaLookupPrivilegeValue$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13468,"/size":184,"@id":"Wow64NtOpenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123177,"/size":18,"@id":"__imp_load_GetThreadDesktop"}
