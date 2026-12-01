@@ -1,7 +1,7 @@
 {"/rva":425788,"/size":0,"/vaddr":6442876732,"@id":"??_C@_15PCKCLKH@?$AAS?$AAP?$AA?$AA@"}
-{"/rva":91920,"/size":48,"/vaddr":6442542864,"@id":"CodeAuthzInitialize"}
-{"/rva":315532,"/size":240,"/vaddr":6442766476,"@id":"LocalGetStringForSid"}
-{"/rva":213160,"/size":80,"/vaddr":6442664104,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
-{"/rva":356736,"/size":1492,"/vaddr":6442807680,"@id":"PerflibciQueryV2Provider"}
-{"/rva":200464,"/size":0,"/vaddr":6442651408,"@id":"QueryServiceConfig2A"}
+{"/rva":91888,"/size":48,"/vaddr":6442542832,"@id":"CodeAuthzInitialize"}
+{"/rva":315164,"/size":240,"/vaddr":6442766108,"@id":"LocalGetStringForSid"}
+{"/rva":212760,"/size":80,"/vaddr":6442663704,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
+{"/rva":356368,"/size":1492,"/vaddr":6442807312,"@id":"PerflibciQueryV2Provider"}
+{"/rva":200064,"/size":0,"/vaddr":6442651008,"@id":"QueryServiceConfig2A"}
 {"/rva":676312,"/size":0,"/vaddr":6443127256,"@id":"__imp_WTHelperGetProvCertFromChain"}

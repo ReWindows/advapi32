@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":292432,"/size":64,"@id":"BaseRegSaveKeyEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70544,"/size":400,"@id":"ConvertStringSidToSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199024,"/size":16,"@id":"DeleteService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114352,"/size":184,"@id":"InitiateShutdownW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406952,"/size":136,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349468,"/size":84,"@id":"WPP_SF_id"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362448,"/size":128,"@id":"WmiNotificationRegistrationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126960,"/size":128,"@id":"__tailMerge_api_ms_win_security_lsalookup_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292032,"/size":64,"@id":"BaseRegSaveKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70512,"/size":400,"@id":"ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198624,"/size":16,"@id":"DeleteService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114480,"/size":184,"@id":"InitiateShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406824,"/size":136,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349100,"/size":84,"@id":"WPP_SF_id"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362080,"/size":128,"@id":"WmiNotificationRegistrationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127168,"/size":128,"@id":"__tailMerge_api_ms_win_security_lsalookup_l1_1_1_dll"}
