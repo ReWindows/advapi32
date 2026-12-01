@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18952,"/size":139,"@id":"__imp_load_InstallApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178624,"/size":16,"@id":"CryptSignHashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90256,"/size":16,"@id":"ImpersonateSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385108,"/size":208,"@id":"LsapCreateBindingHandleForLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21152,"/size":80,"@id":"PerflibciSetObjectsValidityState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99312,"/size":288,"@id":"WsdpInitiateShutdown"}

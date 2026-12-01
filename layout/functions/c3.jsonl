@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19476,"/size":18,"@id":"__imp_load_SaferSetLevelInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16180,"/size":16,"@id":"_decode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231920,"/size":128,"@id":"GetAuditedPermissionsFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194170,"/size":28,"@id":"LsaSetDomainInformationPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194898,"/size":28,"@id":"LsaSetTrustedDomainInfoByName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121591,"/size":28,"@id":"NotifyBootConfigStatus$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180528,"/size":16,"@id":"RegLoadAppKeyA"}

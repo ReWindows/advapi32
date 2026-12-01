@@ -1,2 +1,11 @@
-{"/rva":47004,"/size":0,"/vaddr":6442497948,"@id":"CheckTokenMembership"}
-{"/rva":5120,"/size":0,"/vaddr":6442456064,"@id":"CloseEncryptedFileRaw"}
+{"/rva":89392,"/size":0,"/vaddr":6442540336,"@id":"CheckTokenMembership"}
+{"/rva":172720,"/size":32,"/vaddr":6442623664,"@id":"CloseEncryptedFileRaw"}
+{"/rva":178752,"/size":16,"/vaddr":6442629696,"@id":"EqualPrefixSidStub"}
+{"/rva":87536,"/size":16,"/vaddr":6442538480,"@id":"GetSidSubAuthorityStub"}
+{"/procedure_size":28,"/rva":193329,"/size":28,"/vaddr":6442644273,"@id":"LsaOpenTrustedDomainByName$filt$0"}
+{"/rva":522624,"/size":0,"/vaddr":6442973568,"@id":"PERFLIB_LIBRARY_DISABLED"}
+{"/rva":588732,"/size":0,"/vaddr":6443039676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
+{"/rva":456152,"/size":0,"/vaddr":6442907096,"@id":"__imp_CopyFileExW"}
+{"/rva":651880,"/size":0,"/vaddr":6443102824,"@id":"__imp_CredGetTargetInfoW"}
+{"/rva":459576,"/size":0,"/vaddr":6442910520,"@id":"__imp_RtlFormatCurrentUserKeyPath"}
+{"/rva":457960,"/size":0,"/vaddr":6442908904,"@id":"__imp_SetSecurityAccessMask"}

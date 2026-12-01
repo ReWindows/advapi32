@@ -1,2 +1,13 @@
-{"/rva":54120,"/size":0,"/vaddr":6442505064,"@id":"CryptSetHashParam"}
-{"/rva":67433,"/size":0,"/vaddr":6442518377,"@id":"LsaRetrievePrivateData"}
+{"/rva":513340,"/size":0,"/vaddr":6442964284,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO@"}
+{"/rva":475376,"/size":0,"/vaddr":6442926320,"@id":"??_C@_17KDPFNGJO@?$AA?2?$AA?2?$AA?4@"}
+{"/rva":521704,"/size":0,"/vaddr":6442972648,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
+{"/rva":473872,"/size":0,"/vaddr":6442924816,"@id":"??_C@_1GK@GONGFEHN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
+{"/rva":523448,"/size":0,"/vaddr":6442974392,"@id":"??_C@_1M@DFKENGJN@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs@"}
+{"/rva":89840,"/size":0,"/vaddr":6442540784,"@id":"CryptSetHashParam"}
+{"/rva":381408,"/size":244,"/vaddr":6442832352,"@id":"LsaRetrievePrivateData"}
+{"/rva":180608,"/size":16,"/vaddr":6442631552,"@id":"RegLoadMUIStringWStub"}
+{"/procedure_size":82,"/rva":390544,"/size":82,"/vaddr":6442841488,"@id":"RtlStringCopyWorkerW"}
+{"/rva":588692,"/size":0,"/vaddr":6443039636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-0"}
+{"/rva":652320,"/size":0,"/vaddr":6443103264,"@id":"__imp_BCryptOpenAlgorithmProvider"}
+{"/rva":460712,"/size":0,"/vaddr":6442911656,"@id":"__imp_RtlGetThreadPreferredUILanguages"}
+{"/rva":457400,"/size":0,"/vaddr":6442908344,"@id":"__imp_StopTraceW"}

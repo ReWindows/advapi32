@@ -1,3 +1,12 @@
-{"/rva":61682,"/size":0,"/vaddr":6442512626,"@id":"InitializeSid"}
-{"/rva":68420,"/size":0,"/vaddr":6442519364,"@id":"MakeAbsoluteSD"}
-{"/rva":85752,"/size":0,"/vaddr":6442536696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":520432,"/size":0,"/vaddr":6442971376,"@id":"??_C@_0BP@GCLJIGDD@AccProvHandleRevokeAuditRights@"}
+{"/rva":513292,"/size":0,"/vaddr":6442964236,"@id":"??_C@_15MEHGPIAC@?$AAR?$AAP@"}
+{"/rva":515976,"/size":0,"/vaddr":6442966920,"@id":"??_C@_1BI@OHNCAFFE@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAC?$AAo?$AAd?$AAe@"}
+{"/rva":517352,"/size":0,"/vaddr":6442968296,"@id":"??_C@_1BK@MAANCIIH@?$AAL?$AAa?$AAs?$AAt?$AAM?$AAo?$AAd?$AAi?$AAf?$AAi?$AAe?$AAd@"}
+{"/rva":576243,"/size":0,"/vaddr":6443027187,"@id":"I_ScQueryServiceConfig"}
+{"/rva":108976,"/size":0,"/vaddr":6442559920,"@id":"InitializeSid"}
+{"/procedure_size":79,"/rva":120878,"/size":79,"/vaddr":6442571822,"@id":"LsaGetUserName$fin$1"}
+{"/rva":112752,"/size":16,"/vaddr":6442563696,"@id":"LsaOpenPolicyStub"}
+{"/rva":113696,"/size":0,"/vaddr":6442564640,"@id":"MakeAbsoluteSD"}
+{"/rva":16368,"/size":128,"/vaddr":6442467312,"@id":"RegQueryInfoKeyAStub"}
+{"/rva":459480,"/size":0,"/vaddr":6442910424,"@id":"__imp_RtlDeleteElementGenericTable"}
+{"/rva":120304,"/size":12,"/vaddr":6442571248,"@id":"memset"}

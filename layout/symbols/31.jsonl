@@ -1,3 +1,14 @@
-{"/rva":60635,"/size":0,"/vaddr":6442511579,"@id":"GetThreadWaitChain"}
-{"/rva":66494,"/size":0,"/vaddr":6442517438,"@id":"LsaOpenTrustedDomainByName"}
-{"/rva":33068,"/size":0,"/vaddr":6442484012,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_msi_l1_1_0_dll"}
+{"/rva":521448,"/size":0,"/vaddr":6442972392,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN@"}
+{"/rva":15140,"/size":0,"/vaddr":6442466084,"@id":"?LoadUser32Funcs@@YAHXZ"}
+{"/rva":466752,"/size":0,"/vaddr":6442917696,"@id":"?OpenTimeout@@3QBGB"}
+{"/rva":203720,"/size":184,"/vaddr":6442654664,"@id":"?Uninstall@CEventsBase@@QEAAXKPEBG0@Z"}
+{"/rva":27644,"/size":184,"/vaddr":6442478588,"@id":"?_SetCapacity@?$vector@EV?$allocator@E@utl@@@utl@@AEAA_N_K@Z"}
+{"/rva":624944,"/size":0,"/vaddr":6443075888,"@id":"?staticValidateCode@?1??PerflibciValidateCode@@YAKXZ@4JA"}
+{"/rva":178608,"/size":16,"/vaddr":6442629552,"@id":"CryptSetProviderWStub"}
+{"/rva":475344,"/size":0,"/vaddr":6442926288,"@id":"EVENT_REGISTEREVENTSOURCE"}
+{"/rva":178736,"/size":16,"/vaddr":6442629680,"@id":"EqualDomainSidStub"}
+{"/rva":367120,"/size":464,"/vaddr":6442818064,"@id":"GetThreadWaitChain"}
+{"/rva":193120,"/size":209,"/vaddr":6442644064,"@id":"LsaOpenTrustedDomainByName"}
+{"/rva":458800,"/size":0,"/vaddr":6442909744,"@id":"__imp_CreateServiceA"}
+{"/rva":651576,"/size":0,"/vaddr":6443102520,"@id":"__imp_CryptReleaseContext"}
+{"/rva":118866,"/size":18,"/vaddr":6442569810,"@id":"__imp_load_CredRestoreCredentials"}
