@@ -1,10 +1,10 @@
 {"/rva":553016,"/size":0,"/vaddr":6443003960,"@id":"??_C@_1CC@FFKAEMBJ@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAT?$AAi?$AAm?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
 {"/rva":118304,"/size":0,"/vaddr":6442569248,"@id":"BuildExplicitAccessWithNameA"}
 {"/rva":104720,"/size":16,"/vaddr":6442555664,"@id":"CryptGenRandomStub"}
-{"/rva":206720,"/size":89,"/vaddr":6442657664,"@id":"LsaEnumeratePrivilegesOfAccount"}
-{"/procedure_size":28,"/rva":207020,"/size":28,"/vaddr":6442657964,"@id":"LsaEnumerateTrustedDomains$filt$0"}
+{"/rva":206608,"/size":89,"/vaddr":6442657552,"@id":"LsaEnumeratePrivilegesOfAccount"}
+{"/procedure_size":28,"/rva":206908,"/size":28,"/vaddr":6442657852,"@id":"LsaEnumerateTrustedDomains$filt$0"}
 {"/rva":97904,"/size":576,"/vaddr":6442548848,"@id":"RegQueryValueW"}
-{"/rva":622270,"/size":0,"/vaddr":6443073214,"@id":"SystemFunction034"}
+{"/rva":622286,"/size":0,"/vaddr":6443073230,"@id":"SystemFunction034"}
 {"/rva":688872,"/size":0,"/vaddr":6443139816,"@id":"__imp_CredReadA"}
 {"/rva":423320,"/size":0,"/vaddr":6442874264,"@id":"__imp_RegCopyTreeW"}
 {"/rva":424824,"/size":0,"/vaddr":6442875768,"@id":"__imp_StartServiceCtrlDispatcherW"}

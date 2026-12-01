@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119968,"/size":192,"@id":"ConvertStringSDToSDDomainW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68144,"/size":112,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198160,"/size":16,"@id":"CredpEncodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198176,"/size":16,"@id":"CredpEncodeCredential"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105248,"/size":16,"@id":"OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237676,"/size":552,"@id":"SaferpRecordEventLogEntryHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237564,"/size":552,"@id":"SaferpRecordEventLogEntryHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122128,"/size":288,"@id":"SetEntriesInAclA"}

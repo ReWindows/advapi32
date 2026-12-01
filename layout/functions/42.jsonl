@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":111872,"/size":16,"@id":"DuplicateToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96292,"/size":380,"@id":"ElfCreateReconnInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274860,"/size":528,"@id":"EtwpGetDeviceManufacturerName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255136,"/size":640,"@id":"LookupSecurityDescriptorPartsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206001,"/size":28,"@id":"LsaCreateAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199040,"/size":16,"@id":"LsaEnumerateAccountsWithUserRight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406642,"/size":28,"@id":"LsaRetrievePrivateDataAes$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211077,"/size":28,"@id":"LsaSetCAPs$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200064,"/size":16,"@id":"RegDeleteKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274748,"/size":528,"@id":"EtwpGetDeviceManufacturerName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255024,"/size":640,"@id":"LookupSecurityDescriptorPartsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205889,"/size":28,"@id":"LsaCreateAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199056,"/size":16,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406554,"/size":28,"@id":"LsaRetrievePrivateDataAes$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210965,"/size":28,"@id":"LsaSetCAPs$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199952,"/size":16,"@id":"RegDeleteKeyValueA"}

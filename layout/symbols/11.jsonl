@@ -1,8 +1,8 @@
 {"/rva":540992,"/size":0,"/vaddr":6442991936,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL?$AA?$AA@"}
 {"/rva":433024,"/size":0,"/vaddr":6442883968,"@id":"??_C@_1BK@HBCDCHLE@?$AAN?$AAa?$AAm?$AAe?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?$AA@"}
-{"/rva":259424,"/size":64,"/vaddr":6442710368,"@id":"ConvertSecurityDescriptorToAccessW"}
+{"/rva":259312,"/size":64,"/vaddr":6442710256,"@id":"ConvertSecurityDescriptorToAccessW"}
 {"/rva":98624,"/size":0,"/vaddr":6442549568,"@id":"CryptImportKey"}
-{"/rva":244992,"/size":224,"/vaddr":6442695936,"@id":"SaferpAcquireBCryptAlgorithmProvider"}
+{"/rva":244880,"/size":224,"/vaddr":6442695824,"@id":"SaferpAcquireBCryptAlgorithmProvider"}
 {"/rva":688880,"/size":0,"/vaddr":6443139824,"@id":"__imp_CredGetSessionTypes"}
 {"/rva":422408,"/size":0,"/vaddr":6442873352,"@id":"__imp_LoadLibraryA"}
 {"/procedure_size":28,"/rva":132128,"/size":28,"/vaddr":6442583072,"@id":"`ScConvertOffsets64'::`1'::filt$0"}

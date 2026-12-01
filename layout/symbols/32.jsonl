@@ -1,13 +1,13 @@
 {"/rva":555456,"/size":0,"/vaddr":6443006400,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/rva":197520,"/size":0,"/vaddr":6442648464,"@id":"CredBackupCredentials"}
+{"/rva":197536,"/size":0,"/vaddr":6442648480,"@id":"CredBackupCredentials"}
 {"/rva":122864,"/size":0,"/vaddr":6442573808,"@id":"CryptGetKeyParam"}
 {"/rva":189152,"/size":368,"/vaddr":6442640096,"@id":"LookupPrivilegeDisplayNameW"}
 {"/rva":73352,"/size":496,"/vaddr":6442524296,"@id":"PerflibCheckPerfFile"}
 {"/rva":9648,"/size":0,"/vaddr":6442460592,"@id":"RegEnumKeyExA"}
-{"/rva":200208,"/size":0,"/vaddr":6442651152,"@id":"RegGetValueA"}
+{"/rva":200096,"/size":0,"/vaddr":6442651040,"@id":"RegGetValueA"}
 {"/rva":97152,"/size":128,"/vaddr":6442548096,"@id":"RegQueryInfoKeyWStub"}
-{"/rva":235568,"/size":84,"/vaddr":6442686512,"@id":"SaferiRegisterExtensionDll"}
-{"/rva":358700,"/size":196,"/vaddr":6442809644,"@id":"StringCchCatA"}
+{"/rva":235456,"/size":84,"/vaddr":6442686400,"@id":"SaferiRegisterExtensionDll"}
+{"/rva":358588,"/size":196,"/vaddr":6442809532,"@id":"StringCchCatA"}
 {"/rva":422824,"/size":0,"/vaddr":6442873768,"@id":"__imp_AreFileApisANSI"}
 {"/rva":425080,"/size":0,"/vaddr":6442876024,"@id":"__imp_RegisterServiceCtrlHandlerW"}
 {"/rva":425776,"/size":0,"/vaddr":6442876720,"@id":"__imp_RtlValidSid"}

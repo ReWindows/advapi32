@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":392612,"/size":628,"@id":"BaseRegReplaceKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392480,"/size":628,"@id":"BaseRegReplaceKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180752,"/size":464,"@id":"CheckEventLogBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321360,"/size":44,"@id":"GetOperatorIndexByToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262752,"/size":736,"@id":"GetSecurityInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321232,"/size":44,"@id":"GetOperatorIndexByToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262640,"/size":736,"@id":"GetSecurityInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191220,"/size":252,"@id":"L32GetDefaultDomainName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10544,"/size":16,"@id":"StopTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200560,"/size":16,"@id":"TraceSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256512,"/size":272,"@id":"TreeSetNamedSecurityInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200448,"/size":16,"@id":"TraceSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256400,"/size":272,"@id":"TreeSetNamedSecurityInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92384,"/size":156,"@id":"WmiDllInitialize"}

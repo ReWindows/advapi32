@@ -1,8 +1,8 @@
 {"/rva":551928,"/size":0,"/vaddr":6443002872,"@id":"??_C@_0BJ@GNOIFOJE@AccProvGetTrusteesAccess?$AA@"}
 {"/rva":552080,"/size":0,"/vaddr":6443003024,"@id":"??_C@_0BP@BAEHALCH@AccProvHandleGrantAccessRights?$AA@"}
-{"/rva":253712,"/size":368,"/vaddr":6442704656,"@id":"BuildSecurityDescriptorA"}
+{"/rva":253600,"/size":368,"/vaddr":6442704544,"@id":"BuildSecurityDescriptorA"}
 {"/rva":121200,"/size":152,"/vaddr":6442572144,"@id":"DestroyPerflibFunctionTimer"}
-{"/rva":611292,"/size":0,"/vaddr":6443062236,"@id":"GetTraceEnableFlags"}
+{"/rva":611308,"/size":0,"/vaddr":6443062252,"@id":"GetTraceEnableFlags"}
 {"/rva":104672,"/size":0,"/vaddr":6442555616,"@id":"ImpersonateLoggedOnUser"}
 {"/rva":433576,"/size":0,"/vaddr":6442884520,"@id":"ObjListValue"}
 {"/rva":24368,"/size":3056,"/vaddr":6442475312,"@id":"SaferpEnforceDefaultLevelDefinitions"}

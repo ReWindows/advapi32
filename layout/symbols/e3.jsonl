@@ -1,9 +1,9 @@
 {"/rva":556736,"/size":0,"/vaddr":6443007680,"@id":"??_C@_1BK@BLJAOBC@?$AAp?$AAe?$AAr?$AAf?$AAh?$AA0?$AA1?$AA6?$AA?4?$AAd?$AAa?$AAt?$AA?$AA@"}
-{"/rva":196544,"/size":0,"/vaddr":6442647488,"@id":"AddAccessDeniedObjectAce"}
-{"/rva":333648,"/size":200,"/vaddr":6442784592,"@id":"ElfBackupEventLogFileW"}
-{"/rva":212864,"/size":440,"/vaddr":6442663808,"@id":"LsaCreateTrustedDomainEx"}
-{"/rva":407488,"/size":200,"/vaddr":6442858432,"@id":"LsaStorePrivateDataAes"}
-{"/rva":403184,"/size":288,"/vaddr":6442854128,"@id":"LsapNeutralizeNt4Emulation"}
+{"/rva":196560,"/size":0,"/vaddr":6442647504,"@id":"AddAccessDeniedObjectAce"}
+{"/rva":333520,"/size":200,"/vaddr":6442784464,"@id":"ElfBackupEventLogFileW"}
+{"/rva":212752,"/size":440,"/vaddr":6442663696,"@id":"LsaCreateTrustedDomainEx"}
+{"/rva":407540,"/size":200,"/vaddr":6442858484,"@id":"LsaStorePrivateDataAes"}
+{"/rva":403040,"/size":288,"/vaddr":6442853984,"@id":"LsapNeutralizeNt4Emulation"}
 {"/rva":688984,"/size":0,"/vaddr":6443139928,"@id":"__imp_CredRestoreCredentials"}
 {"/rva":688296,"/size":0,"/vaddr":6443139240,"@id":"__imp_CryptEnumProvidersW"}
 {"/rva":423288,"/size":0,"/vaddr":6442874232,"@id":"__imp_RegRestoreKeyW"}

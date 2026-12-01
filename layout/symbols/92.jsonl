@@ -3,12 +3,12 @@
 {"/rva":553240,"/size":0,"/vaddr":6443004184,"@id":"??_C@_1DO@LIHHCPPC@?$AAH?$AAa?$AAr?$AAd?$AAw?$AAa?$AAr?$AAe?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?4?$AAM?$AAe?$AAm?$AAo?$AAr?$AAy?$AAS?$AAi?$AAz?$AAe?$AA?$AA@"}
 {"/rva":100112,"/size":488,"/vaddr":6442551056,"@id":"BuildSecurityDescriptorW"}
 {"/rva":59020,"/size":332,"/vaddr":6442509964,"@id":"CacheDomainAndDnsDomainSids"}
-{"/rva":197216,"/size":16,"/vaddr":6442648160,"@id":"CreateRestrictedTokenStub"}
-{"/rva":283852,"/size":3064,"/vaddr":6442734796,"@id":"EtwpLogPnPInfo"}
-{"/rva":199424,"/size":0,"/vaddr":6442650368,"@id":"LsaLookupNames2#1"}
+{"/rva":197232,"/size":16,"/vaddr":6442648176,"@id":"CreateRestrictedTokenStub"}
+{"/rva":283740,"/size":3064,"/vaddr":6442734684,"@id":"EtwpLogPnPInfo"}
+{"/rva":199440,"/size":0,"/vaddr":6442650384,"@id":"LsaLookupNames2#1"}
 {"/rva":126464,"/size":16,"/vaddr":6442577408,"@id":"NotifyServiceStatusChangeW"}
 {"/rva":663216,"/size":0,"/vaddr":6443114160,"@id":"PerflibResourceTableLock"}
-{"/rva":342612,"/size":92,"/vaddr":6442793556,"@id":"WPP_SF_dD"}
+{"/rva":342484,"/size":92,"/vaddr":6442793428,"@id":"WPP_SF_dD"}
 {"/rva":422416,"/size":0,"/vaddr":6442873360,"@id":"__imp_GetComputerNameA"}
 {"/rva":424672,"/size":0,"/vaddr":6442875616,"@id":"__imp_SetPrivateObjectSecurity"}
 {"/rva":424024,"/size":0,"/vaddr":6442874968,"@id":"__imp_SetSecurityDescriptorOwner"}

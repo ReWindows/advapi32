@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":390616,"/size":172,"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273848,"/size":40,"@id":"EtwpUnloadPfns"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210384,"/size":157,"@id":"LsaQueryInfoTrustedDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402532,"/size":152,"@id":"LsapCreateNullTerminatedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390504,"/size":172,"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273736,"/size":40,"@id":"EtwpUnloadPfns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210272,"/size":157,"@id":"LsaQueryInfoTrustedDomain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402388,"/size":152,"@id":"LsapCreateNullTerminatedString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81056,"/size":328,"@id":"PerflibciCloseLocalQueryHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130736,"/size":16,"@id":"RegDisableReflectionKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114336,"/size":16,"@id":"RegFlushKey"}

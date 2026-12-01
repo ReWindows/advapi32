@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":250568,"/size":324,"@id":"CodeAuthzpCompareImagePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205440,"/size":64,"@id":"CredIsMarshaledCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398523,"/size":28,"@id":"LsaDelete$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250456,"/size":324,"@id":"CodeAuthzpCompareImagePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205328,"/size":64,"@id":"CredIsMarshaledCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398379,"/size":28,"@id":"LsaDelete$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99840,"/size":16,"@id":"OpenThreadToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305488,"/size":294,"@id":"QueryServiceLockStatusW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200048,"/size":16,"@id":"RegDeleteKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305360,"/size":294,"@id":"QueryServiceLockStatusW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199936,"/size":16,"@id":"RegDeleteKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129952,"/size":128,"@id":"__tailMerge_api_ms_win_devices_config_l1_1_1_dll"}

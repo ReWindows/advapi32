@@ -1,12 +1,12 @@
 {"/rva":554416,"/size":0,"/vaddr":6443005360,"@id":"??_C@_0BA@FFLOJAMJ@ldap_set_option?$AA@"}
 {"/rva":551808,"/size":0,"/vaddr":6443002752,"@id":"??_C@_0BJ@IBAGAPBE@AccProvRevokeAuditRights?$AA@"}
 {"/rva":442072,"/size":0,"/vaddr":6442893016,"@id":"??_C@_19DKBMCHGL@?$AAA?$AAP?$AAP?$AAX?$AA?$AA@"}
-{"/rva":198624,"/size":0,"/vaddr":6442649568,"@id":"FindFirstFreeAce"}
+{"/rva":198640,"/size":0,"/vaddr":6442649584,"@id":"FindFirstFreeAce"}
 {"/rva":194192,"/size":176,"/vaddr":6442645136,"@id":"OpenEncryptedFileRawA"}
 {"/rva":42928,"/size":3680,"/vaddr":6442493872,"@id":"SaferIdentifyLevel"}
-{"/rva":266656,"/size":816,"/vaddr":6442717600,"@id":"SetSecurityInfoExW"}
+{"/rva":266544,"/size":816,"/vaddr":6442717488,"@id":"SetSecurityInfoExW"}
 {"/rva":105168,"/size":0,"/vaddr":6442556112,"@id":"SetTokenInformation"}
-{"/rva":621588,"/size":0,"/vaddr":6443072532,"@id":"SystemFunction018"}
+{"/rva":621604,"/size":0,"/vaddr":6443072548,"@id":"SystemFunction018"}
 {"/rva":423056,"/size":0,"/vaddr":6442874000,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":688256,"/size":0,"/vaddr":6443139200,"@id":"__imp_CryptSignHashA"}
 {"/rva":422432,"/size":0,"/vaddr":6442873376,"@id":"__imp_LocalLock"}
