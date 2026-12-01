@@ -1,2 +1,11 @@
-{"/rva":30524,"/size":0,"/vaddr":6442481468,"@id":"IsLsaOpenTrustedDomainByNamePresent"}
-{"/rva":51304,"/size":0,"/vaddr":6442502248,"@id":"ext-ms-win-advapi32-msi-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":456632,"/size":0,"/vaddr":6442907576,"@id":"??_C@_1BG@OILDLIOJ@?$AAu?$AAs?$AAe?$AAr?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":516256,"/size":0,"/vaddr":6442967200,"@id":"??_C@_1BK@BOJDEMAO@?$AA?2?$AAW?$AAo?$AAw?$AAA?$AAA?$AA6?$AA4?$AAN?$AAo?$AAd?$AAe?$AA?$AA@"}
+{"/rva":90560,"/size":96,"/vaddr":6442541504,"@id":"EnumServicesStatusExWStub"}
+{"/procedure_size":275,"/rva":8160,"/size":275,"/vaddr":6442459104,"@id":"PerfpSaveKernelData"}
+{"/rva":91424,"/size":16,"/vaddr":6442542368,"@id":"RegOpenKeyExAStub"}
+{"/rva":102656,"/size":560,"/vaddr":6442553600,"@id":"WmiQuerySingleInstanceW"}
+{"/rva":447656,"/size":0,"/vaddr":6442898600,"@id":"__imp_CreateProcessAsUserA"}
+{"/rva":449712,"/size":0,"/vaddr":6442900656,"@id":"__imp_EnumDependentServicesW"}
+{"/rva":450760,"/size":0,"/vaddr":6442901704,"@id":"__imp_EtwEventWrite"}
+{"/rva":451056,"/size":0,"/vaddr":6442902000,"@id":"__imp_RtlInitUnicodeStringEx"}
+{"/rva":447280,"/size":0,"/vaddr":6442898224,"@id":"__imp_lstrcmpiA"}

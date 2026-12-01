@@ -1,2 +1,13 @@
-{"@id":"RemoteRegEnumKeyWrapper","symbol_ids":["RemoteRegEnumKeyWrapper","RemoteRegEnumKeyWrapper_Forwarder"]}
-{"@id":"__imp_load_SaferComputeTokenFromLevel","symbol_ids":["__imp_load_SaferComputeTokenFromLevel"]}
+{"@id":"?PerflibFreeMemory@@YAXPEAU_RTL_AVL_TABLE@@PEAX@Z","symbol_ids":["?PerflibFreeMemory@@YAXPEAU_RTL_AVL_TABLE@@PEAX@Z"]}
+{"@id":"ChangeServiceConfigW","symbol_ids":["ChangeServiceConfigW","ChangeServiceConfigWStub"]}
+{"@id":"ElfReadEventLogW","symbol_ids":["ElfReadEventLogW"]}
+{"@id":"IsWellKnownSid","symbol_ids":["IsWellKnownSid","IsWellKnownSidStub"]}
+{"@id":"LsapCreatePrivateHandleFromString","symbol_ids":["LsapCreatePrivateHandleFromString"]}
+{"@id":"RegDeleteKeyW","symbol_ids":["RegDeleteKeyW"]}
+{"@id":"RemoteRegEnumKeyWrapper","symbol_ids":["RemoteRegEnumKeyWrapper"]}
+{"@id":"SetSecurityDescriptorGroup","symbol_ids":["SetSecurityDescriptorGroup","SetSecurityDescriptorGroupStub"]}
+{"@id":"StartServiceW","symbol_ids":["StartServiceW","StartServiceWStub"]}
+{"@id":"StateObjectListFind","symbol_ids":["StateObjectListFind"]}
+{"@id":"WmipConvertEventToAnsi","symbol_ids":["WmipConvertEventToAnsi"]}
+{"@id":"__imp_load_CryptGetDefaultProviderA","symbol_ids":["__imp_load_CryptGetDefaultProviderA"]}
+{"@id":"__imp_load_CryptGetUserKey","symbol_ids":["__imp_load_CryptGetUserKey"]}

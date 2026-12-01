@@ -1,1 +1,7 @@
-{"@id":"GetSecurityInfo","symbol_ids":["GetSecurityInfo","GetSecurityInfo_Forwarder"]}
+{"@id":"AuditpQueryGlobalSacl","symbol_ids":["AuditpQueryGlobalSacl"]}
+{"@id":"EnumServicesStatusExA","symbol_ids":["EnumServicesStatusExA"]}
+{"@id":"GetSecurityInfo","symbol_ids":["GetSecurityInfo","GetSecurityInfoStub"]}
+{"@id":"LsapCreateCapRpcBindingHandle","symbol_ids":["LsapCreateCapRpcBindingHandle"]}
+{"@id":"PerflibciCreateOrFindCounterSet","symbol_ids":["PerflibciCreateOrFindCounterSet"]}
+{"@id":"__imp_load_CredDeleteW","symbol_ids":["__imp_load_CredDeleteW"]}
+{"@id":"__imp_load_CredReadDomainCredentialsW","symbol_ids":["__imp_load_CredReadDomainCredentialsW"]}

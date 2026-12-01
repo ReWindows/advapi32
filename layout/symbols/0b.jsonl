@@ -1,4 +1,10 @@
-{"/rva":41568,"/size":0,"/vaddr":6442492512,"@id":"??_C@_1EA@GKHPMMPN@?$AAL?$AAs?$AAa?$AAE?$AAn?$AAu?$AAm?$AAe?$AAr?$AAa?$AAt?$AAe?$AAP?$AAr?$AAi?$AAv?$AAi?$AAl?$AAe?$AAg?$AAe?$AAs?$AAO?$AAf?$AAA?$AAc?$AAc?$AAo?$AAu?$AAn?$AAt?$AA?$AA@"}
-{"/rva":80359,"/size":0,"/vaddr":6442531303,"@id":"InitializeSid"}
-{"/rva":85068,"/size":0,"/vaddr":6442536012,"@id":"MakeAbsoluteSD"}
-{"/rva":101020,"/size":0,"/vaddr":6442551964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":514424,"/size":0,"/vaddr":6442965368,"@id":"??_C@_1BK@JKILGBNI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAt?$AAc?$AAp?$AA?$AA@"}
+{"/rva":617064,"/size":0,"/vaddr":6443068008,"@id":"?PerflibResourceTableLock@@3U_RTL_SRWLOCK@@A"}
+{"/rva":567699,"/size":0,"/vaddr":6443018643,"@id":"I_ScQueryServiceConfig"}
+{"/rva":109680,"/size":0,"/vaddr":6442560624,"@id":"InitializeSid"}
+{"/procedure_size":79,"/rva":119992,"/size":79,"/vaddr":6442570936,"@id":"LsaGetUserName$fin$1"}
+{"/rva":114688,"/size":16,"/vaddr":6442565632,"@id":"LsaOpenPolicyStub"}
+{"/rva":95536,"/size":0,"/vaddr":6442546480,"@id":"MakeAbsoluteSD"}
+{"/rva":19120,"/size":116,"/vaddr":6442470064,"@id":"RegQueryInfoKeyAStub"}
+{"/rva":450784,"/size":0,"/vaddr":6442901728,"@id":"__imp_RtlDeleteElementGenericTable"}
+{"/rva":119874,"/size":6,"/vaddr":6442570818,"@id":"memset"}
