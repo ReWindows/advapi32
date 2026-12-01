@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356664,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Mcp_Wave3_Docked@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50864,"/size":412,"@id":"?PerfpAddCounter@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":160,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319200,"/size":32,"@id":"BuildImpersonateTrusteeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205536,"/size":48,"@id":"CloseCodeAuthzLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230416,"/size":32,"@id":"DeleteAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281680,"/size":112,"@id":"LsaGetSystemAccessAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277168,"/size":16,"@id":"ProcessIdleTasksW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217040,"/size":36,"@id":"SaferpGenericTableAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166096,"/size":128,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135648,"/size":692,"@id":"_DllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167968,"/size":128,"@id":"_tlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7818,"/size":18,"@id":"__imp_load_SaferCloseLevel"}

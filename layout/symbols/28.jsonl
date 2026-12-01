@@ -1,13 +1,4 @@
-{"/rva":571904,"/size":0,"/vaddr":6443022848,"@id":"??_C@_0CH@GMKANLFA@Unable?5to?5load?5client?5dll?0?5erro@"}
-{"/rva":573656,"/size":0,"/vaddr":6443024600,"@id":"??_C@_17FLPEJEEO@?$PP?$PP?$AA?$AN?$AA?6@"}
-{"/rva":725004,"/size":0,"/vaddr":6443175948,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":271232,"/size":32,"/vaddr":6442722176,"@id":"AddAuditAccessObjectAceStub"}
-{"/rva":237792,"/size":0,"/vaddr":6442688736,"@id":"AuditQuerySystemPolicy"}
-{"/rva":319200,"/size":32,"/vaddr":6442770144,"@id":"BuildImpersonateTrusteeW"}
-{"/rva":200768,"/size":32,"/vaddr":6442651712,"@id":"CloseServiceHandleStub"}
-{"/rva":273424,"/size":0,"/vaddr":6442724368,"@id":"EnumDynamicTimeZoneInformation"}
-{"/rva":446540,"/size":152,"/vaddr":6442897484,"@id":"LsapDsMarshalAuthInfo"}
-{"/procedure_size":79,"/rva":11560,"/size":79,"/vaddr":6442462504,"@id":"PerfpUnlockExtObject"}
-{"/rva":546056,"/size":0,"/vaddr":6442997000,"@id":"__imp_IsWellKnownSid"}
-{"/rva":544624,"/size":0,"/vaddr":6442995568,"@id":"__imp_RegOpenKeyExInternalA"}
-{"/rva":544800,"/size":0,"/vaddr":6442995744,"@id":"__imp_UuidToStringW"}
+{"/rva":37663,"/size":0,"/vaddr":6442488607,"@id":"AuditQuerySystemPolicy"}
+{"/rva":39257,"/size":0,"/vaddr":6442490201,"@id":"BuildImpersonateTrusteeW"}
+{"/rva":49147,"/size":0,"/vaddr":6442500091,"@id":"EnumDynamicTimeZoneInformation"}
+{"/rva":7088,"/size":0,"/vaddr":6442458032,"@id":"IsRegisterIdleTaskPresent"}

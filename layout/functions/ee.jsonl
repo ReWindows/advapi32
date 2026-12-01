@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":361924,"/size":228,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366476,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251456,"/size":32,"@id":"EventAccessControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202928,"/size":32,"@id":"FreeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282656,"/size":240,"@id":"LsaOpenAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233024,"/size":192,"@id":"RegisterWaitChainCOMCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305564,"/size":1332,"@id":"SaferpSetSingleIdentificationHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413296,"/size":240,"@id":"WmiQuerySingleInstanceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420408,"/size":64,"@id":"WmipCopyMRString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263371,"/size":18,"@id":"__imp_load_WTHelperGetProvCertFromChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7674,"/size":18,"@id":"__imp_load_SaferiSearchMatchingHashRules"}

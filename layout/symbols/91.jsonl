@@ -1,16 +1,1 @@
-{"/rva":568544,"/size":0,"/vaddr":6443019488,"@id":"??_C@_1DG@KCMEDP@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAU?$AAn?$AAi?$AAq?$AAu?$AAe?$AAA?$AAc@"}
-{"/rva":356964,"/size":300,"/vaddr":6442807908,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":372368,"/size":96,"/vaddr":6442823312,"@id":"Advapi32WilDllInitialize"}
-{"/rva":444080,"/size":224,"/vaddr":6442895024,"@id":"CloseThreadWaitChainSession"}
-{"/rva":232992,"/size":32,"/vaddr":6442683936,"@id":"CredUnmarshalCredentialWStub"}
-{"/rva":197440,"/size":32,"/vaddr":6442648384,"@id":"CryptHashDataStub"}
-{"/rva":318528,"/size":672,"/vaddr":6442769472,"@id":"LookupSecurityDescriptorPartsW"}
-{"/rva":275056,"/size":32,"/vaddr":6442726000,"@id":"RegRestoreKeyWStub"}
-{"/rva":544008,"/size":0,"/vaddr":6442994952,"@id":"__imp_CompareStringOrdinal"}
-{"/rva":548256,"/size":0,"/vaddr":6442999200,"@id":"__imp_RtlGetAce"}
-{"/rva":266697,"/size":19,"/vaddr":6442717641,"@id":"__imp_load_BCryptDecrypt"}
-{"/rva":265694,"/size":18,"/vaddr":6442716638,"@id":"__imp_load_CredpConvertOneCredentialSize"}
-{"/rva":266235,"/size":18,"/vaddr":6442717179,"@id":"__imp_load_GetExplicitEntriesFromAclW"}
-{"/rva":547368,"/size":0,"/vaddr":6442998312,"@id":"__imp_wcstok_s"}
-{"/rva":571024,"/size":0,"/vaddr":6443021968,"@id":"__sz_SspiCli_dll"}
-{"/rva":724388,"/size":0,"/vaddr":6443175332,"@id":"g_dwNumHandlesAllocated"}
+{"/rva":40566,"/size":0,"/vaddr":6442491510,"@id":"CloseThreadWaitChainSession"}
