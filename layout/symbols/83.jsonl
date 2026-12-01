@@ -1,10 +1,10 @@
 {"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"??3@YAXPEAX@Z"}
 {"/rva":516786,"/size":0,"/vaddr":6442967730,"@id":"??_C@_00CNPNBAHC@@"}
 {"/rva":673056,"/size":0,"/vaddr":6443124000,"@id":"?g_getpeername@@3P6AH_KPEAUsockaddr@@PEAH@ZEA"}
-{"/rva":340896,"/size":16,"/vaddr":6442791840,"@id":"ElfReportEventAndSourceW"}
+{"/rva":340768,"/size":16,"/vaddr":6442791712,"@id":"ElfReportEventAndSourceW"}
 {"/rva":29216,"/size":0,"/vaddr":6442480160,"@id":"GetLengthSid"}
-{"/procedure_size":81,"/rva":124777,"/size":81,"/vaddr":6442575721,"@id":"ItCliRegisterIdleTask$filt$0"}
-{"/procedure_size":223,"/rva":340912,"/size":223,"/vaddr":6442791856,"@id":"LogAppCompatTelemetryBreakEvent"}
+{"/procedure_size":81,"/rva":125001,"/size":81,"/vaddr":6442575945,"@id":"ItCliRegisterIdleTask$filt$0"}
+{"/procedure_size":223,"/rva":340784,"/size":223,"/vaddr":6442791728,"@id":"LogAppCompatTelemetryBreakEvent"}
 {"/rva":54912,"/size":232,"/vaddr":6442505856,"@id":"LsaGetUserName"}
 {"/procedure_size":37,"/rva":27568,"/size":37,"/vaddr":6442478512,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind_XFG"}
 {"/rva":495632,"/size":0,"/vaddr":6442946576,"@id":"__imp_DeleteFileW"}
@@ -16,4 +16,4 @@
 {"/rva":498072,"/size":0,"/vaddr":6442949016,"@id":"__imp_PrivilegeCheck"}
 {"/rva":500656,"/size":0,"/vaddr":6442951600,"@id":"__imp_RtlInitAnsiString"}
 {"/rva":498264,"/size":0,"/vaddr":6442949208,"@id":"__imp_SetFileSecurityW"}
-{"/rva":116279,"/size":18,"/vaddr":6442567223,"@id":"__imp_load_CryptSetHashParam"}
+{"/rva":116503,"/size":18,"/vaddr":6442567447,"@id":"__imp_load_CryptSetHashParam"}

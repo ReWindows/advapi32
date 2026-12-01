@@ -1,12 +1,12 @@
 {"/rva":565304,"/size":0,"/vaddr":6443016248,"@id":"??_C@_1CK@GKLPGIJI@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
 {"/rva":10716,"/size":0,"/vaddr":6442461660,"@id":"?PerflibciWildcardInstance@@YAEPEBG@Z"}
-{"/rva":278064,"/size":64,"/vaddr":6442729008,"@id":"BaseRegSaveKeyEx"}
+{"/rva":277936,"/size":64,"/vaddr":6442728880,"@id":"BaseRegSaveKeyEx"}
 {"/rva":61232,"/size":464,"/vaddr":6442512176,"@id":"ConvertStringSidToSidW"}
-{"/rva":192240,"/size":0,"/vaddr":6442643184,"@id":"DeleteService"}
+{"/rva":192112,"/size":0,"/vaddr":6442643056,"@id":"DeleteService"}
 {"/rva":105728,"/size":184,"/vaddr":6442556672,"@id":"InitiateShutdownW"}
-{"/rva":421496,"/size":152,"/vaddr":6442872440,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
-{"/rva":352792,"/size":88,"/vaddr":6442803736,"@id":"WPP_SF_id"}
-{"/rva":370096,"/size":144,"/vaddr":6442821040,"@id":"WmiNotificationRegistrationA"}
+{"/rva":421368,"/size":152,"/vaddr":6442872312,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/rva":352664,"/size":88,"/vaddr":6442803608,"@id":"WPP_SF_id"}
+{"/rva":369968,"/size":144,"/vaddr":6442820912,"@id":"WmiNotificationRegistrationA"}
 {"/rva":497232,"/size":0,"/vaddr":6442948176,"@id":"__imp_GetSystemWindowsDirectoryW"}
 {"/rva":697272,"/size":0,"/vaddr":6443148216,"@id":"__imp_LookupAccountSidLocalW"}
 {"/rva":499448,"/size":0,"/vaddr":6442950392,"@id":"__imp_NtCreateKey"}

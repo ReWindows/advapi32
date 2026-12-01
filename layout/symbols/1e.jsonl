@@ -1,11 +1,11 @@
-{"/rva":270112,"/size":16,"/vaddr":6442721056,"@id":"?CompStringNode@@YAHPEAX0@Z"}
+{"/rva":269984,"/size":16,"/vaddr":6442720928,"@id":"?CompStringNode@@YAHPEAX0@Z"}
 {"/rva":670624,"/size":0,"/vaddr":6443121568,"@id":"?gDebugLevel@@3KA"}
-{"/rva":415972,"/size":248,"/vaddr":6442866916,"@id":"LsaSetInformationPolicy"}
-{"/rva":423392,"/size":93,"/vaddr":6442874336,"@id":"LspUpdatePrivateData"}
+{"/rva":415844,"/size":248,"/vaddr":6442866788,"@id":"LsaSetInformationPolicy"}
+{"/rva":423264,"/size":93,"/vaddr":6442874208,"@id":"LspUpdatePrivateData"}
 {"/procedure_size":102,"/rva":97160,"/size":102,"/vaddr":6442548104,"@id":"Perflib004Update"}
 {"/rva":47064,"/size":600,"/vaddr":6442498008,"@id":"PerfpInitializeInstallationMutex"}
-{"/rva":129456,"/size":16,"/vaddr":6442580400,"@id":"QueryTraceW"}
-{"/rva":264768,"/size":80,"/vaddr":6442715712,"@id":"SetEntriesInAccessListA"}
+{"/rva":129680,"/size":16,"/vaddr":6442580624,"@id":"QueryTraceW"}
+{"/rva":264640,"/size":80,"/vaddr":6442715584,"@id":"SetEntriesInAccessListA"}
 {"/rva":672936,"/size":0,"/vaddr":6443123880,"@id":"WmipEventPumpFlags"}
 {"/rva":498024,"/size":0,"/vaddr":6442948968,"@id":"__imp_AddAuditAccessAceEx"}
 {"/rva":697136,"/size":0,"/vaddr":6443148080,"@id":"__imp_CredpEncodeCredential"}

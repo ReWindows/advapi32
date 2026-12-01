@@ -3,7 +3,7 @@
 {"/rva":18144,"/size":0,"/vaddr":6442469088,"@id":"CreateRestrictedToken"}
 {"/rva":29088,"/size":0,"/vaddr":6442480032,"@id":"DuplicateTokenEx"}
 {"/rva":33792,"/size":0,"/vaddr":6442484736,"@id":"InitializeAcl"}
-{"/rva":413412,"/size":475,"/vaddr":6442864356,"@id":"LsaICLookupNamesWithCreds"}
-{"/rva":194304,"/size":32,"/vaddr":6442645248,"@id":"OpenServiceAStub"}
+{"/rva":413284,"/size":475,"/vaddr":6442864228,"@id":"LsaICLookupNamesWithCreds"}
+{"/rva":194176,"/size":32,"/vaddr":6442645120,"@id":"OpenServiceAStub"}
 {"/rva":35824,"/size":32,"/vaddr":6442486768,"@id":"SetSecurityInfoStub"}
-{"/rva":352588,"/size":96,"/vaddr":6442803532,"@id":"WPP_SF_dq"}
+{"/rva":352460,"/size":96,"/vaddr":6442803404,"@id":"WPP_SF_dq"}

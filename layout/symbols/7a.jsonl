@@ -1,8 +1,8 @@
 {"/rva":563936,"/size":0,"/vaddr":6443014880,"@id":"??_C@_1EK@CDBCGHNF@?$AA7?$AA6?$AA5?$AA2?$AA9?$AA4?$AAB?$AAA?$AA?9?$AA6?$AA0?$AAB?$AAC?$AA?9?$AA4@"}
 {"/rva":516752,"/size":0,"/vaddr":6442967696,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
-{"/rva":259792,"/size":160,"/vaddr":6442710736,"@id":"ConvertAccessToSecurityDescriptorW"}
-{"/procedure_size":34,"/rva":336656,"/size":34,"/vaddr":6442787600,"@id":"ElfChangeNotify$filt$0"}
-{"/procedure_size":34,"/rva":203730,"/size":34,"/vaddr":6442654674,"@id":"LsaGetSystemAccessAccount$filt$0"}
+{"/rva":259664,"/size":160,"/vaddr":6442710608,"@id":"ConvertAccessToSecurityDescriptorW"}
+{"/procedure_size":34,"/rva":336528,"/size":34,"/vaddr":6442787472,"@id":"ElfChangeNotify$filt$0"}
+{"/procedure_size":34,"/rva":203602,"/size":34,"/vaddr":6442654546,"@id":"LsaGetSystemAccessAccount$filt$0"}
 {"/rva":500784,"/size":0,"/vaddr":6442951728,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":696856,"/size":0,"/vaddr":6443147800,"@id":"__imp_CryptCATAdminAcquireContext"}
 {"/rva":496008,"/size":0,"/vaddr":6442946952,"@id":"__imp_LoadLibraryW"}

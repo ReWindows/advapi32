@@ -4,12 +4,12 @@
 {"/rva":104460,"/size":0,"/vaddr":6442555404,"@id":"?OpenExtObjectLibrary@@YAKPEAUEXT_OBJECT@@@Z"}
 {"/rva":668888,"/size":0,"/vaddr":6443119832,"@id":"?gNtMartaInfo@@3U_MARTA_NTMARTA_INFO@@A"}
 {"/rva":35584,"/size":0,"/vaddr":6442486528,"@id":"CryptAcquireContextA"}
-{"/rva":422440,"/size":412,"/vaddr":6442873384,"@id":"LsapRetrievePrivateData2"}
+{"/rva":422312,"/size":412,"/vaddr":6442873256,"@id":"LsapRetrievePrivateData2"}
 {"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"QueryAllTracesW"}
-{"/rva":194720,"/size":80,"/vaddr":6442645664,"@id":"RegEnumValueAStub"}
+{"/rva":194592,"/size":80,"/vaddr":6442645536,"@id":"RegEnumValueAStub"}
 {"/rva":672952,"/size":0,"/vaddr":6443123896,"@id":"WmipEventPumpModule"}
-{"/rva":108068,"/size":296,"/vaddr":6442559012,"@id":"WsdpCheckForHiberboot"}
-{"/rva":632432,"/size":0,"/vaddr":6443083376,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-controller-l1-1-0"}
-{"/rva":632532,"/size":0,"/vaddr":6443083476,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-0"}
+{"/rva":108292,"/size":296,"/vaddr":6442559236,"@id":"WsdpCheckForHiberboot"}
+{"/rva":632416,"/size":0,"/vaddr":6443083360,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-controller-l1-1-0"}
+{"/rva":632516,"/size":0,"/vaddr":6443083460,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-0"}
 {"/rva":497200,"/size":0,"/vaddr":6442948144,"@id":"__imp_RegQueryMultipleValuesW"}
 {"/rva":498296,"/size":0,"/vaddr":6442949240,"@id":"__imp_RevertToSelf"}

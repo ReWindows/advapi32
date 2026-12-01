@@ -2,8 +2,8 @@
 {"/rva":514864,"/size":0,"/vaddr":6442965808,"@id":"?COSTLY_STRING@@3QBGB"}
 {"/rva":566328,"/size":0,"/vaddr":6443017272,"@id":"PERFLIB_INCORRECT_OBJECT_LENGTH"}
 {"/rva":4520,"/size":244,"/vaddr":6442455464,"@id":"PerflibciLocalQueryCounterInfo"}
-{"/rva":194336,"/size":0,"/vaddr":6442645280,"@id":"PrivilegedServiceAuditAlarmW"}
-{"/rva":108364,"/size":20,"/vaddr":6442559308,"@id":"WinErrorFromRpcStatus"}
+{"/rva":194208,"/size":0,"/vaddr":6442645152,"@id":"PrivilegedServiceAuditAlarmW"}
+{"/rva":108588,"/size":20,"/vaddr":6442559532,"@id":"WinErrorFromRpcStatus"}
 {"/rva":697384,"/size":0,"/vaddr":6443148328,"@id":"__imp_BCryptCloseAlgorithmProvider"}
 {"/rva":498608,"/size":0,"/vaddr":6442949552,"@id":"__imp_QueryServiceStatusEx"}
 {"/rva":500192,"/size":0,"/vaddr":6442951136,"@id":"__imp_RtlCreateAcl"}

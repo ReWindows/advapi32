@@ -1,11 +1,11 @@
 {"/rva":10752,"/size":108,"/vaddr":6442461696,"@id":"?PerfpUpdateCounterIndices@@YAXPEAXPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@@Z"}
 {"/rva":555800,"/size":0,"/vaddr":6443006744,"@id":"?__midl_frag9@@3U_NDR64_CONTEXT_HANDLE_FORMAT@@B"}
-{"/rva":256880,"/size":96,"/vaddr":6442707824,"@id":"BuildTrusteeWithObjectsAndNameA"}
-{"/rva":229932,"/size":780,"/vaddr":6442680876,"@id":"CodeAuthzpComputeImageHash"}
-{"/rva":317256,"/size":312,"/vaddr":6442768200,"@id":"EncodeAttributeName"}
+{"/rva":256752,"/size":96,"/vaddr":6442707696,"@id":"BuildTrusteeWithObjectsAndNameA"}
+{"/rva":229804,"/size":780,"/vaddr":6442680748,"@id":"CodeAuthzpComputeImageHash"}
+{"/rva":317128,"/size":312,"/vaddr":6442768072,"@id":"EncodeAttributeName"}
 {"/rva":73420,"/size":320,"/vaddr":6442524364,"@id":"LocalBaseRegDeleteKeyEx"}
 {"/procedure_size":947,"/rva":8464,"/size":947,"/vaddr":6442459408,"@id":"PerfpAddInstance"}
-{"/rva":385612,"/size":532,"/vaddr":6442836556,"@id":"WmipReceiveNotifications"}
+{"/rva":385484,"/size":532,"/vaddr":6442836428,"@id":"WmipReceiveNotifications"}
 {"/rva":498144,"/size":0,"/vaddr":6442949088,"@id":"__imp_AdjustTokenPrivileges"}
 {"/rva":496080,"/size":0,"/vaddr":6442947024,"@id":"__imp_DeviceIoControl"}
 {"/rva":500728,"/size":0,"/vaddr":6442951672,"@id":"__imp_RtlFreeAnsiString"}
