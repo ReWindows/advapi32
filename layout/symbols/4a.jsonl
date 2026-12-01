@@ -1,10 +1,10 @@
 {"/rva":536544,"/size":0,"/vaddr":6442987488,"@id":"??_C@_1BE@KGBJBGOH@?$AA1?$AA2?$AA7?$AA?4?$AA0?$AA?4?$AA0?$AA?4?$AA1?$AA?$AA@"}
 {"/rva":533344,"/size":0,"/vaddr":6442984288,"@id":"??_C@_1M@BENFCOCA@?$AA?$CF?$AAI?$AA6?$AA4?$AAx?$AA?$AA@"}
-{"/rva":181712,"/size":368,"/vaddr":6442632656,"@id":"ClearEventLogW"}
-{"/rva":110752,"/size":16,"/vaddr":6442561696,"@id":"CreatePrivateObjectSecurityStub"}
-{"/procedure_size":28,"/rva":332797,"/size":28,"/vaddr":6442783741,"@id":"ElfReadEventLogA$filt$0"}
+{"/rva":181584,"/size":368,"/vaddr":6442632528,"@id":"ClearEventLogW"}
+{"/rva":111088,"/size":16,"/vaddr":6442562032,"@id":"CreatePrivateObjectSecurityStub"}
+{"/procedure_size":28,"/rva":332669,"/size":28,"/vaddr":6442783613,"@id":"ElfReadEventLogA$filt$0"}
 {"/rva":70672,"/size":1024,"/vaddr":6442521616,"@id":"LocalpConvertStringSidToSid"}
-{"/rva":290880,"/size":64,"/vaddr":6442741824,"@id":"RegDeleteKeyTransactedA"}
-{"/rva":298836,"/size":284,"/vaddr":6442749780,"@id":"WsdpAbortShutdown"}
+{"/rva":290752,"/size":64,"/vaddr":6442741696,"@id":"RegDeleteKeyTransactedA"}
+{"/rva":298708,"/size":284,"/vaddr":6442749652,"@id":"WsdpAbortShutdown"}
 {"/rva":410560,"/size":0,"/vaddr":6442861504,"@id":"__imp_LocalAlloc"}
 {"/rva":413160,"/size":0,"/vaddr":6442864104,"@id":"__imp__wcstoi64"}

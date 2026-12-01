@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":243980,"/size":460,"@id":"CodeAuthzpConvertWildcardStringSidToSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198800,"/size":16,"@id":"CryptSetProvParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320396,"/size":1924,"@id":"LocalGetConditionForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399468,"/size":170,"@id":"LsaEnumerateAccountRights#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213858,"/size":28,"@id":"LsaQueryForestTrustInformation$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123696,"/size":32,"@id":"__imp_load_CryptGenRandom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128320,"/size":32,"@id":"__imp_load_SetNamedSecurityInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243852,"/size":460,"@id":"CodeAuthzpConvertWildcardStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198672,"/size":16,"@id":"CryptSetProvParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320268,"/size":1924,"@id":"LocalGetConditionForString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399340,"/size":170,"@id":"LsaEnumerateAccountRights#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213730,"/size":28,"@id":"LsaQueryForestTrustInformation$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124032,"/size":32,"@id":"__imp_load_CryptGenRandom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128656,"/size":32,"@id":"__imp_load_SetNamedSecurityInfoW"}

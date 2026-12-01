@@ -6,11 +6,11 @@
 {"/rva":535344,"/size":0,"/vaddr":6442986288,"@id":"??_C@_1GG@HENFDGCJ@?$AA?$HL?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA2?$AAx?$AA?$CF?$AA0?$AA2?$AAx?$AA?9?$AA?$CF?$AA0?$AA2?$AAx?$AA?$CF?$AA0?$AA2@"}
 {"/rva":493864,"/size":0,"/vaddr":6442944808,"@id":"?BindingRoutines@@3QBU_GENERIC_BINDING_ROUTINE_PAIR@@B"}
 {"/rva":637784,"/size":0,"/vaddr":6443088728,"@id":"?gNtMartaInfo@@3U_MARTA_NTMARTA_INFO@@A"}
-{"/rva":101904,"/size":0,"/vaddr":6442552848,"@id":"CryptAcquireContextA"}
-{"/rva":403212,"/size":404,"/vaddr":6442854156,"@id":"LsapRetrievePrivateData2"}
+{"/rva":102240,"/size":0,"/vaddr":6442553184,"@id":"CryptAcquireContextA"}
+{"/rva":403084,"/size":404,"/vaddr":6442854028,"@id":"LsapRetrievePrivateData2"}
 {"/rva":10544,"/size":0,"/vaddr":6442461488,"@id":"QueryAllTracesW"}
-{"/rva":200480,"/size":80,"/vaddr":6442651424,"@id":"RegEnumValueAStub"}
+{"/rva":200352,"/size":80,"/vaddr":6442651296,"@id":"RegEnumValueAStub"}
 {"/rva":638984,"/size":0,"/vaddr":6443089928,"@id":"WmipEventPumpModule"}
-{"/rva":114180,"/size":264,"/vaddr":6442565124,"@id":"WsdpCheckForHiberboot"}
-{"/rva":601076,"/size":0,"/vaddr":6443052020,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-controller-l1-1-0"}
+{"/rva":114516,"/size":264,"/vaddr":6442565460,"@id":"WsdpCheckForHiberboot"}
+{"/rva":601060,"/size":0,"/vaddr":6443052004,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-controller-l1-1-0"}
 {"/rva":412008,"/size":0,"/vaddr":6442862952,"@id":"__imp_RevertToSelf"}

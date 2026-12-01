@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":377676,"/size":444,"@id":"?WctGetCOMServerInfo@@YAXPEAU_WCT_CLIENT_HANDLE@@PEAU_SYSTEM_PROCESS_INFORMATION@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117104,"/size":28,"@id":"BuildTrusteeWithNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377548,"/size":444,"@id":"?WctGetCOMServerInfo@@YAXPEAU_WCT_CLIENT_HANDLE@@PEAU_SYSTEM_PROCESS_INFORMATION@@PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117440,"/size":28,"@id":"BuildTrusteeWithNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84032,"/size":724,"@id":"GetCurrentHwProfileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60528,"/size":1312,"@id":"LocalConvertStringSDToSD_Rev1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129634,"/size":28,"@id":"LsaClose$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86416,"/size":244,"@id":"PerfQueryCounterSetRegistrationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342884,"/size":692,"@id":"StartPerflibFunctionTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228564,"/size":220,"@id":"__CodeAuthzpOpenIdentifierKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129970,"/size":28,"@id":"LsaClose$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86752,"/size":244,"@id":"PerfQueryCounterSetRegistrationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342756,"/size":692,"@id":"StartPerflibFunctionTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228436,"/size":220,"@id":"__CodeAuthzpOpenIdentifierKey"}
