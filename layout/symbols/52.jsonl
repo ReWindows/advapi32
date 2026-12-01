@@ -7,5 +7,5 @@
 {"/rva":17728,"/size":32,"/vaddr":6442468672,"@id":"StartTraceWStub"}
 {"/rva":669488,"/size":0,"/vaddr":6443120432,"@id":"WmipGNHead"}
 {"/rva":709320,"/size":0,"/vaddr":6443160264,"@id":"__imp_CredUnprotectA"}
-{"/rva":509200,"/size":0,"/vaddr":6442960144,"@id":"__imp_NtDeviceIoControlFile"}
-{"/rva":505696,"/size":0,"/vaddr":6442956640,"@id":"__imp_SetEvent"}
+{"/rva":509232,"/size":0,"/vaddr":6442960176,"@id":"__imp_NtDeviceIoControlFile"}
+{"/rva":505728,"/size":0,"/vaddr":6442956672,"@id":"__imp_SetEvent"}

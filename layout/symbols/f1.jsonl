@@ -1,6 +1,6 @@
-{"/rva":515976,"/size":0,"/vaddr":6442966920,"@id":"??_C@_0BB@FEPICOJF@MsiSetInternalUI@"}
-{"/rva":575352,"/size":0,"/vaddr":6443026296,"@id":"??_C@_13HADIAKP@?$AAS@"}
-{"/rva":518480,"/size":0,"/vaddr":6442969424,"@id":"?QueryValue@@3QBGB"}
+{"/rva":516008,"/size":0,"/vaddr":6442966952,"@id":"??_C@_0BB@FEPICOJF@MsiSetInternalUI@"}
+{"/rva":575416,"/size":0,"/vaddr":6443026360,"@id":"??_C@_13HADIAKP@?$AAS@"}
+{"/rva":518512,"/size":0,"/vaddr":6442969456,"@id":"?QueryValue@@3QBGB"}
 {"/rva":199568,"/size":0,"/vaddr":6442650512,"@id":"AuditQuerySecurity"}
 {"/rva":265904,"/size":0,"/vaddr":6442716848,"@id":"GetTrusteeNameA"}
 {"/rva":70368,"/size":884,"/vaddr":6442521312,"@id":"InitializeSidLookupTable"}
@@ -11,8 +11,8 @@
 {"/procedure_size":128,"/rva":29764,"/size":128,"/vaddr":6442480708,"@id":"StringCbCopyW"}
 {"/rva":368140,"/size":140,"/vaddr":6442819084,"@id":"WPP_SF_Sq"}
 {"/rva":679200,"/size":0,"/vaddr":6443130144,"@id":"__hmod__bcrypt_dll"}
-{"/rva":507928,"/size":0,"/vaddr":6442958872,"@id":"__imp_DestroyPrivateObjectSecurity"}
-{"/rva":505600,"/size":0,"/vaddr":6442956544,"@id":"__imp_ExpandEnvironmentStringsA"}
-{"/rva":508640,"/size":0,"/vaddr":6442959584,"@id":"__imp_RegisterServiceCtrlHandlerExA"}
-{"/rva":505496,"/size":0,"/vaddr":6442956440,"@id":"__imp_UnmapViewOfFile"}
+{"/rva":507960,"/size":0,"/vaddr":6442958904,"@id":"__imp_DestroyPrivateObjectSecurity"}
+{"/rva":505632,"/size":0,"/vaddr":6442956576,"@id":"__imp_ExpandEnvironmentStringsA"}
+{"/rva":508672,"/size":0,"/vaddr":6442959616,"@id":"__imp_RegisterServiceCtrlHandlerExA"}
+{"/rva":505528,"/size":0,"/vaddr":6442956472,"@id":"__imp_UnmapViewOfFile"}
 {"/rva":123213,"/size":139,"/vaddr":6442574157,"@id":"__imp_load_CertVerifyCertificateChainPolicy"}

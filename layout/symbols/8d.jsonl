@@ -1,4 +1,4 @@
-{"/rva":525920,"/size":0,"/vaddr":6442976864,"@id":"??_C@_1BI@JJDKEEML@?$AAB?$AAl?$AAo?$AAc?$AAk?$AAL?$AAe?$AAn?$AAg?$AAt?$AAh@"}
+{"/rva":525952,"/size":0,"/vaddr":6442976896,"@id":"??_C@_1BI@JJDKEEML@?$AAB?$AAl?$AAo?$AAc?$AAk?$AAL?$AAe?$AAn?$AAg?$AAt?$AAh@"}
 {"/rva":676092,"/size":0,"/vaddr":6443127036,"@id":"?lPerflibConfigFlags@@3JA"}
 {"/rva":199440,"/size":32,"/vaddr":6442650384,"@id":"AuditEnumerateSubCategoriesStub"}
 {"/rva":326972,"/size":568,"/vaddr":6442777916,"@id":"GetPrintableAttributeName"}
@@ -11,7 +11,7 @@
 {"/rva":282704,"/size":32,"/vaddr":6442733648,"@id":"UpdateTraceA"}
 {"/rva":385168,"/size":936,"/vaddr":6442836112,"@id":"WmiMofEnumerateResourcesW"}
 {"/rva":709120,"/size":0,"/vaddr":6443160064,"@id":"__imp_CryptCATAdminCalcHashFromFileHandle"}
-{"/rva":510448,"/size":0,"/vaddr":6442961392,"@id":"__imp_RtlNtStatusToDosError"}
-{"/rva":507440,"/size":0,"/vaddr":6442958384,"@id":"__imp_SetSecurityDescriptorRMControl"}
-{"/rva":507208,"/size":0,"/vaddr":6442958152,"@id":"__imp_StartTraceW"}
-{"/rva":505368,"/size":0,"/vaddr":6442956312,"@id":"__imp_WriteFile"}
+{"/rva":510480,"/size":0,"/vaddr":6442961424,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":507472,"/size":0,"/vaddr":6442958416,"@id":"__imp_SetSecurityDescriptorRMControl"}
+{"/rva":507240,"/size":0,"/vaddr":6442958184,"@id":"__imp_StartTraceW"}
+{"/rva":505400,"/size":0,"/vaddr":6442956344,"@id":"__imp_WriteFile"}

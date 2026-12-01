@@ -1,6 +1,6 @@
-{"/rva":574248,"/size":0,"/vaddr":6443025192,"@id":"??_C@_0BJ@GNOIFOJE@AccProvGetTrusteesAccess@"}
-{"/rva":569992,"/size":0,"/vaddr":6443020936,"@id":"??_C@_0P@PMHCCKNO@SamCloseHandle@"}
-{"/rva":517408,"/size":0,"/vaddr":6442968352,"@id":"?ADDCOUNTER_STRING@@3QBGB"}
+{"/rva":574312,"/size":0,"/vaddr":6443025256,"@id":"??_C@_0BJ@GNOIFOJE@AccProvGetTrusteesAccess@"}
+{"/rva":570056,"/size":0,"/vaddr":6443021000,"@id":"??_C@_0P@PMHCCKNO@SamCloseHandle@"}
+{"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"?ADDCOUNTER_STRING@@3QBGB"}
 {"/rva":280080,"/size":116,"/vaddr":6442731024,"@id":"?ConvertTrusteeAToTrusteeW@@YAKPEAU_TRUSTEE_A@@PEAU_TRUSTEE_W@@H@Z"}
 {"/rva":7120,"/size":0,"/vaddr":6442458064,"@id":"?PerflibciInitDataProperties@@YAXPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@PEAUPERFLIBCI_DATABLOCK@@@Z"}
 {"/rva":199600,"/size":32,"/vaddr":6442650544,"@id":"AuditSetGlobalSaclWStub"}
@@ -13,7 +13,7 @@
 {"/rva":95520,"/size":32,"/vaddr":6442546464,"@id":"SetSecurityDescriptorDaclStub"}
 {"/rva":390524,"/size":176,"/vaddr":6442841468,"@id":"WmipOpenKernelGuid"}
 {"/rva":49984,"/size":144,"/vaddr":6442500928,"@id":"__CodeAuthzpCheckIdentityHashRules"}
-{"/rva":607256,"/size":0,"/vaddr":6443058200,"@id":"__DELAY_IMPORT_DESCRIPTOR_CRYPTSP_dll"}
-{"/rva":509024,"/size":0,"/vaddr":6442959968,"@id":"__imp_RtlAddAccessAllowedAceEx"}
-{"/rva":509880,"/size":0,"/vaddr":6442960824,"@id":"__imp_RtlRunOnceExecuteOnce"}
+{"/rva":607320,"/size":0,"/vaddr":6443058264,"@id":"__DELAY_IMPORT_DESCRIPTOR_CRYPTSP_dll"}
+{"/rva":509056,"/size":0,"/vaddr":6442960000,"@id":"__imp_RtlAddAccessAllowedAceEx"}
+{"/rva":509912,"/size":0,"/vaddr":6442960856,"@id":"__imp_RtlRunOnceExecuteOnce"}
 {"/rva":349212,"/size":164,"/vaddr":6442800156,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}

@@ -1,7 +1,7 @@
-{"/rva":575576,"/size":0,"/vaddr":6443026520,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
-{"/rva":621689,"/size":0,"/vaddr":6443072633,"@id":"A_SHAInit"}
+{"/rva":575640,"/size":0,"/vaddr":6443026584,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
+{"/rva":621753,"/size":0,"/vaddr":6443072697,"@id":"A_SHAInit"}
 {"/rva":313712,"/size":192,"/vaddr":6442764656,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA"}
-{"/rva":628154,"/size":0,"/vaddr":6443079098,"@id":"EventProviderEnabled"}
+{"/rva":628218,"/size":0,"/vaddr":6443079162,"@id":"EventProviderEnabled"}
 {"/rva":340896,"/size":80,"/vaddr":6442791840,"@id":"GetOldestEventLogRecord"}
 {"/rva":682944,"/size":0,"/vaddr":6443133888,"@id":"Logon32LogonNotify"}
 {"/procedure_size":34,"/rva":140639,"/size":34,"/vaddr":6442591583,"@id":"LsaICLookupSids$filt$1"}
@@ -12,10 +12,10 @@
 {"/rva":93520,"/size":32,"/vaddr":6442544464,"@id":"RegCreateKeyExWStub"}
 {"/rva":292064,"/size":368,"/vaddr":6442743008,"@id":"RegSetValueA"}
 {"/rva":91168,"/size":0,"/vaddr":6442542112,"@id":"SVCCTL_HANDLEA_unbind"}
-{"/rva":518640,"/size":0,"/vaddr":6442969584,"@id":"S_Perflib"}
+{"/rva":518672,"/size":0,"/vaddr":6442969616,"@id":"S_Perflib"}
 {"/procedure_size":143,"/rva":32800,"/size":143,"/vaddr":6442483744,"@id":"StringCbPrintfW#1"}
 {"/rva":382432,"/size":208,"/vaddr":6442833376,"@id":"WmiSetSingleInstanceA"}
-{"/rva":507360,"/size":0,"/vaddr":6442958304,"@id":"__imp_AuditEnumerateCategories"}
-{"/rva":508416,"/size":0,"/vaddr":6442959360,"@id":"__imp_I_ScSetServiceBitsA"}
-{"/rva":508360,"/size":0,"/vaddr":6442959304,"@id":"__imp_NotifyServiceStatusChangeW"}
-{"/rva":509856,"/size":0,"/vaddr":6442960800,"@id":"__imp_RtlGetVersion"}
+{"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"__imp_AuditEnumerateCategories"}
+{"/rva":508448,"/size":0,"/vaddr":6442959392,"@id":"__imp_I_ScSetServiceBitsA"}
+{"/rva":508392,"/size":0,"/vaddr":6442959336,"@id":"__imp_NotifyServiceStatusChangeW"}
+{"/rva":509888,"/size":0,"/vaddr":6442960832,"@id":"__imp_RtlGetVersion"}

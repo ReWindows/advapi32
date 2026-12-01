@@ -1,4 +1,4 @@
-{"/rva":573472,"/size":0,"/vaddr":6443024416,"@id":"??_C@_1BK@NILCLPDE@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs@"}
+{"/rva":573536,"/size":0,"/vaddr":6443024480,"@id":"??_C@_1BK@NILCLPDE@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs@"}
 {"/rva":229024,"/size":356,"/vaddr":6442679968,"@id":"?AppmgmtGetUserSid@@YAPEAXPEAX@Z"}
 {"/rva":210080,"/size":112,"/vaddr":6442661024,"@id":"AuditLookupCategoryIdFromCategoryGuid"}
 {"/rva":14960,"/size":584,"/vaddr":6442465904,"@id":"CommandLineFromMsiDescriptor"}
@@ -12,9 +12,9 @@
 {"/rva":97760,"/size":0,"/vaddr":6442548704,"@id":"ProcessTrace"}
 {"/rva":104384,"/size":32,"/vaddr":6442555328,"@id":"SetSecurityDescriptorSaclStub"}
 {"/rva":297872,"/size":64,"/vaddr":6442748816,"@id":"SetServiceBits"}
-{"/rva":505816,"/size":0,"/vaddr":6442956760,"@id":"__imp_DuplicateHandle"}
-{"/rva":505824,"/size":0,"/vaddr":6442956768,"@id":"__imp_FreeLibraryAndExitThread"}
-{"/rva":506400,"/size":0,"/vaddr":6442957344,"@id":"__imp_PcwCollectData"}
-{"/rva":509472,"/size":0,"/vaddr":6442960416,"@id":"__imp_RtlUnicodeToMultiByteSize"}
+{"/rva":505848,"/size":0,"/vaddr":6442956792,"@id":"__imp_DuplicateHandle"}
+{"/rva":505856,"/size":0,"/vaddr":6442956800,"@id":"__imp_FreeLibraryAndExitThread"}
+{"/rva":506432,"/size":0,"/vaddr":6442957376,"@id":"__imp_PcwCollectData"}
+{"/rva":509504,"/size":0,"/vaddr":6442960448,"@id":"__imp_RtlUnicodeToMultiByteSize"}
 {"/rva":123225,"/size":0,"/vaddr":6442574169,"@id":"__tailMerge_crypt32_dll"}
-{"/rva":608592,"/size":0,"/vaddr":6443059536,"@id":"api-ms-win-security-credentials-l2-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":608656,"/size":0,"/vaddr":6443059600,"@id":"api-ms-win-security-credentials-l2-1-0_NULL_THUNK_DATA_DLN"}

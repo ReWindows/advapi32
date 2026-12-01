@@ -1,5 +1,5 @@
-{"/rva":516032,"/size":0,"/vaddr":6442966976,"@id":"??_C@_0BK@DEKFELLI@GetUserObjectInformationW@"}
-{"/rva":516448,"/size":0,"/vaddr":6442967392,"@id":"??_C@_1BE@IHEFAICJ@?$AA?$CF?$AA?4?$AA?$CK?$AAl?$AAs?$AA?2?$AA?$CF?$AAl?$AAs@"}
+{"/rva":516064,"/size":0,"/vaddr":6442967008,"@id":"??_C@_0BK@DEKFELLI@GetUserObjectInformationW@"}
+{"/rva":516480,"/size":0,"/vaddr":6442967424,"@id":"??_C@_1BE@IHEFAICJ@?$AA?$CF?$AA?4?$AA?$CK?$AAl?$AAs?$AA?2?$AA?$CF?$AAl?$AAs@"}
 {"/rva":411584,"/size":276,"/vaddr":6442862528,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
 {"/rva":681968,"/size":0,"/vaddr":6443132912,"@id":"?g_RuntimeSD@@3PAKA"}
 {"/rva":282608,"/size":32,"/vaddr":6442733552,"@id":"FlushTraceW"}
@@ -8,6 +8,6 @@
 {"/rva":204896,"/size":32,"/vaddr":6442655840,"@id":"QueryServiceDynamicInformationStub"}
 {"/rva":209504,"/size":16,"/vaddr":6442660448,"@id":"RegisterIdleTask"}
 {"/rva":297840,"/size":32,"/vaddr":6442748784,"@id":"SVCCTL_HANDLEA_bind"}
-{"/rva":509768,"/size":0,"/vaddr":6442960712,"@id":"__imp_RtlAdjustPrivilege"}
+{"/rva":509800,"/size":0,"/vaddr":6442960744,"@id":"__imp_RtlAdjustPrivilege"}
 {"/rva":131188,"/size":0,"/vaddr":6442582132,"@id":"_tlgDefineProvider_annotation__Tlgg_ShutinitTraceLoggingProviderProv"}
-{"/rva":608080,"/size":0,"/vaddr":6443059024,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
+{"/rva":608144,"/size":0,"/vaddr":6443059088,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}

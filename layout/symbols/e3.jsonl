@@ -1,5 +1,5 @@
-{"/rva":518984,"/size":0,"/vaddr":6442969928,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
-{"/rva":518104,"/size":0,"/vaddr":6442969048,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
+{"/rva":519016,"/size":0,"/vaddr":6442969960,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
+{"/rva":518136,"/size":0,"/vaddr":6442969080,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
 {"/rva":199088,"/size":0,"/vaddr":6442650032,"@id":"AddAccessDeniedObjectAce"}
 {"/rva":343344,"/size":213,"/vaddr":6442794288,"@id":"ElfBackupEventLogFileW"}
 {"/rva":219968,"/size":437,"/vaddr":6442670912,"@id":"LsaCreateTrustedDomainEx"}
@@ -7,8 +7,8 @@
 {"/rva":422240,"/size":324,"/vaddr":6442873184,"@id":"LsapNeutralizeNt4Emulation"}
 {"/rva":709464,"/size":0,"/vaddr":6443160408,"@id":"__imp_CredRestoreCredentials"}
 {"/rva":708840,"/size":0,"/vaddr":6443159784,"@id":"__imp_CryptEnumProvidersW"}
-{"/rva":506848,"/size":0,"/vaddr":6442957792,"@id":"__imp_RegRestoreKeyW"}
-{"/rva":509576,"/size":0,"/vaddr":6442960520,"@id":"__imp_RtlAddAce"}
-{"/rva":510136,"/size":0,"/vaddr":6442961080,"@id":"__imp_RtlInitializeSRWLock"}
+{"/rva":506880,"/size":0,"/vaddr":6442957824,"@id":"__imp_RegRestoreKeyW"}
+{"/rva":509608,"/size":0,"/vaddr":6442960552,"@id":"__imp_RtlAddAce"}
+{"/rva":510168,"/size":0,"/vaddr":6442961112,"@id":"__imp_RtlInitializeSRWLock"}
 {"/rva":124309,"/size":18,"/vaddr":6442575253,"@id":"__imp_load_CredProtectA"}
-{"/rva":506456,"/size":0,"/vaddr":6442957400,"@id":"api-ms-win-core-pcw-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":506488,"/size":0,"/vaddr":6442957432,"@id":"api-ms-win-core-pcw-l1-1-0_NULL_THUNK_DATA"}
