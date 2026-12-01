@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204720,"/size":108,"@id":"CreateProcessWithTokenW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237920,"/size":32,"@id":"CryptGetProvParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472348,"/size":123,"@id":"LogonSecondaryUserIntoSessionW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42248,"/size":274,"@id":"PerfpSendNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214416,"/size":144,"@id":"RegCreateKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274928,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264571,"/size":18,"@id":"__imp_load_CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203600,"/size":108,"@id":"CreateProcessWithTokenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236672,"/size":32,"@id":"CryptGetProvParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467856,"/size":123,"@id":"LogonSecondaryUserIntoSessionW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171720,"/size":249,"@id":"PerfpSendNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213664,"/size":144,"@id":"RegCreateKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280032,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269371,"/size":18,"@id":"__imp_load_CredWriteDomainCredentialsA"}

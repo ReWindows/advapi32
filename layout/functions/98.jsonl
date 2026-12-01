@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427056,"/size":332,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429340,"/size":132,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106824,"/size":364,"@id":"GetPackagePathForMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284096,"/size":176,"@id":"LsaQueryLocalSystemAccessAll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260592,"/size":11,"@id":"PREGISTRY_SERVER_NAME_bind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389120,"/size":688,"@id":"ReportEventA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414196,"/size":160,"@id":"WmipConvertWADToAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418876,"/size":728,"@id":"WmipRegistryToImagePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430796,"/size":384,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103716,"/size":364,"@id":"GetPackagePathForMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289152,"/size":176,"@id":"LsaQueryLocalSystemAccessAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264352,"/size":12,"@id":"PREGISTRY_SERVER_NAME_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393552,"/size":652,"@id":"ReportEventA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418084,"/size":132,"@id":"WmipConvertWADToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422760,"/size":728,"@id":"WmipRegistryToImagePath"}

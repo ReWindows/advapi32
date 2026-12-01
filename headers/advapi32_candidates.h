@@ -10,4 +10,5 @@
 #include "utilities/CEventsBase.h"
 #include "utilities/CLoadMsi.h"
 #include "utilities/CEvents.h"
+#include "utilities/GsFailureOnError.h"
 #include "utilities/file_handle_traits.h"

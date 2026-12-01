@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":428600,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_WerWaitChainCritSecFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223040,"/size":32,"@id":"CreateRestrictedToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204240,"/size":32,"@id":"DuplicateTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194048,"/size":32,"@id":"InitializeAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273520,"/size":128,"@id":"LsaICLookupNamesWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401232,"/size":92,"@id":"WPP_SF_dq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473047,"/size":12,"@id":"`WctRemoveEntry'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431692,"/size":244,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_WerWaitChainCritSecFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221632,"/size":32,"@id":"CreateRestrictedToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202480,"/size":32,"@id":"DuplicateTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192064,"/size":32,"@id":"InitializeAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278624,"/size":128,"@id":"LsaICLookupNamesWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405516,"/size":92,"@id":"WPP_SF_dq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467043,"/size":12,"@id":"`WctRemoveEntry'::`1'::dtor$0"}
