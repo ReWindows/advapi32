@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7572,"/size":84,"@id":"IsSaferCloseLevelPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428600,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_WerWaitChainCritSecFix@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223040,"/size":32,"@id":"CreateRestrictedToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204240,"/size":32,"@id":"DuplicateTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194048,"/size":32,"@id":"InitializeAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273520,"/size":128,"@id":"LsaICLookupNamesWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401232,"/size":92,"@id":"WPP_SF_dq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473047,"/size":12,"@id":"`WctRemoveEntry'::`1'::dtor$0"}
