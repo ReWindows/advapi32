@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11184,"/size":96,"@id":"IsGetNumberOfEventLogRecordsPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244112,"/size":48,"@id":"BuildImpersonateExplicitAccessWithNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293872,"/size":128,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320381,"/size":28,"@id":"ElfClearEventLogFileW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325036,"/size":48,"@id":"ElfSetUseLegacyReportEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71956,"/size":436,"@id":"GetQueryType"}

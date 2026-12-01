@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9312,"/size":16,"@id":"DecryptFileW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10352,"/size":32,"@id":"__imp_load_OpenBackupEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92784,"/size":180,"@id":"CreateGlobalSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322996,"/size":571,"@id":"ElfReconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352624,"/size":304,"@id":"EnumUILanguageCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195600,"/size":80,"@id":"LsaClearAuditLog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332104,"/size":232,"@id":"PerfpDeleteErrorLogs"}

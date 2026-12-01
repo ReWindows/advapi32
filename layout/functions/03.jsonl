@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9600,"/size":32,"@id":"__imp_load_CloseEncryptedFileRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21448,"/size":136,"@id":"CodeAuthzpGetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188544,"/size":16,"@id":"CredReadDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100272,"/size":16,"@id":"CryptAcquireContextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188832,"/size":16,"@id":"CryptDuplicateHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111116,"/size":64,"@id":"ElfDestroyReconnectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127712,"/size":16,"@id":"I_ScReparseServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200999,"/size":28,"@id":"LsaQueryLocalSystemAccessAll$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344352,"/size":16,"@id":"MIDL_user_free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124840,"/size":256,"@id":"__report_rangecheckfailure"}
