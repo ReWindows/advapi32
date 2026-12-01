@@ -1,2 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8288,"/size":80,"@id":"DecryptFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6668,"/size":20,"@id":"__imp_load_BackupEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371168,"/size":156,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444636,"/size":420,"@id":"?WctInitPackage@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404236,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_792088889@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273872,"/size":32,"@id":"CredpConvertCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273968,"/size":32,"@id":"CredpDecodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268512,"/size":144,"@id":"DecryptFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115992,"/size":88,"@id":"LocalConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281936,"/size":288,"@id":"LsaGetAppliedCAPIDs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291664,"/size":144,"@id":"LsaQueryForestTrustInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408852,"/size":164,"@id":"McTemplateU0zq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394532,"/size":432,"@id":"OpenEventLogW_Client"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258316,"/size":132,"@id":"RtlStringCbCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290096,"/size":76,"@id":"wil_details_GetNtDllProcedureAddress"}

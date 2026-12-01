@@ -1,2 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8448,"/size":80,"@id":"FreeEncryptionCertificateHashList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11952,"/size":112,"@id":"SaferSetLevelInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402700,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_792088889@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11600,"/size":128,"@id":"?PerflibciIsDisabled@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302076,"/size":108,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404336,"/size":100,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_792088889@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98160,"/size":1264,"@id":"CodeAuthzpExpandWildcardList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258448,"/size":32,"@id":"EqualPrefixSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251696,"/size":44,"@id":"FreeEncryptionCertificateHashList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25024,"/size":2580,"@id":"PerflibciBuildPerfObjectType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260608,"/size":32,"@id":"RegLoadAppKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312176,"/size":184,"@id":"SaferSetLevelInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91428,"/size":2684,"@id":"__CodeAuthzpComputeAccessTokenFromCodeAuthzObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472869,"/size":12,"@id":"`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$0"}

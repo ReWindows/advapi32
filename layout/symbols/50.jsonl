@@ -1,4 +1,12 @@
-{"/rva":44895,"/size":0,"/vaddr":6442495839,"@id":"CredUnmarshalCredentialW"}
-{"/rva":77554,"/size":0,"/vaddr":6442528498,"@id":"SetThreadToken"}
-{"/rva":10848,"/size":0,"/vaddr":6442461792,"@id":"UnregisterIdleTask"}
-{"/rva":21440,"/size":0,"/vaddr":6442472384,"@id":"__xc_a"}
+{"/rva":432364,"/size":160,"/vaddr":6442883308,"@id":"?WctAddEntry@@YAXPEAUWCT_ENTRY@@@Z"}
+{"/rva":188320,"/size":32,"/vaddr":6442639264,"@id":"CopySidStub"}
+{"/rva":231824,"/size":0,"/vaddr":6442682768,"@id":"CredUnmarshalCredentialW"}
+{"/rva":729400,"/size":0,"/vaddr":6443180344,"@id":"Feature_LocPerfVal__private_cppFeatureState"}
+{"/rva":143796,"/size":1816,"/vaddr":6442594740,"@id":"LocalpGetStringForCondition"}
+{"/procedure_size":34,"/rva":470440,"/size":34,"/vaddr":6442921384,"@id":"LsaGetUserName$filt$0"}
+{"/rva":193344,"/size":0,"/vaddr":6442644288,"@id":"SetThreadToken"}
+{"/rva":232928,"/size":24,"/vaddr":6442683872,"@id":"UnregisterIdleTask"}
+{"/rva":688652,"/size":0,"/vaddr":6443139596,"@id":"__IMPORT_DESCRIPTOR_SECHOST"}
+{"/rva":551880,"/size":0,"/vaddr":6443002824,"@id":"__imp_ChangeServiceConfig2A"}
+{"/rva":550504,"/size":0,"/vaddr":6443001448,"@id":"__imp_QueryAllTracesW"}
+{"/rva":553160,"/size":0,"/vaddr":6443004104,"@id":"__imp_RtlCopyString"}
