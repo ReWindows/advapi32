@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":292588,"/size":644,"@id":"BaseBindToMachine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292604,"/size":708,"@id":"BaseBindToMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187392,"/size":604,"@id":"LookupAccountSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200272,"/size":16,"@id":"RegRestoreKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203536,"/size":16,"@id":"SystemFunction019"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126416,"/size":32,"@id":"__imp_load_LogonUserExExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200288,"/size":16,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203552,"/size":16,"@id":"SystemFunction019"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126560,"/size":32,"@id":"__imp_load_LogonUserExExW"}

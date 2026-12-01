@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":390356,"/size":244,"@id":"?WctGetSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125438,"/size":12,"@id":"ControlTraceW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281156,"/size":1004,"@id":"EtwpLogIDEChannelInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206256,"/size":160,"@id":"LsaEnumerateAccounts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404159,"/size":28,"@id":"LsaRemoveAccountRights$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347108,"/size":128,"@id":"PerfpSqmPerfdllDisabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390660,"/size":244,"@id":"?WctGetSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125582,"/size":12,"@id":"ControlTraceW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281172,"/size":1004,"@id":"EtwpLogIDEChannelInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206272,"/size":160,"@id":"LsaEnumerateAccounts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404479,"/size":28,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347428,"/size":128,"@id":"PerfpSqmPerfdllDisabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76336,"/size":3704,"@id":"QueryExtensibleData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127216,"/size":32,"@id":"__imp_load_BCryptHashData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127360,"/size":32,"@id":"__imp_load_BCryptHashData"}
