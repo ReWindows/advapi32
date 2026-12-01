@@ -1,1 +1,15 @@
-{"/rva":28640,"/size":0,"/vaddr":6442479584,"@id":"??_C@_1BM@CCBFHMA@?$AAO?$AAp?$AAe?$AAn?$AAE?$AAv?$AAe?$AAn?$AAt?$AAL?$AAo?$AAg?$AAA@"}
+{"/rva":549760,"/size":0,"/vaddr":6443000704,"@id":"??_C@_0CI@HNCGELK@AccProvHandleGetAccessInfoPerOb@"}
+{"/rva":656176,"/size":0,"/vaddr":6443107120,"@id":"?g_HashLock@@3U_RTL_SRWLOCK@@A"}
+{"/rva":185200,"/size":32,"/vaddr":6442636144,"@id":"AddAuditAccessAceExStub"}
+{"/rva":187632,"/size":32,"/vaddr":6442638576,"@id":"CredWriteAStub"}
+{"/rva":253424,"/size":864,"/vaddr":6442704368,"@id":"GetAccessPermissionsForObjectA"}
+{"/rva":192992,"/size":248,"/vaddr":6442643936,"@id":"MSChapSrvChangePassword2"}
+{"/rva":334552,"/size":200,"/vaddr":6442785496,"@id":"McTemplateU0zz_EtwEventWriteTransfer"}
+{"/rva":231192,"/size":320,"/vaddr":6442682136,"@id":"SaferpDeleteSingleIdentificationGuid"}
+{"/rva":680624,"/size":0,"/vaddr":6443131568,"@id":"__imp_CredIsProtectedW"}
+{"/rva":485960,"/size":0,"/vaddr":6442936904,"@id":"__imp_GetComputerNameExW"}
+{"/rva":487976,"/size":0,"/vaddr":6442938920,"@id":"__imp_NtCompareTokens"}
+{"/rva":488832,"/size":0,"/vaddr":6442939776,"@id":"__imp_NtCreateMutant"}
+{"/rva":489288,"/size":0,"/vaddr":6442940232,"@id":"__imp_RtlEnterCriticalSection"}
+{"/rva":489368,"/size":0,"/vaddr":6442940312,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":488560,"/size":0,"/vaddr":6442939504,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}
