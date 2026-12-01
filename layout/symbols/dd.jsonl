@@ -1,8 +1,8 @@
-{"/rva":566808,"/size":0,"/vaddr":6443017752,"@id":"?__midl_frag13@@3EB"}
-{"/rva":203056,"/size":32,"/vaddr":6442654000,"@id":"AuditSetPerUserPolicyStub"}
+{"/rva":562592,"/size":0,"/vaddr":6443013536,"@id":"?__midl_frag13@@3EB"}
+{"/rva":198816,"/size":32,"/vaddr":6442649760,"@id":"AuditSetPerUserPolicyStub"}
 {"/procedure_size":3633,"/rva":17932,"/size":3633,"/vaddr":6442468876,"@id":"CreateProcessWithLogonCommonW"}
-{"/rva":208544,"/size":0,"/vaddr":6442659488,"@id":"RegDeleteTreeA"}
-{"/rva":639235,"/size":0,"/vaddr":6443090179,"@id":"SetTraceCallback"}
-{"/rva":639690,"/size":0,"/vaddr":6443090634,"@id":"SystemFunction006"}
-{"/rva":397612,"/size":220,"/vaddr":6442848556,"@id":"WmipRemoveFromGNList"}
-{"/rva":506824,"/size":0,"/vaddr":6442957768,"@id":"api-ms-win-security-audit-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":204304,"/size":0,"/vaddr":6442655248,"@id":"RegDeleteTreeA"}
+{"/rva":634675,"/size":0,"/vaddr":6443085619,"@id":"SetTraceCallback"}
+{"/rva":635130,"/size":0,"/vaddr":6443086074,"@id":"SystemFunction006"}
+{"/rva":393324,"/size":220,"/vaddr":6442844268,"@id":"WmipRemoveFromGNList"}
+{"/rva":502728,"/size":0,"/vaddr":6442953672,"@id":"api-ms-win-security-audit-l1-1-1_NULL_THUNK_DATA"}
