@@ -1,7 +1,7 @@
-{"/rva":63631,"/size":0,"/vaddr":6442514575,"@id":"CryptGetDefaultProviderW"}
-{"/rva":68829,"/size":0,"/vaddr":6442519773,"@id":"GetFileSecurityW"}
-{"/rva":70246,"/size":0,"/vaddr":6442521190,"@id":"GetServiceKeyNameW"}
+{"/rva":63847,"/size":0,"/vaddr":6442514791,"@id":"CryptGetDefaultProviderW"}
+{"/rva":69045,"/size":0,"/vaddr":6442519989,"@id":"GetFileSecurityW"}
+{"/rva":70462,"/size":0,"/vaddr":6442521406,"@id":"GetServiceKeyNameW"}
 {"/rva":14576,"/size":272,"/vaddr":6442465520,"@id":"NotifyChangeEventLog_Forwarder"}
-{"/rva":80520,"/size":0,"/vaddr":6442531464,"@id":"OpenServiceW"}
-{"/rva":80882,"/size":0,"/vaddr":6442531826,"@id":"OpenTraceFromFile"}
-{"/rva":110952,"/size":0,"/vaddr":6442561896,"@id":"__imp_SaferGetPolicyInformation"}
+{"/rva":81080,"/size":0,"/vaddr":6442532024,"@id":"OpenServiceW"}
+{"/rva":81442,"/size":0,"/vaddr":6442532386,"@id":"OpenTraceFromFile"}
+{"/rva":111008,"/size":0,"/vaddr":6442561952,"@id":"__imp_SaferGetPolicyInformation"}

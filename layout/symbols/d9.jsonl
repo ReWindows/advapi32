@@ -1,8 +1,8 @@
 {"/rva":14032,"/size":272,"/vaddr":6442464976,"@id":"GetNumberOfEventLogRecords_Forwarder"}
-{"/rva":76820,"/size":0,"/vaddr":6442527764,"@id":"LsaNtStatusToWinError"}
+{"/rva":77036,"/size":0,"/vaddr":6442527980,"@id":"LsaNtStatusToWinError"}
 {"/procedure_size":18,"/rva":22130,"/size":18,"/vaddr":6442473074,"@id":"__DllMainCRTStartup$filt$3"}
 {"/rva":104256,"/size":0,"/vaddr":6442555200,"@id":"__hmod__ext_ms_win_advapi32_eventlog_l1_1_1_dll"}
 {"/rva":110896,"/size":0,"/vaddr":6442561840,"@id":"__imp_CommandLineFromMsiDescriptor"}
 {"/rva":6671,"/size":18,"/vaddr":6442457615,"@id":"__imp_load_ClearEventLogA"}
 {"/rva":111032,"/size":0,"/vaddr":6442561976,"@id":"ext-ms-win-advapi32-shutdown-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":44632,"/size":0,"/vaddr":6442495576,"@id":"ext-ms-win-advapi32-shutdown-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":44800,"/size":0,"/vaddr":6442495744,"@id":"ext-ms-win-advapi32-shutdown-l1-1-0_NULL_THUNK_DATA_DLB"}

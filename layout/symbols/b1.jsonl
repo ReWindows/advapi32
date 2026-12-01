@@ -1,8 +1,8 @@
-{"/rva":54158,"/size":0,"/vaddr":6442505102,"@id":"AuditLookupSubCategoryNameW"}
+{"/rva":54374,"/size":0,"/vaddr":6442505318,"@id":"AuditLookupSubCategoryNameW"}
 {"/rva":21648,"/size":0,"/vaddr":6442472592,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA"}
-{"/rva":58164,"/size":0,"/vaddr":6442509108,"@id":"ConvertSidToStringSidA"}
-{"/rva":66418,"/size":0,"/vaddr":6442517362,"@id":"EnumerateTraceGuidsEx"}
-{"/rva":77085,"/size":0,"/vaddr":6442528029,"@id":"LsaOpenTrustedDomain"}
-{"/rva":95703,"/size":0,"/vaddr":6442546647,"@id":"SystemFunction024"}
+{"/rva":58380,"/size":0,"/vaddr":6442509324,"@id":"ConvertSidToStringSidA"}
+{"/rva":66634,"/size":0,"/vaddr":6442517578,"@id":"EnumerateTraceGuidsEx"}
+{"/rva":77301,"/size":0,"/vaddr":6442528245,"@id":"LsaOpenTrustedDomain"}
+{"/rva":96263,"/size":0,"/vaddr":6442547207,"@id":"SystemFunction024"}
 {"/rva":104232,"/size":0,"/vaddr":6442555176,"@id":"__hmod__ext_ms_win_advapi32_encryptedfile_l1_1_1_dll"}
-{"/rva":104344,"/size":0,"/vaddr":6442555288,"@id":"__hmod__ext_ms_win_advapi32_msi_l1_1_0_dll"}
+{"/rva":104352,"/size":0,"/vaddr":6442555296,"@id":"__hmod__ext_ms_win_advapi32_msi_l1_1_0_dll"}

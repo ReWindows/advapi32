@@ -1,9 +1,9 @@
-{"/rva":57055,"/size":0,"/vaddr":6442507999,"@id":"ChangeServiceConfigW"}
-{"/rva":72653,"/size":0,"/vaddr":6442523597,"@id":"IsWellKnownSid"}
-{"/rva":86643,"/size":0,"/vaddr":6442537587,"@id":"RegDeleteKeyW"}
-{"/rva":91211,"/size":0,"/vaddr":6442542155,"@id":"RemoteRegEnumKeyWrapper"}
-{"/rva":93460,"/size":0,"/vaddr":6442544404,"@id":"SetSecurityDescriptorGroup"}
-{"/rva":94464,"/size":0,"/vaddr":6442545408,"@id":"StartServiceW"}
-{"/rva":97057,"/size":0,"/vaddr":6442548001,"@id":"UnregisterTraceGuids"}
-{"/rva":97544,"/size":0,"/vaddr":6442548488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":57271,"/size":0,"/vaddr":6442508215,"@id":"ChangeServiceConfigW"}
+{"/rva":72869,"/size":0,"/vaddr":6442523813,"@id":"IsWellKnownSid"}
+{"/rva":87203,"/size":0,"/vaddr":6442538147,"@id":"RegDeleteKeyW"}
+{"/rva":91771,"/size":0,"/vaddr":6442542715,"@id":"RemoteRegEnumKeyWrapper"}
+{"/rva":94020,"/size":0,"/vaddr":6442544964,"@id":"SetSecurityDescriptorGroup"}
+{"/rva":95024,"/size":0,"/vaddr":6442545968,"@id":"StartServiceW"}
+{"/rva":97617,"/size":0,"/vaddr":6442548561,"@id":"UnregisterTraceGuids"}
+{"/rva":98104,"/size":0,"/vaddr":6442549048,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":8456,"/size":18,"/vaddr":6442459400,"@id":"__imp_load_SaferComputeTokenFromLevel"}
