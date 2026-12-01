@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197140,"/size":220,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91404,"/size":124,"@id":"CodeAuthzLevelObjpEntireTableFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268432,"/size":128,"@id":"EncryptFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268992,"/size":16,"@id":"FreeEncryptedFileMetadata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261492,"/size":14,"@id":"GetUseLegacyReportEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227572,"/size":396,"@id":"ItCliRegisterIdleTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430700,"/size":352,"@id":"LsaRetrievePrivateData_Old"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433500,"/size":148,"@id":"LsapStorePrivateData2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253616,"/size":32,"@id":"RegSetKeyValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444512,"/size":40,"@id":"ReportEventA_Client$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312156,"/size":216,"@id":"SaferpLoadUnicodeResourceString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441456,"/size":48,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9712,"/size":256,"@id":"EncryptFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22016,"/size":48,"@id":"_guard_dispatch_icall_nop"}
