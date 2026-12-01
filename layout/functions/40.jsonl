@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":156124,"/size":1542,"@id":"?PerflibciQueryV2Provider@@YAKKPEBGPEAUEXT_OBJ_LIST@@KPEAPEAEPEAK3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47100,"/size":324,"@id":"AccProvpGetStringFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354864,"/size":160,"@id":"BackupEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278912,"/size":32,"@id":"GetTrusteeFormA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312448,"/size":104,"@id":"LockServiceDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438904,"/size":180,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416965,"/size":12,"@id":"`WctWaitUntilThreadIsBlocked'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13904,"/size":1792,"@id":"?PerflibciQueryV2Provider@@YAKKPEBGPEAUEXT_OBJ_LIST@@KPEAPEAEPEAK3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192252,"/size":376,"@id":"AccProvpGetStringFromRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362896,"/size":208,"@id":"BackupEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319248,"/size":32,"@id":"GetTrusteeFormA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246560,"/size":128,"@id":"LockServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432612,"/size":188,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444686,"/size":12,"@id":"`WctWaitUntilThreadIsBlocked'::`1'::dtor$0"}

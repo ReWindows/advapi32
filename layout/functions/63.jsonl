@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":137764,"/size":92,"@id":"??$make_unique@$$BY0A@E$0A@@utl@@YA?AV?$unique_ptr@$$BY0A@EU?$default_delete@$$BY0A@E@utl@@@0@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137728,"/size":36,"@id":"?reset@?$unique_ptr@UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@utl@@QEAAXPEAUWCT_QUERY_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274400,"/size":96,"@id":"FreeInheritedFromArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339568,"/size":140,"@id":"GetConditionToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441380,"/size":40,"@id":"LsapCreateLspPrivateDataBindingHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151008,"/size":32,"@id":"RegSetValueExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398904,"/size":216,"@id":"WmipDereferenceGNEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124998,"/size":18,"@id":"__imp_load_CryptCATCatalogInfoFromContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316752,"/size":80,"@id":"FreeInheritedFromArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259604,"/size":140,"@id":"GetConditionToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367880,"/size":172,"@id":"GetOldestEventLogRecord_Client"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434172,"/size":52,"@id":"LsapCreateLspPrivateDataBindingHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203072,"/size":32,"@id":"RegSetValueExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397868,"/size":200,"@id":"WmipDereferenceGNEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263955,"/size":18,"@id":"__imp_load_CryptCATCatalogInfoFromContext"}

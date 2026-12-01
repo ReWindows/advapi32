@@ -1,7 +1,6 @@
 {"@id":"CancelOverlappedAccess","symbol_ids":["CancelOverlappedAccess"]}
 {"@id":"LogonUserCommonA","symbol_ids":["LogonUserCommonA"]}
-{"@id":"LsaRetrievePrivateData_Old$filt$1","symbol_ids":["LsaRetrievePrivateData_Old$filt$1"]}
-{"@id":"LsapCreateBindingHandleForLookup","symbol_ids":["LsapCreateBindingHandleForLookup"]}
+{"@id":"LsaRetrievePrivateData_Old$filt$1","symbol_ids":["LsaRetrievePrivateData_Old$filt$1","LsaSetSecret_Old$filt$1","LsaStorePrivateData_Old$filt$1"]}
 {"@id":"RegConn_np","symbol_ids":["RegConn_np"]}
 {"@id":"WPP_SF_dZ","symbol_ids":["WPP_SF_dZ"]}
 {"@id":"__imp_load_SetSecurityInfo","symbol_ids":["__imp_load_SetSecurityInfo"]}

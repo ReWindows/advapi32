@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":406392,"/size":68,"@id":"??1?$unique_ptr@UWCT_ENTRY@@U?$default_delete@UWCT_ENTRY@@@utl@@@utl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204208,"/size":320,"@id":"LoadAndInitFeClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211344,"/size":16,"@id":"LsaStorePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440664,"/size":264,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288480,"/size":1120,"@id":"SetSecurityInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362560,"/size":68,"@id":"WPP_SF_D"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382768,"/size":256,"@id":"WmiExecuteMethodA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403320,"/size":32,"@id":"??1?$unique_ptr@UWCT_ENTRY@@U?$default_delete@UWCT_ENTRY@@@utl@@@utl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269040,"/size":304,"@id":"LoadAndInitFeClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274816,"/size":16,"@id":"LsaStorePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260700,"/size":264,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328464,"/size":1104,"@id":"SetSecurityInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261040,"/size":68,"@id":"WPP_SF_D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383712,"/size":256,"@id":"WmiExecuteMethodA"}

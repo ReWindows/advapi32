@@ -1,6 +1,7 @@
 {"@id":"?ZAPInstall@CEvents@@QEAAXKPEBG00@Z","symbol_ids":["?ZAPInstall@CEvents@@QEAAXKPEBG00@Z"]}
 {"@id":"AbortSystemShutdownW","symbol_ids":["AbortSystemShutdownW"]}
+{"@id":"GetNumberOfEventLogRecords_Client","symbol_ids":["GetNumberOfEventLogRecords_Client"]}
 {"@id":"IsValidSecurityDescriptor","symbol_ids":["IsValidSecurityDescriptor","IsValidSecurityDescriptorStub"]}
 {"@id":"ItCliUnregisterIdleTask","symbol_ids":["ItCliUnregisterIdleTask"]}
-{"@id":"LsaStorePrivateData_Old$filt$0","symbol_ids":["LsaStorePrivateData_Old$filt$0"]}
+{"@id":"NotifyChangeEventLog_Client","symbol_ids":["NotifyChangeEventLog_Client"]}
 {"@id":"RegConnectRegistryW","symbol_ids":["RegConnectRegistryW"]}

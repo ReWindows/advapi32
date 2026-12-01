@@ -14,25 +14,16 @@ pub struct CLoadMsi { _opaque: [u8; 0] }
 pub struct CSList { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct tlx { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tlx_file_handle_traits { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tlx_unique_any_struct_tlx__file_handle_traits { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tlx_unique_any_struct_tlx__handle_traits_struct_HINSTANCE_____int____cdecl____struct_HINSTANCE______int____cdecl_FreeLibrary_____struct_HINSTANCE______0 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct utl { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct utl_default_delete_struct_WCT_ENTRY { _opaque: [u8; 0] }
@@ -48,6 +39,9 @@ pub struct utl_unique_ptr_struct_WCT_QUERY_CONTEXT__struct_utl__default_delete_s
 
 #[repr(C)]
 pub struct utl_unique_ptr_struct__ALPC_SERVER_INFORMATION__struct_tlx__generic_delete_struct__ALPC_SERVER_INFORMATION__struct_tlx__operator_delete_deallocate { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_unique_ptr_struct__OBJECT_NAME_INFORMATION__struct_tlx__generic_delete_struct__OBJECT_NAME_INFORMATION__struct_tlx__operator_delete_deallocate { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct utl_unique_ptr_struct__OBJECT_TYPE_INFORMATION__struct_tlx__generic_delete_struct__OBJECT_TYPE_INFORMATION__struct_tlx__operator_delete_deallocate { _opaque: [u8; 0] }

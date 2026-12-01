@@ -1,8 +1,9 @@
-{"@id":"?AllocateAndInitializeExtObject@@YAPEAUEXT_OBJECT@@PEAUHKEY__@@0PEAU_UNICODE_STRING@@@Z","symbol_ids":["?AllocateAndInitializeExtObject@@YAPEAUEXT_OBJECT@@PEAUHKEY__@@0PEAU_UNICODE_STRING@@@Z","AllocateAndInitializeExtObject"]}
+{"@id":"?AllocateAndInitializeExtObject@@YAPEAUEXT_OBJECT@@PEAUHKEY__@@0PEAU_UNICODE_STRING@@@Z","symbol_ids":["?AllocateAndInitializeExtObject@@YAPEAUEXT_OBJECT@@PEAUHKEY__@@0PEAU_UNICODE_STRING@@@Z"]}
 {"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z","symbol_ids":["?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"]}
 {"@id":"AllocateAndInitializeSid","symbol_ids":["AllocateAndInitializeSid","AllocateAndInitializeSidStub"]}
 {"@id":"ConvertStringSDToSDRootDomainA","symbol_ids":["ConvertStringSDToSDRootDomainA"]}
 {"@id":"LsaEnumerateAccountsWithUserRight#1","symbol_ids":["LsaEnumerateAccountsWithUserRight"]}
 {"@id":"LsaSetCAPs$fin$1","symbol_ids":["LsaSetCAPs$fin$1"]}
+{"@id":"LsaSetSecret#1","symbol_ids":["LsaSetSecret"]}
 {"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags","symbol_ids":["SaferpPol_GetInfoCommon_DefaultLevelFlags"]}
 {"@id":"__imp_load_CryptAcquireContextW","symbol_ids":["__imp_load_CryptAcquireContextW"]}

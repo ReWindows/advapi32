@@ -1,6 +1,6 @@
-{"@id":"??3@YAXPEAX_K@Z","symbol_ids":["??3@YAXPEAX_K@Z"]}
+{"@id":"??0?$vector@EV?$allocator@E@utl@@@utl@@QEAA@XZ","symbol_ids":["??0?$vector@EV?$allocator@E@utl@@@utl@@QEAA@XZ","??0?$vector@UEXT_OBJ_LIST@@V?$allocator@UEXT_OBJ_LIST@@@utl@@@utl@@QEAA@XZ"]}
 {"@id":"CreateProcessWithLogonW","symbol_ids":["CreateProcessWithLogonW"]}
-{"@id":"GetMultipleTrusteeOperationA","symbol_ids":["GetMultipleTrusteeOperationA"]}
+{"@id":"GetMultipleTrusteeOperationA","symbol_ids":["GetMultipleTrusteeOperationA","GetMultipleTrusteeOperationW"]}
 {"@id":"InitSecurityAcls","symbol_ids":["InitSecurityAcls"]}
 {"@id":"SddlpReAlloc","symbol_ids":["SddlpReAlloc"]}
 {"@id":"__imp_load_CredUnmarshalCredentialW","symbol_ids":["__imp_load_CredUnmarshalCredentialW"]}

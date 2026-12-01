@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129632,"/size":32,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279160,"/size":520,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132216,"/size":32,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295396,"/size":784,"@id":"AccProvpLoadDllEntryPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358339,"/size":34,"@id":"ElfOpenEventLogA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228736,"/size":119,"@id":"LsaSetDomainInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41580,"/size":120,"@id":"McTemplateU0uzr0_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6208,"/size":416,"@id":"PerfQueryCounterData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125723,"/size":18,"@id":"__imp_load_GetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146276,"/size":50,"@id":"`QueryV1Provider'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319404,"/size":520,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335048,"/size":784,"@id":"AccProvpLoadDllEntryPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288480,"/size":144,"@id":"LsaSetDomainInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200632,"/size":120,"@id":"McTemplateU0uzr0_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28656,"/size":320,"@id":"PerfQueryCounterData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264683,"/size":139,"@id":"__imp_load_GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441248,"/size":50,"@id":"`QueryV1Provider'::`1'::filt$0"}

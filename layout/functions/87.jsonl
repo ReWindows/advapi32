@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":245600,"/size":176,"@id":"?ZAPInstall@CEvents@@QEAAXKPEBG00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297376,"/size":128,"@id":"AbortSystemShutdownW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150288,"/size":32,"@id":"IsValidSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214528,"/size":131,"@id":"ItCliUnregisterIdleTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438550,"/size":34,"@id":"LsaStorePrivateData_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151536,"/size":32,"@id":"RegConnectRegistryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299020,"/size":180,"@id":"?ZAPInstall@CEvents@@QEAAXKPEBG00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336512,"/size":128,"@id":"AbortSystemShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367700,"/size":180,"@id":"GetNumberOfEventLogRecords_Client"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218208,"/size":32,"@id":"IsValidSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236024,"/size":140,"@id":"ItCliUnregisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368176,"/size":204,"@id":"NotifyChangeEventLog_Client"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215520,"/size":20,"@id":"RegConnectRegistryW"}

@@ -1,8 +1,10 @@
-{"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
 {"@id":"ControlServiceExA","symbol_ids":["ControlServiceExA","ControlServiceExAStub"]}
 {"@id":"CredFindBestCredentialW","symbol_ids":["CredFindBestCredentialW","CredFindBestCredentialWStub"]}
+{"@id":"LsaICOpenPolicyWithCreds","symbol_ids":["LsaICOpenPolicyWithCreds"]}
+{"@id":"LsarOpenPolicyWithCreds","symbol_ids":["LsarOpenPolicyWithCreds"]}
 {"@id":"NotifyBootConfigStatus","symbol_ids":["NotifyBootConfigStatus"]}
 {"@id":"ObjectCloseAuditAlarmW","symbol_ids":["ObjectCloseAuditAlarmW","ObjectCloseAuditAlarmWStub"]}
 {"@id":"OpenSCManagerW","symbol_ids":["OpenSCManagerW","OpenSCManagerWStub"]}
 {"@id":"RegCloseKey","symbol_ids":["RegCloseKey","RegCloseKeyStub"]}
 {"@id":"RegConnectRegistryExA","symbol_ids":["RegConnectRegistryExA"]}
+{"@id":"RevertThreadPrivilege","symbol_ids":["RevertThreadPrivilege"]}

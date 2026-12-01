@@ -1,6 +1,5 @@
 {"@id":"CodeAuthzPol_SetInfoDual_DefaultLevelFlags","symbol_ids":["CodeAuthzPol_SetInfoDual_DefaultLevelFlags"]}
 {"@id":"GetEventLogInformation","symbol_ids":["GetEventLogInformation"]}
-{"@id":"LookupAccessMaskInTable","symbol_ids":["LookupAccessMaskInTable"]}
 {"@id":"LsaFreeMemory","symbol_ids":["LsaFreeMemory","LsaFreeMemoryStub"]}
 {"@id":"LsapFreePrivateHandle$filt$0","symbol_ids":["LsapFreePrivateHandle$filt$0"]}
 {"@id":"RegEnumValueA","symbol_ids":["RegEnumValueA","RegEnumValueAStub"]}

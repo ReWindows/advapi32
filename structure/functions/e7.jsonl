@@ -1,9 +1,9 @@
 {"@id":"ClearEventLogA","symbol_ids":["ClearEventLogA"]}
-{"@id":"ConvertSecurityDescriptorToAccessNamedW","symbol_ids":["ConvertSecurityDescriptorToAccessNamedW"]}
+{"@id":"ConvertSecurityDescriptorToAccessNamedW","symbol_ids":["ConvertSecurityDescriptorToAccessNamedW","ConvertSecurityDescriptorToAccessW"]}
 {"@id":"CryptHashData","symbol_ids":["CryptHashData","CryptHashDataStub"]}
 {"@id":"GetLocalManagedApplicationData","symbol_ids":["GetLocalManagedApplicationData"]}
-{"@id":"LsaQueryTrustedDomainInfo$filt$0","symbol_ids":["LsaQueryTrustedDomainInfo$filt$0"]}
+{"@id":"LsarGetUserName","symbol_ids":["LsarGetUserName"]}
 {"@id":"NotifyServiceStatusChangeA","symbol_ids":["NotifyServiceStatusChangeA","NotifyServiceStatusChangeAStub"]}
 {"@id":"OpenTraceA","symbol_ids":["OpenTraceA"]}
 {"@id":"RegGetKeySecurity","symbol_ids":["RegGetKeySecurity","RegGetKeySecurityStub"]}
-{"@id":"SVCCTL_HANDLEW_bind_XFG","symbol_ids":["SVCCTL_HANDLEW_bind_XFG"]}
+{"@id":"__CodeAuthzpCheckIdentityCertificateRules","symbol_ids":["__CodeAuthzpCheckIdentityCertificateRules"]}

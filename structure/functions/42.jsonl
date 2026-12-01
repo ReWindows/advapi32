@@ -1,9 +1,7 @@
 {"@id":"?DisablePerfLibrary@@YAXPEAUEXT_OBJECT@@KK_K1@Z","symbol_ids":["?DisablePerfLibrary@@YAXPEAUEXT_OBJECT@@KK_K1@Z"]}
 {"@id":"DuplicateToken","symbol_ids":["DuplicateToken","DuplicateTokenStub"]}
-{"@id":"ElfCreateReconnInfo","symbol_ids":["ElfCreateReconnInfo"]}
 {"@id":"LookupSecurityDescriptorPartsA","symbol_ids":["LookupSecurityDescriptorPartsA"]}
-{"@id":"LsaCreateAccount$filt$0","symbol_ids":["LsaCreateAccount$filt$0"]}
+{"@id":"LsaCreateAccount$filt$0","symbol_ids":["LsaCreateAccount$filt$0","LsaCreateSecret$filt$0","LsaCreateTrustedDomain$filt$0","LsaCreateTrustedDomainEx$filt$0","LsaEnumerateAccounts$filt$0","LsaEnumeratePrivileges$filt$0","LsaEnumerateTrustedDomainsEx$filt$0","LsaICOpenPolicyWithCreds$filt$0","LsaInvokeTrustScanner$filt$0","LsaOpenAccount$filt$0","LsaOpenPolicySce$filt$0","LsaOpenSecret$filt$0","LsaOpenTrustedDomain$filt$0","LsaOpenTrustedDomainByName$filt$0","LsaQueryForestTrustInformation$filt$0","LsaQueryForestTrustInformation2$filt$0","LsaQuerySecretAes$filt$0","LsaQueryTrustedDomainInfo$filt$0","LsaQueryTrustedDomainInfoByName$filt$0","LsaRemoveAccountRights$filt$0","LsaSetTrustedDomainInformation$filt$0","LspUpdatePrivateData$filt$0"]}
 {"@id":"LsaEnumerateAccountsWithUserRight","symbol_ids":["LsaEnumerateAccountsWithUserRight","LsaEnumerateAccountsWithUserRightStub"]}
-{"@id":"LsaRetrievePrivateDataAes$filt$0","symbol_ids":["LsaRetrievePrivateDataAes$filt$0"]}
 {"@id":"LsaSetCAPs$filt$0","symbol_ids":["LsaSetCAPs$filt$0"]}
 {"@id":"RegDeleteKeyValueA","symbol_ids":["RegDeleteKeyValueA","RegDeleteKeyValueAStub"]}

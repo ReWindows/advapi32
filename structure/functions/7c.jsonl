@@ -1,10 +1,8 @@
 {"@id":"?CreateProcessWithLogonCommonW@@YAHPEAXPEBG11K1PEAGK01PEAU_STARTUPINFOW@@PEAU_PROCESS_INFORMATION@@@Z","symbol_ids":["?CreateProcessWithLogonCommonW@@YAHPEAXPEBG11K1PEAGK01PEAU_STARTUPINFOW@@PEAU_PROCESS_INFORMATION@@@Z"]}
-{"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","symbol_ids":["?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"]}
 {"@id":"?c_SeclCreateProcessWithLogonW@@YAKPEAU_SECL_SLI@@PEAU_SECL_SLRI@@@Z","symbol_ids":["?c_SeclCreateProcessWithLogonW@@YAKPEAU_SECL_SLI@@PEAU_SECL_SLRI@@@Z"]}
 {"@id":"AnsiSizeForUnicodeString","symbol_ids":["AnsiSizeForUnicodeString"]}
 {"@id":"CreateServiceEx","symbol_ids":["CreateServiceEx"]}
-{"@id":"CredRenameA","symbol_ids":["CredRenameA"]}
+{"@id":"CredRenameA","symbol_ids":["CredRenameA","CredRenameW"]}
 {"@id":"MSChapSrvChangePassword","symbol_ids":["MSChapSrvChangePassword"]}
 {"@id":"QueryServiceObjectSecurity","symbol_ids":["QueryServiceObjectSecurity","QueryServiceObjectSecurityStub"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
-{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

@@ -1,9 +1,9 @@
 {"@id":"?WctLoadUser32@@YAKPEAV?$unique_any@U?$handle_traits@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@Z$0A@@tlx@@@tlx@@PEAP6APEAUHWND__@@K@Z@Z","symbol_ids":["?WctLoadUser32@@YAKPEAV?$unique_any@U?$handle_traits@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@Z$0A@@tlx@@@tlx@@PEAP6APEAUHWND__@@K@Z@Z"]}
 {"@id":"AddAccessAllowedAce","symbol_ids":["AddAccessAllowedAce","AddAccessAllowedAceStub"]}
+{"@id":"BackupEventLogW_Client$filt$0","symbol_ids":["BackupEventLogW_Client$filt$0","ClearEventLogW_Client$filt$0","GetNumberOfEventLogRecords_Client$filt$0","GetOldestEventLogRecord_Client$filt$0","NotifyChangeEventLog_Client$filt$0","OpenEventLogA_Client$filt$0","OpenEventLogW_Client$filt$0","ReconnectToRpcServer$filt$0","RegisterEventSourceA_Client$filt$0"]}
 {"@id":"CryptCreateHash","symbol_ids":["CryptCreateHash","CryptCreateHashStub"]}
 {"@id":"CryptEnumProviderTypesA","symbol_ids":["CryptEnumProviderTypesA","CryptEnumProviderTypesAStub"]}
-{"@id":"ElfReportEventA","symbol_ids":["ElfReportEventA"]}
 {"@id":"GetInformationCodeAuthzPolicyW","symbol_ids":["GetInformationCodeAuthzPolicyW","SaferGetPolicyInformation"]}
-{"@id":"LookupAceFlagsInTable","symbol_ids":["LookupAceFlagsInTable"]}
+{"@id":"OpenEventLogA_Client","symbol_ids":["OpenEventLogA_Client"]}
 {"@id":"ProcessIdleTasks","symbol_ids":["ProcessIdleTasks"]}
 {"@id":"__imp_load_BCryptSetProperty","symbol_ids":["__imp_load_BCryptSetProperty"]}

@@ -2,5 +2,5 @@
 {"@id":"LsaQueryInfoTrustedDomain","symbol_ids":["LsaQueryInfoTrustedDomain"]}
 {"@id":"LsapCreateNullTerminatedString","symbol_ids":["LsapCreateNullTerminatedString"]}
 {"@id":"PerflibciCloseLocalQueryHandle","symbol_ids":["PerflibciCloseLocalQueryHandle"]}
-{"@id":"RegDisableReflectionKey","symbol_ids":["RegDisableReflectionKey","RegEnableReflectionKey"]}
+{"@id":"RegDisableReflectionKey","symbol_ids":["RegDisableReflectionKey","RegEnableReflectionKey","SaferpIsAllowed"]}
 {"@id":"RegFlushKey","symbol_ids":["RegFlushKey","RegFlushKeyStub"]}

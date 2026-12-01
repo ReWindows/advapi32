@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":131232,"/size":112,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151152,"/size":32,"@id":"FlushTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225417,"/size":34,"@id":"LsaSetInformationTrustedDomain$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94448,"/size":80,"@id":"PerflibciRotateLeft"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49648,"/size":12,"@id":"RegisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227904,"/size":32,"@id":"FlushTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444000,"/size":34,"@id":"LsaSetInformationTrustedDomain$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259856,"/size":12,"@id":"RegisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346016,"/size":32,"@id":"SVCCTL_HANDLEA_bind"}

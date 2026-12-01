@@ -1,10 +1,8 @@
-{"@id":"?CloseExtObjectLibrary@@YAKPEAUEXT_OBJECT@@H@Z","symbol_ids":["?CloseExtObjectLibrary@@YAKPEAUEXT_OBJECT@@H@Z","CloseExtObjectLibrary"]}
-{"@id":"?PerfGetLangId@@YAXKEPEAGK@Z","symbol_ids":["?PerfGetLangId@@YAXKEPEAGK@Z","PerfGetLangId"]}
+{"@id":"?CloseExtObjectLibrary@@YAKPEAUEXT_OBJECT@@H@Z","symbol_ids":["?CloseExtObjectLibrary@@YAKPEAUEXT_OBJECT@@H@Z"]}
+{"@id":"?PerfGetLangId@@YAXKEPEAGK@Z","symbol_ids":["?PerfGetLangId@@YAXKEPEAGK@Z"]}
 {"@id":"AccessCheckAndAuditAlarmA","symbol_ids":["AccessCheckAndAuditAlarmA"]}
-{"@id":"ElfGetLogInformation$filt$0","symbol_ids":["ElfGetLogInformation$filt$0"]}
 {"@id":"LogonUserW","symbol_ids":["LogonUserW"]}
-{"@id":"LookupAceTypeInTable","symbol_ids":["LookupAceTypeInTable"]}
-{"@id":"LsaRetrievePrivateData_Old$filt$0","symbol_ids":["LsaRetrievePrivateData_Old$filt$0"]}
+{"@id":"LsaRetrievePrivateData_Old$filt$0","symbol_ids":["LsaRetrievePrivateData_Old$filt$0","LsaSetSecret_Old$filt$0","LsaStorePrivateData_Old$filt$0"]}
 {"@id":"LsaStorePrivateData_Old","symbol_ids":["LsaStorePrivateData_Old"]}
 {"@id":"RegOpenKeyW","symbol_ids":["RegOpenKeyW"]}
 {"@id":"WmipBuildMUIPath","symbol_ids":["WmipBuildMUIPath"]}

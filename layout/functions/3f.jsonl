@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":234108,"/size":204,"@id":"?GetManagedApplicationsInternal@@YAKPEAU_GUID@@KKPEAKPEAPEAU_MANAGEDAPPLICATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418340,"/size":345,"@id":"?WctCreateSystemSnapshot@@YAKPEAV?$unique_ptr@U_SYSTEM_PROCESS_INFORMATION@@U?$generic_delete@U_SYSTEM_PROCESS_INFORMATION@@Uoperator_delete_deallocate@tlx@@@tlx@@@utl@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151568,"/size":76,"@id":"EnumServicesStatusW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204976,"/size":128,"@id":"QueryUsersOnEncryptedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356256,"/size":128,"@id":"RegisterEventSourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124355,"/size":18,"@id":"__imp_load_CryptVerifySignatureW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128189,"/size":18,"@id":"__imp_load_SystemFunction004"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133908,"/size":12,"@id":"_tlgDefineProvider_annotation__TlgPerfLibProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293760,"/size":204,"@id":"?GetManagedApplicationsInternal@@YAKPEAU_GUID@@KKPEAKPEAPEAU_MANAGEDAPPLICATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247944,"/size":296,"@id":"?WctCreateSystemSnapshot@@YAKPEAV?$unique_ptr@U_SYSTEM_PROCESS_INFORMATION@@U?$generic_delete@U_SYSTEM_PROCESS_INFORMATION@@Uoperator_delete_deallocate@tlx@@@tlx@@@utl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152944,"/size":80,"@id":"EnumServicesStatusW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368380,"/size":292,"@id":"OpenBackupEventLogW_Client"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269760,"/size":112,"@id":"QueryUsersOnEncryptedFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365376,"/size":128,"@id":"RegisterEventSourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263312,"/size":18,"@id":"__imp_load_CryptVerifySignatureW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267153,"/size":18,"@id":"__imp_load_SystemFunction004"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344356,"/size":12,"@id":"_tlgDefineProvider_annotation__TlgPerfLibProviderProv"}

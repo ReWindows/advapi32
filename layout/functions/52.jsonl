@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56040,"/size":36,"@id":"?PerflibciLocalWaitForMutex@@YAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281344,"/size":80,"@id":"ConvertSecurityDescriptorToAccessA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203728,"/size":96,"@id":"FileEncryptionStatusW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52096,"/size":76,"@id":"RegEnumKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22952,"/size":40,"@id":"?PerflibciLocalWaitForMutex@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12688,"/size":232,"@id":"?_Grow@?$vector@UEXT_OBJ_LIST@@V?$allocator@UEXT_OBJ_LIST@@@utl@@@utl@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321520,"/size":64,"@id":"ConvertSecurityDescriptorToAccessA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250688,"/size":84,"@id":"FileEncryptionStatusW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207056,"/size":80,"@id":"RegEnumKeyA"}

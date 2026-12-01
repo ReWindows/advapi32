@@ -1,11 +1,9 @@
 {"@id":"?StartPerflibFunctionTimer@@YAPEAXPEAUOPEN_PROC_WAIT_INFO@@@Z","symbol_ids":["?StartPerflibFunctionTimer@@YAPEAXPEAUOPEN_PROC_WAIT_INFO@@@Z"]}
-{"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
-{"@id":"ElfOpenEventLogW","symbol_ids":["ElfOpenEventLogW"]}
 {"@id":"GetSidSubAuthority","symbol_ids":["GetSidSubAuthority","GetSidSubAuthorityStub"]}
 {"@id":"IsArrayType","symbol_ids":["IsArrayType"]}
 {"@id":"LsaDelete","symbol_ids":["LsaDelete","LsaDeleteStub"]}
 {"@id":"LsapDuplicateSecretName","symbol_ids":["LsapDuplicateSecretName"]}
 {"@id":"LsapEncryptAuthInfoAes","symbol_ids":["LsapEncryptAuthInfoAes"]}
+{"@id":"LsarSetTrustedDomainInfoByName","symbol_ids":["LsarSetTrustedDomainInfoByName"]}
 {"@id":"RegisterServiceCtrlHandlerExA","symbol_ids":["RegisterServiceCtrlHandlerExA","RegisterServiceCtrlHandlerExAStub"]}
-{"@id":"SaferpSetExistingSingleIdentification","symbol_ids":["SaferpSetExistingSingleIdentification"]}
 {"@id":"__imp_load_CredGetTargetInfoA","symbol_ids":["__imp_load_CredGetTargetInfoA"]}

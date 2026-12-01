@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":366608,"/size":832,"@id":"?PerflibTimerFunction@@YAKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209296,"/size":32,"@id":"CredUnprotectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145386,"/size":40,"@id":"ElfReportEventW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227328,"/size":275,"@id":"LsaManageSidNameMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330608,"/size":384,"@id":"NpGetUserName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122688,"/size":32,"@id":"SetNamedSecurityInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144612,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168528,"/size":888,"@id":"?PerflibTimerFunction@@YAKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273216,"/size":32,"@id":"CredUnprotectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246112,"/size":288,"@id":"LsaManageSidNameMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244848,"/size":368,"@id":"NpGetUserName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223920,"/size":32,"@id":"SetNamedSecurityInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440620,"/size":100,"@id":"__GSHandlerCheckCommon"}
