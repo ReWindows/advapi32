@@ -1,11 +1,11 @@
-{"/rva":200032,"/size":0,"/vaddr":6442650976,"@id":"FindFirstFreeAce"}
-{"/rva":193728,"/size":192,"/vaddr":6442644672,"@id":"OpenEncryptedFileRawA"}
+{"/rva":200272,"/size":0,"/vaddr":6442651216,"@id":"FindFirstFreeAce"}
+{"/rva":193968,"/size":192,"/vaddr":6442644912,"@id":"OpenEncryptedFileRawA"}
 {"/rva":667872,"/size":0,"/vaddr":6443118816,"@id":"S_Perflib_Context"}
 {"/rva":68320,"/size":2432,"/vaddr":6442519264,"@id":"SaferIdentifyLevel"}
-{"/rva":275632,"/size":800,"/vaddr":6442726576,"@id":"SetSecurityInfoExW"}
+{"/rva":275872,"/size":800,"/vaddr":6442726816,"@id":"SetSecurityInfoExW"}
 {"/rva":19456,"/size":0,"/vaddr":6442470400,"@id":"SetTokenInformation"}
-{"/rva":641520,"/size":0,"/vaddr":6443092464,"@id":"SystemFunction018"}
-{"/rva":644100,"/size":0,"/vaddr":6443095044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":641568,"/size":0,"/vaddr":6443092512,"@id":"SystemFunction018"}
+{"/rva":644148,"/size":0,"/vaddr":6443095092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":506424,"/size":0,"/vaddr":6442957368,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":708784,"/size":0,"/vaddr":6443159728,"@id":"__imp_CryptSignHashA"}
 {"/rva":506944,"/size":0,"/vaddr":6442957888,"@id":"__imp_RegEnumValueW"}

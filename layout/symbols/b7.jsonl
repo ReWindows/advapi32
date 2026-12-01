@@ -8,8 +8,8 @@
 {"/rva":113804,"/size":324,"/vaddr":6442564748,"@id":"LocalGetStringForControl"}
 {"/procedure_size":1080,"/rva":95972,"/size":1080,"/vaddr":6442546916,"@id":"PerfOpenKey"}
 {"/rva":38576,"/size":32,"/vaddr":6442489520,"@id":"StartServiceWStub"}
-{"/rva":383040,"/size":480,"/vaddr":6442833984,"@id":"WmiSetSingleInstanceW"}
-{"/rva":352448,"/size":152,"/vaddr":6442803392,"@id":"WppControlCallback"}
+{"/rva":383280,"/size":480,"/vaddr":6442834224,"@id":"WmiSetSingleInstanceW"}
+{"/rva":352688,"/size":152,"/vaddr":6442803632,"@id":"WppControlCallback"}
 {"/rva":508000,"/size":0,"/vaddr":6442958944,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":507416,"/size":0,"/vaddr":6442958360,"@id":"__imp_AuditQueryGlobalSaclW"}
 {"/rva":508688,"/size":0,"/vaddr":6442959632,"@id":"__imp_QueryServiceConfig2A"}

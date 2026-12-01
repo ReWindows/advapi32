@@ -1,9 +1,9 @@
-{"/rva":242748,"/size":692,"/vaddr":6442693692,"@id":"CodeAuthzpSetAuthzLevelInfo"}
-{"/rva":231984,"/size":0,"/vaddr":6442682928,"@id":"CreateCodeAuthzLevel"}
-{"/rva":198528,"/size":32,"/vaddr":6442649472,"@id":"CredRestoreCredentialsStub"}
-{"/rva":361464,"/size":200,"/vaddr":6442812408,"@id":"McTemplateU0sz_EtwEventWriteTransfer"}
-{"/rva":287424,"/size":240,"/vaddr":6442738368,"@id":"RegConnectRegistryExW"}
-{"/rva":639007,"/size":0,"/vaddr":6443089951,"@id":"RegisterTraceGuidsW"}
+{"/rva":242988,"/size":692,"/vaddr":6442693932,"@id":"CodeAuthzpSetAuthzLevelInfo"}
+{"/rva":232224,"/size":0,"/vaddr":6442683168,"@id":"CreateCodeAuthzLevel"}
+{"/rva":198768,"/size":32,"/vaddr":6442649712,"@id":"CredRestoreCredentialsStub"}
+{"/rva":361704,"/size":200,"/vaddr":6442812648,"@id":"McTemplateU0sz_EtwEventWriteTransfer"}
+{"/rva":287664,"/size":240,"/vaddr":6442738608,"@id":"RegConnectRegistryExW"}
+{"/rva":639055,"/size":0,"/vaddr":6443089999,"@id":"RegisterTraceGuidsW"}
 {"/rva":685328,"/size":0,"/vaddr":6443136272,"@id":"WmipEventPumpIo"}
 {"/rva":708992,"/size":0,"/vaddr":6443159936,"@id":"__imp_GetUserNameExA"}
 {"/rva":506544,"/size":0,"/vaddr":6442957488,"@id":"__imp_OpenProcessToken"}

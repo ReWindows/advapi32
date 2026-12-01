@@ -1,8 +1,8 @@
 {"/rva":576520,"/size":0,"/vaddr":6443027464,"@id":"??_C@_1M@NJBLEBAG@?$AA?$CF?$AAI?$AA6?$AA4?$AAo@"}
 {"/rva":524416,"/size":0,"/vaddr":6442975360,"@id":"?DLLValue@@3QBGB"}
 {"/rva":86064,"/size":0,"/vaddr":6442537008,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/rva":265120,"/size":16,"/vaddr":6442716064,"@id":"GetTrusteeNameW"}
-{"/procedure_size":34,"/rva":424726,"/size":34,"/vaddr":6442875670,"@id":"LsaAddAccountRights$filt$0"}
+{"/rva":265360,"/size":16,"/vaddr":6442716304,"@id":"GetTrusteeNameW"}
+{"/procedure_size":34,"/rva":424966,"/size":34,"/vaddr":6442875910,"@id":"LsaAddAccountRights$filt$0"}
 {"/procedure_size":29,"/rva":11084,"/size":29,"/vaddr":6442462028,"@id":"PerflibciWildcardInstance"}
 {"/rva":38288,"/size":0,"/vaddr":6442489232,"@id":"RegOpenCurrentUser"}
 {"/rva":509872,"/size":0,"/vaddr":6442960816,"@id":"__imp_EtwTraceMessage"}

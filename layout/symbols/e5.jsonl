@@ -4,12 +4,12 @@
 {"/rva":54000,"/size":344,"/vaddr":6442504944,"@id":"CodeAuthzpImmediateReloadCacheTables"}
 {"/rva":34160,"/size":32,"/vaddr":6442485104,"@id":"CryptDestroyHashStub"}
 {"/procedure_size":32,"/rva":19776,"/size":32,"/vaddr":6442470720,"@id":"EVENTLOG_HANDLE_A_unbind_XFG"}
-{"/rva":200288,"/size":0,"/vaddr":6442651232,"@id":"GetServiceDisplayNameW"}
+{"/rva":200528,"/size":0,"/vaddr":6442651472,"@id":"GetServiceDisplayNameW"}
 {"/rva":120392,"/size":84,"/vaddr":6442571336,"@id":"IsQueryWin32SubsystemHostPresent"}
-{"/rva":216848,"/size":85,"/vaddr":6442667792,"@id":"LsaValidateProcUniqueLuid"}
+{"/rva":217088,"/size":85,"/vaddr":6442668032,"@id":"LsaValidateProcUniqueLuid"}
 {"/rva":122036,"/size":736,"/vaddr":6442572980,"@id":"LsapEncryptAuthInfoAesWorker"}
-{"/rva":318324,"/size":1340,"/vaddr":6442769268,"@id":"SddlpGetRootDomainSid"}
-{"/rva":644260,"/size":0,"/vaddr":6443095204,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
+{"/rva":318564,"/size":1340,"/vaddr":6442769508,"@id":"SddlpGetRootDomainSid"}
+{"/rva":644308,"/size":0,"/vaddr":6443095252,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
 {"/rva":506776,"/size":0,"/vaddr":6442957720,"@id":"__imp_RegCreateKeyExA"}
 {"/rva":116963,"/size":18,"/vaddr":6442567907,"@id":"__imp_load_CryptDuplicateHash"}
 {"/rva":117192,"/size":18,"/vaddr":6442568136,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}

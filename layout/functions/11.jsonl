@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92624,"/size":1419,"@id":"?PerfGetNames@@YAJKPEBU_UNICODE_STRING@@0PEAEPEAK2PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267712,"/size":80,"@id":"ConvertSecurityDescriptorToAccessW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267952,"/size":80,"@id":"ConvertSecurityDescriptorToAccessW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29920,"/size":32,"@id":"CryptImportKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250136,"/size":248,"@id":"SaferpAcquireBCryptAlgorithmProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133424,"/size":34,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250376,"/size":248,"@id":"SaferpAcquireBCryptAlgorithmProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133664,"/size":34,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
