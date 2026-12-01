@@ -1,10 +1,10 @@
 {"/rva":519168,"/size":0,"/vaddr":6442970112,"@id":"??_C@_1BC@HHBDFEGK@?$AAE?$AAV?$AAE?$AAN?$AAT?$AAL?$AAO?$AAG?$AA?$AA@"}
 {"/rva":519936,"/size":0,"/vaddr":6442970880,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2?$AA?$AA@"}
-{"/rva":369924,"/size":60,"/vaddr":6442820868,"@id":"?WctCleanupWinsock@@YAXXZ"}
-{"/rva":98960,"/size":16,"/vaddr":6442549904,"@id":"CryptVerifySignatureWStub"}
+{"/rva":369812,"/size":60,"/vaddr":6442820756,"@id":"?WctCleanupWinsock@@YAXXZ"}
+{"/rva":99296,"/size":16,"/vaddr":6442550240,"@id":"CryptVerifySignatureWStub"}
 {"/rva":6816,"/size":88,"/vaddr":6442457760,"@id":"KeySemanticsRemovePrefix"}
-{"/rva":575818,"/size":0,"/vaddr":6443026762,"@id":"MD5Init"}
-{"/rva":109904,"/size":92,"/vaddr":6442560848,"@id":"OpenEventLogW"}
+{"/rva":575802,"/size":0,"/vaddr":6443026746,"@id":"MD5Init"}
+{"/rva":110240,"/size":92,"/vaddr":6442561184,"@id":"OpenEventLogW"}
 {"/rva":465944,"/size":0,"/vaddr":6442916888,"@id":"QueryValue"}
 {"/rva":515184,"/size":0,"/vaddr":6442966128,"@id":"SrpEvt_AccessAuditByPolicy"}
 {"/rva":647608,"/size":0,"/vaddr":6443098552,"@id":"__imp_GetUserObjectInformationW"}
