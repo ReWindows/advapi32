@@ -1,3 +1,8 @@
-{"/rva":27768,"/size":0,"/vaddr":6442478712,"@id":"??_C@_1DE@EICEAKFJ@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAw?$AAe?$AAr?$AA?9@"}
-{"/rva":61519,"/size":0,"/vaddr":6442512463,"@id":"EventWrite"}
-{"/rva":75281,"/size":0,"/vaddr":6442526225,"@id":"PerfQueryCounterInfo"}
+{"/rva":198592,"/size":32,"/vaddr":6442649536,"@id":"CredEnumerateWStub"}
+{"/rva":620426,"/size":0,"/vaddr":6443071370,"@id":"EventWrite"}
+{"/rva":4720,"/size":200,"/vaddr":6442455664,"@id":"PerfQueryCounterInfo"}
+{"/procedure_size":56,"/rva":369280,"/size":56,"/vaddr":6442820224,"@id":"PerflibciCounterSizeFromCounterType"}
+{"/rva":431244,"/size":776,"/vaddr":6442882188,"@id":"RpcpBindRpc"}
+{"/rva":270736,"/size":64,"/vaddr":6442721680,"@id":"SetEntriesInAuditListA"}
+{"/rva":499680,"/size":0,"/vaddr":6442950624,"@id":"__imp_FindNextFileW"}
+{"/rva":504208,"/size":0,"/vaddr":6442955152,"@id":"__imp_RtlLengthSecurityDescriptor"}

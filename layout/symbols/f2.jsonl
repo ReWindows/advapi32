@@ -1,3 +1,11 @@
-{"/rva":48132,"/size":0,"/vaddr":6442499076,"@id":"AuditLookupCategoryNameW"}
-{"/rva":11008,"/size":256,"/vaddr":6442461952,"@id":"UnregisterIdleTask_Forwarder"}
-{"/rva":26720,"/size":0,"/vaddr":6442477664,"@id":"__sz_ext_ms_win_advapi32_hwprof_l1_1_0_dll"}
+{"/rva":520208,"/size":0,"/vaddr":6442971152,"@id":"??_C@_0BH@EGKNFFKD@ElfOpenBackupEventLogW@"}
+{"/rva":197376,"/size":0,"/vaddr":6442648320,"@id":"AuditLookupCategoryNameW"}
+{"/procedure_size":34,"/rva":211634,"/size":34,"/vaddr":6442662578,"@id":"LsaGetAppliedCAPIDs$filt$0"}
+{"/procedure_size":34,"/rva":214396,"/size":34,"/vaddr":6442665340,"@id":"LsaOpenPolicySce$filt$0"}
+{"/rva":239932,"/size":556,"/vaddr":6442690876,"@id":"SaferpIsV2PolicyPresent"}
+{"/procedure_size":208,"/rva":258104,"/size":208,"/vaddr":6442709048,"@id":"SaferpQueryCanonicalizedDriveLetterFromNtPathname"}
+{"/rva":377248,"/size":624,"/vaddr":6442828192,"@id":"WmiQueryAllDataW"}
+{"/rva":635404,"/size":0,"/vaddr":6443086348,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-2"}
+{"/rva":700520,"/size":0,"/vaddr":6443151464,"@id":"__imp_CryptContextAddRef"}
+{"/rva":700784,"/size":0,"/vaddr":6443151728,"@id":"__imp_CryptGetDefaultProviderW"}
+{"/rva":504496,"/size":0,"/vaddr":6442955440,"@id":"ntdll_NULL_THUNK_DATA"}
