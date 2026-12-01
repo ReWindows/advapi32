@@ -1,14 +1,2 @@
-{"/rva":543096,"/size":0,"/vaddr":6442994040,"@id":"??_C@_1BE@EFCHDKIA@?$AA?$CC?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AA?$CC@"}
-{"/rva":577176,"/size":0,"/vaddr":6443028120,"@id":"?cszSuccessfulFileData@@3QBGB"}
-{"/rva":708904,"/size":0,"/vaddr":6443159848,"@id":"?g_QueryList@@3PEAUPERFI_THREAD_QUERY@@EA"}
-{"/rva":316528,"/size":0,"/vaddr":6442767472,"@id":"BuildImpersonateExplicitAccessWithNameA"}
-{"/rva":365728,"/size":128,"/vaddr":6442816672,"@id":"ConvertSDToStringSDRootDomainW"}
-{"/rva":272272,"/size":32,"/vaddr":6442723216,"@id":"CredIsMarshaledCredentialWStub"}
-{"/rva":165840,"/size":20,"/vaddr":6442616784,"@id":"RegQueryValueExWStub"}
-{"/rva":609744,"/size":0,"/vaddr":6443060688,"@id":"_TraceLoggingMetadata"}
-{"/rva":670796,"/size":0,"/vaddr":6443121740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-audit-l1-1-1"}
-{"/rva":670376,"/size":0,"/vaddr":6443121320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-2"}
-{"/rva":534424,"/size":0,"/vaddr":6442985368,"@id":"__imp_GetServiceDisplayNameW"}
-{"/rva":534400,"/size":0,"/vaddr":6442985344,"@id":"__imp_QueryServiceDynamicInformation"}
-{"/rva":535160,"/size":0,"/vaddr":6442986104,"@id":"__imp_RtlFreeHandle"}
-{"/rva":534344,"/size":0,"/vaddr":6442985288,"@id":"api-ms-win-security-base-private-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":41071,"/size":0,"/vaddr":6442492015,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/rva":6216,"/size":0,"/vaddr":6442457160,"@id":"IsGetNumberOfEventLogRecordsPresent"}
