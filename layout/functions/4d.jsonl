@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":406280,"/size":32,"@id":"??1?$unique_ptr@UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@utl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270944,"/size":192,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366032,"/size":192,"@id":"BackupEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273792,"/size":32,"@id":"CryptSetProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322576,"/size":320,"@id":"GetAccessPermissionsForObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323584,"/size":816,"@id":"GetNamedSecurityInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444556,"/size":34,"@id":"LsaICLookupNames$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93560,"/size":2616,"@id":"SaferpGuidIdentsLoadTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13232,"/size":272,"@id":"BackupEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5919,"/size":18,"@id":"__imp_load_EncryptFileW"}

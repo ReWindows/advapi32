@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":418636,"/size":420,"@id":"?WctInitPackage@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273376,"/size":32,"@id":"CredpConvertCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273472,"/size":32,"@id":"CredpDecodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268016,"/size":144,"@id":"DecryptFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100408,"/size":88,"@id":"LocalConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281456,"/size":288,"@id":"LsaGetAppliedCAPIDs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287840,"/size":144,"@id":"LsaQueryForestTrustInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384280,"/size":164,"@id":"McTemplateU0zq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372004,"/size":432,"@id":"OpenEventLogW_Client"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258060,"/size":132,"@id":"RtlStringCbCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342328,"/size":76,"@id":"wil_details_GetNtDllProcedureAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9440,"/size":272,"@id":"DecryptFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7468,"/size":20,"@id":"__imp_load_BackupEventLogW"}

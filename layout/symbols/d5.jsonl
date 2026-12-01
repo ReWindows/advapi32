@@ -1,12 +1,5 @@
-{"/rva":547944,"/size":0,"/vaddr":6442998888,"@id":"??_C@_0BI@JGPIAHBO@MsiDecomposeDescriptorW@"}
-{"/rva":562816,"/size":0,"/vaddr":6443013760,"@id":"??_C@_15KLKFDJD@?$AAG?$AAW@"}
-{"/rva":272736,"/size":32,"/vaddr":6442723680,"@id":"CredGetTargetInfoWStub"}
-{"/rva":274048,"/size":0,"/vaddr":6442724992,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
-{"/rva":261736,"/size":56,"/vaddr":6442712680,"@id":"IsLegalAttributeChar2"}
-{"/procedure_size":34,"/rva":446385,"/size":34,"/vaddr":6442897329,"@id":"LsapSetSecretAes$filt$0"}
-{"/procedure_size":220,"/rva":231192,"/size":220,"/vaddr":6442682136,"@id":"OpenRemoteExtObjectLibrary"}
-{"/rva":200416,"/size":144,"/vaddr":6442651360,"@id":"RegCreateKeyW"}
-{"/rva":253648,"/size":32,"/vaddr":6442704592,"@id":"RegSetKeyValueAStub"}
-{"/rva":199024,"/size":32,"/vaddr":6442649968,"@id":"SC_MIDL_user_free"}
-{"/rva":386144,"/size":496,"/vaddr":6442837088,"@id":"WmiEnumerateGuids"}
-{"/rva":265398,"/size":18,"/vaddr":6442716342,"@id":"__imp_load_LookupAccountNameLocalA"}
+{"/rva":68222,"/size":0,"/vaddr":6442519166,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
+{"/rva":17312,"/size":240,"/vaddr":6442468256,"@id":"InstallApplication_Forwarder"}
+{"/rva":8372,"/size":0,"/vaddr":6442459316,"@id":"IsSaferComputeTokenFromLevelPresent"}
+{"/rva":86095,"/size":0,"/vaddr":6442537039,"@id":"RegCreateKeyW"}
+{"/rva":4708,"/size":276,"/vaddr":6442455652,"@id":"__DllMainCRTStartup"}

@@ -1,12 +1,2 @@
-{"/rva":13216,"/size":456,"/vaddr":6442464160,"@id":"?PrivateRegQueryValueExT@@YAJPEAUHKEY__@@PEBGPEAK2PEAE2H@Z"}
-{"/rva":180020,"/size":92,"/vaddr":6442630964,"@id":"?reserve@?$vector@EV?$allocator@E@utl@@@utl@@QEAA_N_K@Z"}
-{"/rva":188592,"/size":112,"/vaddr":6442639536,"@id":"EnumServicesStatusExWStub"}
-{"/rva":370980,"/size":124,"/vaddr":6442821924,"@id":"McTemplateU0usr0_EtwEventWriteTransfer"}
-{"/rva":176272,"/size":32,"/vaddr":6442627216,"@id":"RegOpenKeyExAStub"}
-{"/rva":391360,"/size":672,"/vaddr":6442842304,"@id":"WmiQuerySingleInstanceW"}
-{"/rva":267205,"/size":12,"/vaddr":6442718149,"@id":"__CxxFrameHandler3"}
-{"/rva":522736,"/size":0,"/vaddr":6442973680,"@id":"__imp_CreateProcessAsUserA"}
-{"/rva":524976,"/size":0,"/vaddr":6442975920,"@id":"__imp_EnumDependentServicesW"}
-{"/rva":525984,"/size":0,"/vaddr":6442976928,"@id":"__imp_EtwEventWrite"}
-{"/rva":523728,"/size":0,"/vaddr":6442974672,"@id":"__imp_GetComputerNameExA"}
-{"/rva":526280,"/size":0,"/vaddr":6442977224,"@id":"__imp_RtlInitUnicodeStringEx"}
+{"/rva":15120,"/size":272,"/vaddr":6442466064,"@id":"OpenEventLogW_Forwarder"}
+{"/rva":42992,"/size":0,"/vaddr":6442493936,"@id":"ext-ms-win-advapi32-msi-l1-1-0_NULL_THUNK_DATA_DLN"}

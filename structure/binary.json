@@ -1,17 +1,9 @@
 {
-  "dependencies": [
-    "KERNEL32.dll",
-    "KERNELBASE.dll",
-    "RPCRT4.dll",
-    "SECHOST.dll",
-    "msvcrt.dll",
-    "ntdll.dll"
-  ],
   "file": "advapi32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "EF7A78AE745E8FA96B9411B8D0381D53",
+  "pdb_guid": "5A780A0C61939793D60B4C823036E094",
   "pdb_name": "advapi32.pdb",
-  "sha256": "8228543a1a65d68b093c94ca2996db4fc97d1ec756bfcd597eb3e48aaba5dabc",
-  "timestamp": "997135428"
+  "sha256": "bb613e5aae6833c399d7b2b848b088213a544ff177165ed9268c25d6314da340",
+  "timestamp": "1227871061"
 }
