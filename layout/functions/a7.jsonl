@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75588,"/size":142,"@id":"?DestroyPerflibFunctionTimer@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288624,"/size":80,"@id":"BaseRegOpenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204592,"/size":32,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348419,"/size":34,"@id":"ElfOpenBackupEventLogA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124720,"/size":84,"@id":"IsPerfRegCloseKeyPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143568,"/size":34,"@id":"LsaOpenPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220110,"/size":34,"@id":"LsaOpenTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208128,"/size":32,"@id":"QuerySecurityAccessMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97888,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390740,"/size":220,"@id":"WmipGetLanguageList"}

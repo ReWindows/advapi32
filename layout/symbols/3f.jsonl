@@ -1,4 +1,11 @@
-{"/rva":15888,"/size":96,"/vaddr":6442466832,"@id":"EnumServicesStatusW"}
-{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"QueryUsersOnEncryptedFile"}
-{"/rva":83072,"/size":0,"/vaddr":6442534016,"@id":"RegisterEventSourceA"}
-{"/rva":37600,"/size":0,"/vaddr":6442488544,"@id":"ext-ms-win-advapi32-eventlog-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":577504,"/size":0,"/vaddr":6443028448,"@id":"??_C@_0M@ODDJDCDK@closesocket@"}
+{"/rva":578408,"/size":0,"/vaddr":6443029352,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
+{"/rva":227812,"/size":204,"/vaddr":6442678756,"@id":"?GetManagedApplicationsInternal@@YAKPEAU_GUID@@KKPEAKPEAPEAU_MANAGEDAPPLICATION@@@Z"}
+{"/rva":202800,"/size":32,"/vaddr":6442653744,"@id":"AuditLookupCategoryNameWStub"}
+{"/rva":299728,"/size":80,"/vaddr":6442750672,"@id":"EnumServicesStatusW"}
+{"/rva":200400,"/size":128,"/vaddr":6442651344,"@id":"QueryUsersOnEncryptedFile"}
+{"/rva":345264,"/size":128,"/vaddr":6442796208,"@id":"RegisterEventSourceA"}
+{"/rva":642648,"/size":0,"/vaddr":6443093592,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":507632,"/size":0,"/vaddr":6442958576,"@id":"__imp_RegisterServiceCtrlHandlerExW"}
+{"/rva":121667,"/size":18,"/vaddr":6442572611,"@id":"__imp_load_CryptVerifySignatureW"}
+{"/rva":125459,"/size":18,"/vaddr":6442576403,"@id":"__imp_load_SystemFunction004"}
