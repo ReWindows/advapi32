@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18714,"/size":139,"@id":"__imp_load_OpenEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88880,"/size":48,"@id":"CodeAuthzInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316536,"/size":260,"@id":"LocalGetStringForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216716,"/size":88,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201792,"/size":32,"@id":"QueryServiceConfig2A"}

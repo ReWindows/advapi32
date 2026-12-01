@@ -1,5 +1,11 @@
-{"/rva":48380,"/size":0,"/vaddr":6442499324,"@id":"AuditQueryPerUserPolicy"}
-{"/rva":58384,"/size":0,"/vaddr":6442509328,"@id":"CryptSetKeyParam"}
-{"/rva":19792,"/size":0,"/vaddr":6442470736,"@id":"IsSaferGetLevelInformationPresent"}
-{"/rva":76433,"/size":0,"/vaddr":6442527377,"@id":"PerfStopProvider"}
-{"/rva":27520,"/size":0,"/vaddr":6442478464,"@id":"__sz_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":565984,"/size":0,"/vaddr":6443016928,"@id":"??_C@_17OJFPAGNE@?$AAe?$AAx?$AAe@"}
+{"/rva":564704,"/size":0,"/vaddr":6443015648,"@id":"??_C@_1BK@IDBPDIMA@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAD?$AAl?$AAl@"}
+{"/rva":119744,"/size":0,"/vaddr":6442570688,"@id":"AuditQueryPerUserPolicy"}
+{"/rva":199360,"/size":0,"/vaddr":6442650304,"@id":"CryptSetKeyParam"}
+{"/rva":319404,"/size":452,"/vaddr":6442770348,"@id":"DecodeAttributeName"}
+{"/rva":113712,"/size":0,"/vaddr":6442564656,"@id":"LsaOpenPolicy#1"}
+{"/rva":418720,"/size":136,"/vaddr":6442869664,"@id":"LsapCreateNullTerminatedServerName"}
+{"/rva":628371,"/size":0,"/vaddr":6443079315,"@id":"PerfStopProvider"}
+{"/rva":674868,"/size":0,"/vaddr":6443125812,"@id":"RootDomInited"}
+{"/rva":502640,"/size":0,"/vaddr":6442953584,"@id":"__imp__ultow_s"}
+{"/rva":671168,"/size":0,"/vaddr":6443122112,"@id":"gDnsDomainSidLookup"}
