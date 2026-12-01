@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":89584,"/size":16,"@id":"CryptGetDefaultProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311072,"/size":174,"@id":"ElfClearEventLogFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16592,"/size":16,"@id":"GetFileSecurityW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182368,"/size":16,"@id":"GetServiceKeyNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90288,"/size":16,"@id":"OpenServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34768,"/size":81,"@id":"PerflibciRotateRight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81792,"/size":176,"@id":"SaferpEnumerateHiddenLevels"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116808,"/size":18,"@id":"__imp_load_CryptCATAdminReleaseCatalogContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94928,"/size":32,"@id":"CryptGetDefaultProviderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328928,"/size":186,"@id":"ElfClearEventLogFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16944,"/size":32,"@id":"GetFileSecurityW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189312,"/size":32,"@id":"GetServiceKeyNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96384,"/size":32,"@id":"OpenServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36292,"/size":82,"@id":"PerflibciRotateRight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86964,"/size":188,"@id":"SaferpEnumerateHiddenLevels"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121432,"/size":18,"@id":"__imp_load_CryptCATAdminReleaseCatalogContext"}

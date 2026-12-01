@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":180192,"/size":16,"@id":"AuditLookupCategoryNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190374,"/size":28,"@id":"LsaGetAppliedCAPIDs$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192879,"/size":28,"@id":"LsaOpenPolicySce$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59152,"/size":508,"@id":"SaferpIsV2PolicyPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234360,"/size":195,"@id":"SaferpQueryCanonicalizedDriveLetterFromNtPathname"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316008,"/size":12,"@id":"TraceLoggingRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344560,"/size":576,"@id":"WmiQueryAllDataW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185552,"/size":32,"@id":"AuditLookupCategoryNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199858,"/size":34,"@id":"LsaGetAppliedCAPIDs$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202620,"/size":34,"@id":"LsaOpenPolicySce$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227204,"/size":556,"@id":"SaferpIsV2PolicyPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245384,"/size":208,"@id":"SaferpQueryCanonicalizedDriveLetterFromNtPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365392,"/size":624,"@id":"WmiQueryAllDataW"}

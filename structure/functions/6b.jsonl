@@ -6,4 +6,6 @@
 {"@id":"LsaGetSystemAccessAccount","symbol_ids":["LsaGetSystemAccessAccount"]}
 {"@id":"ProcessIdleTasksW","symbol_ids":["ProcessIdleTasksW"]}
 {"@id":"SaferpGenericTableAllocate","symbol_ids":["SaferpGenericTableAllocate"]}
+{"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
 {"@id":"_DllInitialize","symbol_ids":["_DllInitialize"]}
+{"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}

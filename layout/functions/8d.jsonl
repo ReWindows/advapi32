@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295228,"/size":552,"@id":"GetPrintableAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308752,"/size":192,"@id":"OpenBackupEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32512,"/size":558,"@id":"PerflibciLoadString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114544,"/size":16,"@id":"QueryServiceConfig2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333360,"/size":114,"@id":"ServiceIsTrustedByDefault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255472,"/size":32,"@id":"UpdateTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349232,"/size":876,"@id":"WmiMofEnumerateResourcesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312028,"/size":568,"@id":"GetPrintableAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326384,"/size":224,"@id":"OpenBackupEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":593,"@id":"PerflibciLoadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118976,"/size":32,"@id":"QueryServiceConfig2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352244,"/size":121,"@id":"ServiceIsTrustedByDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267872,"/size":32,"@id":"UpdateTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371136,"/size":936,"@id":"WmiMofEnumerateResourcesW"}

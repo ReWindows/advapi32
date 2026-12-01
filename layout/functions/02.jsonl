@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":253652,"/size":100,"@id":"?Insert@CSList@@QEAAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106092,"/size":212,"@id":"ElfGetLogInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182432,"/size":16,"@id":"ImpersonateAnonymousToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271072,"/size":508,"@id":"LookupAccountNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195193,"/size":28,"@id":"LsaSetInformationTrustedDomain$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259248,"/size":32,"@id":"RegConnectRegistryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223088,"/size":64,"@id":"SaferiChangeRegistryScope"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123596,"/size":140,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265876,"/size":108,"@id":"?Insert@CSList@@QEAAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114996,"/size":236,"@id":"ElfGetLogInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189440,"/size":32,"@id":"ImpersonateAnonymousToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285248,"/size":604,"@id":"LookupAccountNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204786,"/size":34,"@id":"LsaSetInformationTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272192,"/size":32,"@id":"RegConnectRegistryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235376,"/size":64,"@id":"SaferiChangeRegistryScope"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124720,"/size":140,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124928,"/size":32,"@id":"_guard_check_icall_nop"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":181152,"/size":16,"@id":"CredGetTargetInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181632,"/size":16,"@id":"CredpEncodeSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308944,"/size":112,"@id":"OpenEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89648,"/size":64,"@id":"RegOpenKeyTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290128,"/size":452,"@id":"SddlFilterSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355964,"/size":492,"@id":"WmipNotificationRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186960,"/size":32,"@id":"CredGetTargetInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187920,"/size":32,"@id":"CredpEncodeSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326608,"/size":144,"@id":"OpenEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95632,"/size":64,"@id":"RegOpenKeyTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306640,"/size":452,"@id":"SddlFilterSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378912,"/size":532,"@id":"WmipNotificationRegistration"}

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":257520,"/size":48,"@id":"BaseRegDeleteValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89792,"/size":16,"@id":"CloseServiceHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113632,"/size":64,"@id":"EnableTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113456,"/size":16,"@id":"StartServiceCtrlDispatcherA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270224,"/size":64,"@id":"BaseRegDeleteValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95808,"/size":32,"@id":"CloseServiceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118080,"/size":80,"@id":"EnableTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350184,"/size":240,"@id":"McTemplateU0zzqp_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113840,"/size":32,"@id":"StartServiceCtrlDispatcherA"}

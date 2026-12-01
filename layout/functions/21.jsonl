@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":252596,"/size":40,"@id":"?ConvertAccessRightToAccessMask@@YAXKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181520,"/size":16,"@id":"CredWriteDomainCredentialsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176128,"/size":176,"@id":"DecryptFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215088,"/size":368,"@id":"SaferiIsDllAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116201,"/size":18,"@id":"__imp_load_CryptGetDefaultProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115949,"/size":18,"@id":"__imp_load_CryptSetKeyParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264724,"/size":40,"@id":"?ConvertAccessRightToAccessMask@@YAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187696,"/size":32,"@id":"CredWriteDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180752,"/size":208,"@id":"DecryptFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225936,"/size":384,"@id":"SaferiIsDllAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120825,"/size":18,"@id":"__imp_load_CryptGetDefaultProviderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120573,"/size":18,"@id":"__imp_load_CryptSetKeyParam"}

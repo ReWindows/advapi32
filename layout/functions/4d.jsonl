@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":179360,"/size":192,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307408,"/size":160,"@id":"BackupEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181984,"/size":16,"@id":"CryptSetProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242656,"/size":304,"@id":"GetAccessPermissionsForObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243568,"/size":768,"@id":"GetNamedSecurityInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381401,"/size":28,"@id":"LsaICLookupNames$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330964,"/size":232,"@id":"McTemplateU0zzpq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42208,"/size":500,"@id":"SaferpGuidIdentsLoadTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184448,"/size":192,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324848,"/size":196,"@id":"BackupEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188624,"/size":32,"@id":"CryptSetProviderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254288,"/size":320,"@id":"GetAccessPermissionsForObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255296,"/size":816,"@id":"GetNamedSecurityInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407254,"/size":34,"@id":"LsaICLookupNames$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40088,"/size":524,"@id":"SaferpGuidIdentsLoadTable"}

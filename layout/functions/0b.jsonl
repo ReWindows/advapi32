@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109184,"/size":16,"@id":"InitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124362,"/size":79,"@id":"LsaGetUserName$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113904,"/size":108,"@id":"MakeAbsoluteSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123772,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109776,"/size":32,"@id":"InitializeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125506,"/size":91,"@id":"LsaGetUserName$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118368,"/size":116,"@id":"MakeAbsoluteSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124896,"/size":12,"@id":"memset"}
