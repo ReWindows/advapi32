@@ -1,11 +1,11 @@
 {"/rva":577488,"/size":0,"/vaddr":6443028432,"@id":"??_C@_0L@OPKENMEN@WSACleanup@"}
 {"/rva":574672,"/size":0,"/vaddr":6443025616,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
-{"/rva":301744,"/size":480,"/vaddr":6442752688,"@id":"AccessCheckByTypeAndAuditAlarmA"}
-{"/rva":202464,"/size":0,"/vaddr":6442653408,"@id":"AddAuditAccessObjectAce"}
-{"/rva":203072,"/size":0,"/vaddr":6442654016,"@id":"ChangeServiceConfigA"}
-{"/rva":205664,"/size":32,"/vaddr":6442656608,"@id":"CryptSetKeyParamStub"}
-{"/rva":206304,"/size":32,"/vaddr":6442657248,"@id":"GetExplicitEntriesFromAclWStub"}
-{"/procedure_size":34,"/rva":423194,"/size":34,"/vaddr":6442874138,"@id":"LsaICLookupNames$filt$2"}
+{"/rva":301776,"/size":480,"/vaddr":6442752720,"@id":"AccessCheckByTypeAndAuditAlarmA"}
+{"/rva":202512,"/size":0,"/vaddr":6442653456,"@id":"AddAuditAccessObjectAce"}
+{"/rva":203120,"/size":0,"/vaddr":6442654064,"@id":"ChangeServiceConfigA"}
+{"/rva":205712,"/size":32,"/vaddr":6442656656,"@id":"CryptSetKeyParamStub"}
+{"/rva":206352,"/size":32,"/vaddr":6442657296,"@id":"GetExplicitEntriesFromAclWStub"}
+{"/procedure_size":34,"/rva":423226,"/size":34,"/vaddr":6442874170,"@id":"LsaICLookupNames$filt$2"}
 {"/rva":38528,"/size":80,"/vaddr":6442489472,"@id":"PerfRegQueryValue"}
 {"/rva":507096,"/size":0,"/vaddr":6442958040,"@id":"__imp_CheckTokenMembership"}
 {"/rva":506640,"/size":0,"/vaddr":6442957584,"@id":"__imp_EnumerateTraceGuidsEx"}

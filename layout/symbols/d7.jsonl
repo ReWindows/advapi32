@@ -3,8 +3,8 @@
 {"/rva":575560,"/size":0,"/vaddr":6443026504,"@id":"?NULL_STRING@@3QBGB"}
 {"/rva":671992,"/size":0,"/vaddr":6443122936,"@id":"?dwBoostPriority@@3KA"}
 {"/rva":89216,"/size":48,"/vaddr":6442540160,"@id":"CodeAuthzInitialize"}
-{"/rva":322856,"/size":260,"/vaddr":6442773800,"@id":"LocalGetStringForSid"}
-{"/rva":223052,"/size":88,"/vaddr":6442673996,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
-{"/rva":208128,"/size":0,"/vaddr":6442659072,"@id":"QueryServiceConfig2A"}
-{"/rva":561488,"/size":0,"/vaddr":6443012432,"@id":"__WIL_WNF_WIL_MACHINE_FEATURE_STORE"}
+{"/rva":322888,"/size":260,"/vaddr":6442773832,"@id":"LocalGetStringForSid"}
+{"/rva":223084,"/size":88,"/vaddr":6442674028,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
+{"/rva":208160,"/size":0,"/vaddr":6442659104,"@id":"QueryServiceConfig2A"}
+{"/rva":561480,"/size":0,"/vaddr":6443012424,"@id":"__WIL_WNF_WIL_MACHINE_FEATURE_STORE"}
 {"/rva":705016,"/size":0,"/vaddr":6443155960,"@id":"__imp_WTHelperGetProvCertFromChain"}

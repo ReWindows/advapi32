@@ -5,11 +5,11 @@
 {"/rva":576728,"/size":0,"/vaddr":6443027672,"@id":"??_C@_1BE@CMLCLKJK@?$AAI?$AAm?$AAa?$AAg?$AAe?$AAP?$AAa?$AAt?$AAh@"}
 {"/rva":501648,"/size":0,"/vaddr":6442952592,"@id":"CodeAuthzpBuildRestrictedTokenTable"}
 {"/rva":116128,"/size":136,"/vaddr":6442567072,"@id":"ElfCloseEventLog"}
-{"/rva":322540,"/size":316,"/vaddr":6442773484,"@id":"LocalGetStringForControl"}
+{"/rva":322572,"/size":316,"/vaddr":6442773516,"@id":"LocalGetStringForControl"}
 {"/procedure_size":1113,"/rva":38608,"/size":1113,"/vaddr":6442489552,"@id":"PerfOpenKey"}
 {"/rva":119920,"/size":32,"/vaddr":6442570864,"@id":"StartServiceWStub"}
-{"/rva":385872,"/size":496,"/vaddr":6442836816,"@id":"WmiSetSingleInstanceW"}
-{"/rva":355728,"/size":152,"/vaddr":6442806672,"@id":"WppControlCallback"}
+{"/rva":385904,"/size":496,"/vaddr":6442836848,"@id":"WmiSetSingleInstanceW"}
+{"/rva":355760,"/size":152,"/vaddr":6442806704,"@id":"WppControlCallback"}
 {"/rva":507360,"/size":0,"/vaddr":6442958304,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":506784,"/size":0,"/vaddr":6442957728,"@id":"__imp_AuditQueryGlobalSaclW"}
 {"/rva":508048,"/size":0,"/vaddr":6442958992,"@id":"__imp_QueryServiceConfig2A"}

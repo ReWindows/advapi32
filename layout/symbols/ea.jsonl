@@ -1,10 +1,10 @@
-{"/rva":535712,"/size":0,"/vaddr":6442986656,"@id":"??_C@_13BFLGCPEB@?$AAP@"}
-{"/rva":361740,"/size":544,"/vaddr":6442812684,"@id":"?PerfpFindError@@YAPEAUERROR_LOG@@KPEAU1@@Z"}
+{"/rva":535696,"/size":0,"/vaddr":6442986640,"@id":"??_C@_13BFLGCPEB@?$AAP@"}
+{"/rva":361772,"/size":544,"/vaddr":6442812716,"@id":"?PerfpFindError@@YAPEAUERROR_LOG@@KPEAU1@@Z"}
 {"/rva":101720,"/size":0,"/vaddr":6442552664,"@id":"?ScConvertOffsets64@@YAHW4SC_API_NUMBER@@PEAUSC_HANDLE__@@KKPEAEKPEAK33PEAX3@Z"}
-{"/rva":202784,"/size":32,"/vaddr":6442653728,"@id":"AuditLookupSubCategoryNameWStub"}
-{"/rva":315216,"/size":384,"/vaddr":6442766160,"@id":"ConvertSDToStringSDRootDomainA"}
-{"/rva":203968,"/size":0,"/vaddr":6442654912,"@id":"CredEnumerateW"}
-{"/procedure_size":34,"/rva":133129,"/size":34,"/vaddr":6442584073,"@id":"LsaStorePrivateDataAes$filt$0"}
+{"/rva":202832,"/size":32,"/vaddr":6442653776,"@id":"AuditLookupSubCategoryNameWStub"}
+{"/rva":315248,"/size":384,"/vaddr":6442766192,"@id":"ConvertSDToStringSDRootDomainA"}
+{"/rva":204016,"/size":0,"/vaddr":6442654960,"@id":"CredEnumerateW"}
+{"/procedure_size":34,"/rva":133001,"/size":34,"/vaddr":6442583945,"@id":"LsaStorePrivateDataAes$filt$0"}
 {"/rva":120016,"/size":0,"/vaddr":6442570960,"@id":"NotifyServiceStatusChangeW#1"}
 {"/rva":575544,"/size":0,"/vaddr":6443026488,"@id":"PERFLIB_ACCESS_DENIED"}
 {"/rva":705216,"/size":0,"/vaddr":6443156160,"@id":"__imp_CredDeleteW"}
@@ -13,5 +13,5 @@
 {"/rva":125280,"/size":20,"/vaddr":6442576224,"@id":"__imp_load_CM_Get_DevNode_Registry_PropertyW"}
 {"/rva":122999,"/size":18,"/vaddr":6442573943,"@id":"__imp_load_GetUserObjectInformationW"}
 {"/rva":676216,"/size":0,"/vaddr":6443127160,"@id":"g_DefaultCodeLevelFlags"}
-{"/rva":611696,"/size":0,"/vaddr":6443062640,"@id":"api-ms-win-security-credentials-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":611728,"/size":0,"/vaddr":6443062672,"@id":"api-ms-win-security-credentials-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":507768,"/size":0,"/vaddr":6442958712,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA"}

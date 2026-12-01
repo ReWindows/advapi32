@@ -1,11 +1,11 @@
 {"/rva":515496,"/size":0,"/vaddr":6442966440,"@id":"??_C@_0BI@DFKBFLJE@GetProcessWindowStation@"}
 {"/rva":577240,"/size":0,"/vaddr":6443028184,"@id":"??_C@_1O@FBKOCLFA@?$AAM?$AAu?$AAt?$AAa?$AAn?$AAt@"}
-{"/rva":302224,"/size":480,"/vaddr":6442753168,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
+{"/rva":302256,"/size":480,"/vaddr":6442753200,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
 {"/rva":96720,"/size":0,"/vaddr":6442547664,"@id":"AdjustTokenPrivileges"}
-{"/rva":417712,"/size":160,"/vaddr":6442868656,"@id":"BaseRegCloseKeyInternal"}
-{"/rva":206576,"/size":0,"/vaddr":6442657520,"@id":"I_ScSetServiceBitsA"}
-{"/rva":225360,"/size":136,"/vaddr":6442676304,"@id":"LsaQueryTrustedDomainInfoByName"}
-{"/rva":207808,"/size":32,"/vaddr":6442658752,"@id":"ObjectDeleteAuditAlarmWStub"}
+{"/rva":417744,"/size":160,"/vaddr":6442868688,"@id":"BaseRegCloseKeyInternal"}
+{"/rva":206624,"/size":0,"/vaddr":6442657568,"@id":"I_ScSetServiceBitsA"}
+{"/rva":225392,"/size":136,"/vaddr":6442676336,"@id":"LsaQueryTrustedDomainInfoByName"}
+{"/rva":207840,"/size":32,"/vaddr":6442658784,"@id":"ObjectDeleteAuditAlarmWStub"}
 {"/rva":14088,"/size":188,"/vaddr":6442465032,"@id":"PerflibciLocalEnumerateCounterSetInstances"}
 {"/rva":97760,"/size":32,"/vaddr":6442548704,"@id":"ProcessTraceStub"}
 {"/procedure_size":44,"/rva":21572,"/size":44,"/vaddr":6442472516,"@id":"StringCchLengthW"}

@@ -2,12 +2,12 @@
 {"/rva":571264,"/size":0,"/vaddr":6443022208,"@id":"??_C@_19LBCANDKL@?$AAh?$AAa?$AAs?$AAh@"}
 {"/rva":576832,"/size":0,"/vaddr":6443027776,"@id":"??_C@_1BK@DHFJHPDK@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2@"}
 {"/rva":515640,"/size":0,"/vaddr":6442966584,"@id":"?DefaultLangId@@3QBGB"}
-{"/rva":288176,"/size":112,"/vaddr":6442739120,"@id":"BaseRegCreateKey"}
+{"/rva":288208,"/size":112,"/vaddr":6442739152,"@id":"BaseRegCreateKey"}
 {"/rva":83860,"/size":756,"/vaddr":6442534804,"@id":"CodeAuthzLevelObjpLoadTable"}
 {"/rva":676736,"/size":0,"/vaddr":6443127680,"@id":"HotPatchSpareGlobal15"}
 {"/procedure_size":559,"/rva":37072,"/size":559,"/vaddr":6442488016,"@id":"PerflibciGuidFromString"}
-{"/rva":291616,"/size":64,"/vaddr":6442742560,"@id":"RegOpenKeyTransactedA"}
-{"/rva":285968,"/size":32,"/vaddr":6442736912,"@id":"StopTraceA"}
+{"/rva":291648,"/size":64,"/vaddr":6442742592,"@id":"RegOpenKeyTransactedA"}
+{"/rva":286000,"/size":32,"/vaddr":6442736944,"@id":"StopTraceA"}
 {"/rva":705304,"/size":0,"/vaddr":6443156248,"@id":"__imp_CredFree"}
 {"/rva":705336,"/size":0,"/vaddr":6443156280,"@id":"__imp_CredpEncodeSecret"}
 {"/rva":704632,"/size":0,"/vaddr":6443155576,"@id":"__imp_CryptHashData"}

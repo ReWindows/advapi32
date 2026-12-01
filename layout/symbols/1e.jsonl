@@ -1,13 +1,13 @@
-{"/rva":281248,"/size":16,"/vaddr":6442732192,"@id":"?CompStringNode@@YAHPEAX0@Z"}
-{"/rva":678832,"/size":0,"/vaddr":6443129776,"@id":"?gDebugLevel@@3KA"}
-{"/rva":424452,"/size":248,"/vaddr":6442875396,"@id":"LsaSetInformationPolicy"}
-{"/rva":140288,"/size":1148,"/vaddr":6442591232,"@id":"LsapDecryptUnicodeStringAes"}
-{"/rva":431664,"/size":93,"/vaddr":6442882608,"@id":"LspUpdatePrivateData"}
+{"/rva":281280,"/size":16,"/vaddr":6442732224,"@id":"?CompStringNode@@YAHPEAX0@Z"}
+{"/rva":678768,"/size":0,"/vaddr":6443129712,"@id":"?gDebugLevel@@3KA"}
+{"/rva":424484,"/size":248,"/vaddr":6442875428,"@id":"LsaSetInformationPolicy"}
+{"/rva":136184,"/size":1148,"/vaddr":6442587128,"@id":"LsapDecryptUnicodeStringAes"}
+{"/rva":431764,"/size":93,"/vaddr":6442882708,"@id":"LspUpdatePrivateData"}
 {"/procedure_size":102,"/rva":26712,"/size":102,"/vaddr":6442477656,"@id":"Perflib004Update"}
 {"/rva":75736,"/size":616,"/vaddr":6442526680,"@id":"PerfpInitializeInstallationMutex"}
 {"/rva":119904,"/size":16,"/vaddr":6442570848,"@id":"QueryTraceW"}
-{"/rva":275984,"/size":80,"/vaddr":6442726928,"@id":"SetEntriesInAccessListA"}
-{"/rva":681100,"/size":0,"/vaddr":6443132044,"@id":"WmipEventPumpFlags"}
+{"/rva":276016,"/size":80,"/vaddr":6442726960,"@id":"SetEntriesInAccessListA"}
+{"/rva":681036,"/size":0,"/vaddr":6443131980,"@id":"WmipEventPumpFlags"}
 {"/rva":507248,"/size":0,"/vaddr":6442958192,"@id":"__imp_AddAuditAccessAceEx"}
 {"/rva":705328,"/size":0,"/vaddr":6443156272,"@id":"__imp_CredpEncodeCredential"}
 {"/rva":504728,"/size":0,"/vaddr":6442955672,"@id":"__imp_DelayLoadFailureHook"}
@@ -17,4 +17,4 @@
 {"/rva":705520,"/size":0,"/vaddr":6443156464,"@id":"__imp_SetEntriesInAclW"}
 {"/rva":506848,"/size":0,"/vaddr":6442957792,"@id":"__imp_SetTokenInformation"}
 {"/rva":676232,"/size":0,"/vaddr":6443127176,"@id":"g_DefaultCodeLevelUser"}
-{"/rva":134880,"/size":332,"/vaddr":6442585824,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/rva":139600,"/size":356,"/vaddr":6442590544,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

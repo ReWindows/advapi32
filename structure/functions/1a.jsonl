@@ -2,6 +2,7 @@
 {"@id":"BaseRegSaveKeyEx","symbol_ids":["BaseRegSaveKeyEx"]}
 {"@id":"ConvertStringSidToSidW","symbol_ids":["ConvertStringSidToSidW"]}
 {"@id":"DeleteService","symbol_ids":["DeleteService","DeleteServiceStub"]}
+{"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledDeviceUsage"]}
 {"@id":"InitiateShutdownW","symbol_ids":["InitiateShutdownW"]}
 {"@id":"LsapCopyPrivateDataValueToUnicodeString","symbol_ids":["LsapCopyPrivateDataValueToUnicodeString"]}
 {"@id":"LsapCrPrepareDataForHMACSignature","symbol_ids":["LsapCrPrepareDataForHMACSignature"]}

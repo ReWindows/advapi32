@@ -5,12 +5,12 @@
 {"/rva":29728,"/size":36,"/vaddr":6442480672,"@id":"?_Uninit@?$vector@EV?$allocator@E@utl@@@utl@@AEAAXXZ"}
 {"/rva":83396,"/size":140,"/vaddr":6442534340,"@id":"CodeAuthzpRecomputeEffectiveDefaultLevel"}
 {"/rva":96848,"/size":0,"/vaddr":6442547792,"@id":"CryptGenRandom"}
-{"/procedure_size":34,"/rva":299651,"/size":34,"/vaddr":6442750595,"@id":"EnumServicesStatusA$filt$0"}
-{"/rva":207632,"/size":16,"/vaddr":6442658576,"@id":"LsaStorePrivateDataStub"}
-{"/rva":291184,"/size":128,"/vaddr":6442742128,"@id":"RegCopyTreeA"}
+{"/procedure_size":34,"/rva":299683,"/size":34,"/vaddr":6442750627,"@id":"EnumServicesStatusA$filt$0"}
+{"/rva":207664,"/size":16,"/vaddr":6442658608,"@id":"LsaStorePrivateDataStub"}
+{"/rva":291216,"/size":128,"/vaddr":6442742160,"@id":"RegCopyTreeA"}
 {"/rva":88896,"/size":0,"/vaddr":6442539840,"@id":"RegEnumKeyExW"}
-{"/rva":292976,"/size":640,"/vaddr":6442743920,"@id":"RegQueryValueA"}
-{"/rva":371176,"/size":196,"/vaddr":6442822120,"@id":"WPP_SF_SSD"}
+{"/rva":293008,"/size":640,"/vaddr":6442743952,"@id":"RegQueryValueA"}
+{"/rva":371208,"/size":196,"/vaddr":6442822152,"@id":"WPP_SF_SSD"}
 {"/rva":506776,"/size":0,"/vaddr":6442957720,"@id":"__imp_AuditEnumerateSubCategories"}
 {"/rva":505288,"/size":0,"/vaddr":6442956232,"@id":"__imp_CloseThreadpoolIo"}
 {"/rva":505208,"/size":0,"/vaddr":6442956152,"@id":"__imp_FindClose"}

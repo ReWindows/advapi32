@@ -1,11 +1,11 @@
 {"/rva":11364,"/size":108,"/vaddr":6442462308,"@id":"?PerfpUpdateCounterIndices@@YAXPEAXPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@@Z"}
 {"/rva":566648,"/size":0,"/vaddr":6443017592,"@id":"?__midl_frag9@@3U_NDR64_CONTEXT_HANDLE_FORMAT@@B"}
-{"/rva":268880,"/size":0,"/vaddr":6442719824,"@id":"BuildTrusteeWithObjectsAndNameA"}
-{"/rva":242516,"/size":780,"/vaddr":6442693460,"@id":"CodeAuthzpComputeImageHash"}
-{"/rva":326388,"/size":312,"/vaddr":6442777332,"@id":"EncodeAttributeName"}
-{"/rva":139524,"/size":536,"/vaddr":6442590468,"@id":"LsapCrGenerateHMACWithSHA512"}
+{"/rva":268912,"/size":0,"/vaddr":6442719856,"@id":"BuildTrusteeWithObjectsAndNameA"}
+{"/rva":242548,"/size":780,"/vaddr":6442693492,"@id":"CodeAuthzpComputeImageHash"}
+{"/rva":326420,"/size":312,"/vaddr":6442777364,"@id":"EncodeAttributeName"}
+{"/rva":135420,"/size":536,"/vaddr":6442586364,"@id":"LsapCrGenerateHMACWithSHA512"}
 {"/procedure_size":617,"/rva":9984,"/size":617,"/vaddr":6442460928,"@id":"PerfpAddInstance"}
-{"/rva":396852,"/size":520,"/vaddr":6442847796,"@id":"WmipReceiveNotifications"}
+{"/rva":396884,"/size":520,"/vaddr":6442847828,"@id":"WmipReceiveNotifications"}
 {"/rva":507552,"/size":0,"/vaddr":6442958496,"@id":"__imp_AdjustTokenPrivileges"}
 {"/rva":505320,"/size":0,"/vaddr":6442956264,"@id":"__imp_DeviceIoControl"}
 {"/rva":509968,"/size":0,"/vaddr":6442960912,"@id":"__imp_RtlFreeAnsiString"}
