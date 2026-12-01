@@ -1,9 +1,9 @@
-{"/rva":576568,"/size":0,"/vaddr":6443027512,"@id":"??_C@_0BH@NEPENAND@AccProvCancelOperation@"}
-{"/rva":682008,"/size":0,"/vaddr":6443132952,"@id":"?PerfpCritSect@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":580712,"/size":0,"/vaddr":6443031656,"@id":"??_C@_0BH@NEPENAND@AccProvCancelOperation@"}
+{"/rva":690216,"/size":0,"/vaddr":6443141160,"@id":"?PerfpCritSect@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":14312,"/size":0,"/vaddr":6442465256,"@id":"?PerfpEnumerateKernelInstances@@YAKPEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_INSTANCE_HEADER@@KPEAK@Z"}
-{"/rva":322368,"/size":84,"/vaddr":6442773312,"@id":"GetStringConditionFromBinary"}
-{"/rva":270640,"/size":20,"/vaddr":6442721584,"@id":"GetTrusteeTypeW"}
-{"/procedure_size":34,"/rva":123286,"/size":34,"/vaddr":6442574230,"@id":"LsaSetForestTrustInformation2$filt$0"}
-{"/rva":204784,"/size":0,"/vaddr":6442655728,"@id":"SetPrivateObjectSecurityEx"}
-{"/rva":505912,"/size":0,"/vaddr":6442956856,"@id":"Wowx86NodeString"}
-{"/rva":511000,"/size":0,"/vaddr":6442961944,"@id":"__imp_NtReplaceKey"}
+{"/rva":323664,"/size":84,"/vaddr":6442774608,"@id":"GetStringConditionFromBinary"}
+{"/rva":271936,"/size":20,"/vaddr":6442722880,"@id":"GetTrusteeTypeW"}
+{"/procedure_size":34,"/rva":124198,"/size":34,"/vaddr":6442575142,"@id":"LsaSetForestTrustInformation2$filt$0"}
+{"/rva":206080,"/size":0,"/vaddr":6442657024,"@id":"SetPrivateObjectSecurityEx"}
+{"/rva":510008,"/size":0,"/vaddr":6442960952,"@id":"Wowx86NodeString"}
+{"/rva":515080,"/size":0,"/vaddr":6442966024,"@id":"__imp_NtReplaceKey"}

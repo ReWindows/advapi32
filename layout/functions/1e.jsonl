@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":283248,"/size":16,"@id":"?CompStringNode@@YAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203472,"/size":16,"@id":"LsaSetInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130412,"/size":988,"@id":"LsapDecryptUnicodeStringAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431072,"/size":93,"@id":"LspUpdatePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49784,"/size":102,"@id":"Perflib004Update"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48804,"/size":640,"@id":"PerfpInitializeInstallationMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139248,"/size":16,"@id":"QueryTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277776,"/size":80,"@id":"SetEntriesInAccessListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284544,"/size":16,"@id":"?CompStringNode@@YAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204768,"/size":16,"@id":"LsaSetInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131580,"/size":1008,"@id":"LsapDecryptUnicodeStringAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432368,"/size":93,"@id":"LspUpdatePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50696,"/size":102,"@id":"Perflib004Update"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49716,"/size":640,"@id":"PerfpInitializeInstallationMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140464,"/size":16,"@id":"QueryTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279072,"/size":80,"@id":"SetEntriesInAccessListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47808,"/size":464,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
