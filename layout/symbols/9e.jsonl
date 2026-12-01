@@ -1,7 +1,7 @@
-{"/rva":569520,"/size":0,"/vaddr":6443020464,"@id":"??_C@_1BK@JKILGBNI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAt?$AAc?$AAp@"}
-{"/rva":563800,"/size":0,"/vaddr":6443014744,"@id":"??_C@_1CE@MKPCMNKP@?$AAD?$AAi?$AAs?$AAa?$AAl?$AAl?$AAo?$AAw?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi@"}
-{"/rva":561472,"/size":0,"/vaddr":6443012416,"@id":"??_C@_1EK@MHILKFNH@?$AA8?$AAc?$AA7?$AAd?$AAa?$AAf?$AA4?$AA4?$AA?9?$AAb?$AA6?$AAd?$AAc?$AA?9?$AA1@"}
-{"/rva":514528,"/size":0,"/vaddr":6442965472,"@id":"??_C@_1IO@CBBKAEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":569776,"/size":0,"/vaddr":6443020720,"@id":"??_C@_1BK@JKILGBNI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAt?$AAc?$AAp@"}
+{"/rva":564056,"/size":0,"/vaddr":6443015000,"@id":"??_C@_1CE@MKPCMNKP@?$AAD?$AAi?$AAs?$AAa?$AAl?$AAl?$AAo?$AAw?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi@"}
+{"/rva":561728,"/size":0,"/vaddr":6443012672,"@id":"??_C@_1EK@MHILKFNH@?$AA8?$AAc?$AA7?$AAd?$AAa?$AAf?$AA4?$AA4?$AA?9?$AAb?$AA6?$AAd?$AAc?$AA?9?$AA1@"}
+{"/rva":514752,"/size":0,"/vaddr":6442965696,"@id":"??_C@_1IO@CBBKAEAH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":225968,"/size":124,"/vaddr":6442676912,"@id":"?LoadLoadString@@YAHXZ"}
 {"/rva":671576,"/size":0,"/vaddr":6443122520,"@id":"FnSamConnect"}
 {"/rva":47152,"/size":32,"/vaddr":6442498096,"@id":"GetAclInformationStub"}
@@ -10,8 +10,8 @@
 {"/rva":354780,"/size":152,"/vaddr":6442805724,"@id":"WPP_SF_Zd"}
 {"/rva":233784,"/size":1080,"/vaddr":6442684728,"@id":"__CodeAuthzpGetAuthzLevelInfo"}
 {"/rva":697200,"/size":0,"/vaddr":6443148144,"@id":"__imp_CredpConvertOneCredentialSize"}
-{"/rva":497968,"/size":0,"/vaddr":6442948912,"@id":"__imp_FreeSid"}
-{"/rva":498808,"/size":0,"/vaddr":6442949752,"@id":"__imp_QueryUserServiceName"}
-{"/rva":496360,"/size":0,"/vaddr":6442947304,"@id":"__imp_RegCreateKeyExInternalW"}
-{"/rva":496480,"/size":0,"/vaddr":6442947424,"@id":"__imp_RpcBindingBind"}
+{"/rva":498192,"/size":0,"/vaddr":6442949136,"@id":"__imp_FreeSid"}
+{"/rva":499032,"/size":0,"/vaddr":6442949976,"@id":"__imp_QueryUserServiceName"}
+{"/rva":496584,"/size":0,"/vaddr":6442947528,"@id":"__imp_RegCreateKeyExInternalW"}
+{"/rva":496704,"/size":0,"/vaddr":6442947648,"@id":"__imp_RpcBindingBind"}
 {"/rva":119204,"/size":0,"/vaddr":6442570148,"@id":"__tailMerge_bcrypt_dll"}

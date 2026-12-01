@@ -5,7 +5,7 @@
 {"/procedure_size":34,"/rva":126219,"/size":34,"/vaddr":6442577163,"@id":"LsaGetUserName$filt$0"}
 {"/rva":45008,"/size":0,"/vaddr":6442495952,"@id":"SetThreadToken"}
 {"/rva":131616,"/size":32,"/vaddr":6442582560,"@id":"UnregisterIdleTask"}
-{"/rva":633540,"/size":0,"/vaddr":6443084484,"@id":"__IMPORT_DESCRIPTOR_SECHOST"}
-{"/rva":498960,"/size":0,"/vaddr":6442949904,"@id":"__imp_ChangeServiceConfig2A"}
-{"/rva":497552,"/size":0,"/vaddr":6442948496,"@id":"__imp_QueryAllTracesW"}
-{"/rva":500136,"/size":0,"/vaddr":6442951080,"@id":"__imp_RtlCopyString"}
+{"/rva":633796,"/size":0,"/vaddr":6443084740,"@id":"__IMPORT_DESCRIPTOR_SECHOST"}
+{"/rva":499184,"/size":0,"/vaddr":6442950128,"@id":"__imp_ChangeServiceConfig2A"}
+{"/rva":497776,"/size":0,"/vaddr":6442948720,"@id":"__imp_QueryAllTracesW"}
+{"/rva":500360,"/size":0,"/vaddr":6442951304,"@id":"__imp_RtlCopyString"}

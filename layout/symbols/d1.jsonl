@@ -1,7 +1,7 @@
-{"/rva":569648,"/size":0,"/vaddr":6443020592,"@id":"??_C@_0ED@LMBGCJEI@SYSTEM?2CurrentControlSet?2Servic@"}
-{"/rva":556644,"/size":0,"/vaddr":6443007588,"@id":"??_C@_15CNLFACFL@?$AAN?$AAW@"}
-{"/rva":569448,"/size":0,"/vaddr":6443020392,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":513632,"/size":0,"/vaddr":6442964576,"@id":"?FirstCounter@@3QBGB"}
+{"/rva":569904,"/size":0,"/vaddr":6443020848,"@id":"??_C@_0ED@LMBGCJEI@SYSTEM?2CurrentControlSet?2Servic@"}
+{"/rva":556900,"/size":0,"/vaddr":6443007844,"@id":"??_C@_15CNLFACFL@?$AAN?$AAW@"}
+{"/rva":569704,"/size":0,"/vaddr":6443020648,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":513856,"/size":0,"/vaddr":6442964800,"@id":"?FirstCounter@@3QBGB"}
 {"/rva":392716,"/size":509,"/vaddr":6442843660,"@id":"?WctGetCOMServerInfo@@YAXPEAU_WCT_CLIENT_HANDLE@@PEAU_SYSTEM_PROCESS_INFORMATION@@PEAK2@Z"}
 {"/rva":668984,"/size":0,"/vaddr":6443119928,"@id":"?bPerflibOpen@@3EA"}
 {"/rva":673176,"/size":0,"/vaddr":6443124120,"@id":"?g_WSAStartup@@3P6AHGPEAUWSAData@@@ZEA"}
@@ -12,8 +12,8 @@
 {"/rva":14592,"/size":248,"/vaddr":6442465536,"@id":"PerfQueryCounterSetRegistrationInfo"}
 {"/rva":44192,"/size":32,"/vaddr":6442495136,"@id":"RegGetValueWStub"}
 {"/rva":234864,"/size":216,"/vaddr":6442685808,"@id":"__CodeAuthzpOpenIdentifierKey"}
-{"/rva":497624,"/size":0,"/vaddr":6442948568,"@id":"__imp_AuditFree"}
+{"/rva":497848,"/size":0,"/vaddr":6442948792,"@id":"__imp_AuditFree"}
 {"/rva":697216,"/size":0,"/vaddr":6443148160,"@id":"__imp_CredpDecodeCredential"}
-{"/rva":500176,"/size":0,"/vaddr":6442951120,"@id":"__imp_EtwGetTraceEnableFlags"}
-{"/rva":495992,"/size":0,"/vaddr":6442946936,"@id":"__imp_InitializeCriticalSection"}
-{"/rva":500560,"/size":0,"/vaddr":6442951504,"@id":"__imp_RtlInitString"}
+{"/rva":500400,"/size":0,"/vaddr":6442951344,"@id":"__imp_EtwGetTraceEnableFlags"}
+{"/rva":496216,"/size":0,"/vaddr":6442947160,"@id":"__imp_InitializeCriticalSection"}
+{"/rva":500784,"/size":0,"/vaddr":6442951728,"@id":"__imp_RtlInitString"}

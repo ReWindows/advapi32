@@ -1,4 +1,4 @@
-{"/rva":571088,"/size":0,"/vaddr":6443022032,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
+{"/rva":571344,"/size":0,"/vaddr":6443022288,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
 {"/rva":433400,"/size":0,"/vaddr":6442884344,"@id":"?BindingRoutines@@3QBU_GENERIC_BINDING_ROUTINE_PAIR@@B"}
 {"/rva":671232,"/size":0,"/vaddr":6443122176,"@id":"?NumberOfOpens@@3JA"}
 {"/rva":102412,"/size":0,"/vaddr":6442553356,"@id":"?OpenExtObjectLibrary@@YAKPEAUEXT_OBJECT@@@Z"}
@@ -9,7 +9,7 @@
 {"/rva":131216,"/size":80,"/vaddr":6442582160,"@id":"RegEnumValueAStub"}
 {"/rva":673096,"/size":0,"/vaddr":6443124040,"@id":"WmipEventPumpModule"}
 {"/rva":108868,"/size":296,"/vaddr":6442559812,"@id":"WsdpCheckForHiberboot"}
-{"/rva":633460,"/size":0,"/vaddr":6443084404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-controller-l1-1-0"}
-{"/rva":633560,"/size":0,"/vaddr":6443084504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-0"}
-{"/rva":497312,"/size":0,"/vaddr":6442948256,"@id":"__imp_RegQueryMultipleValuesW"}
-{"/rva":498424,"/size":0,"/vaddr":6442949368,"@id":"__imp_RevertToSelf"}
+{"/rva":633716,"/size":0,"/vaddr":6443084660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-controller-l1-1-0"}
+{"/rva":633816,"/size":0,"/vaddr":6443084760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-0"}
+{"/rva":497536,"/size":0,"/vaddr":6442948480,"@id":"__imp_RegQueryMultipleValuesW"}
+{"/rva":498648,"/size":0,"/vaddr":6442949592,"@id":"__imp_RevertToSelf"}

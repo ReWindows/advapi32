@@ -1,4 +1,4 @@
-{"/rva":513208,"/size":0,"/vaddr":6442964152,"@id":"??_C@_1BK@KDEBHAFE@?$AAL?$AAa?$AAs?$AAt?$AA?5?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":513432,"/size":0,"/vaddr":6442964376,"@id":"??_C@_1BK@KDEBHAFE@?$AAL?$AAa?$AAs?$AAt?$AA?5?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr@"}
 {"/rva":669640,"/size":0,"/vaddr":6443120584,"@id":"?PerfpErrorLog@@3UERROR_LOG@@A"}
 {"/rva":227680,"/size":736,"/vaddr":6442678624,"@id":"?_DebugMsg@@YAXKKZZ"}
 {"/rva":410292,"/size":268,"/vaddr":6442861236,"@id":"EndpointConn_np"}
@@ -8,8 +8,8 @@
 {"/rva":275088,"/size":624,"/vaddr":6442726032,"@id":"TrusteeAccessToObjectA"}
 {"/rva":386372,"/size":460,"/vaddr":6442837316,"@id":"WmipEnumerateGuids"}
 {"/rva":121447,"/size":13,"/vaddr":6442572391,"@id":"__CxxFrameHandler4"}
-{"/rva":497504,"/size":0,"/vaddr":6442948448,"@id":"__imp_ControlTraceW"}
+{"/rva":497728,"/size":0,"/vaddr":6442948672,"@id":"__imp_ControlTraceW"}
 {"/rva":696832,"/size":0,"/vaddr":6443147776,"@id":"__imp_CryptCATCatalogInfoFromContext"}
-{"/rva":497528,"/size":0,"/vaddr":6442948472,"@id":"__imp_EventAccessQuery"}
-{"/rva":500064,"/size":0,"/vaddr":6442951008,"@id":"__imp_RtlAddAccessDeniedObjectAce"}
+{"/rva":497752,"/size":0,"/vaddr":6442948696,"@id":"__imp_EventAccessQuery"}
+{"/rva":500288,"/size":0,"/vaddr":6442951232,"@id":"__imp_RtlAddAccessDeniedObjectAce"}
 {"/procedure_size":12,"/rva":398477,"/size":12,"/vaddr":6442849421,"@id":"`WctGetThreadWaitChain'::`1'::dtor$0"}

@@ -6,7 +6,7 @@
 {"/rva":77560,"/size":296,"/vaddr":6442528504,"@id":"LocalBaseRegDeleteKeyEx"}
 {"/procedure_size":896,"/rva":8240,"/size":896,"/vaddr":6442459184,"@id":"PerfpAddInstance"}
 {"/rva":384140,"/size":532,"/vaddr":6442835084,"@id":"WmipReceiveNotifications"}
-{"/rva":498480,"/size":0,"/vaddr":6442949424,"@id":"__imp_AdjustTokenPrivileges"}
-{"/rva":496208,"/size":0,"/vaddr":6442947152,"@id":"__imp_DeviceIoControl"}
-{"/rva":500872,"/size":0,"/vaddr":6442951816,"@id":"__imp_RtlFreeAnsiString"}
-{"/rva":499232,"/size":0,"/vaddr":6442950176,"@id":"__imp_memcpy"}
+{"/rva":498704,"/size":0,"/vaddr":6442949648,"@id":"__imp_AdjustTokenPrivileges"}
+{"/rva":496432,"/size":0,"/vaddr":6442947376,"@id":"__imp_DeviceIoControl"}
+{"/rva":501096,"/size":0,"/vaddr":6442952040,"@id":"__imp_RtlFreeAnsiString"}
+{"/rva":499456,"/size":0,"/vaddr":6442950400,"@id":"__imp_memcpy"}

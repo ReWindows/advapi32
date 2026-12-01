@@ -1,4 +1,4 @@
-{"/rva":566776,"/size":0,"/vaddr":6443017720,"@id":"??_C@_1BA@DDPCKNJI@?$AA?$EA?$AAT?$AAO?$AAK?$AAE?$AAN?$AA?4@"}
+{"/rva":567032,"/size":0,"/vaddr":6443017976,"@id":"??_C@_1BA@DDPCKNJI@?$AA?$EA?$AAT?$AAO?$AAK?$AAE?$AAN?$AA?4@"}
 {"/rva":277428,"/size":464,"/vaddr":6442728372,"@id":"?ConvertAListWToAlistAInplace@@YAKPEAU_ACTRL_ALISTW@@@Z"}
 {"/rva":45800,"/size":0,"/vaddr":6442496744,"@id":"?PerflibciInitialize@@YAEXZ"}
 {"/rva":398528,"/size":305,"/vaddr":6442849472,"@id":"?WctGetThreadWaitChainWorker@@YAKPEAX@Z"}
@@ -12,7 +12,7 @@
 {"/rva":84944,"/size":672,"/vaddr":6442535888,"@id":"SaferpReloadPolicyIfNeeded"}
 {"/rva":47920,"/size":32,"/vaddr":6442498864,"@id":"SetServiceStatusStub"}
 {"/rva":198112,"/size":32,"/vaddr":6442649056,"@id":"WaitServiceStateStub"}
-{"/rva":497728,"/size":0,"/vaddr":6442948672,"@id":"__imp_AuditSetGlobalSaclW"}
-{"/rva":499336,"/size":0,"/vaddr":6442950280,"@id":"__imp_NtQueryValueKey"}
-{"/rva":499816,"/size":0,"/vaddr":6442950760,"@id":"__imp_RtlUnicodeToMultiByteN"}
-{"/rva":499752,"/size":0,"/vaddr":6442950696,"@id":"__imp_RtlUpcaseUnicodeChar"}
+{"/rva":497952,"/size":0,"/vaddr":6442948896,"@id":"__imp_AuditSetGlobalSaclW"}
+{"/rva":499560,"/size":0,"/vaddr":6442950504,"@id":"__imp_NtQueryValueKey"}
+{"/rva":500040,"/size":0,"/vaddr":6442950984,"@id":"__imp_RtlUnicodeToMultiByteN"}
+{"/rva":499976,"/size":0,"/vaddr":6442950920,"@id":"__imp_RtlUpcaseUnicodeChar"}

@@ -1,7 +1,7 @@
-{"/rva":561040,"/size":0,"/vaddr":6443011984,"@id":"??_C@_1FE@IHEFIKGA@?$AAR?$AAu?$AAn?$AAD?$AAi?$AAa?$AAg?$AAn?$AAo?$AAs?$AAt?$AAi?$AAc?$AAL?$AAo@"}
+{"/rva":561296,"/size":0,"/vaddr":6443012240,"@id":"??_C@_1FE@IHEFIKGA@?$AAR?$AAu?$AAn?$AAD?$AAi?$AAa?$AAg?$AAn?$AAo?$AAs?$AAt?$AAi?$AAc?$AAL?$AAo@"}
 {"/rva":305856,"/size":3617,"/vaddr":6442756800,"@id":"?CreateProcessWithLogonCommonW@@YAHPEAXPEBG11K1PEAGK01PEAU_STARTUPINFOW@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":311260,"/size":324,"/vaddr":6442762204,"@id":"?c_SeclCreateProcessWithLogonW@@YAKPEAU_SECL_SLI@@PEAU_SECL_SLRI@@@Z"}
-{"/rva":529760,"/size":0,"/vaddr":6442980704,"@id":"?svcctl__MIDL_TypeFormatString@@3U_svcctl_MIDL_TYPE_FORMAT_STRING@@B"}
+{"/rva":529984,"/size":0,"/vaddr":6442980928,"@id":"?svcctl__MIDL_TypeFormatString@@3U_svcctl_MIDL_TYPE_FORMAT_STRING@@B"}
 {"/rva":380108,"/size":112,"/vaddr":6442831052,"@id":"AnsiSizeForUnicodeString"}
 {"/rva":118784,"/size":16,"/vaddr":6442569728,"@id":"CreateServiceEx"}
 {"/rva":202448,"/size":48,"/vaddr":6442653392,"@id":"CredRenameA"}
@@ -10,10 +10,10 @@
 {"/rva":198144,"/size":816,"/vaddr":6442649088,"@id":"MSChapSrvChangePassword"}
 {"/rva":197056,"/size":0,"/vaddr":6442648000,"@id":"QueryServiceObjectSecurity"}
 {"/procedure_size":37,"/rva":43040,"/size":37,"/vaddr":6442493984,"@id":"SVCCTL_HANDLEW_unbind_XFG"}
-{"/rva":497920,"/size":0,"/vaddr":6442948864,"@id":"__imp_AddAuditAccessAce"}
-{"/rva":496032,"/size":0,"/vaddr":6442946976,"@id":"__imp_GetFileTime"}
+{"/rva":498144,"/size":0,"/vaddr":6442949088,"@id":"__imp_AddAuditAccessAce"}
+{"/rva":496256,"/size":0,"/vaddr":6442947200,"@id":"__imp_GetFileTime"}
 {"/rva":696752,"/size":0,"/vaddr":6443147696,"@id":"__imp_GetWindowThreadProcessId"}
-{"/rva":497072,"/size":0,"/vaddr":6442948016,"@id":"__imp_RegSaveKeyExW"}
-{"/rva":497280,"/size":0,"/vaddr":6442948224,"@id":"__imp_RegSetKeyValueW"}
-{"/rva":570064,"/size":0,"/vaddr":6443021008,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":497296,"/size":0,"/vaddr":6442948240,"@id":"__imp_RegSaveKeyExW"}
+{"/rva":497504,"/size":0,"/vaddr":6442948448,"@id":"__imp_RegSetKeyValueW"}
+{"/rva":570320,"/size":0,"/vaddr":6443021264,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":116208,"/size":36,"/vaddr":6442567152,"@id":"__security_check_cookie"}

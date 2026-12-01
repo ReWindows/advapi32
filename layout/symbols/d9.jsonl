@@ -1,7 +1,7 @@
-{"/rva":566064,"/size":0,"/vaddr":6443017008,"@id":"??_C@_0BA@LDCHLLGP@?$CIobjectClass?$DN?$CK?$CJ@"}
-{"/rva":567928,"/size":0,"/vaddr":6443018872,"@id":"??_C@_19CEHGLHFH@?$AAp?$AAr?$AAf?$AAh@"}
-{"/rva":568920,"/size":0,"/vaddr":6443019864,"@id":"??_C@_1BG@KNJGGOFB@?$AAw?$AAs?$AA2?$AA_?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":512672,"/size":0,"/vaddr":6442963616,"@id":"??_C@_1BK@DNAEGFKI@?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AAB?$AAl?$AAo?$AAc?$AAk@"}
+{"/rva":566320,"/size":0,"/vaddr":6443017264,"@id":"??_C@_0BA@LDCHLLGP@?$CIobjectClass?$DN?$CK?$CJ@"}
+{"/rva":568184,"/size":0,"/vaddr":6443019128,"@id":"??_C@_19CEHGLHFH@?$AAp?$AAr?$AAf?$AAh@"}
+{"/rva":569176,"/size":0,"/vaddr":6443020120,"@id":"??_C@_1BG@KNJGGOFB@?$AAw?$AAs?$AA2?$AA_?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":512896,"/size":0,"/vaddr":6442963840,"@id":"??_C@_1BK@DNAEGFKI@?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AAB?$AAl?$AAo?$AAc?$AAk@"}
 {"/rva":95420,"/size":0,"/vaddr":6442546364,"@id":"?GetQueryType@@YAKPEAG@Z"}
 {"/rva":671224,"/size":0,"/vaddr":6443122168,"@id":"?hGlobalDataMutex@@3PEAXEA"}
 {"/rva":279648,"/size":200,"/vaddr":6442730592,"@id":"AccProvpGetProviderForHandle"}
@@ -13,9 +13,9 @@
 {"/procedure_size":143,"/rva":43932,"/size":143,"/vaddr":6442494876,"@id":"PerflibciExpandPath"}
 {"/rva":199824,"/size":16,"/vaddr":6442650768,"@id":"RegQueryReflectionKey"}
 {"/rva":425380,"/size":680,"/vaddr":6442876324,"@id":"Wow64NtCreateKey"}
-{"/rva":497952,"/size":0,"/vaddr":6442948896,"@id":"__imp_AddAccessDeniedAce"}
+{"/rva":498176,"/size":0,"/vaddr":6442949120,"@id":"__imp_AddAccessDeniedAce"}
 {"/rva":696760,"/size":0,"/vaddr":6443147704,"@id":"__imp_GetProcessWindowStation"}
-{"/rva":500360,"/size":0,"/vaddr":6442951304,"@id":"__imp_NtFlushBuffersFile"}
-{"/rva":496936,"/size":0,"/vaddr":6442947880,"@id":"__imp_RegGetKeySecurity"}
-{"/rva":499224,"/size":0,"/vaddr":6442950168,"@id":"__imp_memcmp"}
+{"/rva":500584,"/size":0,"/vaddr":6442951528,"@id":"__imp_NtFlushBuffersFile"}
+{"/rva":497160,"/size":0,"/vaddr":6442948104,"@id":"__imp_RegGetKeySecurity"}
+{"/rva":499448,"/size":0,"/vaddr":6442950392,"@id":"__imp_memcmp"}
 {"/rva":668912,"/size":0,"/vaddr":6443119856,"@id":"g_CachedUserSid"}

@@ -1,9 +1,9 @@
 {"/rva":121384,"/size":40,"/vaddr":6442572328,"@id":"??2@YAPEAX_KAEBUnothrow_t@std@@@Z"}
-{"/rva":516184,"/size":0,"/vaddr":6442967128,"@id":"??_C@_15PJFMCJHO@?$AAD?$AAA@"}
-{"/rva":566504,"/size":0,"/vaddr":6443017448,"@id":"??_C@_1CE@IIEKAIJP@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa@"}
+{"/rva":516408,"/size":0,"/vaddr":6442967352,"@id":"??_C@_15PJFMCJHO@?$AAD?$AAA@"}
+{"/rva":566760,"/size":0,"/vaddr":6443017704,"@id":"??_C@_1CE@IIEKAIJP@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa@"}
 {"/rva":275976,"/size":216,"/vaddr":6442726920,"@id":"?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z"}
 {"/rva":669048,"/size":0,"/vaddr":6443119992,"@id":"?g_SizeSD@@3KA"}
-{"/rva":516040,"/size":0,"/vaddr":6442966984,"@id":"?nothrow@std@@3Unothrow_t@1@B"}
+{"/rva":516264,"/size":0,"/vaddr":6442967208,"@id":"?nothrow@std@@3Unothrow_t@1@B"}
 {"/rva":193840,"/size":0,"/vaddr":6442644784,"@id":"CredEnumerateA"}
 {"/rva":194160,"/size":0,"/vaddr":6442645104,"@id":"CredMarshalCredentialA"}
 {"/rva":195504,"/size":32,"/vaddr":6442646448,"@id":"EventAccessControlStub"}
@@ -13,8 +13,8 @@
 {"/procedure_size":42,"/rva":5588,"/size":42,"/vaddr":6442456532,"@id":"PerflibciReleaseMutex"}
 {"/rva":38304,"/size":32,"/vaddr":6442489248,"@id":"RegOpenKeyExWStub"}
 {"/procedure_size":62,"/rva":125584,"/size":62,"/vaddr":6442576528,"@id":"WsdpBindClient$fin$0"}
-{"/rva":633840,"/size":0,"/vaddr":6443084784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-private-l1-1-0"}
-{"/rva":500104,"/size":0,"/vaddr":6442951048,"@id":"__imp_EtwEventWriteTransfer"}
-{"/rva":500160,"/size":0,"/vaddr":6442951104,"@id":"__imp_EtwGetTraceLoggerHandle"}
+{"/rva":634096,"/size":0,"/vaddr":6443085040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-private-l1-1-0"}
+{"/rva":500328,"/size":0,"/vaddr":6442951272,"@id":"__imp_EtwEventWriteTransfer"}
+{"/rva":500384,"/size":0,"/vaddr":6442951328,"@id":"__imp_EtwGetTraceLoggerHandle"}
 {"/procedure_size":12,"/rva":402157,"/size":12,"/vaddr":6442853101,"@id":"`WctCreateSystemSnapshot'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":392045,"/size":12,"/vaddr":6442842989,"@id":"`WctGetAlpcInfo'::`1'::dtor$0"}

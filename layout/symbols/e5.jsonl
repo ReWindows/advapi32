@@ -1,5 +1,5 @@
-{"/rva":566384,"/size":0,"/vaddr":6443017328,"@id":"??_C@_1CC@OAGDEENH@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
-{"/rva":563168,"/size":0,"/vaddr":6443014112,"@id":"??_C@_1PI@FBFAHOAL@?$AAA?$AAD?$AAE?$AA?$AA?$AAA?$AAD?$AAP?$AA?$AA?$AAB?$AAA?$AAS?$AA?$AA?$AAB?$AAA?$AAT@"}
+{"/rva":566640,"/size":0,"/vaddr":6443017584,"@id":"??_C@_1CC@OAGDEENH@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
+{"/rva":563424,"/size":0,"/vaddr":6443014368,"@id":"??_C@_1PI@FBFAHOAL@?$AAA?$AAD?$AAE?$AA?$AA?$AAA?$AAD?$AAP?$AA?$AA?$AAB?$AAA?$AAS?$AA?$AA?$AAB?$AAA?$AAT@"}
 {"/rva":9460,"/size":0,"/vaddr":6442460404,"@id":"?PerflibciReindexQuery@@YAXPEAU_PERF_QUERY@@@Z"}
 {"/rva":24872,"/size":344,"/vaddr":6442475816,"@id":"CodeAuthzpImmediateReloadCacheTables"}
 {"/rva":46688,"/size":32,"/vaddr":6442497632,"@id":"CryptDestroyHashStub"}
@@ -8,9 +8,9 @@
 {"/rva":211424,"/size":85,"/vaddr":6442662368,"@id":"LsaValidateProcUniqueLuid"}
 {"/rva":217096,"/size":736,"/vaddr":6442668040,"@id":"LsapEncryptAuthInfoAesWorker"}
 {"/rva":315380,"/size":1340,"/vaddr":6442766324,"@id":"SddlpGetRootDomainSid"}
-{"/rva":633980,"/size":0,"/vaddr":6443084924,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
-{"/rva":497008,"/size":0,"/vaddr":6442947952,"@id":"__imp_RegCreateKeyExA"}
-{"/rva":499192,"/size":0,"/vaddr":6442950136,"@id":"__imp___CxxFrameHandler4"}
+{"/rva":634236,"/size":0,"/vaddr":6443085180,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
+{"/rva":497232,"/size":0,"/vaddr":6442948176,"@id":"__imp_RegCreateKeyExA"}
+{"/rva":499416,"/size":0,"/vaddr":6442950360,"@id":"__imp___CxxFrameHandler4"}
 {"/rva":117955,"/size":18,"/vaddr":6442568899,"@id":"__imp_load_CryptDuplicateHash"}
 {"/rva":118184,"/size":18,"/vaddr":6442569128,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}
 {"/rva":671200,"/size":0,"/vaddr":6443122144,"@id":"fWaitSddlLookup"}
