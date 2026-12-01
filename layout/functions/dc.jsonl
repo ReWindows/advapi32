@@ -1,13 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327100,"/size":248,"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233260,"/size":420,"@id":"CodeAuthzpDeleteKeyRecursively"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76272,"/size":1200,"@id":"CodeAuthzpInvertAndAddSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191248,"/size":16,"@id":"CredFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322624,"/size":310,"@id":"ElfOpenBackupEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192304,"/size":16,"@id":"EventAccessQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252688,"/size":608,"@id":"GetNamedSecurityInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110512,"/size":16,"@id":"GetSidIdentifierAuthority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129268,"/size":396,"@id":"QueryFeatureOverride"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21824,"/size":16,"@id":"RegDeleteValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238424,"/size":284,"@id":"SaferpLevelObjpCleanupEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367984,"/size":596,"@id":"WmipSendEventPumpRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134048,"/size":32,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19368,"/size":18,"@id":"__imp_load_SaferGetLevelInformation"}

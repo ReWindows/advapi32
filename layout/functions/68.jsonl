@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":260432,"/size":208,"@id":"?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191184,"/size":16,"@id":"CredEnumerateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191360,"/size":16,"@id":"CredMarshalCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187440,"/size":192,"@id":"FlushEfsCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193024,"/size":128,"@id":"LsaICLookupSidsWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129664,"/size":604,"@id":"LsapCrDecryptDataWithAES"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6652,"/size":42,"@id":"PerflibciReleaseMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134890,"/size":50,"@id":"WsdpBindClient$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18364,"/size":84,"@id":"IsGetCurrentHwProfileAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18345,"/size":19,"@id":"__imp_load_GetNumberOfEventLogRecords"}

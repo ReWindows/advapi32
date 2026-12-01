@@ -1,9 +1,2 @@
-{"/rva":539424,"/size":0,"/vaddr":6442990368,"@id":"??_C@_1BK@NILCLPDE@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":91312,"/size":0,"/vaddr":6442542256,"@id":"CryptSetHashParam"}
-{"/rva":395688,"/size":260,"/vaddr":6442846632,"@id":"LsaRetrievePrivateData"}
-{"/rva":194112,"/size":16,"/vaddr":6442645056,"@id":"RegLoadMUIStringWStub"}
-{"/procedure_size":82,"/rva":404892,"/size":82,"/vaddr":6442855836,"@id":"RtlStringCopyWorkerW"}
-{"/rva":611020,"/size":0,"/vaddr":6443061964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-0"}
-{"/rva":676912,"/size":0,"/vaddr":6443127856,"@id":"__imp_BCryptOpenAlgorithmProvider"}
-{"/rva":477536,"/size":0,"/vaddr":6442928480,"@id":"__imp_RtlGetThreadPreferredUILanguages"}
-{"/rva":474456,"/size":0,"/vaddr":6442925400,"@id":"__imp_StopTraceW"}
+{"/rva":54812,"/size":0,"/vaddr":6442505756,"@id":"CryptSetHashParam"}
+{"/rva":70114,"/size":0,"/vaddr":6442521058,"@id":"LsaRetrievePrivateData"}

@@ -1,13 +1,4 @@
-{"/rva":543128,"/size":0,"/vaddr":6442994072,"@id":"??_C@_19CEHGLHFH@?$AAp?$AAr?$AAf?$AAh?$AA?$AA@"}
-{"/rva":100848,"/size":0,"/vaddr":6442551792,"@id":"?QueryExtensibleData@@YAJPEAU_COLLECT_THREAD_DATA@@@Z"}
-{"/rva":244648,"/size":88,"/vaddr":6442695592,"@id":"AipFreeFileSignature"}
-{"/rva":192752,"/size":16,"/vaddr":6442643696,"@id":"LsaEnumerateAccountRightsStub"}
-{"/rva":115616,"/size":16,"/vaddr":6442566560,"@id":"QueryServiceConfig2WStub"}
-{"/rva":221248,"/size":180,"/vaddr":6442672192,"@id":"SaferGetLevelInformation"}
-{"/rva":99620,"/size":220,"/vaddr":6442550564,"@id":"StringCchCatW"}
-{"/rva":574952,"/size":0,"/vaddr":6443025896,"@id":"__DELAY_IMPORT_DESCRIPTOR_USER32_dll"}
-{"/rva":477360,"/size":0,"/vaddr":6442928304,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
-{"/rva":476944,"/size":0,"/vaddr":6442927888,"@id":"__imp_RtlSubAuthorityCountSid"}
-{"/rva":491392,"/size":0,"/vaddr":6442942336,"@id":"__sz_USER32_dll"}
-{"/rva":648136,"/size":0,"/vaddr":6443099080,"@id":"g_pAdminSid"}
-{"/rva":648152,"/size":0,"/vaddr":6443099096,"@id":"g_pServiceSid"}
+{"/rva":25264,"/size":0,"/vaddr":6442476208,"@id":"??_C@_1CG@OMPBNKJB@?$AAU?$AAn?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAI?$AAd?$AAl?$AAe?$AAT?$AAa?$AAs?$AAk?$AA?$AA@"}
+{"/rva":8896,"/size":304,"/vaddr":6442459840,"@id":"ReadEventLogW_Forwarder"}
+{"/rva":13488,"/size":0,"/vaddr":6442464432,"@id":"SaferGetLevelInformation"}
+{"/rva":22464,"/size":0,"/vaddr":6442473408,"@id":"__sz_ext_ms_win_advapi32_eventlog_l1_1_0_dll"}

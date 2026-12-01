@@ -1,12 +1,2 @@
-{"@id":"?GetTrusteeWForSid@@YAKPEAXPEAU_TRUSTEE_W@@@Z","symbol_ids":["?GetTrusteeWForSid@@YAKPEAXPEAU_TRUSTEE_W@@@Z"]}
-{"@id":"BaseRegRestoreKey","symbol_ids":["BaseRegRestoreKey"]}
-{"@id":"CredProfileLoaded","symbol_ids":["CredProfileLoaded","CredProfileLoadedStub"]}
-{"@id":"CredReadDomainCredentialsA","symbol_ids":["CredReadDomainCredentialsA","CredReadDomainCredentialsAStub"]}
-{"@id":"DeleteAdvapiCriticalSections","symbol_ids":["DeleteAdvapiCriticalSections"]}
-{"@id":"GetSidSubAuthorityCount","symbol_ids":["GetSidSubAuthorityCount","GetSidSubAuthorityCountStub"]}
-{"@id":"GetTokenInformation","symbol_ids":["GetTokenInformation","GetTokenInformationStub"]}
-{"@id":"LsaOpenPolicySce","symbol_ids":["LsaOpenPolicySce"]}
-{"@id":"LsaRemovePrivilegesFromAccount$filt$0","symbol_ids":["LsaRemovePrivilegesFromAccount$filt$0"]}
-{"@id":"LsaStorePrivateData#1","symbol_ids":["LsaStorePrivateData"]}
-{"@id":"OperationStart","symbol_ids":["OperationStart"]}
-{"@id":"QueryLocalUserServiceName","symbol_ids":["QueryLocalUserServiceName"]}
+{"@id":"_CRT_INIT","symbol_ids":["_CRT_INIT"]}
+{"@id":"__DllMainCRTStartup$fin$5","symbol_ids":["__DllMainCRTStartup$fin$5"]}
