@@ -1,10 +1,10 @@
 {"/rva":513120,"/size":0,"/vaddr":6442964064,"@id":"??_C@_0P@PMHCCKNO@SamCloseHandle?$AA@"}
 {"/rva":466096,"/size":0,"/vaddr":6442917040,"@id":"??_C@_15MAIAEKJF@?$AAZ?$AAA?$AA?$AA@"}
-{"/rva":211024,"/size":60,"/vaddr":6442661968,"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z"}
-{"/rva":570484,"/size":0,"/vaddr":6443021428,"@id":"EventWriteEndScenario"}
-{"/rva":209344,"/size":112,"/vaddr":6442660288,"@id":"GetManagedApplicationCategories"}
+{"/rva":210880,"/size":60,"/vaddr":6442661824,"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z"}
+{"/rva":570468,"/size":0,"/vaddr":6443021412,"@id":"EventWriteEndScenario"}
+{"/rva":209200,"/size":112,"/vaddr":6442660144,"@id":"GetManagedApplicationCategories"}
 {"/rva":17200,"/size":576,"/vaddr":6442468144,"@id":"SaferComputeTokenFromLevel"}
-{"/rva":99328,"/size":0,"/vaddr":6442550272,"@id":"SetSecurityDescriptorOwner"}
-{"/rva":191536,"/size":0,"/vaddr":6442642480,"@id":"SetServiceObjectSecurity"}
-{"/rva":582105,"/size":0,"/vaddr":6443033049,"@id":"SystemFunction003"}
+{"/rva":99664,"/size":0,"/vaddr":6442550608,"@id":"SetSecurityDescriptorOwner"}
+{"/rva":191392,"/size":0,"/vaddr":6442642336,"@id":"SetServiceObjectSecurity"}
+{"/rva":582089,"/size":0,"/vaddr":6443033033,"@id":"SystemFunction003"}
 {"/rva":647392,"/size":0,"/vaddr":6443098336,"@id":"__imp_CryptSetProviderA"}

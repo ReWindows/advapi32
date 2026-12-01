@@ -1,10 +1,10 @@
 {"/rva":464120,"/size":0,"/vaddr":6442915064,"@id":"??_C@_1BG@OILDLIOJ@?$AAu?$AAs?$AAe?$AAr?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":522896,"/size":0,"/vaddr":6442973840,"@id":"??_C@_1BK@BOJDEMAO@?$AA?2?$AAW?$AAo?$AAw?$AAA?$AAA?$AA6?$AA4?$AAN?$AAo?$AAd?$AAe?$AA?$AA@"}
-{"/rva":95840,"/size":96,"/vaddr":6442546784,"@id":"EnumServicesStatusExWStub"}
+{"/rva":96176,"/size":96,"/vaddr":6442547120,"@id":"EnumServicesStatusExWStub"}
 {"/rva":618144,"/size":0,"/vaddr":6443069088,"@id":"PerflibResourceTable"}
 {"/rva":4104,"/size":144,"/vaddr":6442455048,"@id":"PerfpSaveKernelData"}
-{"/rva":95792,"/size":16,"/vaddr":6442546736,"@id":"RegOpenKeyExAStub"}
-{"/rva":105856,"/size":568,"/vaddr":6442556800,"@id":"WmiQuerySingleInstanceW"}
+{"/rva":96128,"/size":16,"/vaddr":6442547072,"@id":"RegOpenKeyExAStub"}
+{"/rva":106192,"/size":568,"/vaddr":6442557136,"@id":"WmiQuerySingleInstanceW"}
 {"/rva":455344,"/size":0,"/vaddr":6442906288,"@id":"__imp_CreateProcessAsUserA"}
 {"/rva":457440,"/size":0,"/vaddr":6442908384,"@id":"__imp_EnumDependentServicesW"}
 {"/rva":458456,"/size":0,"/vaddr":6442909400,"@id":"__imp_EtwEventWrite"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209600,"/size":56,"@id":"?AppmgmtGetHandleForCallingDll@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188800,"/size":16,"@id":"CredIsProtectedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198201,"/size":28,"@id":"LsaGetRemoteUserName$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386752,"/size":176,"@id":"LsapFallBackIsAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96672,"/size":16,"@id":"RegGetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346384,"/size":112,"@id":"WmiReceiveNotificationsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347456,"/size":452,"@id":"WmiSetSingleItemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129312,"/size":32,"@id":"__imp_load_CredBackupCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209456,"/size":56,"@id":"?AppmgmtGetHandleForCallingDll@@YAPEAUHINSTANCE__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188672,"/size":16,"@id":"CredIsProtectedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198057,"/size":28,"@id":"LsaGetRemoteUserName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386624,"/size":176,"@id":"LsapFallBackIsAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97008,"/size":16,"@id":"RegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346272,"/size":112,"@id":"WmiReceiveNotificationsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347344,"/size":452,"@id":"WmiSetSingleItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129648,"/size":32,"@id":"__imp_load_CredBackupCredentials"}
