@@ -1,12 +1,4 @@
-{"/rva":555184,"/size":0,"/vaddr":6443006128,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
-{"/rva":244612,"/size":288,"/vaddr":6442695556,"@id":"CodeAuthzPol_SetInfoRegistry_MachineDword"}
-{"/rva":188480,"/size":0,"/vaddr":6442639424,"@id":"CredIsProtectedW"}
-{"/rva":190208,"/size":0,"/vaddr":6442641152,"@id":"DestroyPrivateObjectSecurity"}
-{"/rva":71168,"/size":396,"/vaddr":6442522112,"@id":"FContainCallBackAce"}
-{"/rva":201376,"/size":98,"/vaddr":6442652320,"@id":"LsaGetQuotasForAccount"}
-{"/procedure_size":2300,"/rva":106112,"/size":2300,"/vaddr":6442557056,"@id":"QueryV1Provider"}
-{"/rva":192640,"/size":0,"/vaddr":6442643584,"@id":"RegDeleteTreeW"}
-{"/rva":688192,"/size":0,"/vaddr":6443139136,"@id":"__imp_CryptSetProviderExA"}
-{"/rva":489824,"/size":0,"/vaddr":6442940768,"@id":"__imp_RegLoadKeyA"}
-{"/rva":489840,"/size":0,"/vaddr":6442940784,"@id":"__imp_RegQueryInfoKeyA"}
-{"/rva":491520,"/size":0,"/vaddr":6442942464,"@id":"api-ms-win-service-private-l1-1-3_NULL_THUNK_DATA"}
+{"/rva":26000,"/size":0,"/vaddr":6442476944,"@id":"??_C@_1FC@ELOPCLLK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
+{"/rva":54958,"/size":0,"/vaddr":6442505902,"@id":"CredIsProtectedW"}
+{"/rva":59404,"/size":0,"/vaddr":6442510348,"@id":"DestroyPrivateObjectSecurity"}
+{"/rva":79404,"/size":0,"/vaddr":6442530348,"@id":"RegDeleteTreeW"}
