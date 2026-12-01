@@ -1,2 +1,11 @@
-{"/rva":54073,"/size":0,"/vaddr":6442505017,"@id":"CryptGetDefaultProviderA"}
-{"/rva":58440,"/size":0,"/vaddr":6442509384,"@id":"FlushTraceA"}
+{"/rva":492600,"/size":0,"/vaddr":6442943544,"@id":"??_C@_1BC@FCJNIDNL@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$AA@"}
+{"/rva":191968,"/size":0,"/vaddr":6442642912,"@id":"CryptGetDefaultProviderA"}
+{"/rva":265040,"/size":32,"/vaddr":6442715984,"@id":"FlushTraceA"}
+{"/rva":110480,"/size":0,"/vaddr":6442561424,"@id":"LsaClose#1"}
+{"/rva":10400,"/size":108,"/vaddr":6442461344,"@id":"PerflibciIsLocalQueryFromHandle"}
+{"/rva":194320,"/size":16,"/vaddr":6442645264,"@id":"SetAclInformationStub"}
+{"/rva":610820,"/size":0,"/vaddr":6443061764,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":472928,"/size":0,"/vaddr":6442923872,"@id":"__imp_LocalUnlock"}
+{"/rva":476952,"/size":0,"/vaddr":6442927896,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
+{"/rva":476648,"/size":0,"/vaddr":6442927592,"@id":"__imp_RtlGUIDFromString"}
+{"/rva":117236,"/size":18,"/vaddr":6442568180,"@id":"__imp_load_CryptDestroyHash"}

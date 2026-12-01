@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19672,"/size":84,"@id":"IsCheckForHiberbootPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375376,"/size":1372,"@id":"?WctGetLockInfo@@YAKPEAU_WCT_ENTRY@@KPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@KPEAU_SYSTEM_PROCESS_INFORMATION@@P6APEAUHWND__@@K@ZPEAU_WAITCHAIN_NODE_INFO@@PEAK6@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190176,"/size":16,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109012,"/size":204,"@id":"LogonUserCommonW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394549,"/size":28,"@id":"LsaCreateSecret$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327348,"/size":115,"@id":"StringCopyWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351440,"/size":224,"@id":"WmiDevInstToInstanceNameA"}
