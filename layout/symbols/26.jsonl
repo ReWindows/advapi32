@@ -1,3 +1,14 @@
-{"/rva":50621,"/size":0,"/vaddr":6442501565,"@id":"LsaSetSystemAccessAccount"}
-{"/rva":10384,"/size":16,"/vaddr":6442461328,"@id":"OpenBackupEventLogA"}
-{"/rva":17136,"/size":0,"/vaddr":6442468080,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":513456,"/size":0,"/vaddr":6442964400,"@id":"??_C@_0L@OPKENMEN@WSACleanup?$AA@"}
+{"/rva":503332,"/size":0,"/vaddr":6442954276,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW?$AA?$AA@"}
+{"/rva":457228,"/size":0,"/vaddr":6442908172,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA?$AA?$AA@"}
+{"/rva":507816,"/size":0,"/vaddr":6442958760,"@id":"??_C@_1BE@JFNOEEFJ@?$AAU?$AAn?$AAt?$AAr?$AAu?$AAs?$AAt?$AAe?$AAd?$AA?$AA@"}
+{"/rva":16640,"/size":16,"/vaddr":6442467584,"@id":"EnableTraceEx2Stub"}
+{"/rva":187152,"/size":112,"/vaddr":6442638096,"@id":"LsaSetSystemAccessAccount"}
+{"/rva":268528,"/size":224,"/vaddr":6442719472,"@id":"OpenBackupEventLogA"}
+{"/rva":326504,"/size":156,"/vaddr":6442777448,"@id":"PerfpConvertToCounterSet"}
+{"/rva":207904,"/size":300,"/vaddr":6442658848,"@id":"SaferpLoadV2"}
+{"/rva":578508,"/size":0,"/vaddr":6443029452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-management-l1-1-0"}
+{"/rva":451960,"/size":0,"/vaddr":6442902904,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":448752,"/size":0,"/vaddr":6442899696,"@id":"__imp_AuditQuerySecurity"}
+{"/rva":643920,"/size":0,"/vaddr":6443094864,"@id":"__imp_CredBackupCredentials"}
+{"/rva":451456,"/size":0,"/vaddr":6442902400,"@id":"__imp_RtlWakeAddressAll"}

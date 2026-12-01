@@ -1,3 +1,13 @@
-{"/rva":35870,"/size":0,"/vaddr":6442486814,"@id":"CredMarshalCredentialW"}
-{"/rva":62145,"/size":0,"/vaddr":6442513089,"@id":"RemoveTraceCallback"}
-{"/procedure_size":37,"/rva":12784,"/size":37,"/vaddr":6442463728,"@id":"__DllMainCRTStartup$filt$4"}
+{"/rva":105344,"/size":0,"/vaddr":6442556288,"@id":"BuildTrusteeWithSidA"}
+{"/rva":173472,"/size":0,"/vaddr":6442624416,"@id":"CredMarshalCredentialW"}
+{"/rva":566387,"/size":0,"/vaddr":6443017331,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/rva":508024,"/size":0,"/vaddr":6442958968,"@id":"MS_Software_Restriction_Policies_Provider"}
+{"/rva":573890,"/size":0,"/vaddr":6443024834,"@id":"RemoveTraceCallback"}
+{"/rva":614048,"/size":0,"/vaddr":6443064992,"@id":"WPP_MAIN_CB"}
+{"/rva":643344,"/size":0,"/vaddr":6443094288,"@id":"__imp_CryptAcquireContextA"}
+{"/rva":447416,"/size":0,"/vaddr":6442898360,"@id":"__imp_EnumUILanguagesW"}
+{"/rva":449304,"/size":0,"/vaddr":6442900248,"@id":"__imp_InitializeSid"}
+{"/rva":446824,"/size":0,"/vaddr":6442897768,"@id":"__imp_LoadLibraryExW"}
+{"/rva":451272,"/size":0,"/vaddr":6442902216,"@id":"__imp_NtWaitForSingleObject"}
+{"/rva":447720,"/size":0,"/vaddr":6442898664,"@id":"__imp_RpcSsDestroyClientContext"}
+{"/rva":112844,"/size":12,"/vaddr":6442563788,"@id":"__imp_load_CredpConvertTargetInfo"}

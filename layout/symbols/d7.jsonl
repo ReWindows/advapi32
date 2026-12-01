@@ -1,5 +1,7 @@
-{"/rva":11184,"/size":96,"/vaddr":6442462128,"@id":"IsReadEventLogWPresent"}
-{"/rva":55124,"/size":0,"/vaddr":6442506068,"@id":"QueryServiceConfig2A"}
-{"/rva":5520,"/size":0,"/vaddr":6442456464,"@id":"ReadEncryptedFileRaw#1"}
-{"/rva":5680,"/size":0,"/vaddr":6442456624,"@id":"WriteEncryptedFileRaw#1"}
-{"/rva":10992,"/size":32,"/vaddr":6442461936,"@id":"__imp_load_OpenEventLogW"}
+{"/rva":457324,"/size":0,"/vaddr":6442908268,"@id":"??_C@_15PCKCLKH@?$AAS?$AAP?$AA?$AA@"}
+{"/rva":83376,"/size":48,"/vaddr":6442534320,"@id":"CodeAuthzInitialize"}
+{"/rva":281620,"/size":236,"/vaddr":6442732564,"@id":"LocalGetStringForSid"}
+{"/rva":187264,"/size":48,"/vaddr":6442638208,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
+{"/rva":324740,"/size":1572,"/vaddr":6442775684,"@id":"PerflibciQueryV2Provider"}
+{"/rva":175648,"/size":0,"/vaddr":6442626592,"@id":"QueryServiceConfig2A"}
+{"/rva":643544,"/size":0,"/vaddr":6443094488,"@id":"__imp_WTHelperGetProvCertFromChain"}

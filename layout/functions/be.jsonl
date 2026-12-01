@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11632,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_msi_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259984,"/size":368,"@id":"AccessCheckAndAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101840,"/size":64,"@id":"LogonUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282004,"/size":148,"@id":"LookupAceTypeInTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374628,"/size":328,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86064,"/size":112,"@id":"RegOpenKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338088,"/size":276,"@id":"WmipBuildMUIPath"}

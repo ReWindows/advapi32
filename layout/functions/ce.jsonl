@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11488,"/size":16,"@id":"GetCurrentHwProfileW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201888,"/size":172,"@id":"GetInformationCodeAuthzLevelW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107184,"/size":16,"@id":"GetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175104,"/size":16,"@id":"LsaLookupSids2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235024,"/size":64,"@id":"SetEntriesInAuditListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321664,"/size":3076,"@id":"WPP_SF_sd"}

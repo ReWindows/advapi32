@@ -1,2 +1,4 @@
-{"@id":"InstallApplication","symbol_ids":["InstallApplication","InstallApplication_Forwarder"]}
-{"@id":"__imp_load_NotifyChangeEventLog","symbol_ids":["__imp_load_NotifyChangeEventLog"]}
+{"@id":"InstallApplication","symbol_ids":["InstallApplication"]}
+{"@id":"LookupAccountSidW","symbol_ids":["LookupAccountSidW"]}
+{"@id":"PerfpConvertToSingleCounter","symbol_ids":["PerfpConvertToSingleCounter"]}
+{"@id":"PrivilegeCheck","symbol_ids":["PrivilegeCheck","PrivilegeCheckStub"]}

@@ -1,1 +1,5 @@
-{"@id":"GetCurrentHwProfileW#1","symbol_ids":["GetCurrentHwProfileW"]}
+{"@id":"GetInformationCodeAuthzLevelW","symbol_ids":["GetInformationCodeAuthzLevelW","SaferGetLevelInformation"]}
+{"@id":"GetSecurityDescriptorControl","symbol_ids":["GetSecurityDescriptorControl","GetSecurityDescriptorControlStub"]}
+{"@id":"LsaLookupSids2","symbol_ids":["LsaLookupSids2","LsaLookupSids2Stub"]}
+{"@id":"SetEntriesInAuditListW","symbol_ids":["SetEntriesInAuditListW"]}
+{"@id":"WPP_SF_sd","symbol_ids":["WPP_SF_sd"]}

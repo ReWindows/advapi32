@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":187312,"/size":112,"@id":"CngRsa32Compat_rc4_key"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98752,"/size":16,"@id":"CreatePrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173872,"/size":16,"@id":"CryptContextAddRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87648,"/size":224,"@id":"EnableTraceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227968,"/size":16,"@id":"GetInheritanceSourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369244,"/size":544,"@id":"LsaICLookupSidsWithCreds#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176048,"/size":16,"@id":"RegRestoreKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316536,"/size":76,"@id":"WPP_SF_qq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111953,"/size":12,"@id":"__imp_load_BCryptOpenAlgorithmProvider"}

@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8570,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246656,"/size":64,"@id":"BaseRegSaveKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36112,"/size":176,"@id":"ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174176,"/size":16,"@id":"DeleteService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99152,"/size":172,"@id":"InitiateShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374956,"/size":132,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316408,"/size":76,"@id":"WPP_SF_id"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331488,"/size":128,"@id":"WmiNotificationRegistrationA"}

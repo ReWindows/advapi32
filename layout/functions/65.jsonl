@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5232,"/size":64,"@id":"FreeEncryptionCertificateHashList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75536,"/size":1152,"@id":"CodeAuthzpExpandWildcardList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174240,"/size":16,"@id":"EqualPrefixSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169776,"/size":36,"@id":"FreeEncryptionCertificateHashList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175936,"/size":16,"@id":"RegLoadAppKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210160,"/size":156,"@id":"SaferSetLevelInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74352,"/size":1184,"@id":"__CodeAuthzpComputeAccessTokenFromCodeAuthzObject"}

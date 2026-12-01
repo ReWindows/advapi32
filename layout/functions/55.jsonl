@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11280,"/size":32,"@id":"__imp_load_GetCurrentHwProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247360,"/size":704,"@id":"BaseBindToMachine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263136,"/size":620,"@id":"LookupAccountSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176032,"/size":16,"@id":"RegRestoreKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178704,"/size":16,"@id":"SystemFunction019"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111155,"/size":133,"@id":"__imp_load_LogonUserExExW"}

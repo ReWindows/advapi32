@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10384,"/size":16,"@id":"OpenBackupEventLogA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9680,"/size":16,"@id":"QueryUsersOnEncryptedFile#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286136,"/size":120,"@id":"GetNextNoneWhiteSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186144,"/size":576,"@id":"LsaSetInformationTrustedDomain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189328,"/size":592,"@id":"LsaSetTrustedDomainInfoByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259056,"/size":368,"@id":"QueryServiceLockStatusA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176128,"/size":16,"@id":"RegUnLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112387,"/size":12,"@id":"__imp_load_CredWriteA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110249,"/size":12,"@id":"__imp_load_CryptGetProvParam"}

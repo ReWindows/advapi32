@@ -1,3 +1,12 @@
-{"/rva":5088,"/size":0,"/vaddr":6442456032,"@id":"DecryptFileW#1"}
-{"/rva":6352,"/size":80,"/vaddr":6442457296,"@id":"GetOldestEventLogRecord_Forwarder"}
-{"/rva":10352,"/size":32,"/vaddr":6442461296,"@id":"__imp_load_OpenBackupEventLogA"}
+{"/rva":507736,"/size":0,"/vaddr":6442958680,"@id":"??_C@_19LBCANDKL@?$AAh?$AAa?$AAs?$AAh?$AA?$AA@"}
+{"/rva":617336,"/size":0,"/vaddr":6443068280,"@id":"?pfnDispatchMessageW@@3P6A_JPEBUtagMSG@@@ZEA"}
+{"/rva":84032,"/size":172,"/vaddr":6442534976,"@id":"CreateGlobalSids"}
+{"/rva":172816,"/size":112,"/vaddr":6442623760,"@id":"CreateProcessAsUserAStub"}
+{"/rva":304380,"/size":612,"/vaddr":6442755324,"@id":"ElfReconnect"}
+{"/rva":336320,"/size":352,"/vaddr":6442787264,"@id":"EnumUILanguageCallback"}
+{"/rva":90064,"/size":16,"/vaddr":6442541008,"@id":"ImpersonateLoggedOnUserStub"}
+{"/rva":107248,"/size":16,"/vaddr":6442558192,"@id":"IsWellKnownSidStub"}
+{"/rva":180704,"/size":128,"/vaddr":6442631648,"@id":"LsaClearAuditLog"}
+{"/rva":18308,"/size":140,"/vaddr":6442469252,"@id":"PerfpDeleteErrorLogs"}
+{"/rva":175632,"/size":16,"/vaddr":6442626576,"@id":"QuerySecurityAccessMaskStub"}
+{"/rva":643200,"/size":0,"/vaddr":6443094144,"@id":"__imp_CryptDeriveKey"}

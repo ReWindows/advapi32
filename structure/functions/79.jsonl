@@ -1,2 +1,7 @@
-{"@id":"__imp_load_OpenEventLogA","symbol_ids":["__imp_load_OpenEventLogA"]}
-{"@id":"__imp_load_WriteEncryptedFileRaw","symbol_ids":["__imp_load_WriteEncryptedFileRaw"]}
+{"@id":"CodeAuthzReloadCacheTables","symbol_ids":["CodeAuthzReloadCacheTables"]}
+{"@id":"ControlTraceA","symbol_ids":["ControlTraceA"]}
+{"@id":"CredWriteDomainCredentialsA","symbol_ids":["CredWriteDomainCredentialsA","CredWriteDomainCredentialsAStub"]}
+{"@id":"LookupPrivilegeNameA","symbol_ids":["LookupPrivilegeNameA"]}
+{"@id":"OpenThreadWaitChainSession","symbol_ids":["OpenThreadWaitChainSession"]}
+{"@id":"PerfRegSetValue","symbol_ids":["PerfRegSetValue"]}
+{"@id":"RegCreateKeyExW","symbol_ids":["RegCreateKeyExW","RegCreateKeyExWStub"]}

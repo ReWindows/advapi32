@@ -1,2 +1,7 @@
-{"@id":"OpenBackupEventLogA#1","symbol_ids":["OpenBackupEventLogA"]}
-{"@id":"QueryUsersOnEncryptedFile#1","symbol_ids":["QueryUsersOnEncryptedFile"]}
+{"@id":"GetNextNoneWhiteSpace","symbol_ids":["GetNextNoneWhiteSpace"]}
+{"@id":"LsaSetInformationTrustedDomain","symbol_ids":["LsaSetInformationTrustedDomain"]}
+{"@id":"LsaSetTrustedDomainInfoByName","symbol_ids":["LsaSetTrustedDomainInfoByName"]}
+{"@id":"QueryServiceLockStatusA","symbol_ids":["QueryServiceLockStatusA"]}
+{"@id":"RegUnLoadKeyA","symbol_ids":["RegUnLoadKeyA","RegUnLoadKeyAStub"]}
+{"@id":"__imp_load_CredWriteA","symbol_ids":["__imp_load_CredWriteA"]}
+{"@id":"__imp_load_CryptGetProvParam","symbol_ids":["__imp_load_CryptGetProvParam"]}

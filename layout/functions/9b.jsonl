@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10400,"/size":32,"@id":"__imp_load_ReadEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84204,"/size":72,"@id":"AccProvUnload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200904,"/size":376,"@id":"IsSystemProcessOrService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377816,"/size":208,"@id":"LsapCrEncryptValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110881,"/size":12,"@id":"__imp_load_CryptCATAdminCalcHashFromFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111300,"/size":28,"@id":"__imp_load_GetUserNameExA"}

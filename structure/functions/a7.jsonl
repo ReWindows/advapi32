@@ -1,1 +1,5 @@
-{"@id":"SaferiCompareTokenLevels#1","symbol_ids":["SaferiCompareTokenLevels"]}
+{"@id":"BaseRegOpenKey","symbol_ids":["BaseRegOpenKey"]}
+{"@id":"CredReadByTokenHandle","symbol_ids":["CredReadByTokenHandle","CredReadByTokenHandleStub"]}
+{"@id":"QuerySecurityAccessMask","symbol_ids":["QuerySecurityAccessMask","QuerySecurityAccessMaskStub"]}
+{"@id":"RegisterServiceCtrlHandlerW","symbol_ids":["RegisterServiceCtrlHandlerW","RegisterServiceCtrlHandlerWStub"]}
+{"@id":"WmipGetLanguageList","symbol_ids":["WmipGetLanguageList"]}

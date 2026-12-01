@@ -1,1 +1,16 @@
-{"/rva":53003,"/size":0,"/vaddr":6442503947,"@id":"PerfEnumerateCounterSetInstances"}
+{"/rva":508928,"/size":0,"/vaddr":6442959872,"@id":"??_C@_1CC@DMMMEHOM@?$AAH?$AAa?$AAs?$AAh?$AAD?$AAi?$AAg?$AAe?$AAs?$AAt?$AAL?$AAe?$AAn?$AAg?$AAt?$AAh?$AA?$AA@"}
+{"/rva":199964,"/size":208,"/vaddr":6442650908,"@id":"CodeAuthzpInvertPrivs"}
+{"/rva":107264,"/size":8,"/vaddr":6442558208,"@id":"GetSecurityDescriptorGroupStub"}
+{"/rva":16928,"/size":16,"/vaddr":6442467872,"@id":"IsValidSecurityDescriptorStub"}
+{"/rva":181552,"/size":208,"/vaddr":6442632496,"@id":"LsaEnumeratePrivileges"}
+{"/rva":175120,"/size":48,"/vaddr":6442626064,"@id":"LsaLookupSidsStub"}
+{"/rva":188640,"/size":224,"/vaddr":6442639584,"@id":"LsaQueryTrustedDomainInfo"}
+{"/rva":87360,"/size":0,"/vaddr":6442538304,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind"}
+{"/rva":10944,"/size":192,"/vaddr":6442461888,"@id":"PerfEnumerateCounterSetInstances"}
+{"/rva":331984,"/size":512,"/vaddr":6442782928,"@id":"WmiQueryAllDataMultipleW"}
+{"/rva":208420,"/size":60,"/vaddr":6442659364,"@id":"__GetEffectiveLevelId"}
+{"/rva":644144,"/size":0,"/vaddr":6443095088,"@id":"__imp_BCryptHashData"}
+{"/rva":448216,"/size":0,"/vaddr":6442899160,"@id":"__imp_RegQueryValueExA"}
+{"/rva":451216,"/size":0,"/vaddr":6442902160,"@id":"__imp_RtlTimeToSecondsSince1970"}
+{"/rva":112423,"/size":12,"/vaddr":6442563367,"@id":"__imp_load_CredFree"}
+{"/rva":459640,"/size":0,"/vaddr":6442910584,"@id":"pszRegCurrentConfig"}

@@ -1,6 +1,10 @@
-{"/rva":34541,"/size":0,"/vaddr":6442485485,"@id":"CreateRestrictedToken"}
-{"/rva":40232,"/size":0,"/vaddr":6442491176,"@id":"DuplicateTokenEx"}
-{"/rva":46312,"/size":0,"/vaddr":6442497256,"@id":"InitializeAcl"}
-{"/rva":12384,"/size":0,"/vaddr":6442463328,"@id":"IsSaferCloseLevelPresent"}
-{"/rva":49346,"/size":0,"/vaddr":6442500290,"@id":"LsaICLookupNamesWithCreds"}
-{"/rva":10112,"/size":128,"/vaddr":6442461056,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_ansi_l1_1_0_dll"}
+{"/rva":503484,"/size":0,"/vaddr":6442954428,"@id":"??_C@_15CFBLIDLO@?$AAK?$AAX?$AA?$AA@"}
+{"/rva":503268,"/size":0,"/vaddr":6442954212,"@id":"??_C@_15CNLFACFL@?$AAN?$AAW?$AA?$AA@"}
+{"/rva":515144,"/size":0,"/vaddr":6442966088,"@id":"??_C@_1DG@IOMDFJHH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?$AA@"}
+{"/rva":18544,"/size":0,"/vaddr":6442469488,"@id":"CreateRestrictedToken"}
+{"/rva":88992,"/size":0,"/vaddr":6442539936,"@id":"DuplicateTokenEx"}
+{"/rva":88768,"/size":0,"/vaddr":6442539712,"@id":"InitializeAcl"}
+{"/rva":367508,"/size":484,"/vaddr":6442818452,"@id":"LsaICLookupNamesWithCreds"}
+{"/rva":175584,"/size":16,"/vaddr":6442626528,"@id":"OpenServiceAStub"}
+{"/rva":88816,"/size":16,"/vaddr":6442539760,"@id":"SetSecurityInfoStub"}
+{"/rva":316232,"/size":80,"/vaddr":6442767176,"@id":"WPP_SF_dq"}

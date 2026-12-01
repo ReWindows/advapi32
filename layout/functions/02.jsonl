@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9776,"/size":16,"@id":"RemoveUsersFromEncryptedFile#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11312,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_hwprof_l1_1_0_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8608,"/size":12,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242568,"/size":96,"@id":"?Insert@CSList@@QEAAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100688,"/size":224,"@id":"ElfGetLogInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174464,"/size":16,"@id":"ImpersonateAnonymousToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261984,"/size":504,"@id":"LookupAccountNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248064,"/size":32,"@id":"RegConnectRegistryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214656,"/size":64,"@id":"SaferiChangeRegistryScope"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113648,"/size":134,"@id":"__GSHandlerCheck_SEH"}
