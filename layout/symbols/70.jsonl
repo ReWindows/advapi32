@@ -1,3 +1,13 @@
-{"/rva":68619,"/size":0,"/vaddr":6442519563,"@id":"LsaEnumerateAccounts"}
-{"/rva":25488,"/size":0,"/vaddr":6442476432,"@id":"__imp_EventRegister"}
-{"/rva":25280,"/size":0,"/vaddr":6442476224,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":133852,"/size":232,"/vaddr":6442584796,"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"}
+{"/rva":17680,"/size":0,"/vaddr":6442468624,"@id":"ControlTraceW#1"}
+{"/rva":623298,"/size":0,"/vaddr":6443074242,"@id":"I_ScValidatePnPService"}
+{"/rva":210512,"/size":179,"/vaddr":6442661456,"@id":"LsaEnumerateAccounts"}
+{"/procedure_size":34,"/rva":421132,"/size":34,"/vaddr":6442872076,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/rva":96864,"/size":32,"/vaddr":6442547808,"@id":"OpenSCManagerWStub"}
+{"/procedure_size":1127,"/rva":109248,"/size":1127,"/vaddr":6442560192,"@id":"QueryExtensibleData"}
+{"/rva":122928,"/size":12,"/vaddr":6442573872,"@id":"QueryUserServiceNameForContext"}
+{"/rva":120240,"/size":18,"/vaddr":6442571184,"@id":"RegDeleteKeyValueWStub"}
+{"/rva":501184,"/size":0,"/vaddr":6442952128,"@id":"__imp_EventRegister"}
+{"/rva":499224,"/size":0,"/vaddr":6442950168,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":123537,"/size":18,"/vaddr":6442574481,"@id":"__imp_load_BCryptHashData"}
+{"/rva":513392,"/size":0,"/vaddr":6442964336,"@id":"pszCurrentDockInfo"}

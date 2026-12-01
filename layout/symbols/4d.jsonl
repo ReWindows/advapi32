@@ -1,3 +1,11 @@
-{"/rva":46226,"/size":0,"/vaddr":6442497170,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
-{"/rva":58756,"/size":0,"/vaddr":6442509700,"@id":"CryptSetProviderW"}
-{"/rva":17478,"/size":139,"/vaddr":6442468422,"@id":"__imp_load_EncryptFileW"}
+{"/rva":196272,"/size":0,"/vaddr":6442647216,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
+{"/rva":337616,"/size":196,"/vaddr":6442788560,"@id":"BackupEventLogW"}
+{"/rva":200448,"/size":0,"/vaddr":6442651392,"@id":"CryptSetProviderW"}
+{"/rva":267008,"/size":320,"/vaddr":6442717952,"@id":"GetAccessPermissionsForObjectW"}
+{"/rva":263728,"/size":32,"/vaddr":6442714672,"@id":"GetMultipleTrusteeOperationW"}
+{"/rva":268016,"/size":816,"/vaddr":6442718960,"@id":"GetNamedSecurityInfoExW"}
+{"/procedure_size":34,"/rva":417718,"/size":34,"/vaddr":6442868662,"@id":"LsaICLookupNames$filt$0"}
+{"/procedure_size":261,"/rva":7200,"/size":261,"/vaddr":6442458144,"@id":"PerflibciInitDataProperties"}
+{"/rva":40856,"/size":524,"/vaddr":6442491800,"@id":"SaferpGuidIdentsLoadTable"}
+{"/rva":503424,"/size":0,"/vaddr":6442954368,"@id":"__imp_RtlMultiByteToUnicodeN"}
+{"/rva":502856,"/size":0,"/vaddr":6442953800,"@id":"__imp_swscanf_s"}

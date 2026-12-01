@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19653,"/size":139,"@id":"__imp_load_SaferSetPolicyInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420958,"/size":34,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218480,"/size":194,"@id":"LsaEnumerateTrustedDomainsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211668,"/size":46,"@id":"LsaGetAppliedCAPIDs$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203408,"/size":32,"@id":"RegOpenUserClassesRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122940,"/size":139,"@id":"__imp_load_GetProcessWindowStation"}
