@@ -1,6 +1,6 @@
-{"/rva":574336,"/size":0,"/vaddr":6443025280,"@id":"??_C@_19MKNDFJNE@?$AAz?$AAo?$AAn?$AAe@"}
-{"/rva":582440,"/size":0,"/vaddr":6443033384,"@id":"??_C@_1DG@IOMDFJHH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
-{"/rva":524312,"/size":0,"/vaddr":6442975256,"@id":"?CollectSupportsMetadata@@3QBGB"}
+{"/rva":574464,"/size":0,"/vaddr":6443025408,"@id":"??_C@_19MKNDFJNE@?$AAz?$AAo?$AAn?$AAe@"}
+{"/rva":582568,"/size":0,"/vaddr":6443033512,"@id":"??_C@_1DG@IOMDFJHH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":524376,"/size":0,"/vaddr":6442975320,"@id":"?CollectSupportsMetadata@@3QBGB"}
 {"/rva":406356,"/size":312,"/vaddr":6442857300,"@id":"?WctInitPackage@@YAHXZ"}
 {"/rva":201696,"/size":0,"/vaddr":6442652640,"@id":"CredpConvertCredential"}
 {"/rva":201792,"/size":0,"/vaddr":6442652736,"@id":"CredpDecodeCredential"}
@@ -11,5 +11,5 @@
 {"/rva":220368,"/size":127,"/vaddr":6442671312,"@id":"LsaQueryForestTrustInformation"}
 {"/rva":367816,"/size":164,"/vaddr":6442818760,"@id":"McTemplateU0zq_EtwEventWriteTransfer"}
 {"/rva":437096,"/size":124,"/vaddr":6442888040,"@id":"RtlStringCbCatW"}
-{"/rva":506392,"/size":0,"/vaddr":6442957336,"@id":"__imp_FileTimeToDosDateTime"}
-{"/rva":510664,"/size":0,"/vaddr":6442961608,"@id":"__imp_RtlCreateBoundaryDescriptor"}
+{"/rva":506456,"/size":0,"/vaddr":6442957400,"@id":"__imp_FileTimeToDosDateTime"}
+{"/rva":510728,"/size":0,"/vaddr":6442961672,"@id":"__imp_RtlCreateBoundaryDescriptor"}

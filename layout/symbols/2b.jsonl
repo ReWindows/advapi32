@@ -1,5 +1,5 @@
-{"/rva":578008,"/size":0,"/vaddr":6443028952,"@id":"??_C@_1BG@PNKCIOIN@?$AAN?$AAo?$AAt?$AA_?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
-{"/rva":581264,"/size":0,"/vaddr":6443032208,"@id":"??_C@_1BK@DNMDBNPI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAi?$AAp?$AAx@"}
+{"/rva":578136,"/size":0,"/vaddr":6443029080,"@id":"??_C@_1BG@PNKCIOIN@?$AAN?$AAo?$AAt?$AA_?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
+{"/rva":581392,"/size":0,"/vaddr":6443032336,"@id":"??_C@_1BK@DNMDBNPI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAi?$AAp?$AAx@"}
 {"/rva":198816,"/size":192,"/vaddr":6442649760,"@id":"AccessCheckByTypeResultListAndAuditAlarmWStub"}
 {"/rva":259016,"/size":508,"/vaddr":6442709960,"@id":"CodeAuthzpConvertWildcardStringSidToSidW"}
 {"/rva":201536,"/size":32,"/vaddr":6442652480,"@id":"CredUnprotectAStub"}
@@ -7,8 +7,8 @@
 {"/rva":335848,"/size":1876,"/vaddr":6442786792,"@id":"LocalGetConditionForString"}
 {"/rva":202992,"/size":0,"/vaddr":6442653936,"@id":"LsaEnumerateAccountRights#1"}
 {"/procedure_size":34,"/rva":220495,"/size":34,"/vaddr":6442671439,"@id":"LsaQueryForestTrustInformation$filt$0"}
-{"/rva":506272,"/size":0,"/vaddr":6442957216,"@id":"__imp_GetModuleFileNameW"}
-{"/rva":508944,"/size":0,"/vaddr":6442959888,"@id":"__imp_GetServiceKeyNameW"}
-{"/rva":509424,"/size":0,"/vaddr":6442960368,"@id":"__imp_iswctype"}
+{"/rva":506336,"/size":0,"/vaddr":6442957280,"@id":"__imp_GetModuleFileNameW"}
+{"/rva":509008,"/size":0,"/vaddr":6442959952,"@id":"__imp_GetServiceKeyNameW"}
+{"/rva":509488,"/size":0,"/vaddr":6442960432,"@id":"__imp_iswctype"}
 {"/rva":118157,"/size":18,"/vaddr":6442569101,"@id":"__imp_load_CryptGenRandom"}
 {"/rva":121463,"/size":18,"/vaddr":6442572407,"@id":"__imp_load_SetNamedSecurityInfoW"}

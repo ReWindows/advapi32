@@ -1,4 +1,4 @@
-{"/rva":579856,"/size":0,"/vaddr":6443030800,"@id":"??_C@_1BE@MFOEGDMN@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs@"}
+{"/rva":579984,"/size":0,"/vaddr":6443030928,"@id":"??_C@_1BE@MFOEGDMN@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs@"}
 {"/rva":684064,"/size":0,"/vaddr":6443135008,"@id":"?gDebugRequestedMode@@3KA"}
 {"/rva":116560,"/size":0,"/vaddr":6442567504,"@id":"ChangeServiceConfig2W"}
 {"/rva":200736,"/size":0,"/vaddr":6442651680,"@id":"CredDeleteW"}
@@ -7,12 +7,12 @@
 {"/rva":39008,"/size":80,"/vaddr":6442489952,"@id":"RegEnumKeyW"}
 {"/rva":204336,"/size":0,"/vaddr":6442655280,"@id":"RegLoadKeyW"}
 {"/rva":394268,"/size":256,"/vaddr":6442845212,"@id":"WmipGetDevInstProperty"}
-{"/rva":506552,"/size":0,"/vaddr":6442957496,"@id":"__imp_CreateThreadpoolIo"}
-{"/rva":511144,"/size":0,"/vaddr":6442962088,"@id":"__imp_DbgPrint"}
-{"/rva":506048,"/size":0,"/vaddr":6442956992,"@id":"__imp_ExpandEnvironmentStringsW"}
-{"/rva":507736,"/size":0,"/vaddr":6442958680,"@id":"__imp_GetSystemTime"}
-{"/rva":509168,"/size":0,"/vaddr":6442960112,"@id":"__imp_I_ScReparseServiceDatabase"}
-{"/rva":505920,"/size":0,"/vaddr":6442956864,"@id":"__imp_LeaveCriticalSection"}
+{"/rva":506616,"/size":0,"/vaddr":6442957560,"@id":"__imp_CreateThreadpoolIo"}
+{"/rva":511208,"/size":0,"/vaddr":6442962152,"@id":"__imp_DbgPrint"}
+{"/rva":506112,"/size":0,"/vaddr":6442957056,"@id":"__imp_ExpandEnvironmentStringsW"}
+{"/rva":507800,"/size":0,"/vaddr":6442958744,"@id":"__imp_GetSystemTime"}
+{"/rva":509232,"/size":0,"/vaddr":6442960176,"@id":"__imp_I_ScReparseServiceDatabase"}
+{"/rva":505984,"/size":0,"/vaddr":6442956928,"@id":"__imp_LeaveCriticalSection"}
 {"/rva":120531,"/size":18,"/vaddr":6442571475,"@id":"__imp_load_CredFindBestCredentialA"}
-{"/rva":527568,"/size":0,"/vaddr":6442978512,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
-{"/rva":615064,"/size":0,"/vaddr":6443066008,"@id":"WINTRUST_NULL_THUNK_DATA_DLB"}
+{"/rva":527632,"/size":0,"/vaddr":6442978576,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
+{"/rva":615192,"/size":0,"/vaddr":6443066136,"@id":"WINTRUST_NULL_THUNK_DATA_DLB"}

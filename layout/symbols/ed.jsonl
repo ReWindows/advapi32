@@ -1,4 +1,4 @@
-{"/rva":522792,"/size":0,"/vaddr":6442973736,"@id":"??_C@_1BM@DLCGNMPA@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs@"}
+{"/rva":522856,"/size":0,"/vaddr":6442973800,"@id":"??_C@_1BM@DLCGNMPA@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs@"}
 {"/rva":681296,"/size":0,"/vaddr":6443132240,"@id":"?g_LastRefreshTime@@3_KA"}
 {"/rva":288816,"/size":160,"/vaddr":6442739760,"@id":"AbortSystemShutdownA"}
 {"/rva":286808,"/size":188,"/vaddr":6442737752,"@id":"AccProvpGetProviderForPath"}
@@ -8,6 +8,6 @@
 {"/rva":44336,"/size":0,"/vaddr":6442495280,"@id":"InitializeSecurityDescriptor"}
 {"/rva":121700,"/size":84,"/vaddr":6442572644,"@id":"IsGetUserObjectInformationWPresent"}
 {"/rva":222448,"/size":229,"/vaddr":6442673392,"@id":"LsaSetTrustedDomainInformation"}
-{"/rva":506520,"/size":0,"/vaddr":6442957464,"@id":"__imp_FreeLibraryWhenCallbackReturns"}
-{"/rva":510568,"/size":0,"/vaddr":6442961512,"@id":"__imp_NtQueryInformationThread"}
+{"/rva":506584,"/size":0,"/vaddr":6442957528,"@id":"__imp_FreeLibraryWhenCallbackReturns"}
+{"/rva":510632,"/size":0,"/vaddr":6442961576,"@id":"__imp_NtQueryInformationThread"}
 {"/rva":120134,"/size":0,"/vaddr":6442571078,"@id":"__tailMerge_api_ms_win_security_credentials_l1_1_0_dll"}

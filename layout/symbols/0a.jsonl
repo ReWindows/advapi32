@@ -1,12 +1,12 @@
 {"/rva":123736,"/size":16,"/vaddr":6442574680,"@id":"??$?8UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@utl@@YA_N$$TAEBV?$unique_ptr@UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@0@@Z"}
-{"/rva":628179,"/size":0,"/vaddr":6443079123,"@id":"CreateTraceInstanceId"}
+{"/rva":628307,"/size":0,"/vaddr":6443079251,"@id":"CreateTraceInstanceId"}
 {"/rva":201312,"/size":32,"/vaddr":6442652256,"@id":"CredProtectWStub"}
 {"/rva":48256,"/size":0,"/vaddr":6442499200,"@id":"GetKernelObjectSecurity"}
 {"/rva":302640,"/size":134,"/vaddr":6442753584,"@id":"GetServiceDisplayNameA"}
 {"/procedure_size":84,"/rva":206931,"/size":84,"/vaddr":6442657875,"@id":"ItCliUnregisterIdleTask$filt$0"}
 {"/procedure_size":141,"/rva":94080,"/size":141,"/vaddr":6442545024,"@id":"StringCbCopyExA"}
-{"/rva":508392,"/size":0,"/vaddr":6442959336,"@id":"__imp_AddAccessAllowedObjectAce"}
+{"/rva":508456,"/size":0,"/vaddr":6442959400,"@id":"__imp_AddAccessAllowedObjectAce"}
 {"/rva":708928,"/size":0,"/vaddr":6443159872,"@id":"__imp_CryptSetProviderExW"}
-{"/rva":506784,"/size":0,"/vaddr":6442957728,"@id":"__imp_GetStagedPackagePathByFullName"}
-{"/rva":510864,"/size":0,"/vaddr":6442961808,"@id":"__imp_RtlDestroyQueryDebugBuffer"}
-{"/rva":509040,"/size":0,"/vaddr":6442959984,"@id":"__imp_SetServiceObjectSecurity"}
+{"/rva":506848,"/size":0,"/vaddr":6442957792,"@id":"__imp_GetStagedPackagePathByFullName"}
+{"/rva":510928,"/size":0,"/vaddr":6442961872,"@id":"__imp_RtlDestroyQueryDebugBuffer"}
+{"/rva":509104,"/size":0,"/vaddr":6442960048,"@id":"__imp_SetServiceObjectSecurity"}

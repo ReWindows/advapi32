@@ -1,4 +1,4 @@
-{"/rva":523224,"/size":0,"/vaddr":6442974168,"@id":"??_C@_1BA@HANLFFFG@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
+{"/rva":523288,"/size":0,"/vaddr":6442974232,"@id":"??_C@_1BA@HANLFFFG@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
 {"/rva":56464,"/size":2736,"/vaddr":6442507408,"@id":"?PerflibciEnsurePerflibV2StringTable@@YAKKGPEAPEAEPEAK@Z"}
 {"/rva":110688,"/size":0,"/vaddr":6442561632,"@id":"AuditFree"}
 {"/rva":237660,"/size":272,"/vaddr":6442688604,"@id":"CodeAuthzHandleToLevelStruct"}
@@ -11,10 +11,10 @@
 {"/rva":259936,"/size":72,"/vaddr":6442710880,"@id":"SaferpGuidIdentsTableCompare"}
 {"/rva":263300,"/size":72,"/vaddr":6442714244,"@id":"SaferpIsNetworkVolume"}
 {"/rva":48656,"/size":32,"/vaddr":6442499600,"@id":"SetKernelObjectSecurityStub"}
-{"/rva":508568,"/size":0,"/vaddr":6442959512,"@id":"__imp_AccessCheck"}
+{"/rva":508632,"/size":0,"/vaddr":6442959576,"@id":"__imp_AccessCheck"}
 {"/rva":709592,"/size":0,"/vaddr":6443160536,"@id":"__imp_GetNamedSecurityInfoW"}
-{"/rva":508360,"/size":0,"/vaddr":6442959304,"@id":"__imp_InitializeSecurityDescriptor"}
-{"/rva":509968,"/size":0,"/vaddr":6442960912,"@id":"__imp_RtlAppendUnicodeToString"}
-{"/rva":509752,"/size":0,"/vaddr":6442960696,"@id":"__imp_RtlCreateSecurityDescriptor"}
+{"/rva":508424,"/size":0,"/vaddr":6442959368,"@id":"__imp_InitializeSecurityDescriptor"}
+{"/rva":510032,"/size":0,"/vaddr":6442960976,"@id":"__imp_RtlAppendUnicodeToString"}
+{"/rva":509816,"/size":0,"/vaddr":6442960760,"@id":"__imp_RtlCreateSecurityDescriptor"}
 {"/rva":121084,"/size":18,"/vaddr":6442572028,"@id":"__imp_load_CredpEncodeSecret"}
-{"/rva":508904,"/size":0,"/vaddr":6442959848,"@id":"api-ms-win-service-core-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":508968,"/size":0,"/vaddr":6442959912,"@id":"api-ms-win-service-core-l1-1-0_NULL_THUNK_DATA"}
