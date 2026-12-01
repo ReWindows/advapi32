@@ -2,11 +2,13 @@
 {"/rva":619848,"/size":0,"/vaddr":6443070792,"@id":"?g_ws2_32@@3PEAUHINSTANCE__@@EA"}
 {"/rva":47504,"/size":1056,"/vaddr":6442498448,"@id":"CodeAuthzFullyQualifyFilename"}
 {"/rva":107808,"/size":16,"/vaddr":6442558752,"@id":"CryptEncryptStub"}
-{"/rva":173920,"/size":16,"/vaddr":6442624864,"@id":"CryptEnumProviderTypesAStub"}
+{"/rva":173904,"/size":16,"/vaddr":6442624848,"@id":"CryptEnumProviderTypesAStub"}
 {"/rva":91808,"/size":48,"/vaddr":6442542752,"@id":"DeregisterEventSource"}
+{"/procedure_size":28,"/rva":305261,"/size":28,"/vaddr":6442756205,"@id":"ElfRegisterEventSourceA$filt$0"}
 {"/rva":459208,"/size":0,"/vaddr":6442910152,"@id":"ExportValue"}
-{"/rva":372252,"/size":240,"/vaddr":6442823196,"@id":"LsaCreateSecret"}
-{"/rva":185840,"/size":288,"/vaddr":6442636784,"@id":"LsaSetCAPs"}
+{"/rva":372236,"/size":209,"/vaddr":6442823180,"@id":"LsaCreateSecret"}
+{"/rva":185824,"/size":213,"/vaddr":6442636768,"@id":"LsaSetCAPs"}
+{"/procedure_size":28,"/rva":374424,"/size":28,"/vaddr":6442825368,"@id":"LsaSetSecret_Old$filt$1"}
 {"/rva":458704,"/size":0,"/vaddr":6442909648,"@id":"OpenTimeout"}
 {"/rva":111590,"/size":6,"/vaddr":6442562534,"@id":"OpenTraceW"}
 {"/rva":87856,"/size":0,"/vaddr":6442538800,"@id":"RegOpenKeyExA"}

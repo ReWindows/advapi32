@@ -1,12 +1,13 @@
 {"/rva":489640,"/size":0,"/vaddr":6442940584,"@id":"??_C@_1BE@BFHKPIB@?$AAR?$AAu?$AAl?$AAe?$AAC?$AAo?$AAu?$AAn?$AAt?$AA?$AA@"}
 {"/rva":510944,"/size":0,"/vaddr":6442961888,"@id":"??_C@_1BG@IAIKOKIO@?$AAN?$AAo?$AAt?$AA_?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs?$AA?$AA@"}
-{"/rva":172192,"/size":16,"/vaddr":6442623136,"@id":"AddAuditAccessObjectAceStub"}
+{"/rva":172176,"/size":16,"/vaddr":6442623120,"@id":"AddAuditAccessObjectAceStub"}
 {"/rva":106192,"/size":0,"/vaddr":6442557136,"@id":"AuditQuerySystemPolicy"}
-{"/rva":228224,"/size":32,"/vaddr":6442679168,"@id":"BuildImpersonateTrusteeW"}
+{"/rva":228208,"/size":32,"/vaddr":6442679152,"@id":"BuildImpersonateTrusteeW"}
 {"/rva":88768,"/size":16,"/vaddr":6442539712,"@id":"CloseServiceHandleStub"}
 {"/rva":91856,"/size":128,"/vaddr":6442542800,"@id":"ElfDeregisterEventSource"}
-{"/rva":174192,"/size":0,"/vaddr":6442625136,"@id":"EnumDynamicTimeZoneInformation"}
-{"/rva":359524,"/size":144,"/vaddr":6442810468,"@id":"LsapDsMarshalAuthInfo"}
+{"/rva":174176,"/size":0,"/vaddr":6442625120,"@id":"EnumDynamicTimeZoneInformation"}
+{"/rva":359508,"/size":144,"/vaddr":6442810452,"@id":"LsapDsMarshalAuthInfo"}
+{"/procedure_size":42,"/rva":67348,"/size":42,"/vaddr":6442518292,"@id":"PerfpUnlockExtObject"}
 {"/rva":449280,"/size":0,"/vaddr":6442900224,"@id":"__imp_IsWellKnownSid"}
 {"/rva":447656,"/size":0,"/vaddr":6442898600,"@id":"__imp_RegOpenKeyExInternalA"}
 {"/rva":447816,"/size":0,"/vaddr":6442898760,"@id":"__imp_UuidToStringW"}

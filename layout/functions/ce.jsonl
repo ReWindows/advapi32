@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":201872,"/size":172,"@id":"GetInformationCodeAuthzLevelW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115975,"/size":28,"@id":"ElfDeregisterEventSource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301992,"/size":28,"@id":"ElfFlushEventLog$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201856,"/size":172,"@id":"GetInformationCodeAuthzLevelW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108080,"/size":16,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175088,"/size":16,"@id":"LsaLookupSids2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235008,"/size":64,"@id":"SetEntriesInAuditListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321648,"/size":3076,"@id":"WPP_SF_sd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175072,"/size":16,"@id":"LsaLookupSids2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234992,"/size":64,"@id":"SetEntriesInAuditListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321632,"/size":120,"@id":"WPP_SF_sd"}

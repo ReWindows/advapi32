@@ -1,8 +1,9 @@
 {"/rva":512960,"/size":0,"/vaddr":6442963904,"@id":"??_C@_19GEHBKJLM@?$AA?4?$AAS?$AAY?$AAS?$AA?$AA@"}
 {"/rva":89616,"/size":0,"/vaddr":6442540560,"@id":"CheckTokenMembership"}
-{"/rva":168272,"/size":32,"/vaddr":6442619216,"@id":"CloseEncryptedFileRaw"}
-{"/rva":174224,"/size":16,"/vaddr":6442625168,"@id":"EqualPrefixSidStub"}
+{"/rva":168256,"/size":32,"/vaddr":6442619200,"@id":"CloseEncryptedFileRaw"}
+{"/rva":174208,"/size":16,"/vaddr":6442625152,"@id":"EqualPrefixSidStub"}
 {"/rva":87760,"/size":16,"/vaddr":6442538704,"@id":"GetSidSubAuthorityStub"}
+{"/procedure_size":28,"/rva":188257,"/size":28,"/vaddr":6442639201,"@id":"LsaOpenTrustedDomainByName$filt$0"}
 {"/rva":447448,"/size":0,"/vaddr":6442898392,"@id":"__imp_CopyFileExW"}
 {"/rva":643704,"/size":0,"/vaddr":6443094648,"@id":"__imp_CredGetTargetInfoW"}
 {"/rva":450792,"/size":0,"/vaddr":6442901736,"@id":"__imp_RtlFormatCurrentUserKeyPath"}

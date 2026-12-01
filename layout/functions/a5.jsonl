@@ -1,3 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100592,"/size":32,"@id":"CheckForHiberboot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85304,"/size":72,"@id":"CodeAuthzGuidIdentsEntireTableFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372252,"/size":240,"@id":"LsaCreateSecret#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372236,"/size":209,"@id":"LsaCreateSecret#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349296,"/size":275,"@id":"WctCalibrateWFSOSyscallNumber"}

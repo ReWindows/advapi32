@@ -1,12 +1,13 @@
 {"/rva":512176,"/size":0,"/vaddr":6442963120,"@id":"??_C@_1BA@NKAOOMOK@?$AAC?$AAo?$AAl?$AAl?$AAe?$AAc?$AAt?$AA?$AA@"}
-{"/rva":195532,"/size":120,"/vaddr":6442646476,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":246144,"/size":32,"/vaddr":6442697088,"@id":"BaseRegCloseKey"}
+{"/rva":195516,"/size":120,"/vaddr":6442646460,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":246128,"/size":32,"/vaddr":6442697072,"@id":"BaseRegCloseKey"}
 {"/rva":83568,"/size":80,"/vaddr":6442534512,"@id":"DllInitialize"}
 {"/rva":563508,"/size":0,"/vaddr":6443014452,"@id":"EventActivityIdControl"}
 {"/rva":106224,"/size":0,"/vaddr":6442557168,"@id":"GetSecurityDescriptorOwner"}
-{"/rva":174352,"/size":16,"/vaddr":6442625296,"@id":"GetServiceDisplayNameWStub"}
+{"/rva":174336,"/size":16,"/vaddr":6442625280,"@id":"GetServiceDisplayNameWStub"}
+{"/procedure_size":178,"/rva":17628,"/size":178,"/vaddr":6442468572,"@id":"PerflibFindCounterFile"}
 {"/rva":105520,"/size":144,"/vaddr":6442556464,"@id":"RegCreateKeyTransactedW"}
-{"/rva":170592,"/size":112,"/vaddr":6442621536,"@id":"RemoveUsersFromEncryptedFile"}
+{"/rva":170576,"/size":112,"/vaddr":6442621520,"@id":"RemoveUsersFromEncryptedFile"}
 {"/rva":577087,"/size":0,"/vaddr":6443028031,"@id":"TraceMessage"}
 {"/rva":613360,"/size":0,"/vaddr":6443064304,"@id":"__hmod__USER32_dll"}
 {"/rva":449576,"/size":0,"/vaddr":6442900520,"@id":"__imp_CreatePrivateObjectSecurityEx"}

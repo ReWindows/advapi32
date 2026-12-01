@@ -3,12 +3,12 @@
 {"/rva":513008,"/size":0,"/vaddr":6442963952,"@id":"??_C@_1BM@EGAEJFL@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AA?$AA@"}
 {"/rva":563728,"/size":0,"/vaddr":6443014672,"@id":"EventUnregister"}
 {"/rva":68572,"/size":144,"/vaddr":6442519516,"@id":"GetNextNumberFromList"}
-{"/rva":367976,"/size":1252,"/vaddr":6442818920,"@id":"LsaICLookupSids"}
+{"/rva":367960,"/size":1195,"/vaddr":6442818904,"@id":"LsaICLookupSids"}
 {"/rva":618608,"/size":0,"/vaddr":6443069552,"@id":"NativeLangId"}
-{"/rva":317688,"/size":204,"/vaddr":6442768632,"@id":"PerfpExceptionHandler"}
+{"/rva":317672,"/size":48,"/vaddr":6442768616,"@id":"PerfpExceptionHandler"}
 {"/rva":85552,"/size":16,"/vaddr":6442536496,"@id":"RegEnumKeyExWStub"}
-{"/rva":175936,"/size":0,"/vaddr":6442626880,"@id":"RegLoadKeyA"}
-{"/rva":336048,"/size":256,"/vaddr":6442786992,"@id":"WmipCountedUnicodeToCountedAnsi"}
+{"/rva":175920,"/size":0,"/vaddr":6442626864,"@id":"RegLoadKeyA"}
+{"/rva":336032,"/size":256,"/vaddr":6442786976,"@id":"WmipCountedUnicodeToCountedAnsi"}
 {"/rva":643144,"/size":0,"/vaddr":6443094088,"@id":"__imp_CryptSetKeyParam"}
 {"/rva":450816,"/size":0,"/vaddr":6442901760,"@id":"__imp_RtlLookupElementGenericTable"}
 {"/rva":449664,"/size":0,"/vaddr":6442900608,"@id":"__imp_SetServiceStatus"}

@@ -1,11 +1,13 @@
 {"/rva":510968,"/size":0,"/vaddr":6442961912,"@id":"??_C@_15PEJIGKFD@?$AA?$DN?$AA?$DN?$AA?$AA@"}
 {"/rva":514576,"/size":0,"/vaddr":6442965520,"@id":"??_C@_1FA@NMDPIOEE@?$AA?2?$AA?$HL?$AA3?$AA6?$AAB?$AAB?$AAB?$AA7?$AA4?$AA5?$AA?9?$AA0?$AA9?$AA9?$AA9?$AA?9?$AA4?$AAF?$AAD?$AA8?$AA?9?$AAA?$AA5?$AA3?$AA8?$AA?9?$AA4?$AAD?$AA4?$AAD?$AA8?$AA4@"}
+{"/procedure_size":356,"/rva":17164,"/size":356,"/vaddr":6442468108,"@id":"CLoadMsi::CLoadMsi"}
 {"/rva":458696,"/size":0,"/vaddr":6442909640,"@id":"CloseValue"}
-{"/rva":88928,"/size":260,"/vaddr":6442539872,"@id":"CryptDestroyKeyStub"}
+{"/rva":88928,"/size":16,"/vaddr":6442539872,"@id":"CryptDestroyKeyStub"}
 {"/rva":87952,"/size":0,"/vaddr":6442538896,"@id":"CryptExportKey"}
-{"/rva":303680,"/size":352,"/vaddr":6442754624,"@id":"ElfReadEventLogA"}
-{"/rva":174656,"/size":16,"/vaddr":6442625600,"@id":"LsaDeleteStub"}
+{"/rva":303664,"/size":316,"/vaddr":6442754608,"@id":"ElfReadEventLogA"}
+{"/rva":174640,"/size":16,"/vaddr":6442625584,"@id":"LsaDeleteStub"}
 {"/rva":96992,"/size":0,"/vaddr":6442547936,"@id":"PREGISTRY_SERVER_NAME_unbind"}
+{"/procedure_size":455,"/rva":316980,"/size":455,"/vaddr":6442767924,"@id":"PerflibRename004File"}
 {"/rva":505176,"/size":0,"/vaddr":6442956120,"@id":"WPP_ThisDir_CTLGUID_PerfLib"}
 {"/rva":543024,"/size":0,"/vaddr":6442993968,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcrypt_dll"}
 {"/rva":643688,"/size":0,"/vaddr":6443094632,"@id":"__imp_CredFindBestCredentialW"}

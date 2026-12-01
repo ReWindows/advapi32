@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":228224,"/size":32,"@id":"BuildImpersonateTrusteeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228208,"/size":32,"@id":"BuildImpersonateTrusteeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86000,"/size":192,"@id":"CloseCodeAuthzLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89648,"/size":16,"@id":"DeleteAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183024,"/size":128,"@id":"LsaGetSystemAccessAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178560,"/size":16,"@id":"ProcessIdleTasksW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183008,"/size":85,"@id":"LsaGetSystemAccessAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178544,"/size":16,"@id":"ProcessIdleTasksW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88880,"/size":32,"@id":"SaferpGenericTableAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59280,"/size":128,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83648,"/size":624,"@id":"_DllInitialize"}

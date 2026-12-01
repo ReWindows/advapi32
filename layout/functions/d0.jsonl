@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195532,"/size":120,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246144,"/size":32,"@id":"BaseRegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195516,"/size":120,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246128,"/size":32,"@id":"BaseRegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83568,"/size":80,"@id":"DllInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106224,"/size":16,"@id":"GetSecurityDescriptorOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17628,"/size":178,"@id":"PerflibFindCounterFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105520,"/size":144,"@id":"RegCreateKeyTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170592,"/size":112,"@id":"RemoveUsersFromEncryptedFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170576,"/size":112,"@id":"RemoveUsersFromEncryptedFile"}

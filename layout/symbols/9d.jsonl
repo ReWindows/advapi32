@@ -1,12 +1,12 @@
 {"/rva":508088,"/size":0,"/vaddr":6442959032,"@id":"??_C@_1BA@PCOPGGCI@?$AAH?$AAa?$AAs?$AAh?$AAA?$AAl?$AAg?$AA?$AA@"}
 {"/rva":617360,"/size":0,"/vaddr":6443068304,"@id":"?gpfnMsiProvideComponentFromDescriptor@@3P6AIPEBGPEAGPEAK2@ZEA"}
 {"/rva":15876,"/size":268,"/vaddr":6442466820,"@id":"BaseRegGetUserPrefixLength"}
-{"/rva":174304,"/size":16,"/vaddr":6442625248,"@id":"GetDynamicTimeZoneInformationEffectiveYearsStub"}
+{"/rva":174288,"/size":16,"/vaddr":6442625232,"@id":"GetDynamicTimeZoneInformationEffectiveYearsStub"}
 {"/rva":108080,"/size":16,"/vaddr":6442559024,"@id":"GetSecurityDescriptorControlStub"}
 {"/rva":86192,"/size":32,"/vaddr":6442537136,"@id":"IsTextUnicode"}
 {"/rva":39820,"/size":124,"/vaddr":6442490764,"@id":"LsaClose"}
 {"/rva":84320,"/size":112,"/vaddr":6442535264,"@id":"MartaDllInitialize"}
-{"/rva":175776,"/size":16,"/vaddr":6442626720,"@id":"RegDeleteTreeWStub"}
+{"/rva":175760,"/size":16,"/vaddr":6442626704,"@id":"RegDeleteTreeWStub"}
 {"/rva":575366,"/size":0,"/vaddr":6443026310,"@id":"SystemFunction001"}
 {"/rva":613424,"/size":0,"/vaddr":6443064368,"@id":"__hmod__api_ms_win_devices_config_l1_1_1_dll"}
 {"/rva":451000,"/size":0,"/vaddr":6442901944,"@id":"__imp_RtlDosPathNameToNtPathName_U"}

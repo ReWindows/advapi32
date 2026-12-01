@@ -1,12 +1,13 @@
 {"/rva":489520,"/size":0,"/vaddr":6442940464,"@id":"??_C@_1HG@GFIGAPAF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":619832,"/size":0,"/vaddr":6443070776,"@id":"?g_getsockopt@@3P6AH_KHHPEADPEAH@ZEA"}
-{"/rva":172288,"/size":16,"/vaddr":6442623232,"@id":"AuditEnumeratePerUserPolicyStub"}
-{"/rva":174480,"/size":16,"/vaddr":6442625424,"@id":"IsTokenRestrictedStub"}
-{"/rva":265664,"/size":144,"/vaddr":6442716608,"@id":"ObjectCloseAuditAlarmA"}
+{"/rva":172272,"/size":16,"/vaddr":6442623216,"@id":"AuditEnumeratePerUserPolicyStub"}
+{"/rva":174464,"/size":16,"/vaddr":6442625408,"@id":"IsTokenRestrictedStub"}
+{"/procedure_size":28,"/rva":185251,"/size":28,"/vaddr":6442636195,"@id":"LsaQueryCAPs$filt$0"}
+{"/rva":265648,"/size":144,"/vaddr":6442716592,"@id":"ObjectCloseAuditAlarmA"}
 {"/rva":86608,"/size":224,"/vaddr":6442537552,"@id":"PLSAPR_SERVER_NAME_bind"}
 {"/rva":86832,"/size":80,"/vaddr":6442537776,"@id":"RegEnumValueWStub"}
 {"/rva":576380,"/size":0,"/vaddr":6443027324,"@id":"SystemFunction025"}
-{"/rva":330928,"/size":480,"/vaddr":6442781872,"@id":"WmiFileHandleToInstanceNameW"}
+{"/rva":330912,"/size":480,"/vaddr":6442781856,"@id":"WmiFileHandleToInstanceNameW"}
 {"/rva":643880,"/size":0,"/vaddr":6443094824,"@id":"__imp_CredEnumerateA"}
 {"/rva":450040,"/size":0,"/vaddr":6442900984,"@id":"__imp_OpenServiceA"}
 {"/rva":451504,"/size":0,"/vaddr":6442902448,"@id":"__imp_RtlReleaseSRWLockExclusive"}

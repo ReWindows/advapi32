@@ -1,10 +1,11 @@
 {"/rva":465120,"/size":0,"/vaddr":6442916064,"@id":"??_C@_1BM@FBFHHHJN@?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr?$AAO?$AAr?$AAd?$AAe?$AAr?$AA?$AA@"}
 {"/rva":100592,"/size":32,"/vaddr":6442551536,"@id":"CheckForHiberboot"}
 {"/rva":85304,"/size":72,"/vaddr":6442536248,"@id":"CodeAuthzGuidIdentsEntireTableFree"}
-{"/rva":173408,"/size":16,"/vaddr":6442624352,"@id":"CredIsProtectedAStub"}
+{"/rva":173392,"/size":16,"/vaddr":6442624336,"@id":"CredIsProtectedAStub"}
 {"/rva":566172,"/size":0,"/vaddr":6443017116,"@id":"I_ScPnPGetServiceName"}
-{"/rva":174640,"/size":0,"/vaddr":6442625584,"@id":"LsaCreateSecret#1"}
-{"/rva":176224,"/size":16,"/vaddr":6442627168,"@id":"SetSecurityDescriptorRMControlStub"}
+{"/rva":174624,"/size":0,"/vaddr":6442625568,"@id":"LsaCreateSecret#1"}
+{"/rva":176208,"/size":16,"/vaddr":6442627152,"@id":"SetSecurityDescriptorRMControlStub"}
+{"/procedure_size":275,"/rva":349296,"/size":275,"/vaddr":6442800240,"@id":"WctCalibrateWFSOSyscallNumber"}
 {"/rva":114786,"/size":0,"/vaddr":6442565730,"@id":"__guard_ss_verify_failure_r10"}
 {"/rva":448864,"/size":0,"/vaddr":6442899808,"@id":"__imp_CreateWellKnownSid"}
 {"/rva":447128,"/size":0,"/vaddr":6442898072,"@id":"__imp_SearchPathW"}

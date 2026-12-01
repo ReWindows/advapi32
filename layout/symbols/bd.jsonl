@@ -1,6 +1,8 @@
 {"/rva":503476,"/size":0,"/vaddr":6442954420,"@id":"??_C@_15HNHIJDOI@?$AAK?$AAW?$AA?$AA@"}
-{"/rva":174096,"/size":0,"/vaddr":6442625040,"@id":"CryptSetProviderExA"}
-{"/rva":286240,"/size":1596,"/vaddr":6442737184,"@id":"GetOperandValue"}
+{"/rva":174080,"/size":0,"/vaddr":6442625024,"@id":"CryptSetProviderExA"}
+{"/procedure_size":28,"/rva":300968,"/size":28,"/vaddr":6442751912,"@id":"ElfBackupEventLogFileA$filt$0"}
+{"/rva":286224,"/size":1596,"/vaddr":6442737168,"@id":"GetOperandValue"}
+{"/procedure_size":28,"/rva":373363,"/size":28,"/vaddr":6442824307,"@id":"LsaQuerySecret_Old$filt$0"}
 {"/rva":57060,"/size":148,"/vaddr":6442508004,"@id":"PerflibciOpenKey"}
 {"/rva":451640,"/size":0,"/vaddr":6442902584,"@id":"__imp_NtQueryMutant"}
 {"/rva":451352,"/size":0,"/vaddr":6442902296,"@id":"__imp_RtlDeleteBoundaryDescriptor"}

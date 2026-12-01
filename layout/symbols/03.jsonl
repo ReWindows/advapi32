@@ -5,13 +5,13 @@
 {"/rva":465064,"/size":0,"/vaddr":6442916008,"@id":"??_C@_1DG@KCMEDP@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAU?$AAn?$AAi?$AAq?$AAu?$AAe?$AAA?$AAc?$AAc?$AAe?$AAs?$AAs?$AAi?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AA?$AA@"}
 {"/rva":616256,"/size":0,"/vaddr":6443067200,"@id":"?handles@?1??PerfpInstallationMutexHandles@@9@9"}
 {"/rva":78780,"/size":228,"/vaddr":6442529724,"@id":"CodeAuthzpGetTokenInformation"}
-{"/rva":173600,"/size":0,"/vaddr":6442624544,"@id":"CredReadDomainCredentialsW"}
+{"/rva":173584,"/size":0,"/vaddr":6442624528,"@id":"CredReadDomainCredentialsW"}
 {"/rva":89488,"/size":0,"/vaddr":6442540432,"@id":"CryptAcquireContextW"}
-{"/rva":173888,"/size":0,"/vaddr":6442624832,"@id":"CryptDuplicateHash"}
+{"/rva":173872,"/size":0,"/vaddr":6442624816,"@id":"CryptDuplicateHash"}
 {"/rva":94324,"/size":60,"/vaddr":6442545268,"@id":"ElfDestroyReconnectionInfo"}
 {"/rva":565765,"/size":0,"/vaddr":6443016709,"@id":"GetTraceEnableLevel"}
 {"/rva":112240,"/size":16,"/vaddr":6442563184,"@id":"I_ScReparseServiceDatabase"}
-{"/rva":327072,"/size":0,"/vaddr":6442778016,"@id":"MIDL_user_free"}
+{"/rva":327056,"/size":0,"/vaddr":6442778000,"@id":"MIDL_user_free"}
 {"/rva":575640,"/size":0,"/vaddr":6443026584,"@id":"SystemFunction007"}
 {"/rva":643576,"/size":0,"/vaddr":6443094520,"@id":"__imp_CryptCATAdminEnumCatalogFromHash"}
 {"/rva":448072,"/size":0,"/vaddr":6442899016,"@id":"__imp_GetPriorityClass"}

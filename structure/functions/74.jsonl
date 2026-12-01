@@ -2,3 +2,4 @@
 {"@id":"GetManagedApplicationCategories","symbol_ids":["GetManagedApplicationCategories"]}
 {"@id":"SetSecurityDescriptorOwner","symbol_ids":["SetSecurityDescriptorOwner","SetSecurityDescriptorOwnerStub"]}
 {"@id":"SetServiceObjectSecurity","symbol_ids":["SetServiceObjectSecurity","SetServiceObjectSecurityStub"]}
+{"@id":"WidenProcName","symbol_ids":["WidenProcName"]}

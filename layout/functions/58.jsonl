@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223988,"/size":356,"@id":"AiVerifyTrustedPublisherPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361912,"/size":248,"@id":"BaseRegGetUserAndMachineClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226272,"/size":192,"@id":"GetInheritanceSourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223972,"/size":356,"@id":"AiVerifyTrustedPublisherPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361896,"/size":248,"@id":"BaseRegGetUserAndMachineClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116003,"/size":28,"@id":"ElfRegisterEventSourceW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226256,"/size":192,"@id":"GetInheritanceSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32052,"/size":44,"@id":"LeaveWaitSddlSidLookup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372104,"/size":148,"@id":"LsaRemoveAccountRights#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175648,"/size":16,"@id":"QueryServiceConfigA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372088,"/size":119,"@id":"LsaRemoveAccountRights#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175632,"/size":16,"@id":"QueryServiceConfigA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90448,"/size":16,"@id":"RegNotifyChangeKeyValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56528,"/size":224,"@id":"StringCchCopyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111397,"/size":12,"@id":"__imp_load_CryptDuplicateKey"}

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24168,"/size":104,"@id":"?To_SECL_BLOB_A@@YAKPEAXPEAU_SECL_BLOB@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173472,"/size":16,"@id":"CredProfileLoadedEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228528,"/size":32,"@id":"GetMultipleTrusteeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316836,"/size":616,"@id":"WPP_SF_sS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24168,"/size":100,"@id":"?To_SECL_BLOB_A@@YAKPEAXPEAU_SECL_BLOB@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173456,"/size":16,"@id":"CredProfileLoadedEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228512,"/size":32,"@id":"GetMultipleTrusteeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114956,"/size":28,"@id":"LsaManageSidNameMapping$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316820,"/size":160,"@id":"WPP_SF_sS"}

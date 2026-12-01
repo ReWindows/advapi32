@@ -1,11 +1,11 @@
 {"/rva":457284,"/size":0,"/vaddr":6442908228,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD?$AA?$AA@"}
 {"/rva":458312,"/size":0,"/vaddr":6442909256,"@id":"??_C@_1CI@JLLFEFFG@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAt?$AAy?$AA?$AA@"}
-{"/rva":173056,"/size":0,"/vaddr":6442624000,"@id":"CreateServiceW"}
+{"/rva":173040,"/size":0,"/vaddr":6442623984,"@id":"CreateServiceW"}
 {"/rva":511904,"/size":0,"/vaddr":6442962848,"@id":"LegalAttributeChar"}
-{"/rva":372104,"/size":148,"/vaddr":6442823048,"@id":"LsaRemoveAccountRights"}
+{"/rva":372088,"/size":119,"/vaddr":6442823032,"@id":"LsaRemoveAccountRights"}
 {"/rva":617584,"/size":0,"/vaddr":6443068528,"@id":"PMCritSectInitialized"}
-{"/rva":205760,"/size":400,"/vaddr":6442656704,"@id":"SaferIdentifyLevel2"}
-{"/rva":214704,"/size":1496,"/vaddr":6442665648,"@id":"SaferiPopulateDefaultsInRegistry"}
+{"/rva":205744,"/size":400,"/vaddr":6442656688,"@id":"SaferIdentifyLevel2"}
+{"/rva":214688,"/size":1496,"/vaddr":6442665632,"@id":"SaferiPopulateDefaultsInRegistry"}
 {"/rva":575550,"/size":0,"/vaddr":6443026494,"@id":"SystemFunction005"}
 {"/rva":576468,"/size":0,"/vaddr":6443027412,"@id":"SystemFunction027"}
 {"/rva":644040,"/size":0,"/vaddr":6443094984,"@id":"__imp_LookupAccountSidLocalA"}

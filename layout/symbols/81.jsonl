@@ -1,11 +1,12 @@
 {"/rva":456416,"/size":0,"/vaddr":6442907360,"@id":"??_C@_0BI@DFKBFLJE@GetProcessWindowStation?$AA@"}
 {"/rva":514456,"/size":0,"/vaddr":6442965400,"@id":"??_C@_1O@BDGOHPEN@?$AAl?$AAs?$AAa?$AAc?$AAa?$AAp?$AA?$AA@"}
-{"/rva":180316,"/size":148,"/vaddr":6442631260,"@id":"AuditpUnicodeToAnsi"}
-{"/rva":228368,"/size":128,"/vaddr":6442679312,"@id":"BuildTrusteeWithObjectsAndSidW"}
+{"/rva":180300,"/size":148,"/vaddr":6442631244,"@id":"AuditpUnicodeToAnsi"}
+{"/rva":228352,"/size":128,"/vaddr":6442679296,"@id":"BuildTrusteeWithObjectsAndSidW"}
 {"/rva":566521,"/size":0,"/vaddr":6443017465,"@id":"I_ScSendTSMessage"}
 {"/rva":87728,"/size":0,"/vaddr":6442538672,"@id":"IsValidSid"}
-{"/rva":343812,"/size":124,"/vaddr":6442794756,"@id":"WmipProcessEventBuffer"}
-{"/rva":378808,"/size":204,"/vaddr":6442829752,"@id":"Wow64NtQueryValueKey"}
+{"/procedure_size":571,"/rva":318232,"/size":571,"/vaddr":6442769176,"@id":"ReportError"}
+{"/rva":343796,"/size":124,"/vaddr":6442794740,"@id":"WmipProcessEventBuffer"}
+{"/rva":378792,"/size":204,"/vaddr":6442829736,"@id":"Wow64NtQueryValueKey"}
 {"/rva":578680,"/size":0,"/vaddr":6443029624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":446920,"/size":0,"/vaddr":6442897864,"@id":"__imp_CreateFileW"}
 {"/rva":617552,"/size":0,"/vaddr":6443068496,"@id":"g_ProviderTree"}

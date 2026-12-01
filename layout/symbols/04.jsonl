@@ -1,10 +1,11 @@
 {"/rva":456360,"/size":0,"/vaddr":6442907304,"@id":"??_C@_0BK@DEKFELLI@GetUserObjectInformationW?$AA@"}
 {"/rva":474720,"/size":0,"/vaddr":6442925664,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI?$AA?$AA@"}
 {"/rva":460528,"/size":0,"/vaddr":6442911472,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?$AA@"}
-{"/rva":353480,"/size":276,"/vaddr":6442804424,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
+{"/rva":353464,"/size":276,"/vaddr":6442804408,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
 {"/rva":86928,"/size":0,"/vaddr":6442537872,"@id":"AllocateAndInitializeSid"}
-{"/rva":275840,"/size":176,"/vaddr":6442726784,"@id":"ConvertStringSDToSDRootDomainA"}
-{"/rva":174688,"/size":0,"/vaddr":6442625632,"@id":"LsaEnumerateAccountsWithUserRight#1"}
+{"/rva":275824,"/size":176,"/vaddr":6442726768,"@id":"ConvertStringSDToSDRootDomainA"}
+{"/rva":174672,"/size":0,"/vaddr":6442625616,"@id":"LsaEnumerateAccountsWithUserRight#1"}
+{"/procedure_size":40,"/rva":186065,"/size":40,"/vaddr":6442637009,"@id":"LsaSetCAPs$fin$1"}
 {"/rva":100032,"/size":16,"/vaddr":6442550976,"@id":"QueryServiceStatusStub"}
 {"/rva":58000,"/size":640,"/vaddr":6442508944,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
 {"/rva":643696,"/size":0,"/vaddr":6443094640,"@id":"__imp_CredIsMarshaledCredentialW"}

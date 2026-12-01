@@ -1,7 +1,9 @@
 {"/rva":457332,"/size":0,"/vaddr":6442908276,"@id":"??_C@_15CMNDMIPI@?$AAR?$AAA?$AA?$AA@"}
-{"/rva":187856,"/size":208,"/vaddr":6442638800,"@id":"LsaEnumerateTrustedDomainsEx"}
-{"/rva":314728,"/size":392,"/vaddr":6442765672,"@id":"PerfpThrottleError"}
-{"/rva":176000,"/size":0,"/vaddr":6442626944,"@id":"RegOpenUserClassesRoot"}
+{"/procedure_size":28,"/rva":372060,"/size":28,"/vaddr":6442823004,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
+{"/rva":187840,"/size":172,"/vaddr":6442638784,"@id":"LsaEnumerateTrustedDomainsEx"}
+{"/procedure_size":40,"/rva":182357,"/size":40,"/vaddr":6442633301,"@id":"LsaGetAppliedCAPIDs$fin$1"}
+{"/rva":314712,"/size":392,"/vaddr":6442765656,"@id":"PerfpThrottleError"}
+{"/rva":175984,"/size":0,"/vaddr":6442626928,"@id":"RegOpenUserClassesRoot"}
 {"/rva":576965,"/size":0,"/vaddr":6443027909,"@id":"SystemFunction041"}
 {"/rva":451952,"/size":0,"/vaddr":6442902896,"@id":"__guard_check_icall_fptr"}
 {"/rva":448608,"/size":0,"/vaddr":6442899552,"@id":"__imp_CloseTrace"}

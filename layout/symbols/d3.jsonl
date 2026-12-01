@@ -1,10 +1,11 @@
 {"/rva":503380,"/size":0,"/vaddr":6442954324,"@id":"??_C@_15JMMBCOHI@?$AAW?$AAO?$AA?$AA@"}
 {"/rva":514832,"/size":0,"/vaddr":6442965776,"@id":"??_C@_1BI@PJOGKDFE@?$AA?2?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAS?$AAh?$AAo?$AAw?$AA?$AA@"}
-{"/rva":173680,"/size":0,"/vaddr":6442624624,"@id":"CredUnprotectW"}
+{"/rva":173664,"/size":0,"/vaddr":6442624608,"@id":"CredUnprotectW"}
+{"/procedure_size":34,"/rva":116031,"/size":34,"/vaddr":6442566975,"@id":"ElfReportEventW$filt$0"}
 {"/rva":99632,"/size":16,"/vaddr":6442550576,"@id":"GetAceStub"}
 {"/rva":106672,"/size":240,"/vaddr":6442557616,"@id":"LsaManageSidNameMapping"}
-{"/rva":271872,"/size":240,"/vaddr":6442722816,"@id":"NpGetUserName"}
-{"/rva":309512,"/size":436,"/vaddr":6442760456,"@id":"PerflibciFindOutputInstance"}
+{"/rva":271856,"/size":240,"/vaddr":6442722800,"@id":"NpGetUserName"}
+{"/rva":309496,"/size":436,"/vaddr":6442760440,"@id":"PerflibciFindOutputInstance"}
 {"/rva":99696,"/size":0,"/vaddr":6442550640,"@id":"SetNamedSecurityInfoW"}
 {"/rva":114452,"/size":92,"/vaddr":6442565396,"@id":"__GSHandlerCheckCommon"}
 {"/rva":448720,"/size":0,"/vaddr":6442899664,"@id":"__imp_AuditQueryPerUserPolicy"}

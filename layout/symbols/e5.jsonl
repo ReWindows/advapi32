@@ -3,8 +3,8 @@
 {"/rva":513544,"/size":0,"/vaddr":6442964488,"@id":"??_C@_1O@GONJGFOA@?$AAS?$AAH?$AAA?$AAR?$AAE?$AAD?$AA?$AA@"}
 {"/rva":79008,"/size":328,"/vaddr":6442529952,"@id":"CodeAuthzpImmediateReloadCacheTables"}
 {"/rva":88528,"/size":16,"/vaddr":6442539472,"@id":"CryptDestroyHashStub"}
-{"/rva":174352,"/size":0,"/vaddr":6442625296,"@id":"GetServiceDisplayNameW"}
-{"/rva":272920,"/size":1064,"/vaddr":6442723864,"@id":"SddlpGetRootDomainSid"}
+{"/rva":174336,"/size":0,"/vaddr":6442625280,"@id":"GetServiceDisplayNameW"}
+{"/rva":272904,"/size":1064,"/vaddr":6442723848,"@id":"SddlpGetRootDomainSid"}
 {"/rva":578720,"/size":0,"/vaddr":6443029664,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
 {"/rva":448224,"/size":0,"/vaddr":6442899168,"@id":"__imp_RegCreateKeyExA"}
 {"/rva":111541,"/size":12,"/vaddr":6442562485,"@id":"__imp_load_CryptDuplicateHash"}
