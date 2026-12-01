@@ -1,5 +1,5 @@
-{"/rva":521684,"/size":0,"/vaddr":6442972628,"@id":"??_C@_13EFKPHINO@?$AA?$EA@"}
-{"/rva":513368,"/size":0,"/vaddr":6442964312,"@id":"??_C@_15CBONDBCJ@?$AAC?$AAI@"}
+{"/rva":521668,"/size":0,"/vaddr":6442972612,"@id":"??_C@_13EFKPHINO@?$AA?$EA@"}
+{"/rva":513352,"/size":0,"/vaddr":6442964296,"@id":"??_C@_15CBONDBCJ@?$AAC?$AAI@"}
 {"/rva":314904,"/size":476,"/vaddr":6442765848,"@id":"?PerflibciFindOutputInstance@@YAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAUPERFLIBCI_MULTI_INSTS@@PEAU_PERF_INSTANCE_HEADER@@PEAU_PERF_COUNTER_DATA@@KH@Z"}
 {"/rva":106656,"/size":48,"/vaddr":6442557600,"@id":"CloseEventLog"}
 {"/rva":178016,"/size":16,"/vaddr":6442628960,"@id":"CryptEnumProvidersAStub"}
@@ -10,8 +10,8 @@
 {"/rva":621752,"/size":0,"/vaddr":6443072696,"@id":"__hmod__api_ms_win_security_credentials_l2_1_0_dll"}
 {"/rva":651456,"/size":0,"/vaddr":6443102400,"@id":"__imp_CryptDuplicateKey"}
 {"/rva":651560,"/size":0,"/vaddr":6443102504,"@id":"__imp_CryptGetUserKey"}
-{"/rva":457760,"/size":0,"/vaddr":6442908704,"@id":"__imp_DuplicateToken"}
-{"/rva":458048,"/size":0,"/vaddr":6442908992,"@id":"__imp_IsValidSid"}
+{"/rva":457776,"/size":0,"/vaddr":6442908720,"@id":"__imp_DuplicateToken"}
+{"/rva":458064,"/size":0,"/vaddr":6442909008,"@id":"__imp_IsValidSid"}
 {"/rva":117537,"/size":18,"/vaddr":6442568481,"@id":"__imp_load_BCryptCloseAlgorithmProvider"}
 {"/rva":115891,"/size":18,"/vaddr":6442566835,"@id":"__imp_load_CryptSetProviderA"}
-{"/rva":453632,"/size":0,"/vaddr":6442904576,"@id":"conn_functions"}
+{"/rva":453648,"/size":0,"/vaddr":6442904592,"@id":"conn_functions"}

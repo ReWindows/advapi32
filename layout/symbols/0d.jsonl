@@ -1,4 +1,4 @@
-{"/rva":518624,"/size":0,"/vaddr":6442969568,"@id":"??_C@_1JK@FHCLLANF@?$AA?$CF?$AAH?$AAK?$AAE?$AAY?$AA_?$AAL?$AAO?$AAC?$AAA?$AAL?$AA_?$AAM?$AAA?$AAC@"}
+{"/rva":518608,"/size":0,"/vaddr":6442969552,"@id":"??_C@_1JK@FHCLLANF@?$AA?$CF?$AAH?$AAK?$AAE?$AAY?$AA_?$AAL?$AAO?$AAC?$AAA?$AAL?$AA_?$AAM?$AAA?$AAC@"}
 {"/rva":176480,"/size":16,"/vaddr":6442627424,"@id":"AuditQuerySecurityStub"}
 {"/rva":114208,"/size":48,"/vaddr":6442565152,"@id":"BuildExplicitAccessWithNameW"}
 {"/rva":178208,"/size":16,"/vaddr":6442629152,"@id":"CryptSetProviderExWStub"}
@@ -8,10 +8,10 @@
 {"/rva":89728,"/size":0,"/vaddr":6442540672,"@id":"QueryServiceConfigW"}
 {"/rva":302320,"/size":128,"/vaddr":6442753264,"@id":"RtlStringCchPrintfW"}
 {"/rva":180464,"/size":16,"/vaddr":6442631408,"@id":"SetSecurityAccessMaskStub"}
-{"/rva":459712,"/size":0,"/vaddr":6442910656,"@id":"__imp_NtTraceControl"}
-{"/rva":458552,"/size":0,"/vaddr":6442909496,"@id":"__imp_QueryServiceObjectSecurity"}
-{"/rva":456840,"/size":0,"/vaddr":6442907784,"@id":"__imp_RegOpenKeyExA"}
-{"/rva":457088,"/size":0,"/vaddr":6442908032,"@id":"__imp_RegSetKeySecurity"}
-{"/rva":459144,"/size":0,"/vaddr":6442910088,"@id":"__imp_RtlConvertSidToUnicodeString"}
-{"/rva":459056,"/size":0,"/vaddr":6442910000,"@id":"__imp__vsnprintf"}
-{"/rva":468576,"/size":0,"/vaddr":6442919520,"@id":"pszRegDockingState"}
+{"/rva":459728,"/size":0,"/vaddr":6442910672,"@id":"__imp_NtTraceControl"}
+{"/rva":458568,"/size":0,"/vaddr":6442909512,"@id":"__imp_QueryServiceObjectSecurity"}
+{"/rva":456856,"/size":0,"/vaddr":6442907800,"@id":"__imp_RegOpenKeyExA"}
+{"/rva":457104,"/size":0,"/vaddr":6442908048,"@id":"__imp_RegSetKeySecurity"}
+{"/rva":459160,"/size":0,"/vaddr":6442910104,"@id":"__imp_RtlConvertSidToUnicodeString"}
+{"/rva":459072,"/size":0,"/vaddr":6442910016,"@id":"__imp__vsnprintf"}
+{"/rva":468592,"/size":0,"/vaddr":6442919536,"@id":"pszRegDockingState"}

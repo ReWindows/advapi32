@@ -3,9 +3,9 @@
 {"/rva":114144,"/size":16,"/vaddr":6442565088,"@id":"QueryServiceConfig2WStub"}
 {"/rva":206016,"/size":180,"/vaddr":6442656960,"@id":"SaferGetLevelInformation"}
 {"/rva":97896,"/size":220,"/vaddr":6442548840,"@id":"StringCchCatW"}
-{"/rva":552684,"/size":0,"/vaddr":6443003628,"@id":"__DELAY_IMPORT_DESCRIPTOR_USER32_dll"}
-{"/rva":460304,"/size":0,"/vaddr":6442911248,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
-{"/rva":459136,"/size":0,"/vaddr":6442910080,"@id":"__imp_RtlSubAuthorityCountSid"}
-{"/rva":474400,"/size":0,"/vaddr":6442925344,"@id":"__sz_USER32_dll"}
+{"/rva":552668,"/size":0,"/vaddr":6443003612,"@id":"__DELAY_IMPORT_DESCRIPTOR_USER32_dll"}
+{"/rva":460320,"/size":0,"/vaddr":6442911264,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
+{"/rva":459152,"/size":0,"/vaddr":6442910096,"@id":"__imp_RtlSubAuthorityCountSid"}
+{"/rva":474416,"/size":0,"/vaddr":6442925360,"@id":"__sz_USER32_dll"}
 {"/rva":623496,"/size":0,"/vaddr":6443074440,"@id":"g_pAdminSid"}
 {"/rva":623512,"/size":0,"/vaddr":6443074456,"@id":"g_pServiceSid"}

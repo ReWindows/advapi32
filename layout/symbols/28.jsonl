@@ -1,5 +1,5 @@
-{"/rva":515304,"/size":0,"/vaddr":6442966248,"@id":"??_C@_0CH@GMKANLFA@Unable?5to?5load?5client?5dll?0?5erro@"}
-{"/rva":516360,"/size":0,"/vaddr":6442967304,"@id":"??_C@_17FLPEJEEO@?$PP?$PP?$AA?$AN?$AA?6@"}
+{"/rva":515288,"/size":0,"/vaddr":6442966232,"@id":"??_C@_0CH@GMKANLFA@Unable?5to?5load?5client?5dll?0?5erro@"}
+{"/rva":516344,"/size":0,"/vaddr":6442967288,"@id":"??_C@_17FLPEJEEO@?$PP?$PP?$AA?$AN?$AA?6@"}
 {"/rva":176288,"/size":16,"/vaddr":6442627232,"@id":"AddAuditAccessObjectAceStub"}
 {"/rva":109552,"/size":0,"/vaddr":6442560496,"@id":"AuditQuerySystemPolicy"}
 {"/rva":234512,"/size":32,"/vaddr":6442685456,"@id":"BuildImpersonateTrusteeW"}
@@ -8,6 +8,6 @@
 {"/rva":178336,"/size":0,"/vaddr":6442629280,"@id":"EnumDynamicTimeZoneInformation"}
 {"/rva":369820,"/size":152,"/vaddr":6442820764,"@id":"LsapDsMarshalAuthInfo"}
 {"/procedure_size":72,"/rva":324256,"/size":72,"/vaddr":6442775200,"@id":"PerfpUnlockExtObject"}
-{"/rva":457976,"/size":0,"/vaddr":6442908920,"@id":"__imp_IsWellKnownSid"}
-{"/rva":456304,"/size":0,"/vaddr":6442907248,"@id":"__imp_RegOpenKeyExInternalA"}
-{"/rva":456504,"/size":0,"/vaddr":6442907448,"@id":"__imp_UuidToStringW"}
+{"/rva":457992,"/size":0,"/vaddr":6442908936,"@id":"__imp_IsWellKnownSid"}
+{"/rva":456320,"/size":0,"/vaddr":6442907264,"@id":"__imp_RegOpenKeyExInternalA"}
+{"/rva":456520,"/size":0,"/vaddr":6442907464,"@id":"__imp_UuidToStringW"}
