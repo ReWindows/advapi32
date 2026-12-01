@@ -1,7 +1,7 @@
 {"/rva":353428,"/size":36,"/vaddr":6442804372,"@id":"??1last_error_context@wil@@QEAA@XZ"}
-{"/rva":560768,"/size":0,"/vaddr":6443011712,"@id":"??_C@_1BC@MMHPLDLC@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAt?$AAe@"}
-{"/rva":563720,"/size":0,"/vaddr":6443014664,"@id":"??_C@_1BE@JFNOEEFJ@?$AAU?$AAn?$AAt?$AAr?$AAu?$AAs?$AAt?$AAe?$AAd@"}
-{"/rva":545376,"/size":0,"/vaddr":6442996320,"@id":"?ExtPath@@3QBGB"}
+{"/rva":560720,"/size":0,"/vaddr":6443011664,"@id":"??_C@_1BC@MMHPLDLC@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAt?$AAe@"}
+{"/rva":563672,"/size":0,"/vaddr":6443014616,"@id":"??_C@_1BE@JFNOEEFJ@?$AAU?$AAn?$AAt?$AAr?$AAu?$AAs?$AAt?$AAe?$AAd@"}
+{"/rva":545328,"/size":0,"/vaddr":6442996272,"@id":"?ExtPath@@3QBGB"}
 {"/rva":271744,"/size":0,"/vaddr":6442722688,"@id":"ControlServiceExA"}
 {"/rva":272144,"/size":0,"/vaddr":6442723088,"@id":"CredFindBestCredentialW"}
 {"/rva":274112,"/size":16,"/vaddr":6442725056,"@id":"LsaICLookupSidsStub"}
@@ -10,7 +10,7 @@
 {"/rva":202832,"/size":0,"/vaddr":6442653776,"@id":"OpenSCManagerW"}
 {"/rva":165808,"/size":0,"/vaddr":6442616752,"@id":"RegCloseKey"}
 {"/rva":233216,"/size":176,"/vaddr":6442684160,"@id":"RegConnectRegistryExA"}
-{"/procedure_size":74,"/rva":382876,"/size":74,"/vaddr":6442833820,"@id":"RevertThreadPrivilege"}
+{"/procedure_size":74,"/rva":382892,"/size":74,"/vaddr":6442833836,"@id":"RevertThreadPrivilege"}
 {"/rva":729992,"/size":0,"/vaddr":6443180936,"@id":"__imp_CredProfileLoaded"}
-{"/rva":532720,"/size":0,"/vaddr":6442983664,"@id":"__imp_GetCurrentProcessId"}
-{"/rva":535160,"/size":0,"/vaddr":6442986104,"@id":"__imp_memcpy_s"}
+{"/rva":532672,"/size":0,"/vaddr":6442983616,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":535112,"/size":0,"/vaddr":6442986056,"@id":"__imp_memcpy_s"}

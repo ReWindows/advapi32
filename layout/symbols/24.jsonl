@@ -5,5 +5,5 @@
 {"/procedure_size":56,"/rva":194060,"/size":56,"/vaddr":6442645004,"@id":"PerflibciCounterSizeFromCounterType"}
 {"/rva":164164,"/size":780,"/vaddr":6442615108,"@id":"RpcpBindRpc"}
 {"/rva":326528,"/size":64,"/vaddr":6442777472,"@id":"SetEntriesInAuditListA"}
-{"/rva":532008,"/size":0,"/vaddr":6442982952,"@id":"__imp_FindNextFileW"}
-{"/rva":536488,"/size":0,"/vaddr":6442987432,"@id":"__imp_RtlLengthSecurityDescriptor"}
+{"/rva":531960,"/size":0,"/vaddr":6442982904,"@id":"__imp_FindNextFileW"}
+{"/rva":536440,"/size":0,"/vaddr":6442987384,"@id":"__imp_RtlLengthSecurityDescriptor"}

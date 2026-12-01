@@ -1,4 +1,4 @@
-{"/rva":570704,"/size":0,"/vaddr":6443021648,"@id":"??_C@_1M@MAKFBKFH@?$AAh?$AAo?$AAs?$AAt?$AA?1@"}
+{"/rva":570656,"/size":0,"/vaddr":6443021600,"@id":"??_C@_1M@MAKFBKFH@?$AAh?$AAo?$AAs?$AAt?$AA?1@"}
 {"/rva":357876,"/size":192,"/vaddr":6442808820,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
 {"/rva":271552,"/size":0,"/vaddr":6442722496,"@id":"AuditSetPerUserPolicy"}
 {"/rva":197616,"/size":320,"/vaddr":6442648560,"@id":"EVENTLOG_HANDLE_W_bind"}
@@ -8,5 +8,5 @@
 {"/rva":206176,"/size":0,"/vaddr":6442657120,"@id":"SetServiceStatus"}
 {"/rva":214816,"/size":32,"/vaddr":6442665760,"@id":"SetTokenInformationStub"}
 {"/rva":670676,"/size":0,"/vaddr":6443121620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-2"}
-{"/rva":532832,"/size":0,"/vaddr":6442983776,"@id":"__imp_RegGetValueA"}
-{"/rva":536312,"/size":0,"/vaddr":6442987256,"@id":"__imp_RtlAcquireSRWLockShared"}
+{"/rva":532784,"/size":0,"/vaddr":6442983728,"@id":"__imp_RegGetValueA"}
+{"/rva":536264,"/size":0,"/vaddr":6442987208,"@id":"__imp_RtlAcquireSRWLockShared"}

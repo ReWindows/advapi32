@@ -590,6 +590,7 @@ extern "C" {
 // Export: FreeEncryptedFileMetadata (ABI unverified)
 // Export: PREGISTRY_SERVER_NAME_unbind (ABI unverified)
 // Export: _guard_check_icall_nop (ABI unverified)
+// Export: wil_StagingConfig_LogFeatureProcessUsage (ABI unverified)
 // Export: GetEncryptedFileMetadata (ABI unverified)
 // Export: I_ScGetCurrentGroupStateW (ABI unverified)
 // Export: SetEncryptedFileMetadata (ABI unverified)

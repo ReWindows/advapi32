@@ -1,10 +1,10 @@
-{"/rva":571976,"/size":0,"/vaddr":6443022920,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
-{"/rva":557724,"/size":0,"/vaddr":6443008668,"@id":"??_C@_13EFKPHINO@?$AA?$EA@"}
-{"/rva":572868,"/size":0,"/vaddr":6443023812,"@id":"??_C@_15CBONDBCJ@?$AAC?$AAI@"}
+{"/rva":571928,"/size":0,"/vaddr":6443022872,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
+{"/rva":557676,"/size":0,"/vaddr":6443008620,"@id":"??_C@_13EFKPHINO@?$AA?$EA@"}
+{"/rva":572820,"/size":0,"/vaddr":6443023764,"@id":"??_C@_15CBONDBCJ@?$AAC?$AAI@"}
 {"/rva":48416,"/size":544,"/vaddr":6442499360,"@id":"?PerflibciFindOutputInstance@@YAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAUPERFLIBCI_MULTI_INSTS@@PEAU_PERF_INSTANCE_HEADER@@PEAU_PERF_COUNTER_DATA@@KH@Z"}
-{"/rva":428192,"/size":240,"/vaddr":6442879136,"@id":"?WctRemoveEntry@@YA?AV?$unique_ptr@UWCT_ENTRY@@U?$default_delete@UWCT_ENTRY@@@utl@@@utl@@PEAX@Z"}
+{"/rva":428208,"/size":240,"/vaddr":6442879152,"@id":"?WctRemoveEntry@@YA?AV?$unique_ptr@UWCT_ENTRY@@U?$default_delete@UWCT_ENTRY@@@utl@@@utl@@PEAX@Z"}
 {"/rva":359552,"/size":64,"/vaddr":6442810496,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/rva":374960,"/size":80,"/vaddr":6442825904,"@id":"CloseEventLog"}
+{"/rva":374976,"/size":80,"/vaddr":6442825920,"@id":"CloseEventLog"}
 {"/rva":250176,"/size":32,"/vaddr":6442701120,"@id":"CryptEnumProvidersAStub"}
 {"/procedure_size":55,"/rva":22316,"/size":55,"/vaddr":6442473260,"@id":"PerflibciCloseKey"}
 {"/rva":249536,"/size":32,"/vaddr":6442700480,"@id":"QueryAllTracesWStub"}
@@ -13,8 +13,8 @@
 {"/rva":704248,"/size":0,"/vaddr":6443155192,"@id":"__hmod__api_ms_win_security_credentials_l2_1_0_dll"}
 {"/rva":729280,"/size":0,"/vaddr":6443180224,"@id":"__imp_CryptDuplicateKey"}
 {"/rva":729384,"/size":0,"/vaddr":6443180328,"@id":"__imp_CryptGetUserKey"}
-{"/rva":533880,"/size":0,"/vaddr":6442984824,"@id":"__imp_DuplicateToken"}
-{"/rva":533760,"/size":0,"/vaddr":6442984704,"@id":"__imp_IsValidSid"}
+{"/rva":533832,"/size":0,"/vaddr":6442984776,"@id":"__imp_DuplicateToken"}
+{"/rva":533712,"/size":0,"/vaddr":6442984656,"@id":"__imp_IsValidSid"}
 {"/rva":264557,"/size":18,"/vaddr":6442715501,"@id":"__imp_load_BCryptCloseAlgorithmProvider"}
 {"/rva":262944,"/size":18,"/vaddr":6442713888,"@id":"__imp_load_CryptSetProviderA"}
 {"/rva":466984,"/size":0,"/vaddr":6442917928,"@id":"conn_functions"}

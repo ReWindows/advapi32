@@ -1,4 +1,4 @@
-{"/rva":544360,"/size":0,"/vaddr":6442995304,"@id":"??_C@_1BI@INLKPGOJ@?$AAc?$AAe?$AAr?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAe@"}
+{"/rva":544312,"/size":0,"/vaddr":6442995256,"@id":"??_C@_1BI@INLKPGOJ@?$AAc?$AAe?$AAr?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAe@"}
 {"/rva":298236,"/size":180,"/vaddr":6442749180,"@id":"?Install@CEventsBase@@QEAAXKPEBG0@Z"}
 {"/rva":707872,"/size":0,"/vaddr":6443158816,"@id":"?pfnGetProcessWindowStation@@3P6APEAUHWINSTA__@@XZEA"}
 {"/rva":250960,"/size":0,"/vaddr":6442701904,"@id":"AuditSetSystemPolicy"}
@@ -6,11 +6,11 @@
 {"/rva":199952,"/size":20,"/vaddr":6442650896,"@id":"CheckTokenMembershipStub"}
 {"/rva":704352,"/size":0,"/vaddr":6443155296,"@id":"FnSamOpenUser"}
 {"/rva":70208,"/size":244,"/vaddr":6442521152,"@id":"IsSaferDisabled"}
-{"/procedure_size":34,"/rva":453721,"/size":34,"/vaddr":6442904665,"@id":"LockServiceDatabase$filt$0"}
+{"/procedure_size":34,"/rva":453737,"/size":34,"/vaddr":6442904681,"@id":"LockServiceDatabase$filt$0"}
 {"/rva":349360,"/size":160,"/vaddr":6442800304,"@id":"ObjectDeleteAuditAlarmA"}
 {"/procedure_size":2407,"/rva":15696,"/size":2407,"/vaddr":6442466640,"@id":"PerflibciBuildProvider"}
 {"/rva":301776,"/size":156,"/vaddr":6442752720,"@id":"SetInformationCodeAuthzPolicyW"}
 {"/rva":668903,"/size":0,"/vaddr":6443119847,"@id":"TraceEvent"}
-{"/rva":389280,"/size":104,"/vaddr":6442840224,"@id":"WPP_SF_qqd"}
-{"/rva":536632,"/size":0,"/vaddr":6442987576,"@id":"__imp_RtlDeleteCriticalSection"}
+{"/rva":389296,"/size":104,"/vaddr":6442840240,"@id":"WPP_SF_qqd"}
+{"/rva":536584,"/size":0,"/vaddr":6442987528,"@id":"__imp_RtlDeleteCriticalSection"}
 {"/rva":692296,"/size":0,"/vaddr":6443143240,"@id":"g_AlgSHA256"}

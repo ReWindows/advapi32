@@ -1,10 +1,10 @@
-{"/rva":573008,"/size":0,"/vaddr":6443023952,"@id":"??_C@_1BA@DDPCKNJI@?$AA?$EA?$AAT?$AAO?$AAK?$AAE?$AAN?$AA?4@"}
+{"/rva":572960,"/size":0,"/vaddr":6443023904,"@id":"??_C@_1BA@DDPCKNJI@?$AA?$EA?$AAT?$AAO?$AAK?$AAE?$AAN?$AA?4@"}
 {"/rva":332964,"/size":464,"/vaddr":6442783908,"@id":"?ConvertAListWToAlistAInplace@@YAKPEAU_ACTRL_ALISTW@@@Z"}
 {"/rva":134864,"/size":160,"/vaddr":6442585808,"@id":"?PerflibciInitialize@@YAEXZ"}
-{"/rva":425840,"/size":408,"/vaddr":6442876784,"@id":"?WctGetThreadWaitChainWorker@@YAKPEAX@Z"}
+{"/rva":425856,"/size":408,"/vaddr":6442876800,"@id":"?WctGetThreadWaitChainWorker@@YAKPEAX@Z"}
 {"/rva":272496,"/size":0,"/vaddr":6442723440,"@id":"CredProfileUnloaded"}
 {"/rva":272944,"/size":0,"/vaddr":6442723888,"@id":"CredpConvertTargetInfo"}
-{"/rva":368664,"/size":212,"/vaddr":6442819608,"@id":"EncloseSubCondition"}
+{"/rva":368680,"/size":212,"/vaddr":6442819624,"@id":"EncloseSubCondition"}
 {"/rva":130248,"/size":1596,"/vaddr":6442581192,"@id":"GetPrintableOperandValue"}
 {"/rva":293888,"/size":112,"/vaddr":6442744832,"@id":"LsaGetDeviceRegistrationInfo"}
 {"/rva":212464,"/size":720,"/vaddr":6442663408,"@id":"PathReplaceGreedy"}
@@ -12,7 +12,7 @@
 {"/rva":90080,"/size":256,"/vaddr":6442541024,"@id":"SaferpReloadPolicyIfNeeded"}
 {"/rva":206176,"/size":20,"/vaddr":6442657120,"@id":"SetServiceStatusStub"}
 {"/rva":275440,"/size":32,"/vaddr":6442726384,"@id":"WaitServiceStateStub"}
-{"/rva":533576,"/size":0,"/vaddr":6442984520,"@id":"__imp_AuditSetGlobalSaclW"}
-{"/rva":535208,"/size":0,"/vaddr":6442986152,"@id":"__imp_NtQueryValueKey"}
-{"/rva":535688,"/size":0,"/vaddr":6442986632,"@id":"__imp_RtlUnicodeToMultiByteN"}
-{"/rva":535624,"/size":0,"/vaddr":6442986568,"@id":"__imp_RtlUpcaseUnicodeChar"}
+{"/rva":533528,"/size":0,"/vaddr":6442984472,"@id":"__imp_AuditSetGlobalSaclW"}
+{"/rva":535160,"/size":0,"/vaddr":6442986104,"@id":"__imp_NtQueryValueKey"}
+{"/rva":535640,"/size":0,"/vaddr":6442986584,"@id":"__imp_RtlUnicodeToMultiByteN"}
+{"/rva":535576,"/size":0,"/vaddr":6442986520,"@id":"__imp_RtlUpcaseUnicodeChar"}

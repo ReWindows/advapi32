@@ -1,5 +1,5 @@
-{"/rva":557192,"/size":0,"/vaddr":6443008136,"@id":"??_C@_0BI@DFKBFLJE@GetProcessWindowStation@"}
-{"/rva":579320,"/size":0,"/vaddr":6443030264,"@id":"??_C@_1O@FBKOCLFA@?$AAM?$AAu?$AAt?$AAa?$AAn?$AAt@"}
+{"/rva":557144,"/size":0,"/vaddr":6443008088,"@id":"??_C@_0BI@DFKBFLJE@GetProcessWindowStation@"}
+{"/rva":579272,"/size":0,"/vaddr":6443030216,"@id":"??_C@_1O@FBKOCLFA@?$AAM?$AAu?$AAt?$AAa?$AAn?$AAt@"}
 {"/rva":26464,"/size":248,"/vaddr":6442477408,"@id":"?PerfpAllocateAndEnumerateKernelInstances@@YAKPEBU_UNICODE_STRING@@PEAPEAUPCW_INSTANCE_NAMES@@PEAK@Z"}
 {"/rva":224432,"/size":496,"/vaddr":6442675376,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
 {"/rva":205792,"/size":0,"/vaddr":6442656736,"@id":"AdjustTokenPrivileges"}
@@ -9,5 +9,5 @@
 {"/rva":274448,"/size":32,"/vaddr":6442725392,"@id":"ObjectDeleteAuditAlarmWStub"}
 {"/rva":31712,"/size":1328,"/vaddr":6442482656,"@id":"PerflibciLocalEnumerateCounterSetInstances"}
 {"/rva":214608,"/size":20,"/vaddr":6442665552,"@id":"ProcessTraceStub"}
-{"/rva":533048,"/size":0,"/vaddr":6442983992,"@id":"__imp_RegQueryValueExW"}
-{"/rva":534960,"/size":0,"/vaddr":6442985904,"@id":"__imp__wcstoui64"}
+{"/rva":533000,"/size":0,"/vaddr":6442983944,"@id":"__imp_RegQueryValueExW"}
+{"/rva":534912,"/size":0,"/vaddr":6442985856,"@id":"__imp__wcstoui64"}

@@ -1,6 +1,6 @@
-{"/rva":579568,"/size":0,"/vaddr":6443030512,"@id":"??_C@_0M@MBAJPNG@getpeername@"}
-{"/rva":560504,"/size":0,"/vaddr":6443011448,"@id":"??_C@_1CA@NDPDKCGP@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAC?$AAB?$AAC@"}
-{"/rva":577576,"/size":0,"/vaddr":6443028520,"@id":"?CloseValue@@3QBGB"}
+{"/rva":579520,"/size":0,"/vaddr":6443030464,"@id":"??_C@_0M@MBAJPNG@getpeername@"}
+{"/rva":560456,"/size":0,"/vaddr":6443011400,"@id":"??_C@_1CA@NDPDKCGP@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAC?$AAB?$AAC@"}
+{"/rva":577528,"/size":0,"/vaddr":6443028472,"@id":"?CloseValue@@3QBGB"}
 {"/rva":253660,"/size":452,"/vaddr":6442704604,"@id":"?GetBindingHandle@@YAKPEAPEAX@Z"}
 {"/rva":174284,"/size":260,"/vaddr":6442625228,"@id":"?To_SECL_BLOB_W@@YAKPEAXPEAU_SECL_BLOB@@@Z"}
 {"/rva":199504,"/size":0,"/vaddr":6442650448,"@id":"CryptGetHashParam"}
@@ -9,6 +9,6 @@
 {"/rva":662765,"/size":0,"/vaddr":6443113709,"@id":"PerfSetCounterSetInfo"}
 {"/procedure_size":1178,"/rva":234260,"/size":1178,"/vaddr":6442685204,"@id":"ValidateSafeBuffer"}
 {"/rva":135440,"/size":128,"/vaddr":6442586384,"@id":"WevtInitialize"}
-{"/rva":413028,"/size":208,"/vaddr":6442863972,"@id":"WmipInternalProvider"}
+{"/rva":413044,"/size":208,"/vaddr":6442863988,"@id":"WmipInternalProvider"}
 {"/rva":265393,"/size":18,"/vaddr":6442716337,"@id":"__imp_load_CredGetTargetInfoW"}
-{"/procedure_size":12,"/rva":455196,"/size":12,"/vaddr":6442906140,"@id":"`WctGetLockInfo'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":455212,"/size":12,"/vaddr":6442906156,"@id":"`WctGetLockInfo'::`1'::dtor$0"}

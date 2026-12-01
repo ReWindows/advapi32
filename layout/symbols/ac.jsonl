@@ -1,5 +1,5 @@
-{"/rva":414624,"/size":48,"/vaddr":6442865568,"@id":"??R?$default_delete@UWCT_ENTRY@@@utl@@QEBAXPEAUWCT_ENTRY@@@Z"}
-{"/rva":544872,"/size":0,"/vaddr":6442995816,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
+{"/rva":414640,"/size":48,"/vaddr":6442865584,"@id":"??R?$default_delete@UWCT_ENTRY@@@utl@@QEBAXPEAUWCT_ENTRY@@@Z"}
+{"/rva":544824,"/size":0,"/vaddr":6442995768,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
 {"/rva":314752,"/size":300,"/vaddr":6442765696,"@id":"CodeAuthzPol_SetInfoRegistry_MachineDword"}
 {"/rva":272336,"/size":0,"/vaddr":6442723280,"@id":"CredIsProtectedW"}
 {"/rva":216464,"/size":0,"/vaddr":6442667408,"@id":"DestroyPrivateObjectSecurity"}
@@ -8,7 +8,7 @@
 {"/procedure_size":2561,"/rva":8992,"/size":2561,"/vaddr":6442459936,"@id":"QueryV1Provider"}
 {"/rva":214224,"/size":0,"/vaddr":6442665168,"@id":"RegDeleteTreeW"}
 {"/rva":729152,"/size":0,"/vaddr":6443180096,"@id":"__imp_CryptSetProviderExA"}
-{"/rva":532984,"/size":0,"/vaddr":6442983928,"@id":"__imp_RegLoadKeyA"}
-{"/rva":533000,"/size":0,"/vaddr":6442983944,"@id":"__imp_RegQueryInfoKeyA"}
-{"/rva":451776,"/size":48,"/vaddr":6442902720,"@id":"_guard_dispatch_icall"}
-{"/rva":534696,"/size":0,"/vaddr":6442985640,"@id":"api-ms-win-service-private-l1-1-3_NULL_THUNK_DATA"}
+{"/rva":532936,"/size":0,"/vaddr":6442983880,"@id":"__imp_RegLoadKeyA"}
+{"/rva":532952,"/size":0,"/vaddr":6442983896,"@id":"__imp_RegQueryInfoKeyA"}
+{"/rva":451792,"/size":48,"/vaddr":6442902736,"@id":"_guard_dispatch_icall"}
+{"/rva":534648,"/size":0,"/vaddr":6442985592,"@id":"api-ms-win-service-private-l1-1-3_NULL_THUNK_DATA"}
