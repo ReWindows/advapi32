@@ -1,1 +1,4 @@
-{"@id":"RegisterIdleTask","symbol_ids":["RegisterIdleTask","RegisterIdleTask_Forwarder"]}
+{"@id":"FlushTraceW","symbol_ids":["FlushTraceW"]}
+{"@id":"LsaSetInformationTrustedDomain$filt$1","symbol_ids":["LsaSetInformationTrustedDomain$filt$1","LsaSetTrustedDomainInfoByName$filt$1","QueryServiceLockStatusA$filt$1","QueryServiceLockStatusW$filt$1"]}
+{"@id":"RegisterIdleTask","symbol_ids":["RegisterIdleTask"]}
+{"@id":"SVCCTL_HANDLEA_bind","symbol_ids":["SVCCTL_HANDLEA_bind"]}
