@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":270144,"/size":456,"@id":"?SetEntriesInAListA@@YAKKPEAU_ACTRL_ACCESS_ENTRYA@@W4_ACCESS_MODE@@KPEBDPEAU_ACTRL_ALISTA@@PEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268976,"/size":128,"@id":"BuildTrusteeWithObjectsAndSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204448,"/size":32,"@id":"CredProtectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114080,"/size":32,"@id":"GetSecurityDescriptorLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112320,"/size":384,"@id":"LsapLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358124,"/size":405,"@id":"PerfpSendStateLessNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292384,"/size":304,"@id":"RemoteRegEnumValueWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324016,"/size":396,"@id":"SddlAddProcessTrustLabelAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197280,"/size":124,"@id":"StringCchCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395576,"/size":64,"@id":"WmipFindGuidNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395640,"/size":296,"@id":"WmipInitializeEventPump"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124203,"/size":18,"@id":"__imp_load_CredEnumerateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135800,"/size":348,"@id":"wil_details_GetCurrentFeatureEnabledState"}
