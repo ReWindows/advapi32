@@ -4,7 +4,7 @@
 {"/rva":118064,"/size":80,"/vaddr":6442569008,"@id":"AccProvpAllocateProviderList"}
 {"/rva":193360,"/size":160,"/vaddr":6442644304,"@id":"EncryptFileA"}
 {"/procedure_size":101,"/rva":130224,"/size":101,"/vaddr":6442581168,"@id":"OpenExtensibleObjects$fin$0"}
-{"/rva":539184,"/size":0,"/vaddr":6442990128,"@id":"SrpEvt_AccessDisabledByPolicyPath"}
+{"/rva":539168,"/size":0,"/vaddr":6442990112,"@id":"SrpEvt_AccessDisabledByPolicyPath"}
 {"/rva":284188,"/size":88,"/vaddr":6442735132,"@id":"StringCchLengthA"}
 {"/rva":333792,"/size":80,"/vaddr":6442784736,"@id":"ULongAddStringSize"}
 {"/rva":675840,"/size":0,"/vaddr":6443126784,"@id":"__imp_CertVerifyCertificateChainPolicy"}

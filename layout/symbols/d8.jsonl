@@ -1,6 +1,6 @@
 {"/rva":530432,"/size":0,"/vaddr":6442981376,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
 {"/rva":433912,"/size":0,"/vaddr":6442884856,"@id":"??_C@_1BE@EFCHDKIA@?$AA?$CC?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AA?$CC?$AA?$AA@"}
-{"/rva":545624,"/size":0,"/vaddr":6442996568,"@id":"??_C@_1DC@JAFAHIFN@?$AA?$CF?$AAT?$AAE?$AAM?$AAP?$AA?$CF?$AA?2?$AAP?$AAe?$AAr?$AAf?$AAl?$AAi?$AAb?$AA_?$AAP?$AAe?$AAr?$AAf?$AAd?$AAa?$AAt?$AAa?$AA_?$AA?$AA@"}
+{"/rva":545608,"/size":0,"/vaddr":6442996552,"@id":"??_C@_1DC@JAFAHIFN@?$AA?$CF?$AAT?$AAE?$AAM?$AAP?$AA?$CF?$AA?2?$AAP?$AAe?$AAr?$AAf?$AAl?$AAi?$AAb?$AA_?$AAP?$AAe?$AAr?$AAf?$AAd?$AAa?$AAt?$AAa?$AA_?$AA?$AA@"}
 {"/rva":269040,"/size":88,"/vaddr":6442719984,"@id":"?CleanupConvertNode@@YAXPEAX@Z"}
 {"/rva":14860,"/size":0,"/vaddr":6442465804,"@id":"?StartInfo_To_SECL_STARTUPINFOW@@YAKPEAU_STARTUPINFOW@@PEAU_SECL_STARTUPINFOW@@@Z"}
 {"/rva":199088,"/size":0,"/vaddr":6442650032,"@id":"EqualDomainSid"}
@@ -9,7 +9,7 @@
 {"/rva":104608,"/size":16,"/vaddr":6442555552,"@id":"RegGetKeySecurityStub"}
 {"/rva":200912,"/size":0,"/vaddr":6442651856,"@id":"RegUnLoadKeyW"}
 {"/rva":125440,"/size":16,"/vaddr":6442576384,"@id":"StartTraceA"}
-{"/rva":609974,"/size":0,"/vaddr":6443060918,"@id":"SystemFunction002"}
+{"/rva":609958,"/size":0,"/vaddr":6443060902,"@id":"SystemFunction002"}
 {"/rva":646664,"/size":0,"/vaddr":6443097608,"@id":"__hmod__CRYPT32_dll"}
 {"/rva":416760,"/size":0,"/vaddr":6442867704,"@id":"__imp_QueryServiceConfigW"}
 {"/rva":415656,"/size":0,"/vaddr":6442866600,"@id":"__imp_TraceSetInformation"}

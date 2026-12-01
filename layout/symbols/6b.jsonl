@@ -8,10 +8,10 @@
 {"/rva":102400,"/size":32,"/vaddr":6442553344,"@id":"SaferpGenericTableAllocate"}
 {"/rva":74192,"/size":128,"/vaddr":6442525136,"@id":"StringCchCopyW"}
 {"/rva":91280,"/size":640,"/vaddr":6442542224,"@id":"_DllInitialize"}
-{"/rva":613180,"/size":0,"/vaddr":6443064124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":613164,"/size":0,"/vaddr":6443064108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":415936,"/size":0,"/vaddr":6442866880,"@id":"__imp_AreAllAccessesGranted"}
 {"/rva":416504,"/size":0,"/vaddr":6442867448,"@id":"__imp_ConvertToAutoInheritPrivateObjectSecurity"}
 {"/rva":415504,"/size":0,"/vaddr":6442866448,"@id":"__imp_GetLocalTime"}
 {"/rva":416280,"/size":0,"/vaddr":6442867224,"@id":"__imp_GetSecurityDescriptorOwner"}
 {"/rva":125488,"/size":128,"/vaddr":6442576432,"@id":"__tailMerge_CRYPTBASE_dll"}
-{"/rva":577888,"/size":0,"/vaddr":6443028832,"@id":"CRYPT32_NULL_THUNK_DATA_DLN"}
+{"/rva":577872,"/size":0,"/vaddr":6443028816,"@id":"CRYPT32_NULL_THUNK_DATA_DLN"}

@@ -3,8 +3,8 @@
 {"/rva":106368,"/size":80,"/vaddr":6442557312,"@id":"ElfGetTheRpcHandle"}
 {"/rva":102464,"/size":16,"/vaddr":6442553408,"@id":"FreeSidStub"}
 {"/rva":321424,"/size":400,"/vaddr":6442772368,"@id":"GetOperatorIndexByName"}
-{"/rva":600664,"/size":0,"/vaddr":6443051608,"@id":"I_QueryTagInformation"}
-{"/rva":545040,"/size":0,"/vaddr":6442995984,"@id":"Operators"}
+{"/rva":600648,"/size":0,"/vaddr":6443051592,"@id":"I_QueryTagInformation"}
+{"/rva":545024,"/size":0,"/vaddr":6442995968,"@id":"Operators"}
 {"/rva":38400,"/size":3372,"/vaddr":6442489344,"@id":"PerflibciBuildCounterSet"}
 {"/rva":200496,"/size":0,"/vaddr":6442651440,"@id":"QueryServiceDynamicInformation"}
 {"/rva":113840,"/size":80,"/vaddr":6442564784,"@id":"RegOpenKeyA"}

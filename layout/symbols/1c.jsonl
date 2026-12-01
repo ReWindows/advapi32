@@ -5,8 +5,8 @@
 {"/rva":104624,"/size":0,"/vaddr":6442555568,"@id":"LsaClose#1"}
 {"/rva":84112,"/size":108,"/vaddr":6442535056,"@id":"PerflibciIsLocalQueryFromHandle"}
 {"/rva":200944,"/size":16,"/vaddr":6442651888,"@id":"SetAclInformationStub"}
-{"/rva":612940,"/size":0,"/vaddr":6443063884,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
-{"/rva":613060,"/size":0,"/vaddr":6443064004,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-1"}
+{"/rva":612924,"/size":0,"/vaddr":6443063868,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":613044,"/size":0,"/vaddr":6443063988,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-1"}
 {"/rva":414264,"/size":0,"/vaddr":6442865208,"@id":"__imp_LocalUnlock"}
 {"/rva":418096,"/size":0,"/vaddr":6442869040,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
 {"/rva":417800,"/size":0,"/vaddr":6442868744,"@id":"__imp_RtlGUIDFromString"}

@@ -1,4 +1,4 @@
-{"/rva":547584,"/size":0,"/vaddr":6442998528,"@id":"??_C@_1BK@DNMDBNPI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAi?$AAp?$AAx?$AA?$AA@"}
+{"/rva":547568,"/size":0,"/vaddr":6442998512,"@id":"??_C@_1BK@DNMDBNPI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAi?$AAp?$AAx?$AA?$AA@"}
 {"/rva":181280,"/size":464,"/vaddr":6442632224,"@id":"CheckEventLogBuffer"}
 {"/rva":198192,"/size":16,"/vaddr":6442649136,"@id":"CredFreeStub"}
 {"/rva":321824,"/size":44,"/vaddr":6442772768,"@id":"GetOperatorIndexByToken"}
@@ -11,8 +11,8 @@
 {"/rva":201056,"/size":0,"/vaddr":6442652000,"@id":"TraceSetInformation"}
 {"/rva":257024,"/size":272,"/vaddr":6442707968,"@id":"TreeSetNamedSecurityInfoW"}
 {"/rva":92176,"/size":160,"/vaddr":6442543120,"@id":"WmiDllInitialize"}
-{"/rva":613240,"/size":0,"/vaddr":6443064184,"@id":"__IMPORT_DESCRIPTOR_KERNEL32"}
-{"/rva":612920,"/size":0,"/vaddr":6443063864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-consumer-l1-1-0"}
-{"/rva":613140,"/size":0,"/vaddr":6443064084,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
+{"/rva":613224,"/size":0,"/vaddr":6443064168,"@id":"__IMPORT_DESCRIPTOR_KERNEL32"}
+{"/rva":612904,"/size":0,"/vaddr":6443063848,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-consumer-l1-1-0"}
+{"/rva":613124,"/size":0,"/vaddr":6443064068,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
 {"/rva":415456,"/size":0,"/vaddr":6442866400,"@id":"__imp_RegDeleteKeyValueA"}
 {"/rva":418488,"/size":0,"/vaddr":6442869432,"@id":"__imp_RtlReleaseRelativeName"}

@@ -1,4 +1,4 @@
-{"/rva":541520,"/size":0,"/vaddr":6442992464,"@id":"??_C@_0BK@JPENBADI@AccProvHandleGetAllRights?$AA@"}
+{"/rva":541504,"/size":0,"/vaddr":6442992448,"@id":"??_C@_0BK@JPENBADI@AccProvHandleGetAllRights?$AA@"}
 {"/rva":498832,"/size":0,"/vaddr":6442949776,"@id":"??_C@_19JHEHLFPM@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AA?$AA@"}
 {"/rva":309248,"/size":192,"/vaddr":6442760192,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
 {"/rva":98064,"/size":16,"/vaddr":6442549008,"@id":"CryptGetHashParamStub"}
@@ -7,7 +7,7 @@
 {"/rva":129580,"/size":0,"/vaddr":6442580524,"@id":"IsCloseWindowStationPresent"}
 {"/rva":129580,"/size":0,"/vaddr":6442580524,"@id":"IsGetThreadDesktopPresent"}
 {"/rva":103460,"/size":108,"/vaddr":6442554404,"@id":"LsapVerifyReturnedNames"}
-{"/rva":605779,"/size":0,"/vaddr":6443056723,"@id":"PerfSetULongLongCounterValue"}
+{"/rva":605763,"/size":0,"/vaddr":6443056707,"@id":"PerfSetULongLongCounterValue"}
 {"/rva":113984,"/size":0,"/vaddr":6442564928,"@id":"QueryServiceStatus"}
 {"/rva":104848,"/size":0,"/vaddr":6442555792,"@id":"SetFileSecurityW"}
 {"/rva":268576,"/size":264,"/vaddr":6442719520,"@id":"TrusteeAccessToObjectW"}

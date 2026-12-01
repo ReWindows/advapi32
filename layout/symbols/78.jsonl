@@ -4,7 +4,7 @@
 {"/rva":193888,"/size":176,"/vaddr":6442644832,"@id":"FileEncryptionStatusA"}
 {"/rva":76124,"/size":44,"/vaddr":6442527068,"@id":"PerflibciHeapAlloc"}
 {"/rva":236148,"/size":336,"/vaddr":6442687092,"@id":"SaferpGetExtensionDllName"}
-{"/rva":612860,"/size":0,"/vaddr":6443063804,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
+{"/rva":612844,"/size":0,"/vaddr":6443063788,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":416080,"/size":0,"/vaddr":6442867024,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/rva":416256,"/size":0,"/vaddr":6442867200,"@id":"__imp_AllocateLocallyUniqueId"}
 {"/rva":414096,"/size":0,"/vaddr":6442865040,"@id":"__imp_GetModuleHandleW"}

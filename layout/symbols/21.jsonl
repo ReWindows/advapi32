@@ -3,7 +3,7 @@
 {"/rva":192864,"/size":176,"/vaddr":6442643808,"@id":"DecryptFileA"}
 {"/rva":104272,"/size":16,"/vaddr":6442555216,"@id":"RegDeleteValueWStub"}
 {"/rva":235696,"/size":368,"/vaddr":6442686640,"@id":"SaferiIsDllAllowed"}
-{"/rva":546760,"/size":0,"/vaddr":6442997704,"@id":"WmipInternalGuidList"}
+{"/rva":546744,"/size":0,"/vaddr":6442997688,"@id":"WmipInternalGuidList"}
 {"/rva":413712,"/size":0,"/vaddr":6442864656,"@id":"__imp_CloseHandle"}
 {"/rva":416416,"/size":0,"/vaddr":6442867360,"@id":"__imp_GetSidSubAuthority"}
 {"/rva":416784,"/size":0,"/vaddr":6442867728,"@id":"__imp_QueryServiceConfig2W"}

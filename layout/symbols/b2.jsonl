@@ -1,4 +1,4 @@
-{"/rva":544200,"/size":0,"/vaddr":6442995144,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf?$AA?$AA@"}
+{"/rva":544184,"/size":0,"/vaddr":6442995128,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf?$AA?$AA@"}
 {"/rva":391080,"/size":172,"/vaddr":6442842024,"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"}
 {"/rva":197232,"/size":16,"/vaddr":6442648176,"@id":"AuditEnumerateCategoriesStub"}
 {"/rva":274360,"/size":40,"/vaddr":6442725304,"@id":"EtwpUnloadPfns"}
@@ -8,6 +8,6 @@
 {"/rva":81088,"/size":328,"/vaddr":6442532032,"@id":"PerflibciCloseLocalQueryHandle"}
 {"/rva":130160,"/size":0,"/vaddr":6442581104,"@id":"RegDisableReflectionKey"}
 {"/rva":113920,"/size":0,"/vaddr":6442564864,"@id":"RegFlushKey"}
-{"/rva":548176,"/size":0,"/vaddr":6442999120,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":548160,"/size":0,"/vaddr":6442999104,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":676280,"/size":0,"/vaddr":6443127224,"@id":"__imp_CloseDesktop"}
-{"/rva":550080,"/size":0,"/vaddr":6443001024,"@id":"__real@43f0000000000000"}
+{"/rva":550064,"/size":0,"/vaddr":6443001008,"@id":"__real@43f0000000000000"}

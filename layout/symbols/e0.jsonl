@@ -1,12 +1,12 @@
 {"/rva":236064,"/size":0,"/vaddr":6442687008,"@id":"#ordinal1000"}
 {"/rva":530392,"/size":0,"/vaddr":6442981336,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL?$AA?$AA@"}
-{"/rva":540496,"/size":0,"/vaddr":6442991440,"@id":"??_C@_1BK@LOAJAKPB@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAO?$AAw?$AAn?$AAe?$AAr?$AA?$AA@"}
+{"/rva":540480,"/size":0,"/vaddr":6442991424,"@id":"??_C@_1BK@LOAJAKPB@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAO?$AAw?$AAn?$AAe?$AAr?$AA?$AA@"}
 {"/rva":197232,"/size":0,"/vaddr":6442648176,"@id":"AuditEnumerateCategories"}
 {"/rva":198448,"/size":16,"/vaddr":6442649392,"@id":"CredReadDomainCredentialsAStub"}
 {"/rva":103808,"/size":16,"/vaddr":6442554752,"@id":"CryptReleaseContextStub"}
 {"/rva":188540,"/size":724,"/vaddr":6442639484,"@id":"LookupAccountSidInternal"}
 {"/rva":206288,"/size":209,"/vaddr":6442657232,"@id":"LsaCreateAccount"}
-{"/rva":605936,"/size":0,"/vaddr":6443056880,"@id":"PerfStartProviderEx"}
+{"/rva":605920,"/size":0,"/vaddr":6443056864,"@id":"PerfStartProviderEx"}
 {"/rva":22112,"/size":332,"/vaddr":6442473056,"@id":"PerflibciLocalEnumerateCounterSet"}
 {"/rva":9388,"/size":212,"/vaddr":6442460332,"@id":"PerfpAllocateAndEnumerateKernelInstances"}
 {"/procedure_size":28,"/rva":306274,"/size":28,"/vaddr":6442757218,"@id":"QueryServiceLockStatusW$filt$1"}
