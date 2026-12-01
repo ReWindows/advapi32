@@ -1,15 +1,2 @@
-{"/rva":581864,"/size":0,"/vaddr":6443032808,"@id":"??_C@_1DG@LEEBPPGB@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAP?$AAr@"}
-{"/rva":588752,"/size":0,"/vaddr":6443039696,"@id":"?svcctl__MIDL_ExprFormatString@@3U_svcctl_MIDL_EXPR_FORMAT_STRING@@B"}
-{"/rva":343752,"/size":344,"/vaddr":6442794696,"@id":"AccProvpProbeProviderForObject"}
-{"/rva":114116,"/size":360,"/vaddr":6442565060,"@id":"CodeLoadHashInfoFromKey"}
-{"/rva":583016,"/size":0,"/vaddr":6443033960,"@id":"GUID_MOF_RESOURCE_REMOVED_NOTIFICATION"}
-{"/rva":274832,"/size":16,"/vaddr":6442725776,"@id":"LsaAddAccountRightsStub"}
-{"/rva":46320,"/size":396,"/vaddr":6442497264,"@id":"PerfOpenQueryHandle"}
-{"/rva":49252,"/size":1528,"/vaddr":6442500196,"@id":"PerflibciLocalValidateCounters"}
-{"/rva":275920,"/size":0,"/vaddr":6442726864,"@id":"RegLoadMUIStringA"}
-{"/rva":553200,"/size":0,"/vaddr":6443004144,"@id":"__imp_EtwGetTraceEnableLevel"}
-{"/rva":548448,"/size":0,"/vaddr":6442999392,"@id":"__imp_GetLastError"}
-{"/rva":552544,"/size":0,"/vaddr":6443003488,"@id":"__imp_NtQueryKey"}
-{"/rva":552992,"/size":0,"/vaddr":6443003936,"@id":"__imp_RtlGetControlSecurityDescriptor"}
-{"/rva":266063,"/size":18,"/vaddr":6442717007,"@id":"__imp_load_CredUnprotectW"}
-{"/rva":266189,"/size":18,"/vaddr":6442717133,"@id":"__imp_load_CredWriteDomainCredentialsW"}
+{"/rva":65708,"/size":0,"/vaddr":6442516652,"@id":"PerfOpenQueryHandle"}
+{"/rva":71495,"/size":0,"/vaddr":6442522439,"@id":"RegLoadMUIStringA"}

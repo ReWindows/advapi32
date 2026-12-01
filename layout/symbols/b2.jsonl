@@ -1,10 +1,5 @@
-{"/rva":212196,"/size":172,"/vaddr":6442663140,"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"}
-{"/rva":728792,"/size":0,"/vaddr":6443179736,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
-{"/rva":272320,"/size":32,"/vaddr":6442723264,"@id":"AuditEnumerateCategoriesStub"}
-{"/rva":221680,"/size":16,"/vaddr":6442672624,"@id":"LsaCloseStub"}
-{"/rva":284896,"/size":240,"/vaddr":6442735840,"@id":"LsaQueryInfoTrustedDomain"}
-{"/rva":163380,"/size":172,"/vaddr":6442614324,"@id":"LsapCreateNullTerminatedString"}
-{"/rva":47712,"/size":448,"/vaddr":6442498656,"@id":"PerflibciCloseLocalQueryHandle"}
-{"/rva":226544,"/size":0,"/vaddr":6442677488,"@id":"RegDisableReflectionKey"}
-{"/rva":236336,"/size":0,"/vaddr":6442687280,"@id":"RegFlushKey"}
-{"/rva":624652,"/size":0,"/vaddr":6443075596,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":10960,"/size":96,"/vaddr":6442461904,"@id":"CommandLineFromMsiDescriptor_Forwarder"}
+{"/rva":60788,"/size":0,"/vaddr":6442511732,"@id":"LsaQueryInfoTrustedDomain"}
+{"/rva":10176,"/size":96,"/vaddr":6442461120,"@id":"OpenBackupEventLogW_Forwarder"}
+{"/rva":71013,"/size":0,"/vaddr":6442521957,"@id":"RegFlushKey"}
+{"/rva":23948,"/size":0,"/vaddr":6442474892,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
