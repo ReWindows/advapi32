@@ -1,12 +1,4 @@
-{"/rva":403352,"/size":32,"/vaddr":6442854296,"@id":"??1?$unique_ptr@UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@utl@@QEAA@XZ"}
-{"/rva":270880,"/size":0,"/vaddr":6442721824,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
-{"/rva":363104,"/size":192,"/vaddr":6442814048,"@id":"BackupEventLogW"}
-{"/rva":273728,"/size":0,"/vaddr":6442724672,"@id":"CryptSetProviderW"}
-{"/rva":322512,"/size":320,"/vaddr":6442773456,"@id":"GetAccessPermissionsForObjectW"}
-{"/rva":319216,"/size":32,"/vaddr":6442770160,"@id":"GetMultipleTrusteeOperationW"}
-{"/rva":323520,"/size":816,"/vaddr":6442774464,"@id":"GetNamedSecurityInfoExW"}
-{"/procedure_size":34,"/rva":441628,"/size":34,"/vaddr":6442892572,"@id":"LsaICLookupNames$filt$0"}
-{"/rva":93560,"/size":2616,"/vaddr":6442544504,"@id":"SaferpGuidIdentsLoadTable"}
-{"/rva":544320,"/size":0,"/vaddr":6442995264,"@id":"_RpcTransferSyntax_2_0"}
-{"/rva":522104,"/size":0,"/vaddr":6442973048,"@id":"__imp_RtlMultiByteToUnicodeN"}
-{"/rva":521536,"/size":0,"/vaddr":6442972480,"@id":"__imp_swscanf_s"}
+{"/rva":52156,"/size":0,"/vaddr":6442503100,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
+{"/rva":13232,"/size":0,"/vaddr":6442464176,"@id":"BackupEventLogW"}
+{"/rva":64717,"/size":0,"/vaddr":6442515661,"@id":"CryptSetProviderW"}
+{"/rva":5919,"/size":18,"/vaddr":6442456863,"@id":"__imp_load_EncryptFileW"}
