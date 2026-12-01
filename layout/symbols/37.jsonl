@@ -4,8 +4,7 @@
 {"/rva":15680,"/size":196,"/vaddr":6442466624,"@id":"BaseRegTranslateToUserClassKey"}
 {"/rva":43200,"/size":512,"/vaddr":6442494144,"@id":"CodeAuthzpOpenPolicyRootKey"}
 {"/rva":111584,"/size":6,"/vaddr":6442562528,"@id":"ControlTraceW"}
-{"/rva":300784,"/size":200,"/vaddr":6442751728,"@id":"ElfBackupEventLogFileA"}
-{"/procedure_size":28,"/rva":303116,"/size":28,"/vaddr":6442754060,"@id":"ElfOpenBackupEventLogW$filt$0"}
+{"/rva":300784,"/size":240,"/vaddr":6442751728,"@id":"ElfBackupEventLogFileA"}
 {"/rva":174192,"/size":16,"/vaddr":6442625136,"@id":"EnumDynamicTimeZoneInformationStub"}
 {"/rva":563946,"/size":0,"/vaddr":6443014890,"@id":"EventWriteString"}
 {"/rva":167456,"/size":268,"/vaddr":6442618400,"@id":"GetCurrentHwProfileA"}

@@ -5,7 +5,7 @@
 {"/rva":456560,"/size":0,"/vaddr":6442907504,"@id":"ExtPath"}
 {"/rva":89744,"/size":0,"/vaddr":6442540688,"@id":"GetSecurityDescriptorDacl"}
 {"/rva":245088,"/size":256,"/vaddr":6442696032,"@id":"InitiateShutdownA"}
-{"/rva":185712,"/size":92,"/vaddr":6442636656,"@id":"LsaRemovePrivilegesFromAccount"}
+{"/rva":185712,"/size":128,"/vaddr":6442636656,"@id":"LsaRemovePrivilegesFromAccount"}
 {"/rva":378052,"/size":52,"/vaddr":6442828996,"@id":"LsapCrUnicodeToClearValue"}
 {"/rva":108064,"/size":16,"/vaddr":6442559008,"@id":"MakeSelfRelativeSDStub"}
 {"/rva":10064,"/size":116,"/vaddr":6442461008,"@id":"PerflibciNotifyQuery"}

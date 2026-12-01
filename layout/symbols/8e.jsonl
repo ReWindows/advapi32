@@ -5,11 +5,11 @@
 {"/rva":87936,"/size":0,"/vaddr":6442538880,"@id":"CryptCreateHash"}
 {"/rva":173920,"/size":0,"/vaddr":6442624864,"@id":"CryptEnumProviderTypesA"}
 {"/rva":99680,"/size":16,"/vaddr":6442550624,"@id":"DestroyPrivateObjectSecurityStub"}
-{"/rva":305312,"/size":979,"/vaddr":6442756256,"@id":"ElfReportEventA"}
+{"/rva":305312,"/size":1024,"/vaddr":6442756256,"@id":"ElfReportEventA"}
 {"/rva":69536,"/size":0,"/vaddr":6442520480,"@id":"GetInformationCodeAuthzPolicyW"}
 {"/rva":113868,"/size":78,"/vaddr":6442564812,"@id":"IsTermsrvOpenUserClassesPresent"}
 {"/rva":31880,"/size":172,"/vaddr":6442482824,"@id":"LookupAceFlagsInTable"}
-{"/rva":178416,"/size":47,"/vaddr":6442629360,"@id":"ProcessIdleTasks"}
+{"/rva":178416,"/size":144,"/vaddr":6442629360,"@id":"ProcessIdleTasks"}
 {"/rva":447560,"/size":0,"/vaddr":6442898504,"@id":"__imp_GetSystemDefaultUILanguage"}
 {"/rva":450768,"/size":0,"/vaddr":6442901712,"@id":"__imp_RtlIntegerToUnicodeString"}
 {"/rva":610264,"/size":0,"/vaddr":6443061208,"@id":"dwBoostPriority"}

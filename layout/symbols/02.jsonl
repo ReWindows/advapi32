@@ -9,7 +9,6 @@
 {"/rva":174448,"/size":0,"/vaddr":6442625392,"@id":"ImpersonateAnonymousToken"}
 {"/rva":261968,"/size":504,"/vaddr":6442712912,"@id":"LookupAccountNameA"}
 {"/rva":175216,"/size":16,"/vaddr":6442626160,"@id":"LsaSetInformationPolicyStub"}
-{"/procedure_size":28,"/rva":186634,"/size":28,"/vaddr":6442637578,"@id":"LsaSetInformationTrustedDomain$filt$0"}
 {"/rva":248048,"/size":32,"/vaddr":6442698992,"@id":"RegConnectRegistryA"}
 {"/rva":214640,"/size":64,"/vaddr":6442665584,"@id":"SaferiChangeRegistryScope"}
 {"/rva":114544,"/size":134,"/vaddr":6442565488,"@id":"__GSHandlerCheck_SEH"}

@@ -4,9 +4,8 @@
 {"/rva":222132,"/size":324,"/vaddr":6442673076,"@id":"CodeAuthzpCompareImagePath"}
 {"/rva":180464,"/size":64,"/vaddr":6442631408,"@id":"CredIsMarshaledCredentialA"}
 {"/rva":174096,"/size":16,"/vaddr":6442625040,"@id":"CryptSetProviderExAStub"}
-{"/procedure_size":28,"/rva":365275,"/size":28,"/vaddr":6442816219,"@id":"LsaDelete$filt$0"}
 {"/rva":87712,"/size":0,"/vaddr":6442538656,"@id":"OpenThreadToken"}
-{"/rva":259408,"/size":294,"/vaddr":6442710352,"@id":"QueryServiceLockStatusW"}
+{"/rva":259408,"/size":352,"/vaddr":6442710352,"@id":"QueryServiceLockStatusW"}
 {"/rva":175712,"/size":0,"/vaddr":6442626656,"@id":"RegDeleteKeyExA"}
 {"/rva":449232,"/size":0,"/vaddr":6442900176,"@id":"__imp_AccessCheckByTypeResultList"}
 {"/rva":451608,"/size":0,"/vaddr":6442902552,"@id":"__imp_RtlQueryProcessDebugInformation"}

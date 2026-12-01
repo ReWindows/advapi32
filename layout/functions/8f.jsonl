@@ -2,7 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":220540,"/size":420,"@id":"CodeAuthzPol_SetInfoDual_DefaultLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199464,"/size":296,"@id":"CodeAuthzpCreateLevelHandleFromRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173360,"/size":16,"@id":"CredGetTargetInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257898,"/size":28,"@id":"EnumServiceGroupW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90400,"/size":16,"@id":"EqualSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108016,"/size":16,"@id":"LsaOpenPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87328,"/size":48,"@id":"PerflibAllocateMemory"}

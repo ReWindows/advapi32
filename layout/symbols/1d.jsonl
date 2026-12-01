@@ -4,9 +4,6 @@
 {"/rva":353336,"/size":144,"/vaddr":6442804280,"@id":"?WctGetSocketInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
 {"/rva":172240,"/size":0,"/vaddr":6442623184,"@id":"AreAnyAccessesGranted"}
 {"/rva":174160,"/size":16,"/vaddr":6442625104,"@id":"DeleteServiceStub"}
-{"/procedure_size":28,"/rva":258713,"/size":28,"/vaddr":6442709657,"@id":"GetServiceDisplayNameA$filt$0"}
-{"/procedure_size":28,"/rva":184433,"/size":28,"/vaddr":6442635377,"@id":"LsaOpenAccount$filt$0"}
-{"/procedure_size":28,"/rva":374412,"/size":28,"/vaddr":6442825356,"@id":"LsaSetSecret_Old$filt$0"}
 {"/rva":575728,"/size":0,"/vaddr":6443026672,"@id":"SystemFunction009"}
 {"/rva":618696,"/size":0,"/vaddr":6443069640,"@id":"WmipEventPumpTarget"}
 {"/rva":343140,"/size":100,"/vaddr":6442794084,"@id":"WmipInternalNotification"}

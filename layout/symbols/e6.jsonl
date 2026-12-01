@@ -4,7 +4,7 @@
 {"/rva":31496,"/size":44,"/vaddr":6442482440,"@id":"PerflibciCloseKey"}
 {"/rva":19472,"/size":16,"/vaddr":6442470416,"@id":"QueryAllTracesWStub"}
 {"/rva":99968,"/size":16,"/vaddr":6442550912,"@id":"RegisterServiceCtrlHandlerExWStub"}
-{"/rva":96944,"/size":16,"/vaddr":6442547888,"@id":"SaferpIsAllowed"}
+{"/rva":96944,"/size":32,"/vaddr":6442547888,"@id":"SaferpIsAllowed"}
 {"/rva":613400,"/size":0,"/vaddr":6443064344,"@id":"__hmod__api_ms_win_security_credentials_l2_1_0_dll"}
 {"/rva":643264,"/size":0,"/vaddr":6443094208,"@id":"__imp_CryptDuplicateKey"}
 {"/rva":643368,"/size":0,"/vaddr":6443094312,"@id":"__imp_CryptGetUserKey"}

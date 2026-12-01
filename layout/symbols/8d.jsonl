@@ -5,9 +5,7 @@
 {"/rva":268736,"/size":384,"/vaddr":6442719680,"@id":"OpenBackupEventLogW"}
 {"/rva":30176,"/size":596,"/vaddr":6442481120,"@id":"PerflibciLoadString"}
 {"/rva":106304,"/size":0,"/vaddr":6442557248,"@id":"QueryServiceConfig2W"}
-{"/procedure_size":114,"/rva":321228,"/size":114,"/vaddr":6442772172,"@id":"ServiceIsTrustedByDefault"}
 {"/rva":91120,"/size":16,"/vaddr":6442542064,"@id":"SetEntriesInAclWStub"}
-{"/procedure_size":244,"/rva":23660,"/size":244,"/vaddr":6442474604,"@id":"SetupLocalRPCSecurity"}
 {"/rva":244336,"/size":32,"/vaddr":6442695280,"@id":"UpdateTraceA"}
 {"/rva":337200,"/size":872,"/vaddr":6442788144,"@id":"WmiMofEnumerateResourcesW"}
 {"/rva":643552,"/size":0,"/vaddr":6443094496,"@id":"__imp_CryptCATAdminCalcHashFromFileHandle"}

@@ -3,9 +3,7 @@
 {"/rva":563596,"/size":0,"/vaddr":6443014540,"@id":"EventProviderEnabled"}
 {"/rva":268384,"/size":64,"/vaddr":6442719328,"@id":"GetOldestEventLogRecord"}
 {"/rva":617592,"/size":0,"/vaddr":6443068536,"@id":"Logon32LogonNotify"}
-{"/procedure_size":28,"/rva":369199,"/size":28,"/vaddr":6442820143,"@id":"LsaICLookupSids$filt$1"}
 {"/rva":306592,"/size":96,"/vaddr":6442757536,"@id":"PerfRegEnumKey"}
-{"/procedure_size":242,"/rva":88944,"/size":242,"/vaddr":6442539888,"@id":"PerfpInitializeCallback"}
 {"/rva":87680,"/size":16,"/vaddr":6442538624,"@id":"RegCreateKeyExWStub"}
 {"/rva":255088,"/size":336,"/vaddr":6442706032,"@id":"RegSetValueA"}
 {"/rva":88256,"/size":0,"/vaddr":6442539200,"@id":"SVCCTL_HANDLEA_unbind"}

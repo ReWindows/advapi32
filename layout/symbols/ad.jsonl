@@ -7,7 +7,7 @@
 {"/rva":386752,"/size":0,"/vaddr":6442837696,"@id":"AdvapiInitRoutines"}
 {"/rva":15048,"/size":532,"/vaddr":6442465992,"@id":"BaseRegGetKeySemantics"}
 {"/rva":563640,"/size":0,"/vaddr":6443014584,"@id":"EventRegister"}
-{"/rva":181872,"/size":172,"/vaddr":6442632816,"@id":"LsaEnumerateTrustedDomains"}
+{"/rva":181872,"/size":208,"/vaddr":6442632816,"@id":"LsaEnumerateTrustedDomains"}
 {"/rva":377500,"/size":44,"/vaddr":6442828444,"@id":"LsapCrClearValueToUnicode"}
 {"/rva":28592,"/size":1584,"/vaddr":6442479536,"@id":"PerflibciLocalQueryCounterSetRegInfoEx"}
 {"/rva":255424,"/size":352,"/vaddr":6442706368,"@id":"RegSetValueW"}

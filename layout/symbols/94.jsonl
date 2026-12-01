@@ -1,8 +1,7 @@
-{"/rva":180024,"/size":261,"/vaddr":6442630968,"@id":"AuditpSetGlobalSacl"}
+{"/rva":180024,"/size":292,"/vaddr":6442630968,"@id":"AuditpSetGlobalSacl"}
 {"/rva":618480,"/size":0,"/vaddr":6443069424,"@id":"FnSamFreeMemory"}
 {"/rva":261552,"/size":168,"/vaddr":6442712496,"@id":"GetFileSecurityA"}
 {"/rva":565815,"/size":0,"/vaddr":6443016759,"@id":"GetTraceLoggerHandle"}
-{"/procedure_size":28,"/rva":259702,"/size":28,"/vaddr":6442710646,"@id":"QueryServiceLockStatusW$filt$0"}
 {"/rva":514472,"/size":0,"/vaddr":6442965416,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":451344,"/size":0,"/vaddr":6442902288,"@id":"__imp_NtQueryPerformanceCounter"}
 {"/rva":610276,"/size":0,"/vaddr":6443061220,"@id":"dwThreadAndLibraryTimeout"}

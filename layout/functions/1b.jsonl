@@ -2,8 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":312096,"/size":260,"@id":"DisableLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99904,"/size":16,"@id":"GetSidLengthRequired"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174400,"/size":16,"@id":"GetWindowsAccountDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367492,"/size":456,"@id":"LsaICLookupNamesWithCreds#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186789,"/size":28,"@id":"LsaSetQuotasForAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367492,"/size":484,"@id":"LsaICLookupNamesWithCreds#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68716,"/size":196,"@id":"MonBuildPerfDataBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326980,"/size":76,"@id":"PerflibDeleteV2ResourceTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221956,"/size":176,"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities"}

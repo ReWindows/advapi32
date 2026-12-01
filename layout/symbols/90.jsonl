@@ -5,10 +5,8 @@
 {"/rva":173472,"/size":16,"/vaddr":6442624416,"@id":"CredProfileLoadedExStub"}
 {"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"CryptEnumProviderTypesW"}
 {"/rva":111578,"/size":6,"/vaddr":6442562522,"@id":"EnableTraceEx2"}
-{"/procedure_size":28,"/rva":116093,"/size":28,"/vaddr":6442567037,"@id":"EnumServicesStatusExA$filt$0"}
 {"/rva":276256,"/size":2776,"/vaddr":6442727200,"@id":"LocalConvertAclToString"}
 {"/rva":12896,"/size":288,"/vaddr":6442463840,"@id":"PerflibciOpenLocalQueryHandle"}
-{"/procedure_size":28,"/rva":259334,"/size":28,"/vaddr":6442710278,"@id":"QueryServiceLockStatusA$filt$0"}
 {"/rva":319696,"/size":208,"/vaddr":6442770640,"@id":"WPP_SF_SSdd"}
 {"/rva":451696,"/size":0,"/vaddr":6442902640,"@id":"__imp_NtSaveMergedKeys"}
 {"/rva":111505,"/size":12,"/vaddr":6442562449,"@id":"__imp_load_CryptSetProvParam"}

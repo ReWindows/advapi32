@@ -1,8 +1,7 @@
 {"/rva":286120,"/size":120,"/vaddr":6442737064,"@id":"GetNextNoneWhiteSpace"}
-{"/procedure_size":28,"/rva":188028,"/size":28,"/vaddr":6442638972,"@id":"LsaEnumerateTrustedDomainsEx$filt$0"}
-{"/rva":186128,"/size":506,"/vaddr":6442637072,"@id":"LsaSetInformationTrustedDomain"}
-{"/rva":189312,"/size":530,"/vaddr":6442640256,"@id":"LsaSetTrustedDomainInfoByName"}
-{"/rva":259040,"/size":294,"/vaddr":6442709984,"@id":"QueryServiceLockStatusA"}
+{"/rva":186128,"/size":576,"/vaddr":6442637072,"@id":"LsaSetInformationTrustedDomain"}
+{"/rva":189312,"/size":592,"/vaddr":6442640256,"@id":"LsaSetTrustedDomainInfoByName"}
+{"/rva":259040,"/size":368,"/vaddr":6442709984,"@id":"QueryServiceLockStatusA"}
 {"/rva":176112,"/size":0,"/vaddr":6442627056,"@id":"RegUnLoadKeyA"}
 {"/rva":644120,"/size":0,"/vaddr":6443095064,"@id":"__imp_BCryptCreateHash"}
 {"/rva":451872,"/size":0,"/vaddr":6442902816,"@id":"__imp_RtlGetCurrentTransaction"}

@@ -1,10 +1,9 @@
 {"/rva":503396,"/size":0,"/vaddr":6442954340,"@id":"??_C@_15HPMIFLNA@?$AAG?$AAA?$AA?$AA@"}
-{"/rva":190904,"/size":2152,"/vaddr":6442641848,"@id":"?InstallApplicationInternal@@YAKPEAU_INSTALLDATA@@@Z"}
+{"/rva":190904,"/size":2296,"/vaddr":6442641848,"@id":"?InstallApplicationInternal@@YAKPEAU_INSTALLDATA@@@Z"}
 {"/rva":458648,"/size":0,"/vaddr":6442909592,"@id":"CollectTimeout"}
 {"/rva":173856,"/size":16,"/vaddr":6442624800,"@id":"CryptContextAddRefStub"}
 {"/rva":107968,"/size":16,"/vaddr":6442558912,"@id":"GetSecurityDescriptorLengthStub"}
 {"/rva":296596,"/size":2324,"/vaddr":6442747540,"@id":"LocalGetStringForRelativeAttribute"}
-{"/procedure_size":28,"/rva":182517,"/size":28,"/vaddr":6442633461,"@id":"LsaGetQuotasForAccount$filt$0"}
 {"/rva":643272,"/size":0,"/vaddr":6443094216,"@id":"__imp_CryptGenRandom"}
 {"/rva":447240,"/size":0,"/vaddr":6442898184,"@id":"__imp_ResetEvent"}
 {"/rva":450896,"/size":0,"/vaddr":6442901840,"@id":"__imp_RtlGetFullPathName_U"}

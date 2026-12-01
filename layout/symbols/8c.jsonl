@@ -2,11 +2,10 @@
 {"/rva":503560,"/size":0,"/vaddr":6442954504,"@id":"??_C@_15CBONDBCJ@?$AAC?$AAI?$AA?$AA@"}
 {"/rva":173216,"/size":16,"/vaddr":6442624160,"@id":"CredDeleteAStub"}
 {"/rva":173664,"/size":0,"/vaddr":6442624608,"@id":"CredUnprotectA"}
-{"/rva":257936,"/size":534,"/vaddr":6442708880,"@id":"EnumServicesStatusA"}
+{"/rva":257936,"/size":576,"/vaddr":6442708880,"@id":"EnumServicesStatusA"}
 {"/rva":271776,"/size":96,"/vaddr":6442722720,"@id":"LogonUserExA"}
 {"/rva":175408,"/size":0,"/vaddr":6442626352,"@id":"ObjectDeleteAuditAlarmW"}
 {"/rva":91104,"/size":16,"/vaddr":6442542048,"@id":"OpenTraceWStub"}
-{"/procedure_size":785,"/rva":321852,"/size":785,"/vaddr":6442772796,"@id":"PerflibciBuildDefinitionBlock"}
 {"/rva":7328,"/size":1360,"/vaddr":6442458272,"@id":"PerflibciLocalQueryCounterData"}
 {"/rva":108112,"/size":0,"/vaddr":6442559056,"@id":"SetSecurityDescriptorControl"}
 {"/rva":576736,"/size":0,"/vaddr":6443027680,"@id":"SystemFunction033"}

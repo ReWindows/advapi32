@@ -1,12 +1,10 @@
 {"/rva":457316,"/size":0,"/vaddr":6442908260,"@id":"??_C@_15FCDDCLFG@?$AAX?$AAU?$AA?$AA@"}
 {"/rva":172224,"/size":0,"/vaddr":6442623168,"@id":"AllocateLocallyUniqueId"}
 {"/rva":14544,"/size":504,"/vaddr":6442465488,"@id":"BaseRegOpenClassKeyFromLocation"}
-{"/rva":301728,"/size":172,"/vaddr":6442752672,"@id":"ElfClearEventLogFileW"}
+{"/rva":301728,"/size":208,"/vaddr":6442752672,"@id":"ElfClearEventLogFileW"}
 {"/rva":169712,"/size":48,"/vaddr":6442620656,"@id":"FreeEncryptedFileKeyInfo"}
 {"/rva":285040,"/size":648,"/vaddr":6442735984,"@id":"GetAttributeName"}
-{"/procedure_size":28,"/rva":181696,"/size":28,"/vaddr":6442632640,"@id":"LsaEnumeratePrivileges$filt$0"}
-{"/rva":183520,"/size":659,"/vaddr":6442634464,"@id":"LsaLookupPrivilegeDisplayName"}
-{"/procedure_size":28,"/rva":374911,"/size":28,"/vaddr":6442825855,"@id":"LsaStorePrivateData_Old$filt$1"}
+{"/rva":183520,"/size":704,"/vaddr":6442634464,"@id":"LsaLookupPrivilegeDisplayName"}
 {"/rva":309008,"/size":504,"/vaddr":6442759952,"@id":"PerflibciFindInstance"}
 {"/rva":57208,"/size":664,"/vaddr":6442508152,"@id":"PerflibciFindProvider"}
 {"/rva":576873,"/size":0,"/vaddr":6443027817,"@id":"SystemFunction036"}

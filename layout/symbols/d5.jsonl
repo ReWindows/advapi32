@@ -2,7 +2,6 @@
 {"/rva":173376,"/size":16,"/vaddr":6442624320,"@id":"CredGetTargetInfoWStub"}
 {"/rva":174304,"/size":0,"/vaddr":6442625248,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
 {"/rva":291244,"/size":44,"/vaddr":6442742188,"@id":"IsLegalAttributeChar2"}
-{"/procedure_size":213,"/rva":321012,"/size":213,"/vaddr":6442771956,"@id":"OpenRemoteExtObjectLibrary"}
 {"/rva":9952,"/size":112,"/vaddr":6442460896,"@id":"PerfpBoostPriority"}
 {"/rva":89392,"/size":96,"/vaddr":6442540336,"@id":"RegCreateKeyW"}
 {"/rva":176080,"/size":16,"/vaddr":6442627024,"@id":"RegSetKeyValueAStub"}

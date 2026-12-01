@@ -1,15 +1,11 @@
 {"/rva":617296,"/size":0,"/vaddr":6443068240,"@id":"?pfnTranslateMessage@@3P6AHPEBUtagMSG@@@ZEA"}
 {"/rva":459320,"/size":0,"/vaddr":6442910264,"@id":"ADDHELP_STRING"}
-{"/procedure_size":28,"/rva":257211,"/size":28,"/vaddr":6442708155,"@id":"EnumDependentServicesA$filt$0"}
 {"/rva":566450,"/size":0,"/vaddr":6443017394,"@id":"I_ScSendPnPMessage"}
 {"/rva":89600,"/size":16,"/vaddr":6442540544,"@id":"InitializeSecurityDescriptorStub"}
-{"/procedure_size":28,"/rva":185491,"/size":28,"/vaddr":6442636435,"@id":"LsaQueryInfoTrustedDomain$filt$0"}
 {"/rva":39256,"/size":248,"/vaddr":6442490200,"@id":"LsaQueryInformationPolicy"}
 {"/rva":108128,"/size":16,"/vaddr":6442559072,"@id":"RegisterServiceCtrlHandlerAStub"}
-{"/procedure_size":459,"/rva":223332,"/size":459,"/vaddr":6442674276,"@id":"SaferpQueryActualDriveLetterFromDriveLetter"}
 {"/rva":91120,"/size":0,"/vaddr":6442542064,"@id":"SetEntriesInAclW"}
 {"/rva":106288,"/size":16,"/vaddr":6442557232,"@id":"SetFileSecurityWStub"}
-{"/procedure_size":356,"/rva":348956,"/size":356,"/vaddr":6442799900,"@id":"WctCalibrateCsWaitSyscallNumber"}
 {"/rva":380760,"/size":1073,"/vaddr":6442831704,"@id":"Wow64RedirectKeyPathInternal"}
 {"/rva":543216,"/size":0,"/vaddr":6442994160,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":643408,"/size":0,"/vaddr":6443094352,"@id":"__imp_CryptSetProviderW"}

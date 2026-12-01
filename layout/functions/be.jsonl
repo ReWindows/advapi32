@@ -1,8 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":259968,"/size":368,"@id":"AccessCheckAndAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115891,"/size":28,"@id":"ElfGetLogInformation$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102736,"/size":64,"@id":"LogonUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281988,"/size":148,"@id":"LookupAceTypeInTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373991,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374612,"/size":271,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374612,"/size":328,"@id":"LsaStorePrivateData_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86960,"/size":112,"@id":"RegOpenKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338072,"/size":276,"@id":"WmipBuildMUIPath"}

@@ -6,7 +6,6 @@
 {"/rva":99904,"/size":0,"/vaddr":6442550848,"@id":"GetSidLengthRequired"}
 {"/rva":174400,"/size":0,"/vaddr":6442625344,"@id":"GetWindowsAccountDomainSid"}
 {"/rva":174800,"/size":0,"/vaddr":6442625744,"@id":"LsaICLookupNamesWithCreds#1"}
-{"/procedure_size":28,"/rva":186789,"/size":28,"/vaddr":6442637733,"@id":"LsaSetQuotasForAccount$filt$0"}
 {"/rva":68716,"/size":196,"/vaddr":6442519660,"@id":"MonBuildPerfDataBlock"}
 {"/rva":326980,"/size":76,"/vaddr":6442777924,"@id":"PerflibDeleteV2ResourceTable"}
 {"/rva":221956,"/size":176,"/vaddr":6442672900,"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities"}

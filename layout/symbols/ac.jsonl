@@ -6,9 +6,7 @@
 {"/rva":173424,"/size":0,"/vaddr":6442624368,"@id":"CredIsProtectedW"}
 {"/rva":99680,"/size":0,"/vaddr":6442550624,"@id":"DestroyPrivateObjectSecurity"}
 {"/rva":36656,"/size":352,"/vaddr":6442487600,"@id":"FContainCallBackAce"}
-{"/rva":182432,"/size":85,"/vaddr":6442633376,"@id":"LsaGetQuotasForAccount"}
-{"/procedure_size":2142,"/rva":65204,"/size":2142,"/vaddr":6442516148,"@id":"QueryV1Provider"}
-{"/procedure_size":50,"/rva":115413,"/size":50,"/vaddr":6442566357,"@id":"QueryV1Provider$filt$0"}
+{"/rva":182432,"/size":128,"/vaddr":6442633376,"@id":"LsaGetQuotasForAccount"}
 {"/rva":175776,"/size":0,"/vaddr":6442626720,"@id":"RegDeleteTreeW"}
 {"/rva":643136,"/size":0,"/vaddr":6443094080,"@id":"__imp_CryptSetProviderExA"}
 {"/rva":448344,"/size":0,"/vaddr":6442899288,"@id":"__imp_RegLoadKeyA"}

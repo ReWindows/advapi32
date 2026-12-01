@@ -1,8 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":246528,"/size":64,"@id":"BaseRegOpenKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173568,"/size":16,"@id":"CredReadByTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302813,"/size":28,"@id":"ElfOpenBackupEventLogA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115216,"/size":28,"@id":"LsaOpenPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184945,"/size":28,"@id":"LsaOpenTrustedDomain$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175616,"/size":16,"@id":"QuerySecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91168,"/size":16,"@id":"RegisterServiceCtrlHandlerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339352,"/size":188,"@id":"WmipGetLanguageList"}

@@ -5,11 +5,10 @@
 {"/rva":172432,"/size":0,"/vaddr":6442623376,"@id":"AuditSetSystemPolicy"}
 {"/rva":89616,"/size":16,"/vaddr":6442540560,"@id":"CheckTokenMembershipStub"}
 {"/rva":618464,"/size":0,"/vaddr":6443069408,"@id":"FnSamOpenUser"}
-{"/procedure_size":28,"/rva":259003,"/size":28,"/vaddr":6442709947,"@id":"LockServiceDatabase$filt$0"}
 {"/rva":265808,"/size":144,"/vaddr":6442716752,"@id":"ObjectDeleteAuditAlarmA"}
 {"/rva":40048,"/size":816,"/vaddr":6442490992,"@id":"PerflibciBuildProvider"}
 {"/rva":204608,"/size":164,"/vaddr":6442655552,"@id":"SetInformationCodeAuthzPolicyW"}
-{"/rva":270184,"/size":96,"/vaddr":6442721128,"@id":"StringCheck"}
+{"/rva":270184,"/size":264,"/vaddr":6442721128,"@id":"StringCheck"}
 {"/rva":577004,"/size":0,"/vaddr":6443027948,"@id":"TraceEvent"}
 {"/rva":316596,"/size":96,"/vaddr":6442767540,"@id":"WPP_SF_qqd"}
 {"/rva":451808,"/size":0,"/vaddr":6442902752,"@id":"__imp_RtlDeleteCriticalSection"}

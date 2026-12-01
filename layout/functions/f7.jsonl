@@ -4,7 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101456,"/size":48,"@id":"GetEventLogInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281840,"/size":148,"@id":"LookupAccessMaskInTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106144,"/size":32,"@id":"LsaFreeMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115272,"/size":28,"@id":"LsapFreePrivateHandle$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175808,"/size":80,"@id":"RegEnumValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204608,"/size":164,"@id":"SaferSetPolicyInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113704,"/size":12,"@id":"__imp_load_CredReadByTokenHandle"}

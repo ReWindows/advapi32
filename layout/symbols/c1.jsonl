@@ -5,7 +5,6 @@
 {"/rva":110000,"/size":0,"/vaddr":6442560944,"@id":"AreAllAccessesGranted"}
 {"/rva":173728,"/size":16,"/vaddr":6442624672,"@id":"CredWriteDomainCredentialsWStub"}
 {"/rva":174080,"/size":16,"/vaddr":6442625024,"@id":"CryptSetProviderAStub"}
-{"/procedure_size":40,"/rva":185295,"/size":40,"/vaddr":6442636239,"@id":"LsaQueryCAPs$fin$1"}
 {"/rva":249344,"/size":128,"/vaddr":6442700288,"@id":"RegRenameKey"}
 {"/rva":176176,"/size":16,"/vaddr":6442627120,"@id":"SetPrivateObjectSecurityExStub"}
 {"/rva":643992,"/size":0,"/vaddr":6443094936,"@id":"__imp_CredProfileUnloaded"}

@@ -4,7 +4,6 @@
 {"/rva":172096,"/size":0,"/vaddr":6442623040,"@id":"AddAccessAllowedObjectAce"}
 {"/rva":173712,"/size":16,"/vaddr":6442624656,"@id":"CredWriteDomainCredentialsAStub"}
 {"/rva":173888,"/size":16,"/vaddr":6442624832,"@id":"CryptDuplicateHashStub"}
-{"/procedure_size":28,"/rva":189870,"/size":28,"/vaddr":6442640814,"@id":"LsaSetTrustedDomainInfoByName$filt$1"}
 {"/rva":8724,"/size":192,"/vaddr":6442459668,"@id":"PerfpCollectKernelData"}
 {"/rva":175648,"/size":16,"/vaddr":6442626592,"@id":"QueryServiceConfigAStub"}
 {"/rva":199760,"/size":188,"/vaddr":6442650704,"@id":"SaferCreateLevel"}

@@ -1,8 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":351048,"/size":440,"@id":"?WctGetCOMServerInfo@@YAXPEAU_WCT_CLIENT_HANDLE@@PEAU_SYSTEM_PROCESS_INFORMATION@@PEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228256,"/size":32,"@id":"BuildTrusteeWithNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69616,"/size":716,"@id":"GetCurrentHwProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69616,"/size":928,"@id":"GetCurrentHwProfileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32192,"/size":1072,"@id":"LocalConvertStringSDToSD_Rev1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115244,"/size":28,"@id":"LsaClose$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13728,"/size":232,"@id":"PerfQueryCounterSetRegistrationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315120,"/size":720,"@id":"StartPerflibFunctionTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203320,"/size":212,"@id":"__CodeAuthzpOpenIdentifierKey"}

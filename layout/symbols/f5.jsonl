@@ -4,7 +4,7 @@
 {"/rva":102268,"/size":64,"/vaddr":6442553212,"@id":"ElfRevertThreadPrivilege"}
 {"/rva":285960,"/size":48,"/vaddr":6442736904,"@id":"GetDigitFromChar2"}
 {"/rva":24928,"/size":180,"/vaddr":6442475872,"@id":"LookupPrivilegeValueA"}
-{"/rva":371720,"/size":170,"/vaddr":6442822664,"@id":"LsaEnumerateAccountRights"}
+{"/rva":371720,"/size":200,"/vaddr":6442822664,"@id":"LsaEnumerateAccountRights"}
 {"/rva":175568,"/size":0,"/vaddr":6442626512,"@id":"OpenServiceA"}
 {"/rva":377408,"/size":48,"/vaddr":6442828352,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
 {"/rva":51040,"/size":384,"/vaddr":6442501984,"@id":"PerflibciInsertRedBlackNode"}

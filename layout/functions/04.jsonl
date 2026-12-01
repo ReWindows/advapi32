@@ -1,7 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353480,"/size":276,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86928,"/size":16,"@id":"AllocateAndInitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275840,"/size":176,"@id":"ConvertStringSDToSDRootDomainA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371920,"/size":156,"@id":"LsaEnumerateAccountsWithUserRight#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186081,"/size":40,"@id":"LsaSetCAPs$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371920,"/size":184,"@id":"LsaEnumerateAccountsWithUserRight#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58000,"/size":640,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111481,"/size":12,"@id":"__imp_load_CryptAcquireContextW"}

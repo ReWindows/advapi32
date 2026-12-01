@@ -4,8 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172800,"/size":112,"@id":"CreateProcessAsUserA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173216,"/size":16,"@id":"CredDeleteA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233504,"/size":560,"@id":"GetSecurityInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371584,"/size":105,"@id":"LsaAddAccountRights#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371584,"/size":136,"@id":"LsaAddAccountRights#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174704,"/size":96,"@id":"LsaICLookupNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115152,"/size":28,"@id":"LsaLookupPrivilegeValue$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64356,"/size":168,"@id":"Wow64NtOpenKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112451,"/size":12,"@id":"__imp_load_GetThreadDesktop"}

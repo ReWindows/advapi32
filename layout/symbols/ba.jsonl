@@ -4,7 +4,7 @@
 {"/rva":19440,"/size":0,"/vaddr":6442470384,"@id":"CreateRestrictedToken"}
 {"/rva":89888,"/size":0,"/vaddr":6442540832,"@id":"DuplicateTokenEx"}
 {"/rva":89664,"/size":0,"/vaddr":6442540608,"@id":"InitializeAcl"}
-{"/rva":367492,"/size":456,"/vaddr":6442818436,"@id":"LsaICLookupNamesWithCreds"}
+{"/rva":367492,"/size":484,"/vaddr":6442818436,"@id":"LsaICLookupNamesWithCreds"}
 {"/rva":175568,"/size":16,"/vaddr":6442626512,"@id":"OpenServiceAStub"}
 {"/rva":89712,"/size":16,"/vaddr":6442540656,"@id":"SetSecurityInfoStub"}
 {"/rva":316216,"/size":80,"/vaddr":6442767160,"@id":"WPP_SF_dq"}

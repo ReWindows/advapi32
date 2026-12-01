@@ -5,11 +5,10 @@
 {"/rva":173584,"/size":16,"/vaddr":6442624528,"@id":"CredReadDomainCredentialsAStub"}
 {"/rva":89872,"/size":16,"/vaddr":6442540816,"@id":"CryptReleaseContextStub"}
 {"/rva":263740,"/size":740,"/vaddr":6442714684,"@id":"LookupAccountSidInternal"}
-{"/rva":180816,"/size":209,"/vaddr":6442631760,"@id":"LsaCreateAccount"}
+{"/rva":180816,"/size":256,"/vaddr":6442631760,"@id":"LsaCreateAccount"}
 {"/rva":571296,"/size":0,"/vaddr":6443022240,"@id":"PerfStartProviderEx"}
 {"/rva":13376,"/size":352,"/vaddr":6442464320,"@id":"PerflibciLocalEnumerateCounterSet"}
 {"/rva":12520,"/size":216,"/vaddr":6442463464,"@id":"PerfpAllocateAndEnumerateKernelInstances"}
-{"/procedure_size":28,"/rva":259730,"/size":28,"/vaddr":6442710674,"@id":"QueryServiceLockStatusW$filt$1"}
 {"/rva":176064,"/size":16,"/vaddr":6442627008,"@id":"RegSaveKeyExWStub"}
 {"/rva":613416,"/size":0,"/vaddr":6443064360,"@id":"__hmod__api_ms_win_security_provider_l1_1_0_dll"}
 {"/rva":643712,"/size":0,"/vaddr":6443094656,"@id":"__imp_CredReadW"}

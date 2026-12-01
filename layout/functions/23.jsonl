@@ -1,8 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":228696,"/size":476,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243224,"/size":644,"@id":"AccProvpLoadDllEntryPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114912,"/size":44,"@id":"CloseExtObjectLibrary$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303635,"/size":28,"@id":"ElfOpenEventLogA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189008,"/size":106,"@id":"LsaSetDomainInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189008,"/size":144,"@id":"LsaSetDomainInformationPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7104,"/size":224,"@id":"PerfQueryCounterData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114800,"/size":80,"@id":"__guard_ss_verify_failure_default"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112475,"/size":12,"@id":"__imp_load_GetWindowThreadProcessId"}

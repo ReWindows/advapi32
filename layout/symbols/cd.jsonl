@@ -5,10 +5,8 @@
 {"/rva":91008,"/size":16,"/vaddr":6442541952,"@id":"CreateWellKnownSidStub"}
 {"/rva":97008,"/size":400,"/vaddr":6442547952,"@id":"EnumerateTraceGuids"}
 {"/rva":291288,"/size":40,"/vaddr":6442742232,"@id":"IsValueSizeFixed"}
-{"/procedure_size":28,"/rva":180768,"/size":28,"/vaddr":6442631712,"@id":"LsaClearAuditLog$filt$0"}
 {"/rva":109968,"/size":16,"/vaddr":6442560912,"@id":"MapGenericMaskStub"}
 {"/rva":456824,"/size":0,"/vaddr":6442907768,"@id":"PerfSubKey"}
-{"/procedure_size":276,"/rva":322640,"/size":276,"/vaddr":6442773584,"@id":"PerflibciBuildPerfCounterBlock"}
 {"/rva":176272,"/size":16,"/vaddr":6442627216,"@id":"TraceSetInformationStub"}
 {"/rva":346464,"/size":348,"/vaddr":6442797408,"@id":"WmipGetDevInstInfo"}
 {"/rva":643280,"/size":0,"/vaddr":6443094224,"@id":"__imp_CryptEncrypt"}

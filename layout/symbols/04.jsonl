@@ -5,7 +5,6 @@
 {"/rva":86928,"/size":0,"/vaddr":6442537872,"@id":"AllocateAndInitializeSid"}
 {"/rva":275840,"/size":176,"/vaddr":6442726784,"@id":"ConvertStringSDToSDRootDomainA"}
 {"/rva":174688,"/size":0,"/vaddr":6442625632,"@id":"LsaEnumerateAccountsWithUserRight#1"}
-{"/procedure_size":40,"/rva":186081,"/size":40,"/vaddr":6442637025,"@id":"LsaSetCAPs$fin$1"}
 {"/rva":100032,"/size":16,"/vaddr":6442550976,"@id":"QueryServiceStatusStub"}
 {"/rva":58000,"/size":640,"/vaddr":6442508944,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
 {"/rva":643696,"/size":0,"/vaddr":6443094640,"@id":"__imp_CredIsMarshaledCredentialW"}

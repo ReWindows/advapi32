@@ -2,11 +2,9 @@
 {"/rva":199948,"/size":208,"/vaddr":6442650892,"@id":"CodeAuthzpInvertPrivs"}
 {"/rva":108160,"/size":8,"/vaddr":6442559104,"@id":"GetSecurityDescriptorGroupStub"}
 {"/rva":17824,"/size":16,"/vaddr":6442468768,"@id":"IsValidSecurityDescriptorStub"}
-{"/rva":181536,"/size":160,"/vaddr":6442632480,"@id":"LsaEnumeratePrivileges"}
-{"/procedure_size":28,"/rva":367434,"/size":28,"/vaddr":6442818378,"@id":"LsaICLookupNames$filt$1"}
+{"/rva":181536,"/size":208,"/vaddr":6442632480,"@id":"LsaEnumeratePrivileges"}
 {"/rva":175104,"/size":48,"/vaddr":6442626048,"@id":"LsaLookupSidsStub"}
-{"/rva":188624,"/size":176,"/vaddr":6442639568,"@id":"LsaQueryTrustedDomainInfo"}
-{"/procedure_size":28,"/rva":188959,"/size":28,"/vaddr":6442639903,"@id":"LsaQueryTrustedDomainInfoByName$filt$0"}
+{"/rva":188624,"/size":224,"/vaddr":6442639568,"@id":"LsaQueryTrustedDomainInfo"}
 {"/rva":88256,"/size":0,"/vaddr":6442539200,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind"}
 {"/rva":10944,"/size":192,"/vaddr":6442461888,"@id":"PerfEnumerateCounterSetInstances"}
 {"/rva":331968,"/size":512,"/vaddr":6442782912,"@id":"WmiQueryAllDataMultipleW"}

@@ -2,6 +2,5 @@
 {"@id":"BaseRegCloseKey","symbol_ids":["BaseRegCloseKey"]}
 {"@id":"DllInitialize","symbol_ids":["DllInitialize"]}
 {"@id":"GetSecurityDescriptorOwner","symbol_ids":["GetSecurityDescriptorOwner","GetSecurityDescriptorOwnerStub"]}
-{"@id":"PerflibFindCounterFile","symbol_ids":["PerflibFindCounterFile"]}
 {"@id":"RegCreateKeyTransactedW","symbol_ids":["RegCreateKeyTransactedW"]}
 {"@id":"RemoveUsersFromEncryptedFile","symbol_ids":["RemoveUsersFromEncryptedFile"]}

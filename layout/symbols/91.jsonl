@@ -5,7 +5,7 @@
 {"/rva":173648,"/size":16,"/vaddr":6442624592,"@id":"CredUnmarshalCredentialWStub"}
 {"/rva":88784,"/size":16,"/vaddr":6442539728,"@id":"CryptHashDataStub"}
 {"/rva":227248,"/size":560,"/vaddr":6442678192,"@id":"LookupSecurityDescriptorPartsW"}
-{"/rva":317892,"/size":136,"/vaddr":6442768836,"@id":"PerfpWaitForExtObjList"}
+{"/rva":317892,"/size":1680,"/vaddr":6442768836,"@id":"PerfpWaitForExtObjList"}
 {"/rva":176032,"/size":16,"/vaddr":6442626976,"@id":"RegRestoreKeyWStub"}
 {"/rva":451088,"/size":0,"/vaddr":6442902032,"@id":"__imp_RtlGetAce"}
 {"/rva":113680,"/size":12,"/vaddr":6442564624,"@id":"__imp_load_CredpConvertOneCredentialSize"}

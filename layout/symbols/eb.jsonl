@@ -1,6 +1,6 @@
 {"/rva":514224,"/size":0,"/vaddr":6442965168,"@id":"??_C@_1EK@PENFFGPM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
 {"/rva":358248,"/size":360,"/vaddr":6442809192,"@id":"?WctGetBlockingSocket@@YAKPEAU_WCT_CLIENT_HANDLE@@PEA_K@Z"}
-{"/rva":356396,"/size":180,"/vaddr":6442807340,"@id":"?WctRemoveEntry@@YAPEAU_WCT_ENTRY@@PEAX@Z"}
+{"/rva":356396,"/size":516,"/vaddr":6442807340,"@id":"?WctRemoveEntry@@YAPEAU_WCT_ENTRY@@PEAX@Z"}
 {"/rva":172208,"/size":16,"/vaddr":6442623152,"@id":"AdjustTokenGroupsStub"}
 {"/rva":224428,"/size":772,"/vaddr":6442675372,"@id":"AipGetFileSignature"}
 {"/rva":378008,"/size":44,"/vaddr":6442828952,"@id":"LsapCrFreeMemoryValue"}
@@ -11,4 +11,3 @@
 {"/rva":448400,"/size":0,"/vaddr":6442899344,"@id":"__imp_RegEnumValueA"}
 {"/rva":451792,"/size":0,"/vaddr":6442902736,"@id":"__imp_RtlCaptureContext"}
 {"/rva":450528,"/size":0,"/vaddr":6442901472,"@id":"__imp_RtlFreeSid"}
-{"/procedure_size":196,"/rva":115645,"/size":196,"/vaddr":6442566589,"@id":"`CreateProcessWithLogonCommonW'::`1'::fin$0"}

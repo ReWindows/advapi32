@@ -4,7 +4,6 @@
 {"/rva":205460,"/size":300,"/vaddr":6442656404,"@id":"GetPackagePathForMoniker"}
 {"/rva":174336,"/size":16,"/vaddr":6442625280,"@id":"GetSecurityDescriptorRMControlStub"}
 {"/rva":87728,"/size":16,"/vaddr":6442538672,"@id":"IsValidSidStub"}
-{"/procedure_size":28,"/rva":181833,"/size":28,"/vaddr":6442632777,"@id":"LsaEnumeratePrivilegesOfAccount$filt$0"}
 {"/rva":174944,"/size":128,"/vaddr":6442625888,"@id":"LsaICLookupSidsWithCredsStub"}
 {"/rva":175392,"/size":16,"/vaddr":6442626336,"@id":"ObjectCloseAuditAlarmWStub"}
 {"/rva":96976,"/size":16,"/vaddr":6442547920,"@id":"PREGISTRY_SERVER_NAME_bind"}

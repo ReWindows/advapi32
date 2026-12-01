@@ -2,13 +2,11 @@
 {"/rva":230176,"/size":368,"/vaddr":6442681120,"@id":"ConvertAccessToSecurityDescriptorA"}
 {"/rva":89760,"/size":0,"/vaddr":6442540704,"@id":"CreateProcessAsUserW"}
 {"/rva":172912,"/size":0,"/vaddr":6442623856,"@id":"CreateServiceA"}
-{"/rva":372492,"/size":209,"/vaddr":6442823436,"@id":"LsaOpenSecret"}
-{"/rva":185536,"/size":141,"/vaddr":6442636480,"@id":"LsaQuerySecurityObject"}
+{"/rva":372492,"/size":240,"/vaddr":6442823436,"@id":"LsaOpenSecret"}
+{"/rva":185536,"/size":176,"/vaddr":6442636480,"@id":"LsaQuerySecurityObject"}
 {"/rva":377544,"/size":256,"/vaddr":6442828488,"@id":"LsapCrDecryptValue"}
 {"/rva":108064,"/size":0,"/vaddr":6442559008,"@id":"MakeSelfRelativeSD"}
 {"/rva":176048,"/size":0,"/vaddr":6442626992,"@id":"RegSaveKeyExA"}
-{"/procedure_size":166,"/rva":270280,"/size":166,"/vaddr":6442721224,"@id":"TestSid"}
-{"/procedure_size":103,"/rva":356576,"/size":103,"/vaddr":6442807520,"@id":"WctSyscallCalibratorThreadProc"}
 {"/rva":449528,"/size":0,"/vaddr":6442900472,"@id":"__imp_EqualDomainSid"}
 {"/rva":450384,"/size":0,"/vaddr":6442901328,"@id":"__imp_RtlUnicodeStringToInteger"}
 {"/rva":451032,"/size":0,"/vaddr":6442901976,"@id":"__imp_RtlValidAcl"}

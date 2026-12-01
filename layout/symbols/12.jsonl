@@ -7,7 +7,6 @@
 {"/rva":113868,"/size":0,"/vaddr":6442564812,"@id":"IsTermsrvDeleteKeyPresent"}
 {"/rva":361288,"/size":624,"/vaddr":6442812232,"@id":"LocalBaseRegReplaceKey"}
 {"/rva":33264,"/size":1728,"/vaddr":6442484208,"@id":"LocalGetAclForString"}
-{"/procedure_size":28,"/rva":181281,"/size":28,"/vaddr":6442632225,"@id":"LsaCreateTrustedDomain$filt$0"}
 {"/rva":613440,"/size":0,"/vaddr":6443064384,"@id":"PMCritSect"}
 {"/rva":90448,"/size":16,"/vaddr":6442541392,"@id":"RegNotifyChangeKeyValueStub"}
 {"/rva":254096,"/size":560,"/vaddr":6442705040,"@id":"RegReplaceKeyA"}

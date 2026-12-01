@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213764,"/size":416,"@id":"CodeAuthzpDeleteKeyRecursively"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77584,"/size":1196,"@id":"CodeAuthzpInvertAndAddSids"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173328,"/size":16,"@id":"CredFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302544,"/size":269,"@id":"ElfOpenBackupEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302544,"/size":304,"@id":"ElfOpenBackupEventLogA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174256,"/size":16,"@id":"EventAccessQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231888,"/size":608,"@id":"GetNamedSecurityInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174384,"/size":16,"@id":"GetSidIdentifierAuthority"}

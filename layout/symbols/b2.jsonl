@@ -2,7 +2,7 @@
 {"/rva":90768,"/size":192,"/vaddr":6442541712,"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"}
 {"/rva":172272,"/size":16,"/vaddr":6442623216,"@id":"AuditEnumerateCategoriesStub"}
 {"/rva":108000,"/size":16,"/vaddr":6442558944,"@id":"LsaCloseStub"}
-{"/rva":185344,"/size":147,"/vaddr":6442636288,"@id":"LsaQueryInfoTrustedDomain"}
+{"/rva":185344,"/size":192,"/vaddr":6442636288,"@id":"LsaQueryInfoTrustedDomain"}
 {"/rva":370524,"/size":148,"/vaddr":6442821468,"@id":"LsapCreateNullTerminatedString"}
 {"/rva":4928,"/size":300,"/vaddr":6442455872,"@id":"PerflibciCloseLocalQueryHandle"}
 {"/rva":96944,"/size":0,"/vaddr":6442547888,"@id":"RegDisableReflectionKey"}

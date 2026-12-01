@@ -3,7 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":113868,"/size":78,"@id":"IsTermsrvDeleteKeyPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361288,"/size":624,"@id":"LocalBaseRegReplaceKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33264,"/size":1728,"@id":"LocalGetAclForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181281,"/size":28,"@id":"LsaCreateTrustedDomain$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254096,"/size":560,"@id":"RegReplaceKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227808,"/size":144,"@id":"SetNamedSecurityInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111133,"/size":12,"@id":"__imp_load_CryptGenKey"}

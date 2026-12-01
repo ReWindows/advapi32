@@ -5,10 +5,8 @@
 {"/rva":172128,"/size":0,"/vaddr":6442623072,"@id":"AddAccessDeniedAce"}
 {"/rva":172448,"/size":0,"/vaddr":6442623392,"@id":"ChangeServiceConfig2A"}
 {"/rva":102332,"/size":132,"/vaddr":6442553276,"@id":"ElfAssertThreadPrivilege"}
-{"/rva":302320,"/size":189,"/vaddr":6442753264,"@id":"ElfOldestRecord"}
+{"/rva":302320,"/size":224,"/vaddr":6442753264,"@id":"ElfOldestRecord"}
 {"/rva":563991,"/size":0,"/vaddr":6443014935,"@id":"EventWriteTransfer"}
-{"/procedure_size":28,"/rva":180645,"/size":28,"/vaddr":6442631589,"@id":"LsaAddPrivilegesToAccount$filt$0"}
-{"/procedure_size":28,"/rva":190111,"/size":28,"/vaddr":6442641055,"@id":"LsaSetTrustedDomainInformation$filt$0"}
 {"/rva":617120,"/size":0,"/vaddr":6443068064,"@id":"MSChapChangePassword"}
 {"/rva":512288,"/size":0,"/vaddr":6442963232,"@id":"WPP_429d17c882313861b94c715afac9464c_Traceguids"}
 {"/rva":578620,"/size":0,"/vaddr":6443029564,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-private-l1-1-1"}

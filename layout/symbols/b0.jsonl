@@ -6,7 +6,7 @@
 {"/rva":465184,"/size":0,"/vaddr":6442916128,"@id":"??_C@_1BO@NFNDPLAO@?$AAM?$AAa?$AAr?$AAt?$AAa?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":19344,"/size":0,"/vaddr":6442470288,"@id":"AccessCheck"}
 {"/rva":85172,"/size":132,"/vaddr":6442536116,"@id":"CodeAuthzDeinitializeGlobals"}
-{"/rva":304976,"/size":301,"/vaddr":6442755920,"@id":"ElfRegisterEventSourceA"}
+{"/rva":304976,"/size":336,"/vaddr":6442755920,"@id":"ElfRegisterEventSourceA"}
 {"/rva":108160,"/size":0,"/vaddr":6442559104,"@id":"GetSecurityDescriptorGroup"}
 {"/rva":106224,"/size":16,"/vaddr":6442557168,"@id":"GetSecurityDescriptorOwnerStub"}
 {"/rva":271360,"/size":64,"/vaddr":6442722304,"@id":"LogonUserA"}

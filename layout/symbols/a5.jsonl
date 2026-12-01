@@ -5,7 +5,6 @@
 {"/rva":566172,"/size":0,"/vaddr":6443017116,"@id":"I_ScPnPGetServiceName"}
 {"/rva":174640,"/size":0,"/vaddr":6442625584,"@id":"LsaCreateSecret#1"}
 {"/rva":176224,"/size":16,"/vaddr":6442627168,"@id":"SetSecurityDescriptorRMControlStub"}
-{"/procedure_size":275,"/rva":349312,"/size":275,"/vaddr":6442800256,"@id":"WctCalibrateWFSOSyscallNumber"}
 {"/rva":114786,"/size":0,"/vaddr":6442565730,"@id":"__guard_ss_verify_failure_r10"}
 {"/rva":448864,"/size":0,"/vaddr":6442899808,"@id":"__imp_CreateWellKnownSid"}
 {"/rva":447128,"/size":0,"/vaddr":6442898072,"@id":"__imp_SearchPathW"}

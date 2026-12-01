@@ -2,9 +2,7 @@
 {"/rva":246400,"/size":32,"/vaddr":6442697344,"@id":"BaseRegFlushKey"}
 {"/rva":173808,"/size":16,"/vaddr":6442624752,"@id":"CredpDecodeCredentialStub"}
 {"/rva":87920,"/size":16,"/vaddr":6442538864,"@id":"CryptImportKeyStub"}
-{"/procedure_size":28,"/rva":369171,"/size":28,"/vaddr":6442820115,"@id":"LsaICLookupSids$filt$0"}
 {"/rva":364940,"/size":80,"/vaddr":6442815884,"@id":"MapSAToRpcSA"}
-{"/procedure_size":28,"/rva":259362,"/size":28,"/vaddr":6442710306,"@id":"QueryServiceLockStatusA$filt$1"}
 {"/rva":250176,"/size":272,"/vaddr":6442701120,"@id":"RemoteRegQueryInfoKeyWrapper"}
 {"/rva":300472,"/size":112,"/vaddr":6442751416,"@id":"RtlStringCbLengthW"}
 {"/rva":72384,"/size":336,"/vaddr":6442523328,"@id":"SaferiCompareTokenLevels"}

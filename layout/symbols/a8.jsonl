@@ -4,9 +4,7 @@
 {"/rva":172480,"/size":0,"/vaddr":6442623424,"@id":"ChangeServiceConfigA"}
 {"/rva":174048,"/size":16,"/vaddr":6442624992,"@id":"CryptSetKeyParamStub"}
 {"/rva":226256,"/size":16,"/vaddr":6442677200,"@id":"GetExplicitEntriesFromAclWStub"}
-{"/procedure_size":28,"/rva":367462,"/size":28,"/vaddr":6442818406,"@id":"LsaICLookupNames$filt$2"}
 {"/rva":61424,"/size":1168,"/vaddr":6442512368,"@id":"PerfRegQueryValue"}
-{"/procedure_size":1276,"/rva":108168,"/size":1276,"/vaddr":6442559112,"@id":"WctGetLockInfo"}
 {"/rva":449040,"/size":0,"/vaddr":6442899984,"@id":"__imp_CheckTokenMembership"}
 {"/rva":448704,"/size":0,"/vaddr":6442899648,"@id":"__imp_EnumerateTraceGuidsEx"}
 {"/rva":449984,"/size":0,"/vaddr":6442900928,"@id":"__imp_NotifyServiceStatusChangeA"}

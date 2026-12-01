@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19344,"/size":80,"@id":"AccessCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85172,"/size":132,"@id":"CodeAuthzDeinitializeGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304976,"/size":301,"@id":"ElfRegisterEventSourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304976,"/size":336,"@id":"ElfRegisterEventSourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108160,"/size":8,"@id":"GetSecurityDescriptorGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271360,"/size":64,"@id":"LogonUserA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107056,"/size":16,"@id":"RegDeleteKeyExW"}
