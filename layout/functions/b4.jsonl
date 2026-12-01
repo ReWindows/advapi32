@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":260476,"/size":324,"@id":"?ConvertTrusteeWToTrusteeA@@YAKPEAU_TRUSTEE_W@@PEAPEAU_TRUSTEE_A@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183088,"/size":112,"@id":"AddUsersToEncryptedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219264,"/size":248,"@id":"CodeAuthzpSidInSidAndAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319424,"/size":72,"@id":"ElfFlushEventLog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94560,"/size":356,"@id":"ElfRegisterEventSourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93440,"/size":96,"@id":"PerflibCompareResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90868,"/size":128,"@id":"PerflibiIsEqualCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4944,"/size":80,"@id":"AddUsersToEncryptedFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12240,"/size":32,"@id":"__imp_load_SaferiIsExecutableFileType"}

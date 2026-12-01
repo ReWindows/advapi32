@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":188304,"/size":16,"@id":"CredGetSessionTypes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188928,"/size":16,"@id":"CryptEnumProvidersW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190144,"/size":128,"@id":"LsaSetSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209476,"/size":208,"@id":"LsapWriteAuthInfoDataToHMAC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376452,"/size":88,"@id":"OpenLocalMachineInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95408,"/size":128,"@id":"RegQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10576,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_0_dll"}

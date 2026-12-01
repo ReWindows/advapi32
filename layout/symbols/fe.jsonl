@@ -1,10 +1,3 @@
-{"/rva":537760,"/size":0,"/vaddr":6442988704,"@id":"??_C@_0BP@GCLJIGDD@AccProvHandleRevokeAuditRights?$AA@"}
-{"/rva":375312,"/size":100,"/vaddr":6442826256,"@id":"?ScMapRpcError@@YAKKK@Z"}
-{"/rva":187328,"/size":0,"/vaddr":6442638272,"@id":"AuditComputeEffectivePolicyBySid"}
-{"/rva":188352,"/size":0,"/vaddr":6442639296,"@id":"CredIsMarshaledCredentialW"}
-{"/rva":643032,"/size":0,"/vaddr":6443093976,"@id":"FnSamCloseHandle"}
-{"/rva":357552,"/size":256,"/vaddr":6442808496,"@id":"WmipEventPumpIoCompletion"}
-{"/rva":355148,"/size":492,"/vaddr":6442806092,"@id":"WmipProcessMofAddRemoveEvent"}
-{"/rva":475720,"/size":0,"/vaddr":6442926664,"@id":"__imp_EtwEventUnregister"}
-{"/rva":476304,"/size":0,"/vaddr":6442927248,"@id":"__imp_RtlDllShutdownInProgress"}
-{"/rva":476048,"/size":0,"/vaddr":6442926992,"@id":"__imp_RtlGetSaclSecurityDescriptor"}
+{"/rva":29589,"/size":0,"/vaddr":6442480533,"@id":"AuditComputeEffectivePolicyBySid"}
+{"/rva":35550,"/size":0,"/vaddr":6442486494,"@id":"CredIsMarshaledCredentialW"}
+{"/rva":5600,"/size":80,"/vaddr":6442456544,"@id":"RemoveUsersFromEncryptedFile_Forwarder"}
