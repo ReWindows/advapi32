@@ -1,8 +1,8 @@
-{"/rva":555968,"/size":0,"/vaddr":6443006912,"@id":"??_C@_0BE@BIKMNMLP@AccProvGetAllRights@"}
-{"/rva":556368,"/size":0,"/vaddr":6443007312,"@id":"??_C@_0BP@IOFHNHLD@AccProvHandleGetTrusteesAccess@"}
-{"/rva":532960,"/size":0,"/vaddr":6442983904,"@id":"??_C@_1BK@IDHMMGND@?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":561312,"/size":0,"/vaddr":6443012256,"@id":"??_C@_1CC@LEBLABPM@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAe?$AAM?$AAo?$AAd?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc@"}
-{"/rva":533256,"/size":0,"/vaddr":6442984200,"@id":"??_C@_1M@IOOFFFBH@?$AAp?$AAe?$AAr?$AAf?$AAc@"}
+{"/rva":555840,"/size":0,"/vaddr":6443006784,"@id":"??_C@_0BE@BIKMNMLP@AccProvGetAllRights@"}
+{"/rva":556240,"/size":0,"/vaddr":6443007184,"@id":"??_C@_0BP@IOFHNHLD@AccProvHandleGetTrusteesAccess@"}
+{"/rva":532848,"/size":0,"/vaddr":6442983792,"@id":"??_C@_1BK@IDHMMGND@?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":561184,"/size":0,"/vaddr":6443012128,"@id":"??_C@_1CC@LEBLABPM@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAe?$AAM?$AAo?$AAd?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc@"}
+{"/rva":533144,"/size":0,"/vaddr":6442984088,"@id":"??_C@_1M@IOOFFFBH@?$AAp?$AAe?$AAr?$AAf?$AAc@"}
 {"/rva":418184,"/size":312,"/vaddr":6442869128,"@id":"?WctGetWaitThreadOrProcInfo@@YAKPEAXW4_WCT_OBJECT_TYPE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"}
 {"/rva":225936,"/size":0,"/vaddr":6442676880,"@id":"ControlService"}
 {"/rva":272048,"/size":32,"/vaddr":6442722992,"@id":"ReadEncryptedFileRaw"}
@@ -10,6 +10,6 @@
 {"/rva":329056,"/size":80,"/vaddr":6442780000,"@id":"SetEntriesInAccessListW"}
 {"/rva":199792,"/size":0,"/vaddr":6442650736,"@id":"SetSecurityDescriptorDacl"}
 {"/rva":400412,"/size":72,"/vaddr":6442851356,"@id":"WmipCloseNotifyee"}
-{"/rva":523536,"/size":0,"/vaddr":6442974480,"@id":"__imp_RegLoadAppKeyW"}
-{"/rva":523680,"/size":0,"/vaddr":6442974624,"@id":"__imp_RegLoadMUIStringW"}
-{"/rva":625200,"/size":0,"/vaddr":6443076144,"@id":"api-ms-win-security-credentials-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":523424,"/size":0,"/vaddr":6442974368,"@id":"__imp_RegLoadAppKeyW"}
+{"/rva":523568,"/size":0,"/vaddr":6442974512,"@id":"__imp_RegLoadMUIStringW"}
+{"/rva":624960,"/size":0,"/vaddr":6443075904,"@id":"api-ms-win-security-credentials-l1-1-0_NULL_THUNK_DATA_DLN"}

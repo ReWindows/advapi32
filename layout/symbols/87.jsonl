@@ -1,4 +1,4 @@
-{"/rva":535728,"/size":0,"/vaddr":6442986672,"@id":"??_C@_1BE@EKOFFKD@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf@"}
+{"/rva":535616,"/size":0,"/vaddr":6442986560,"@id":"??_C@_1BE@EKOFFKD@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf@"}
 {"/rva":301868,"/size":180,"/vaddr":6442752812,"@id":"?ZAPInstall@CEvents@@QEAAXKPEBG00@Z"}
 {"/rva":339360,"/size":128,"/vaddr":6442790304,"@id":"AbortSystemShutdownW"}
 {"/rva":275520,"/size":32,"/vaddr":6442726464,"@id":"CredpConvertOneCredentialSizeStub"}
@@ -10,9 +10,9 @@
 {"/rva":371312,"/size":204,"/vaddr":6442822256,"@id":"NotifyChangeEventLog_Client"}
 {"/rva":214256,"/size":20,"/vaddr":6442665200,"@id":"RegConnectRegistryW"}
 {"/rva":216912,"/size":32,"/vaddr":6442667856,"@id":"RegDeleteValueAStub"}
-{"/rva":524248,"/size":0,"/vaddr":6442975192,"@id":"__imp_AuditLookupSubCategoryNameW"}
-{"/rva":525472,"/size":0,"/vaddr":6442976416,"@id":"__imp_ChangeServiceConfigA"}
+{"/rva":524136,"/size":0,"/vaddr":6442975080,"@id":"__imp_AuditLookupSubCategoryNameW"}
+{"/rva":525360,"/size":0,"/vaddr":6442976304,"@id":"__imp_ChangeServiceConfigA"}
 {"/rva":721528,"/size":0,"/vaddr":6443172472,"@id":"__imp_CredWriteDomainCredentialsW"}
-{"/rva":522504,"/size":0,"/vaddr":6442973448,"@id":"__imp_InitOnceComplete"}
-{"/rva":526888,"/size":0,"/vaddr":6442977832,"@id":"__imp_NtCreatePrivateNamespace"}
-{"/rva":523872,"/size":0,"/vaddr":6442974816,"@id":"__imp_RegSetKeyValueA"}
+{"/rva":522392,"/size":0,"/vaddr":6442973336,"@id":"__imp_InitOnceComplete"}
+{"/rva":526776,"/size":0,"/vaddr":6442977720,"@id":"__imp_NtCreatePrivateNamespace"}
+{"/rva":523760,"/size":0,"/vaddr":6442974704,"@id":"__imp_RegSetKeyValueA"}

@@ -1,11 +1,11 @@
-{"/rva":561520,"/size":0,"/vaddr":6443012464,"@id":"??_C@_1M@MAKFBKFH@?$AAh?$AAo?$AAs?$AAt?$AA?1@"}
+{"/rva":561392,"/size":0,"/vaddr":6443012336,"@id":"??_C@_1M@MAKFBKFH@?$AAh?$AAo?$AAs?$AAt?$AA?1@"}
 {"/rva":274160,"/size":0,"/vaddr":6442725104,"@id":"AuditSetPerUserPolicy"}
 {"/rva":197616,"/size":320,"/vaddr":6442648560,"@id":"EVENTLOG_HANDLE_W_bind"}
-{"/rva":644947,"/size":0,"/vaddr":6443095891,"@id":"EventWriteEx"}
+{"/rva":644707,"/size":0,"/vaddr":6443095651,"@id":"EventWriteEx"}
 {"/rva":282896,"/size":112,"/vaddr":6442733840,"@id":"LsaEnableUserArso"}
 {"/rva":276896,"/size":16,"/vaddr":6442727840,"@id":"LsaQuerySecretStub"}
 {"/rva":206144,"/size":0,"/vaddr":6442657088,"@id":"SetServiceStatus"}
 {"/rva":214784,"/size":32,"/vaddr":6442665728,"@id":"SetTokenInformationStub"}
-{"/rva":660356,"/size":0,"/vaddr":6443111300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-2"}
-{"/rva":523568,"/size":0,"/vaddr":6442974512,"@id":"__imp_RegGetValueA"}
-{"/rva":527032,"/size":0,"/vaddr":6442977976,"@id":"__imp_RtlAcquireSRWLockShared"}
+{"/rva":660116,"/size":0,"/vaddr":6443111060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-2"}
+{"/rva":523456,"/size":0,"/vaddr":6442974400,"@id":"__imp_RegGetValueA"}
+{"/rva":526920,"/size":0,"/vaddr":6442977864,"@id":"__imp_RtlAcquireSRWLockShared"}

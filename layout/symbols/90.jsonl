@@ -1,6 +1,6 @@
-{"/rva":546496,"/size":0,"/vaddr":6442997440,"@id":"?CounterValue@@3QBGB"}
+{"/rva":546384,"/size":0,"/vaddr":6442997328,"@id":"?CounterValue@@3QBGB"}
 {"/rva":299656,"/size":228,"/vaddr":6442750600,"@id":"?OpenUnicodeLogFile@@YAPEAXPEBG@Z"}
-{"/rva":699888,"/size":0,"/vaddr":6443150832,"@id":"?gpfnMsiIsProductElevated@@3P6AIPEBGPEAH@ZEA"}
+{"/rva":699872,"/size":0,"/vaddr":6443150816,"@id":"?gpfnMsiIsProductElevated@@3P6AIPEBGPEAH@ZEA"}
 {"/rva":275040,"/size":32,"/vaddr":6442725984,"@id":"CredProfileLoadedExStub"}
 {"/rva":275712,"/size":0,"/vaddr":6442726656,"@id":"CryptEnumProviderTypesW"}
 {"/rva":263126,"/size":12,"/vaddr":6442714070,"@id":"EnableTraceEx2"}
@@ -9,7 +9,7 @@
 {"/rva":29824,"/size":460,"/vaddr":6442480768,"@id":"PerflibciOpenLocalQueryHandle"}
 {"/procedure_size":34,"/rva":446376,"/size":34,"/vaddr":6442897320,"@id":"QueryServiceLockStatusA$filt$0"}
 {"/rva":383748,"/size":212,"/vaddr":6442834692,"@id":"WPP_SF_SSdd"}
-{"/rva":524192,"/size":0,"/vaddr":6442975136,"@id":"__imp_EventWriteTransfer"}
-{"/rva":527200,"/size":0,"/vaddr":6442978144,"@id":"__imp_NtSaveMergedKeys"}
+{"/rva":524080,"/size":0,"/vaddr":6442975024,"@id":"__imp_EventWriteTransfer"}
+{"/rva":527088,"/size":0,"/vaddr":6442978032,"@id":"__imp_NtSaveMergedKeys"}
 {"/rva":263018,"/size":18,"/vaddr":6442713962,"@id":"__imp_load_CryptSetProvParam"}
 {"/procedure_size":33,"/rva":444982,"/size":33,"/vaddr":6442895926,"@id":"`PerflibCreateSD'::`1'::filt$0"}

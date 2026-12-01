@@ -10,8 +10,8 @@
 {"/rva":305296,"/size":556,"/vaddr":6442756240,"@id":"SaferiRecordEventLogEntry"}
 {"/rva":260512,"/size":68,"/vaddr":6442711456,"@id":"WPP_SF_d"}
 {"/rva":403612,"/size":292,"/vaddr":6442854556,"@id":"WmipEnumRegGuids"}
-{"/rva":522552,"/size":0,"/vaddr":6442973496,"@id":"__imp_GetFileAttributesW"}
-{"/rva":527488,"/size":0,"/vaddr":6442978432,"@id":"__imp_RtlAllocateHandle"}
-{"/rva":526104,"/size":0,"/vaddr":6442977048,"@id":"__imp_RtlGetLastNtStatus"}
+{"/rva":522440,"/size":0,"/vaddr":6442973384,"@id":"__imp_GetFileAttributesW"}
+{"/rva":527376,"/size":0,"/vaddr":6442978320,"@id":"__imp_RtlAllocateHandle"}
+{"/rva":525992,"/size":0,"/vaddr":6442976936,"@id":"__imp_RtlGetLastNtStatus"}
 {"/rva":443502,"/size":12,"/vaddr":6442894446,"@id":"memmove"}
-{"/rva":629048,"/size":0,"/vaddr":6443079992,"@id":"bcrypt_NULL_THUNK_DATA_DLB"}
+{"/rva":628808,"/size":0,"/vaddr":6443079752,"@id":"bcrypt_NULL_THUNK_DATA_DLB"}

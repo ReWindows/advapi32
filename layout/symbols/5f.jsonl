@@ -1,5 +1,5 @@
-{"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"??_C@_1BK@HDEGLNOJ@?$AA?2?$AAs?$AAv?$AAc?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":554120,"/size":0,"/vaddr":6443005064,"@id":"??_C@_1BM@MNNICOHD@?$AA?$CJ?$AA?5?$AAi?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAe?$AAd?$AA?5@"}
+{"/rva":547424,"/size":0,"/vaddr":6442998368,"@id":"??_C@_1BK@HDEGLNOJ@?$AA?2?$AAs?$AAv?$AAc?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":553992,"/size":0,"/vaddr":6443004936,"@id":"??_C@_1BM@MNNICOHD@?$AA?$CJ?$AA?5?$AAi?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAe?$AAd?$AA?5@"}
 {"/rva":298192,"/size":68,"/vaddr":6442749136,"@id":"?AppmgmtGetHandleForCallingDll@@YAPEAUHINSTANCE__@@XZ"}
 {"/rva":46204,"/size":788,"/vaddr":6442497148,"@id":"?PerfpCollectKernelData@@YAKPEAU_PERF_QUERY@@@Z"}
 {"/rva":194456,"/size":440,"/vaddr":6442645400,"@id":"?PerfpCreateProvider@@YAKPEAPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_QUERY@@@Z"}
@@ -15,4 +15,4 @@
 {"/rva":721184,"/size":0,"/vaddr":6443172128,"@id":"__imp_CryptDuplicateHash"}
 {"/rva":721152,"/size":0,"/vaddr":6443172096,"@id":"__imp_CryptGetKeyParam"}
 {"/rva":265660,"/size":18,"/vaddr":6442716604,"@id":"__imp_load_CredBackupCredentials"}
-{"/rva":525856,"/size":0,"/vaddr":6442976800,"@id":"__imp_wcsrchr"}
+{"/rva":525744,"/size":0,"/vaddr":6442976688,"@id":"__imp_wcsrchr"}

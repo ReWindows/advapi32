@@ -1,4 +1,4 @@
-{"/rva":535624,"/size":0,"/vaddr":6442986568,"@id":"??_C@_1BC@KFLLKCKJ@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAs@"}
+{"/rva":535512,"/size":0,"/vaddr":6442986456,"@id":"??_C@_1BC@KFLLKCKJ@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAs@"}
 {"/rva":239232,"/size":20,"/vaddr":6442690176,"@id":"AddAccessDeniedAceStub"}
 {"/rva":259696,"/size":0,"/vaddr":6442710640,"@id":"AuditSetGlobalSaclW"}
 {"/rva":341184,"/size":64,"/vaddr":6442792128,"@id":"BaseRegLoadKey"}
@@ -10,4 +10,4 @@
 {"/rva":213904,"/size":32,"/vaddr":6442664848,"@id":"MakeSelfRelativeSDStub"}
 {"/procedure_size":34,"/rva":446610,"/size":34,"/vaddr":6442897554,"@id":"ReadEventLogW_Client$filt$0"}
 {"/rva":231344,"/size":0,"/vaddr":6442682288,"@id":"StartTraceW"}
-{"/rva":524776,"/size":0,"/vaddr":6442975720,"@id":"__imp_GetTokenInformation"}
+{"/rva":524664,"/size":0,"/vaddr":6442975608,"@id":"__imp_GetTokenInformation"}

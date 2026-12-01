@@ -1,8 +1,8 @@
-{"/rva":545664,"/size":0,"/vaddr":6442996608,"@id":"??_C@_1BC@PGMOPNLK@?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs@"}
-{"/rva":555760,"/size":0,"/vaddr":6443006704,"@id":"??_C@_1CI@NAOMADND@?$AAH?$AAo?$AAn?$AAo?$AAr?$AAU?$AAs?$AAe?$AAr?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi@"}
-{"/rva":568368,"/size":0,"/vaddr":6443019312,"@id":"??_C@_1DA@MPDMDONG@?$AA_?$AAP?$AAe?$AAr?$AAf?$AA_?$AAL?$AAi?$AAb?$AAr?$AAa?$AAr?$AAy?$AA_?$AAL@"}
-{"/rva":555472,"/size":0,"/vaddr":6443006416,"@id":"??_C@_1DG@NGMFIBIF@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAS?$AAi@"}
-{"/rva":553408,"/size":0,"/vaddr":6443004352,"@id":"??_C@_1HA@NAJDKFGF@?$AAC?$AAE?$AAv?$AAe?$AAn?$AAt?$AAs?$AA?3?$AA?3?$AAR?$AAe?$AAp?$AAo?$AAr?$AAt@"}
+{"/rva":545552,"/size":0,"/vaddr":6442996496,"@id":"??_C@_1BC@PGMOPNLK@?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs@"}
+{"/rva":555632,"/size":0,"/vaddr":6443006576,"@id":"??_C@_1CI@NAOMADND@?$AAH?$AAo?$AAn?$AAo?$AAr?$AAU?$AAs?$AAe?$AAr?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi@"}
+{"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"??_C@_1DA@MPDMDONG@?$AA_?$AAP?$AAe?$AAr?$AAf?$AA_?$AAL?$AAi?$AAb?$AAr?$AAa?$AAr?$AAy?$AA_?$AAL@"}
+{"/rva":555344,"/size":0,"/vaddr":6443006288,"@id":"??_C@_1DG@NGMFIBIF@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAS?$AAi@"}
+{"/rva":553280,"/size":0,"/vaddr":6443004224,"@id":"??_C@_1HA@NAJDKFGF@?$AAC?$AAE?$AAv?$AAe?$AAn?$AAt?$AAs?$AA?3?$AA?3?$AAR?$AAe?$AAp?$AAo?$AAr?$AAt@"}
 {"/rva":188352,"/size":96,"/vaddr":6442639296,"@id":"AppmgmtInitialize"}
 {"/rva":341072,"/size":48,"/vaddr":6442792016,"@id":"BaseRegFlushKey"}
 {"/rva":275584,"/size":32,"/vaddr":6442726528,"@id":"CredpDecodeCredentialStub"}
@@ -14,4 +14,4 @@
 {"/rva":365824,"/size":116,"/vaddr":6442816768,"@id":"RtlStringCbLengthW"}
 {"/rva":78528,"/size":400,"/vaddr":6442529472,"@id":"SaferiCompareTokenLevels"}
 {"/rva":721432,"/size":0,"/vaddr":6443172376,"@id":"__imp_WinVerifyTrust"}
-{"/rva":525176,"/size":0,"/vaddr":6442976120,"@id":"api-ms-win-service-core-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":525064,"/size":0,"/vaddr":6442976008,"@id":"api-ms-win-service-core-l1-1-1_NULL_THUNK_DATA"}

@@ -1,5 +1,5 @@
-{"/rva":569808,"/size":0,"/vaddr":6443020752,"@id":"??_C@_0L@OPKENMEN@WSACleanup@"}
-{"/rva":535720,"/size":0,"/vaddr":6442986664,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
+{"/rva":569680,"/size":0,"/vaddr":6443020624,"@id":"??_C@_0L@OPKENMEN@WSACleanup@"}
+{"/rva":535608,"/size":0,"/vaddr":6442986552,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
 {"/rva":349840,"/size":496,"/vaddr":6442800784,"@id":"AccessCheckByTypeAndAuditAlarmA"}
 {"/rva":273808,"/size":0,"/vaddr":6442724752,"@id":"AddAuditAccessObjectAce"}
 {"/rva":274224,"/size":0,"/vaddr":6442725168,"@id":"ChangeServiceConfigA"}
@@ -7,10 +7,10 @@
 {"/rva":253200,"/size":20,"/vaddr":6442704144,"@id":"GetExplicitEntriesFromAclWStub"}
 {"/procedure_size":34,"/rva":444176,"/size":34,"/vaddr":6442895120,"@id":"LsaICLookupNames$filt$2"}
 {"/rva":184608,"/size":80,"/vaddr":6442635552,"@id":"PerfRegQueryValue"}
-{"/rva":524592,"/size":0,"/vaddr":6442975536,"@id":"__imp_CheckTokenMembership"}
-{"/rva":524096,"/size":0,"/vaddr":6442975040,"@id":"__imp_EnumerateTraceGuidsEx"}
-{"/rva":525504,"/size":0,"/vaddr":6442976448,"@id":"__imp_NotifyServiceStatusChangeA"}
+{"/rva":524480,"/size":0,"/vaddr":6442975424,"@id":"__imp_CheckTokenMembership"}
+{"/rva":523984,"/size":0,"/vaddr":6442974928,"@id":"__imp_EnumerateTraceGuidsEx"}
+{"/rva":525392,"/size":0,"/vaddr":6442976336,"@id":"__imp_NotifyServiceStatusChangeA"}
 {"/rva":263108,"/size":18,"/vaddr":6442714052,"@id":"__imp_load_CryptDestroyKey"}
 {"/procedure_size":12,"/rva":446916,"/size":12,"/vaddr":6442897860,"@id":"`WctGetObjectInfo'::`1'::dtor$1"}
-{"/rva":701376,"/size":0,"/vaddr":6443152320,"@id":"pbServiceSidByte"}
+{"/rva":701312,"/size":0,"/vaddr":6443152256,"@id":"pbServiceSidByte"}
 {"/rva":721304,"/size":0,"/vaddr":6443172248,"@id":"SspiCli_NULL_THUNK_DATA_DLA"}

@@ -1,6 +1,6 @@
-{"/rva":535404,"/size":0,"/vaddr":6442986348,"@id":"??_C@_13NIHIEAGH@?$AAG@"}
-{"/rva":551984,"/size":0,"/vaddr":6443002928,"@id":"??_C@_1CE@JDDGOBLK@?$AAA?$AAp?$AAp?$AAM?$AAg?$AAm?$AAt?$AAD?$AAe?$AAb?$AAu?$AAg?$AAB?$AAr?$AAe@"}
-{"/rva":699932,"/size":0,"/vaddr":6443150876,"@id":"?gDebugEnabled@@3KA"}
+{"/rva":535292,"/size":0,"/vaddr":6442986236,"@id":"??_C@_13NIHIEAGH@?$AAG@"}
+{"/rva":551856,"/size":0,"/vaddr":6443002800,"@id":"??_C@_1CE@JDDGOBLK@?$AAA?$AAp?$AAp?$AAM?$AAg?$AAm?$AAt?$AAD?$AAe?$AAb?$AAu?$AAg?$AAB?$AAr?$AAe@"}
+{"/rva":699916,"/size":0,"/vaddr":6443150860,"@id":"?gDebugEnabled@@3KA"}
 {"/rva":117296,"/size":328,"/vaddr":6442568240,"@id":"ConvertSidToStringSidW"}
 {"/rva":275520,"/size":0,"/vaddr":6442726464,"@id":"CredpConvertOneCredentialSize"}
 {"/rva":456024,"/size":0,"/vaddr":6442906968,"@id":"MachineStringKey"}
@@ -12,8 +12,8 @@
 {"/rva":397668,"/size":348,"/vaddr":6442848612,"@id":"WmipGetMofResourceList"}
 {"/rva":696048,"/size":0,"/vaddr":6443146992,"@id":"__hmod__api_ms_win_security_credentials_l1_1_0_dll"}
 {"/rva":721200,"/size":0,"/vaddr":6443172144,"@id":"__imp_CryptDestroyKey"}
-{"/rva":525376,"/size":0,"/vaddr":6442976320,"@id":"__imp_I_ScRpcBindW"}
-{"/rva":523552,"/size":0,"/vaddr":6442974496,"@id":"__imp_RegOpenCurrentUser"}
-{"/rva":523056,"/size":0,"/vaddr":6442974000,"@id":"__imp_RemapPredefinedHandleInternal"}
-{"/rva":522672,"/size":0,"/vaddr":6442973616,"@id":"__imp_TermsrvDeleteKey"}
+{"/rva":525264,"/size":0,"/vaddr":6442976208,"@id":"__imp_I_ScRpcBindW"}
+{"/rva":523440,"/size":0,"/vaddr":6442974384,"@id":"__imp_RegOpenCurrentUser"}
+{"/rva":522944,"/size":0,"/vaddr":6442973888,"@id":"__imp_RemapPredefinedHandleInternal"}
+{"/rva":522560,"/size":0,"/vaddr":6442973504,"@id":"__imp_TermsrvDeleteKey"}
 {"/rva":456096,"/size":0,"/vaddr":6442907040,"@id":"g_LsapBindingHandleSecurityQos"}
