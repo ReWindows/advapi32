@@ -1,15 +1,2 @@
-{"/rva":248212,"/size":32,"/vaddr":6442699156,"@id":"?ConvertAccessRightToAccessMask@@YAXKPEAK@Z"}
-{"/rva":324720,"/size":72,"/vaddr":6442775664,"@id":"?ExtpAlignBuffer@@YAKPEADPEAPEADK@Z"}
-{"/rva":313980,"/size":896,"/vaddr":6442764924,"@id":"?PerflibciSendCounterUpdateRequest@@YAKPEAU_PERF_QUERY@@PEAU_PERFLIBCI_QUERY_PROVIDER_NODE@@H@Z"}
-{"/rva":504288,"/size":0,"/vaddr":6442955232,"@id":"?serverint__MIDL_TypeFormatString@@3U_serverint_MIDL_TYPE_FORMAT_STRING@@B"}
-{"/rva":178752,"/size":0,"/vaddr":6442629696,"@id":"CredWriteDomainCredentialsW"}
-{"/rva":173472,"/size":176,"/vaddr":6442624416,"@id":"DecryptFileA"}
-{"/rva":96784,"/size":16,"/vaddr":6442547728,"@id":"RegDeleteValueWStub"}
-{"/rva":211008,"/size":368,"/vaddr":6442661952,"@id":"SaferiIsDllAllowed"}
-{"/rva":513704,"/size":0,"/vaddr":6442964648,"@id":"WmipInternalGuidList"}
-{"/rva":446688,"/size":0,"/vaddr":6442897632,"@id":"WowArmNodeString"}
-{"/rva":446848,"/size":0,"/vaddr":6442897792,"@id":"__imp_CloseHandle"}
-{"/rva":448960,"/size":0,"/vaddr":6442899904,"@id":"__imp_GetSidSubAuthority"}
-{"/rva":449864,"/size":0,"/vaddr":6442900808,"@id":"__imp_QueryServiceConfig2W"}
-{"/rva":116553,"/size":12,"/vaddr":6442567497,"@id":"__imp_load_CryptGetDefaultProviderW"}
-{"/rva":116385,"/size":12,"/vaddr":6442567329,"@id":"__imp_load_CryptSetKeyParam"}
+{"/rva":70612,"/size":0,"/vaddr":6442521556,"@id":"CredWriteDomainCredentialsW"}
+{"/rva":37456,"/size":0,"/vaddr":6442488400,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

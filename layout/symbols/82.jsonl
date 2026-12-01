@@ -1,11 +1,6 @@
-{"/rva":440496,"/size":0,"/vaddr":6442891440,"@id":"?__midl_frag2@@3U__midl_frag2_t@@B"}
-{"/rva":290208,"/size":120,"/vaddr":6442741152,"@id":"GetNextNoneWhiteSpace"}
-{"/procedure_size":28,"/rva":192892,"/size":28,"/vaddr":6442643836,"@id":"LsaEnumerateTrustedDomainsEx$filt$0"}
-{"/rva":191088,"/size":506,"/vaddr":6442642032,"@id":"LsaSetInformationTrustedDomain"}
-{"/rva":194176,"/size":530,"/vaddr":6442645120,"@id":"LsaSetTrustedDomainInfoByName"}
-{"/rva":263728,"/size":294,"/vaddr":6442714672,"@id":"QueryServiceLockStatusA"}
-{"/rva":181072,"/size":0,"/vaddr":6442632016,"@id":"RegUnLoadKeyA"}
-{"/rva":644120,"/size":0,"/vaddr":6443095064,"@id":"__imp_BCryptCreateHash"}
-{"/rva":451936,"/size":0,"/vaddr":6442902880,"@id":"__imp_RtlGetCurrentTransaction"}
-{"/rva":118467,"/size":12,"/vaddr":6442569411,"@id":"__imp_load_CredWriteA"}
-{"/rva":116313,"/size":12,"/vaddr":6442567257,"@id":"__imp_load_CryptGetProvParam"}
+{"/rva":44552,"/size":0,"/vaddr":6442495496,"@id":"??_C@_1DM@BCAHBBHJ@?$AAS?$AAa?$AAf?$AAe?$AAr?$AAi?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAM?$AAa?$AAt?$AAc?$AAh?$AAi?$AAn?$AAg?$AAH?$AAa?$AAs?$AAh?$AAR?$AAu?$AAl?$AAe?$AAs?$AA?$AA@"}
+{"/rva":40384,"/size":0,"/vaddr":6442491328,"@id":"??_C@_1EG@IBFMAEBA@?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAR?$AAe?$AAc?$AAo?$AAv?$AAe?$AAr?$AAy?$AAA?$AAg?$AAe?$AAn?$AAt?$AAs?$AAO?$AAn?$AAE?$AAn?$AAc?$AAr?$AAy?$AAp?$AAt?$AAe?$AAd?$AAF?$AAi@"}
+{"/rva":12304,"/size":0,"/vaddr":6442463248,"@id":"LsaSetInformationTrustedDomain"}
+{"/rva":13280,"/size":0,"/vaddr":6442464224,"@id":"LsaSetTrustedDomainInfoByName"}
+{"/rva":94802,"/size":0,"/vaddr":6442545746,"@id":"RegUnLoadKeyA"}
+{"/rva":115184,"/size":0,"/vaddr":6442566128,"@id":"__imp_MIDL_user_free_Ext"}

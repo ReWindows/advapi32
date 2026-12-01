@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":201052,"/size":52,"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199552,"/size":112,"@id":"GetManagedApplicationCategories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95856,"/size":16,"@id":"SetSecurityDescriptorOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181200,"/size":16,"@id":"SetServiceObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325376,"/size":83,"@id":"WidenProcName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25136,"/size":272,"@id":"SaferComputeTokenFromLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33446,"/size":34,"@id":"__DllMainCRTStartup$filt$2"}

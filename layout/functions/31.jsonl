@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16992,"/size":363,"@id":"?LoadUser32Funcs@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203460,"/size":180,"@id":"?Uninstall@CEventsBase@@QEAAXKPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362928,"/size":464,"@id":"GetThreadWaitChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192928,"/size":209,"@id":"LsaOpenTrustedDomainByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118900,"/size":12,"@id":"__imp_load_CredRestoreCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27200,"/size":304,"@id":"GetThreadWaitChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31520,"/size":78,"@id":"IsNpGetUserNamePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9296,"/size":240,"@id":"LsaOpenTrustedDomainByName"}
