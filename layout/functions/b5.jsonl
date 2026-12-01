@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10336,"/size":16,"@id":"OpenEventLogA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10752,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187984,"/size":144,"@id":"CreateServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190048,"/size":16,"@id":"LsaRemoveAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224360,"/size":408,"@id":"SaferIdentifyLevel2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233248,"/size":1492,"@id":"SaferiPopulateDefaultsInRegistry"}

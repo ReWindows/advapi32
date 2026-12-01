@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9824,"/size":16,"@id":"AddUsersToEncryptedFile#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6352,"/size":80,"@id":"GetOldestEventLogRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120880,"/size":148,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287264,"/size":48,"@id":"GetOldestEventLogRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133428,"/size":28,"@id":"LsaICLookupSids$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325024,"/size":96,"@id":"PerfRegEnumKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85584,"/size":256,"@id":"PerfpInitializeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274080,"/size":336,"@id":"RegSetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350192,"/size":192,"@id":"WmiSetSingleInstanceA"}

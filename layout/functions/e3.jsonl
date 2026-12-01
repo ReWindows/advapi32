@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9136,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_encryptedfile_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187184,"/size":16,"@id":"AddAccessDeniedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318784,"/size":200,"@id":"ElfBackupEventLogFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202784,"/size":438,"@id":"LsaCreateTrustedDomainEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391004,"/size":200,"@id":"LsaStorePrivateDataAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386788,"/size":288,"@id":"LsapNeutralizeNt4Emulation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129680,"/size":32,"@id":"__imp_load_CredProtectA"}

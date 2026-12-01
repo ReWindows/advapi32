@@ -1,2 +1,6 @@
-{"@id":"GetNumberOfEventLogRecords#1","symbol_ids":["GetNumberOfEventLogRecords"]}
-{"@id":"OpenEventLogA","symbol_ids":["OpenEventLogA","OpenEventLogA_Forwarder"]}
+{"@id":"CredGetTargetInfoW","symbol_ids":["CredGetTargetInfoW","CredGetTargetInfoWStub"]}
+{"@id":"CredpEncodeSecret","symbol_ids":["CredpEncodeSecret","CredpEncodeSecretStub"]}
+{"@id":"OpenEventLogA","symbol_ids":["OpenEventLogA"]}
+{"@id":"RegOpenKeyTransactedW","symbol_ids":["RegOpenKeyTransactedW"]}
+{"@id":"SddlFilterSacl","symbol_ids":["SddlFilterSacl"]}
+{"@id":"WmipNotificationRegistration","symbol_ids":["WmipNotificationRegistration"]}

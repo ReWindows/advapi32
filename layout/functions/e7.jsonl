@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5840,"/size":80,"@id":"ClearEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286736,"/size":112,"@id":"ClearEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248944,"/size":64,"@id":"ConvertSecurityDescriptorToAccessNamedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97664,"/size":16,"@id":"CryptHashData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7392,"/size":272,"@id":"GetLocalManagedApplicationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204524,"/size":28,"@id":"LsaQueryTrustedDomainInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190240,"/size":16,"@id":"NotifyServiceStatusChangeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263008,"/size":224,"@id":"OpenTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9168,"/size":132,"@id":"PerfpAddInstanceToBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101584,"/size":16,"@id":"RegGetKeySecurity"}
