@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99664,"/size":488,"@id":"BuildSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99936,"/size":488,"@id":"BuildSecurityDescriptorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59052,"/size":332,"@id":"CacheDomainAndDnsDomainSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280028,"/size":3064,"@id":"EtwpLogPnPInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397640,"/size":108,"@id":"LsaLookupNames2#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117920,"/size":16,"@id":"NotifyServiceStatusChangeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338756,"/size":92,"@id":"WPP_SF_dD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126336,"/size":32,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127872,"/size":32,"@id":"__imp_load_CredUnmarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284364,"/size":3064,"@id":"EtwpLogPnPInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401944,"/size":108,"@id":"LsaLookupNames2#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118192,"/size":16,"@id":"NotifyServiceStatusChangeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343076,"/size":92,"@id":"WPP_SF_dD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126736,"/size":32,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128176,"/size":32,"@id":"__imp_load_CredUnmarshalCredentialA"}

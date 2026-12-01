@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":286304,"/size":128,"@id":"AbortSystemShutdownA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268132,"/size":176,"@id":"AccProvpGetProviderForPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392268,"/size":256,"@id":"BaseRegQueryMultipleClassKeyValues"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92064,"/size":248,"@id":"CodeAuthzInitializeGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197888,"/size":16,"@id":"CredEncryptAndMarshalBinaryBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103376,"/size":16,"@id":"InitializeSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215136,"/size":213,"@id":"LsaSetTrustedDomainInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126912,"/size":128,"@id":"__tailMerge_api_ms_win_security_credentials_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290640,"/size":128,"@id":"AbortSystemShutdownA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272468,"/size":176,"@id":"AccProvpGetProviderForPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396572,"/size":256,"@id":"BaseRegQueryMultipleClassKeyValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92336,"/size":248,"@id":"CodeAuthzInitializeGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198112,"/size":16,"@id":"CredEncryptAndMarshalBinaryBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103648,"/size":16,"@id":"InitializeSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216816,"/size":229,"@id":"LsaSetTrustedDomainInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127216,"/size":128,"@id":"__tailMerge_api_ms_win_security_credentials_l1_1_0_dll"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":198304,"/size":16,"@id":"CredUnmarshalCredentialW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327628,"/size":1532,"@id":"LocalpGetStringForCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130198,"/size":28,"@id":"LsaGetUserName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198528,"/size":16,"@id":"CredUnmarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331948,"/size":1532,"@id":"LocalpGetStringForCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130542,"/size":28,"@id":"LsaGetUserName$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10560,"/size":16,"@id":"SetThreadToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203760,"/size":32,"@id":"UnregisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203968,"/size":32,"@id":"UnregisterIdleTask"}

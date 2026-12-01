@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197360,"/size":16,"@id":"ControlServiceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212032,"/size":264,"@id":"LsaSetSecurityObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228720,"/size":284,"@id":"__CodeAuthzpQueryIdentityRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126304,"/size":32,"@id":"__imp_load_BCryptGenRandom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197584,"/size":16,"@id":"ControlServiceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130508,"/size":28,"@id":"LsaOpenPolicy$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212736,"/size":264,"@id":"LsaSetSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233040,"/size":284,"@id":"__CodeAuthzpQueryIdentityRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126576,"/size":32,"@id":"__imp_load_BCryptGenRandom"}
