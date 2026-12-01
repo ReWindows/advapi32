@@ -1,9 +1,1 @@
-{"@id":"BaseRegOpenKey","symbol_ids":["BaseRegOpenKey"]}
-{"@id":"CredReadByTokenHandle","symbol_ids":["CredReadByTokenHandle","CredReadByTokenHandleStub"]}
-{"@id":"ElfOpenBackupEventLogA$filt$0","symbol_ids":["ElfOpenBackupEventLogA$filt$0"]}
-{"@id":"LsaOpenPolicy$filt$0","symbol_ids":["LsaOpenPolicy$filt$0"]}
-{"@id":"LsaOpenTrustedDomain$filt$0","symbol_ids":["LsaOpenTrustedDomain$filt$0"]}
-{"@id":"QuerySecurityAccessMask","symbol_ids":["QuerySecurityAccessMask","QuerySecurityAccessMaskStub"]}
-{"@id":"RegisterServiceCtrlHandlerW","symbol_ids":["RegisterServiceCtrlHandlerW","RegisterServiceCtrlHandlerWStub"]}
-{"@id":"WmipGetLanguageList","symbol_ids":["WmipGetLanguageList"]}
-{"@id":"__tailMerge_api_ms_win_security_credentials_l2_1_0_dll","symbol_ids":["__tailMerge_api_ms_win_security_credentials_l2_1_0_dll"]}
+{"@id":"SaferiCompareTokenLevels#1","symbol_ids":["SaferiCompareTokenLevels"]}

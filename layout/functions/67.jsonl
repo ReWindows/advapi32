@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100688,"/size":16,"@id":"CryptVerifySignatureW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379828,"/size":380,"@id":"ExtractClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112184,"/size":752,"@id":"L32pNotifyMpr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204576,"/size":114,"@id":"LsaQueryDomainInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209688,"/size":444,"@id":"LsapGenerateHMACWithSHA512"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28064,"/size":60,"@id":"PerflibciHeapReAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265968,"/size":64,"@id":"SafeBaseRegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9504,"/size":32,"@id":"__imp_load_ReadEncryptedFileRaw"}

@@ -1,13 +1,3 @@
-{"/rva":539488,"/size":0,"/vaddr":6442990432,"@id":"??_C@_0BB@BLMAOMEM@ldap_first_entry?$AA@"}
-{"/rva":538072,"/size":0,"/vaddr":6442989016,"@id":"??_C@_1DG@NGMFIBIF@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAS?$AAi?$AAd?$AAs?$AAT?$AAo?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AA?$AA@"}
-{"/rva":364940,"/size":148,"/vaddr":6442815884,"@id":"?WctAddEntry@@YAXPEAU_WCT_ENTRY@@@Z"}
-{"/rva":187456,"/size":0,"/vaddr":6442638400,"@id":"AuditSetPerUserPolicy"}
-{"/rva":96816,"/size":272,"/vaddr":6442547760,"@id":"EVENTLOG_HANDLE_W_bind"}
-{"/rva":592918,"/size":0,"/vaddr":6443043862,"@id":"EventWriteEx"}
-{"/rva":190048,"/size":16,"/vaddr":6442640992,"@id":"LsaQuerySecretStub"}
-{"/rva":82896,"/size":1148,"/vaddr":6442533840,"@id":"OpenExtObjectLibrary"}
-{"/rva":87244,"/size":628,"/vaddr":6442538188,"@id":"PerflibCreateSD"}
-{"/rva":101248,"/size":0,"/vaddr":6442552192,"@id":"SetServiceStatus"}
-{"/rva":116320,"/size":16,"/vaddr":6442567264,"@id":"SetTokenInformationStub"}
-{"/rva":473728,"/size":0,"/vaddr":6442924672,"@id":"__imp_RegGetValueA"}
-{"/rva":476984,"/size":0,"/vaddr":6442927928,"@id":"__imp_RtlAcquireSRWLockShared"}
+{"/rva":30544,"/size":0,"/vaddr":6442481488,"@id":"AuditSetPerUserPolicy"}
+{"/rva":42267,"/size":0,"/vaddr":6442493211,"@id":"EventWriteEx"}
+{"/rva":64192,"/size":0,"/vaddr":6442515136,"@id":"SetServiceStatus"}

@@ -1,10 +1,2 @@
-{"/rva":95376,"/size":16,"/vaddr":6442546320,"@id":"AllocateAndInitializeSidStub"}
-{"/rva":249600,"/size":0,"/vaddr":6442700544,"@id":"ConvertSecurityDescriptorToAccessA"}
-{"/rva":188704,"/size":16,"/vaddr":6442639648,"@id":"CredpConvertCredentialStub"}
-{"/rva":184480,"/size":96,"/vaddr":6442635424,"@id":"FileEncryptionStatusW"}
-{"/rva":121248,"/size":80,"/vaddr":6442572192,"@id":"RegEnumKeyA"}
-{"/rva":101840,"/size":16,"/vaddr":6442552784,"@id":"StartTraceWStub"}
-{"/rva":632296,"/size":0,"/vaddr":6443083240,"@id":"WmipGNHead"}
-{"/rva":672464,"/size":0,"/vaddr":6443123408,"@id":"__imp_CredUnprotectA"}
-{"/rva":476160,"/size":0,"/vaddr":6442927104,"@id":"__imp_NtDeviceIoControlFile"}
-{"/rva":472752,"/size":0,"/vaddr":6442923696,"@id":"__imp_SetEvent"}
+{"/rva":9888,"/size":0,"/vaddr":6442460832,"@id":"IsAddUsersToEncryptedFilePresent"}
+{"/rva":57808,"/size":0,"/vaddr":6442508752,"@id":"RegEnumKeyA"}
