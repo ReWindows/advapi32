@@ -1,11 +1,11 @@
 {"/rva":527264,"/size":0,"/vaddr":6442978208,"@id":"??_C@_0O@IEICEKAG@SamFreeMemory?$AA@"}
 {"/rva":520396,"/size":0,"/vaddr":6442971340,"@id":"??_C@_15BKGLPCGJ@?$AAN?$AAR?$AA?$AA@"}
-{"/rva":204896,"/size":112,"/vaddr":6442655840,"@id":"AccessCheckAndAuditAlarmWStub"}
-{"/rva":290112,"/size":48,"/vaddr":6442741056,"@id":"BaseRegDeleteValue"}
-{"/rva":97824,"/size":0,"/vaddr":6442548768,"@id":"CloseServiceHandle"}
-{"/rva":113920,"/size":64,"/vaddr":6442564864,"@id":"EnableTrace"}
+{"/rva":204768,"/size":112,"/vaddr":6442655712,"@id":"AccessCheckAndAuditAlarmWStub"}
+{"/rva":289984,"/size":48,"/vaddr":6442740928,"@id":"BaseRegDeleteValue"}
+{"/rva":98160,"/size":0,"/vaddr":6442549104,"@id":"CloseServiceHandle"}
+{"/rva":114256,"/size":64,"/vaddr":6442565200,"@id":"EnableTrace"}
 {"/rva":642928,"/size":0,"/vaddr":6443093872,"@id":"FnSamLookupNamesInDomain"}
 {"/rva":641600,"/size":0,"/vaddr":6443092544,"@id":"Logon32Lock"}
-{"/rva":97840,"/size":16,"/vaddr":6442548784,"@id":"QueryServiceConfigWStub"}
-{"/rva":120080,"/size":0,"/vaddr":6442571024,"@id":"StartServiceCtrlDispatcherA"}
+{"/rva":98176,"/size":16,"/vaddr":6442549120,"@id":"QueryServiceConfigWStub"}
+{"/rva":120416,"/size":0,"/vaddr":6442571360,"@id":"StartServiceCtrlDispatcherA"}
 {"/rva":414608,"/size":0,"/vaddr":6442865552,"@id":"__imp_RtlCopyUnicodeString"}

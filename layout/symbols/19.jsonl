@@ -2,11 +2,11 @@
 {"/rva":531968,"/size":0,"/vaddr":6442982912,"@id":"??_C@_0BL@BOFFFNDO@AccProvGetOperationResults?$AA@"}
 {"/rva":419344,"/size":0,"/vaddr":6442870288,"@id":"??_C@_1BK@KDOGOMCJ@?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
 {"/rva":533344,"/size":0,"/vaddr":6442984288,"@id":"??_C@_1EK@MPEPJODE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAU?$AAs?$AAe?$AAr?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs@"}
-{"/rva":136384,"/size":12,"/vaddr":6442587328,"@id":"CM_Get_DevNode_Registry_PropertyW"}
-{"/rva":207600,"/size":16,"/vaddr":6442658544,"@id":"CryptHashSessionKeyStub"}
-{"/rva":208032,"/size":0,"/vaddr":6442658976,"@id":"IsTokenRestricted"}
+{"/rva":136720,"/size":12,"/vaddr":6442587664,"@id":"CM_Get_DevNode_Registry_PropertyW"}
+{"/rva":207472,"/size":16,"/vaddr":6442658416,"@id":"CryptHashSessionKeyStub"}
+{"/rva":207920,"/size":0,"/vaddr":6442658864,"@id":"IsTokenRestricted"}
 {"/rva":641184,"/size":0,"/vaddr":6443092128,"@id":"SddlSidLookupCritical"}
-{"/rva":314964,"/size":32,"/vaddr":6442765908,"@id":"SddlpUuidToString"}
-{"/rva":346096,"/size":60,"/vaddr":6442797040,"@id":"WPP_SF_q"}
+{"/rva":314836,"/size":32,"/vaddr":6442765780,"@id":"SddlpUuidToString"}
+{"/rva":345968,"/size":60,"/vaddr":6442796912,"@id":"WPP_SF_q"}
 {"/rva":414512,"/size":0,"/vaddr":6442865456,"@id":"__imp_NtSaveKey"}
-{"/rva":136480,"/size":32,"/vaddr":6442587424,"@id":"__imp_load_SystemFunction005"}
+{"/rva":136816,"/size":32,"/vaddr":6442587760,"@id":"__imp_load_SystemFunction005"}

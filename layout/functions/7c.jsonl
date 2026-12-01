@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10364,"/size":3349,"@id":"?CreateProcessWithLogonCommonW@@YAHPEAXPEBG11K1PEAGK01PEAU_STARTUPINFOW@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13904,"/size":256,"@id":"?c_SeclCreateProcessWithLogonW@@YAKPEAU_SECL_SLI@@PEAU_SECL_SLRI@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369464,"/size":100,"@id":"AnsiSizeForUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214672,"/size":32,"@id":"CredRenameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209760,"/size":768,"@id":"MSChapSrvChangePassword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209184,"/size":16,"@id":"QueryServiceObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129328,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369336,"/size":100,"@id":"AnsiSizeForUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214560,"/size":32,"@id":"CredRenameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209648,"/size":768,"@id":"MSChapSrvChangePassword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209072,"/size":16,"@id":"QueryServiceObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129664,"/size":36,"@id":"__security_check_cookie"}

@@ -1,11 +1,11 @@
 {"/rva":533088,"/size":0,"/vaddr":6442984032,"@id":"??_C@_1BI@GBJLMDDJ@?$AA?2?$AA?2?$AA?4?$AA?2?$AAC?$AAd?$AAr?$AAo?$AAm?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":430136,"/size":0,"/vaddr":6442881080,"@id":"??_C@_1DI@DCMPJLAE@?$AAH?$AAa?$AAr?$AAd?$AAw?$AAa?$AAr?$AAe?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?4?$AAD?$AAa?$AAc?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
 {"/rva":644208,"/size":0,"/vaddr":6443095152,"@id":"?g_getpeername@@3P6AH_KPEAUsockaddr@@PEAH@ZEA"}
-{"/rva":336608,"/size":16,"/vaddr":6442787552,"@id":"ElfReportEventAndSourceW"}
-{"/rva":284372,"/size":940,"/vaddr":6442735316,"@id":"EtwpGetSessionTrackInformation"}
-{"/rva":91696,"/size":0,"/vaddr":6442542640,"@id":"GetLengthSid"}
-{"/procedure_size":81,"/rva":137864,"/size":81,"/vaddr":6442588808,"@id":"ItCliRegisterIdleTask$filt$0"}
-{"/rva":70800,"/size":220,"/vaddr":6442521744,"@id":"LsaGetUserName"}
+{"/rva":336480,"/size":16,"/vaddr":6442787424,"@id":"ElfReportEventAndSourceW"}
+{"/rva":284244,"/size":940,"/vaddr":6442735188,"@id":"EtwpGetSessionTrackInformation"}
+{"/rva":92032,"/size":0,"/vaddr":6442542976,"@id":"GetLengthSid"}
+{"/procedure_size":81,"/rva":138200,"/size":81,"/vaddr":6442589144,"@id":"ItCliRegisterIdleTask$filt$0"}
+{"/rva":71136,"/size":220,"/vaddr":6442522080,"@id":"LsaGetUserName"}
 {"/rva":409976,"/size":0,"/vaddr":6442860920,"@id":"__imp_DeleteFileW"}
 {"/rva":409640,"/size":0,"/vaddr":6442860584,"@id":"__imp_GetProcAddress"}
 {"/rva":412312,"/size":0,"/vaddr":6442863256,"@id":"__imp_GetSidIdentifierAuthority"}
@@ -13,5 +13,5 @@
 {"/rva":411856,"/size":0,"/vaddr":6442862800,"@id":"__imp_PrivilegeCheck"}
 {"/rva":414688,"/size":0,"/vaddr":6442865632,"@id":"__imp_RtlInitAnsiString"}
 {"/rva":411952,"/size":0,"/vaddr":6442862896,"@id":"__imp_SetFileSecurityW"}
-{"/rva":133008,"/size":32,"/vaddr":6442583952,"@id":"__imp_load_CloseWindowStation"}
-{"/rva":130336,"/size":32,"/vaddr":6442581280,"@id":"__imp_load_CryptSetHashParam"}
+{"/rva":133344,"/size":32,"/vaddr":6442584288,"@id":"__imp_load_CloseWindowStation"}
+{"/rva":130672,"/size":32,"/vaddr":6442581616,"@id":"__imp_load_CryptSetHashParam"}

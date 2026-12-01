@@ -1,9 +1,9 @@
 {"/rva":520632,"/size":0,"/vaddr":6442971576,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL?$AA?$AA@"}
 {"/rva":419688,"/size":0,"/vaddr":6442870632,"@id":"??_C@_1BK@HBCDCHLE@?$AAN?$AAa?$AAm?$AAe?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?$AA@"}
-{"/rva":265280,"/size":64,"/vaddr":6442716224,"@id":"ConvertSecurityDescriptorToAccessW"}
-{"/rva":94160,"/size":0,"/vaddr":6442545104,"@id":"CryptImportKey"}
-{"/rva":250832,"/size":224,"/vaddr":6442701776,"@id":"SaferpAcquireBCryptAlgorithmProvider"}
+{"/rva":265152,"/size":64,"/vaddr":6442716096,"@id":"ConvertSecurityDescriptorToAccessW"}
+{"/rva":94496,"/size":0,"/vaddr":6442545440,"@id":"CryptImportKey"}
+{"/rva":250720,"/size":224,"/vaddr":6442701664,"@id":"SaferpAcquireBCryptAlgorithmProvider"}
 {"/rva":668392,"/size":0,"/vaddr":6443119336,"@id":"__imp_CredGetSessionTypes"}
 {"/rva":410144,"/size":0,"/vaddr":6442861088,"@id":"__imp_LoadLibraryA"}
-{"/procedure_size":28,"/rva":138229,"/size":28,"/vaddr":6442589173,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":138565,"/size":28,"/vaddr":6442589509,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
 {"/rva":410872,"/size":0,"/vaddr":6442861816,"@id":"api-ms-win-core-perfcounters-l1-1-0_NULL_THUNK_DATA"}

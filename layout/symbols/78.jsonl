@@ -1,10 +1,10 @@
 {"/rva":422064,"/size":0,"/vaddr":6442873008,"@id":"??_C@_0BB@FEPICOJF@MsiSetInternalUI?$AA@"}
 {"/rva":5164,"/size":116,"/vaddr":6442456108,"@id":"BaseRegTranslateToMachineClassKey"}
-{"/rva":333776,"/size":483,"/vaddr":6442784720,"@id":"ElfOpenEventLogA"}
-{"/rva":202624,"/size":176,"/vaddr":6442653568,"@id":"FileEncryptionStatusA"}
-{"/rva":26676,"/size":44,"/vaddr":6442477620,"@id":"PerflibciHeapAlloc"}
-{"/rva":241284,"/size":336,"/vaddr":6442692228,"@id":"SaferpGetExtensionDllName"}
-{"/rva":602932,"/size":0,"/vaddr":6443053876,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
+{"/rva":333648,"/size":483,"/vaddr":6442784592,"@id":"ElfOpenEventLogA"}
+{"/rva":202496,"/size":176,"/vaddr":6442653440,"@id":"FileEncryptionStatusA"}
+{"/rva":27012,"/size":44,"/vaddr":6442477956,"@id":"PerflibciHeapAlloc"}
+{"/rva":241172,"/size":336,"/vaddr":6442692116,"@id":"SaferpGetExtensionDllName"}
+{"/rva":602916,"/size":0,"/vaddr":6443053860,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":411984,"/size":0,"/vaddr":6442862928,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/rva":412160,"/size":0,"/vaddr":6442863104,"@id":"__imp_AllocateLocallyUniqueId"}
 {"/rva":409992,"/size":0,"/vaddr":6442860936,"@id":"__imp_GetModuleHandleW"}
@@ -12,5 +12,5 @@
 {"/rva":410832,"/size":0,"/vaddr":6442861776,"@id":"__imp_PcwSendNotification"}
 {"/rva":411056,"/size":0,"/vaddr":6442862000,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":413096,"/size":0,"/vaddr":6442864040,"@id":"__imp_strchr"}
-{"/rva":130116,"/size":220,"/vaddr":6442581060,"@id":"__security_init_cookie"}
+{"/rva":130452,"/size":220,"/vaddr":6442581396,"@id":"__security_init_cookie"}
 {"/rva":411336,"/size":0,"/vaddr":6442862280,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

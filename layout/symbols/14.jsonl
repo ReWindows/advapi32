@@ -1,14 +1,14 @@
 {"/rva":531320,"/size":0,"/vaddr":6442982264,"@id":"??_C@_1BK@JMIEMGJG@?$AAI?$AAn?$AAv?$AAe?$AAr?$AAt?$AAG?$AAr?$AAo?$AAu?$AAp?$AAs?$AA?$AA@"}
 {"/rva":533424,"/size":0,"/vaddr":6442984368,"@id":"??_C@_1M@MAEIBGOC@?$AA?2?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":534696,"/size":0,"/vaddr":6442985640,"@id":"??_C@_1M@OEKLHGCN@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/rva":98400,"/size":16,"/vaddr":6442549344,"@id":"EqualSidStub"}
-{"/rva":389632,"/size":208,"/vaddr":6442840576,"@id":"LocalBaseRegQueryMultipleValues2"}
-{"/procedure_size":28,"/rva":399910,"/size":28,"/vaddr":6442850854,"@id":"LsaEnumerateAccountRights$filt$0"}
-{"/rva":34240,"/size":660,"/vaddr":6442485184,"@id":"PerflibciEnsureCounterSetList"}
+{"/rva":98736,"/size":16,"/vaddr":6442549680,"@id":"EqualSidStub"}
+{"/rva":389504,"/size":208,"/vaddr":6442840448,"@id":"LocalBaseRegQueryMultipleValues2"}
+{"/procedure_size":28,"/rva":399782,"/size":28,"/vaddr":6442850726,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/rva":34576,"/size":660,"/vaddr":6442485520,"@id":"PerflibciEnsureCounterSetList"}
 {"/rva":7152,"/size":244,"/vaddr":6442458096,"@id":"PerfpAddCounter"}
-{"/rva":109008,"/size":16,"/vaddr":6442559952,"@id":"SetSecurityDescriptorGroupStub"}
-{"/rva":204352,"/size":144,"/vaddr":6442655296,"@id":"SetUserFileEncryptionKeyEx"}
-{"/rva":362944,"/size":112,"/vaddr":6442813888,"@id":"WmiReceiveNotificationsW"}
+{"/rva":109344,"/size":16,"/vaddr":6442560288,"@id":"SetSecurityDescriptorGroupStub"}
+{"/rva":204224,"/size":144,"/vaddr":6442655168,"@id":"SetUserFileEncryptionKeyEx"}
+{"/rva":362816,"/size":112,"/vaddr":6442813760,"@id":"WmiReceiveNotificationsW"}
 {"/rva":668304,"/size":0,"/vaddr":6443119248,"@id":"__imp_CredMarshalCredentialW"}
 {"/rva":668280,"/size":0,"/vaddr":6443119224,"@id":"__imp_CredProtectW"}
 {"/rva":412104,"/size":0,"/vaddr":6442863048,"@id":"__imp_GetSidSubAuthorityCount"}
@@ -16,4 +16,4 @@
 {"/rva":413424,"/size":0,"/vaddr":6442864368,"@id":"__imp_RtlAllocateAndInitializeSid"}
 {"/rva":634432,"/size":0,"/vaddr":6443085376,"@id":"lEventLogLevel"}
 {"/rva":410728,"/size":0,"/vaddr":6442861672,"@id":"RPCRT4_NULL_THUNK_DATA"}
-{"/rva":569056,"/size":0,"/vaddr":6443020000,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}
+{"/rva":569040,"/size":0,"/vaddr":6443019984,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}
