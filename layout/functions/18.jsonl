@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":109840,"/size":32,"@id":"AuditQueryPerUserPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199728,"/size":32,"@id":"CryptSetKeyParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325152,"/size":452,"@id":"DecodeAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199648,"/size":32,"@id":"CryptSetKeyParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325056,"/size":452,"@id":"DecodeAttributeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64864,"/size":568,"@id":"LsaOpenPolicy#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423648,"/size":136,"@id":"LsapCreateNullTerminatedServerName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423552,"/size":136,"@id":"LsapCreateNullTerminatedServerName"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196496,"/size":32,"@id":"AddAccessDeniedAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197168,"/size":32,"@id":"ChangeServiceConfig2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196416,"/size":32,"@id":"AddAccessDeniedAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197088,"/size":32,"@id":"ChangeServiceConfig2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25048,"/size":120,"@id":"ElfAssertThreadPrivilege"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345888,"/size":165,"@id":"ElfOldestRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208146,"/size":34,"@id":"LsaAddPrivilegesToAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221349,"/size":34,"@id":"LsaSetTrustedDomainInformation$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345792,"/size":165,"@id":"ElfOldestRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208050,"/size":34,"@id":"LsaAddPrivilegesToAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221253,"/size":34,"@id":"LsaSetTrustedDomainInformation$filt$0"}

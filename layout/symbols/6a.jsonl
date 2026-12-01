@@ -4,12 +4,12 @@
 {"/rva":566744,"/size":0,"/vaddr":6443017688,"@id":"?__midl_frag17@@3U__midl_frag17_t@@B"}
 {"/rva":682760,"/size":0,"/vaddr":6443133704,"@id":"?lpPerflibSectionAddr@@3PEAXEA"}
 {"/rva":27888,"/size":320,"/vaddr":6442478832,"@id":"ConstructKernelKeyPath"}
-{"/rva":226640,"/size":16,"/vaddr":6442677584,"@id":"GetManagedApplications"}
-{"/procedure_size":34,"/rva":214922,"/size":34,"/vaddr":6442665866,"@id":"LsaQuerySecurityObject$filt$0"}
-{"/rva":635787,"/size":0,"/vaddr":6443086731,"@id":"PerfIncrementULongCounterValue"}
+{"/rva":226544,"/size":16,"/vaddr":6442677488,"@id":"GetManagedApplications"}
+{"/procedure_size":34,"/rva":214826,"/size":34,"/vaddr":6442665770,"@id":"LsaQuerySecurityObject$filt$0"}
+{"/rva":635739,"/size":0,"/vaddr":6443086683,"@id":"PerfIncrementULongCounterValue"}
 {"/procedure_size":136,"/rva":35104,"/size":136,"/vaddr":6442486048,"@id":"PerflibciInitialize"}
-{"/rva":202352,"/size":32,"/vaddr":6442653296,"@id":"RegDeleteKeyExAStub"}
-{"/rva":644408,"/size":0,"/vaddr":6443095352,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":202256,"/size":32,"/vaddr":6442653200,"@id":"RegDeleteKeyExAStub"}
+{"/rva":644360,"/size":0,"/vaddr":6443095304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":508600,"/size":0,"/vaddr":6442959544,"@id":"__imp_ControlServiceExA"}
 {"/rva":506408,"/size":0,"/vaddr":6442957352,"@id":"__imp_ControlTraceA"}
 {"/rva":506592,"/size":0,"/vaddr":6442957536,"@id":"__imp_GetCurrentThread"}

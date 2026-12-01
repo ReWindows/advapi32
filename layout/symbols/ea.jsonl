@@ -1,10 +1,10 @@
 {"/rva":568832,"/size":0,"/vaddr":6443019776,"@id":"??_C@_13BFLGCPEB@?$AAP@"}
-{"/rva":358824,"/size":544,"/vaddr":6442809768,"@id":"?PerfpFindError@@YAPEAUERROR_LOG@@KPEAU1@@Z"}
+{"/rva":358728,"/size":544,"/vaddr":6442809672,"@id":"?PerfpFindError@@YAPEAUERROR_LOG@@KPEAU1@@Z"}
 {"/rva":39696,"/size":0,"/vaddr":6442490640,"@id":"?ScConvertOffsets64@@YAHW4SC_API_NUMBER@@PEAUSC_HANDLE__@@KKPEAEKPEAK33PEAX3@Z"}
-{"/rva":196944,"/size":32,"/vaddr":6442647888,"@id":"AuditLookupSubCategoryNameWStub"}
-{"/rva":320048,"/size":384,"/vaddr":6442770992,"@id":"ConvertSDToStringSDRootDomainA"}
-{"/rva":198064,"/size":0,"/vaddr":6442649008,"@id":"CredEnumerateW"}
-{"/procedure_size":34,"/rva":127041,"/size":34,"/vaddr":6442577985,"@id":"LsaStorePrivateDataAes$filt$0"}
+{"/rva":196864,"/size":32,"/vaddr":6442647808,"@id":"AuditLookupSubCategoryNameWStub"}
+{"/rva":319952,"/size":384,"/vaddr":6442770896,"@id":"ConvertSDToStringSDRootDomainA"}
+{"/rva":197984,"/size":0,"/vaddr":6442648928,"@id":"CredEnumerateW"}
+{"/procedure_size":34,"/rva":126937,"/size":34,"/vaddr":6442577881,"@id":"LsaStorePrivateDataAes$filt$0"}
 {"/rva":115104,"/size":0,"/vaddr":6442566048,"@id":"NotifyServiceStatusChangeW#1"}
 {"/rva":576896,"/size":0,"/vaddr":6443027840,"@id":"PERFLIB_ACCESS_DENIED"}
 {"/rva":709312,"/size":0,"/vaddr":6443160256,"@id":"__imp_CredDeleteW"}
@@ -13,5 +13,5 @@
 {"/rva":120288,"/size":20,"/vaddr":6442571232,"@id":"__imp_load_CM_Get_DevNode_Registry_PropertyW"}
 {"/rva":118007,"/size":18,"/vaddr":6442568951,"@id":"__imp_load_GetUserObjectInformationW"}
 {"/rva":680344,"/size":0,"/vaddr":6443131288,"@id":"g_DefaultCodeLevelFlags"}
-{"/rva":612872,"/size":0,"/vaddr":6443063816,"@id":"api-ms-win-security-credentials-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":612832,"/size":0,"/vaddr":6443063776,"@id":"api-ms-win-security-credentials-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":508400,"/size":0,"/vaddr":6442959344,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA"}

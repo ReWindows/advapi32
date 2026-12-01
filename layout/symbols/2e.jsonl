@@ -1,12 +1,12 @@
 {"/rva":539112,"/size":0,"/vaddr":6442990056,"@id":"??_C@_1BE@BFHKPIB@?$AAR?$AAu?$AAl?$AAe?$AAC?$AAo?$AAu?$AAn?$AAt@"}
-{"/rva":313248,"/size":372,"/vaddr":6442764192,"@id":"?StartSeclogonService@@YAKXZ"}
-{"/rva":224964,"/size":140,"/vaddr":6442675908,"@id":"?StringDuplicate@@YAPEAGPEBG@Z"}
+{"/rva":313152,"/size":372,"/vaddr":6442764096,"@id":"?StartSeclogonService@@YAKXZ"}
+{"/rva":224868,"/size":140,"/vaddr":6442675812,"@id":"?StringDuplicate@@YAPEAGPEBG@Z"}
 {"/rva":36752,"/size":32,"/vaddr":6442487696,"@id":"AddAccessAllowedAceExStub"}
-{"/rva":205856,"/size":352,"/vaddr":6442656800,"@id":"AuditComputeEffectivePolicyByToken"}
+{"/rva":205760,"/size":352,"/vaddr":6442656704,"@id":"AuditComputeEffectivePolicyByToken"}
 {"/rva":109744,"/size":32,"/vaddr":6442560688,"@id":"AuditQuerySystemPolicyStub"}
 {"/procedure_size":96,"/rva":103320,"/size":96,"/vaddr":6442554264,"@id":"ValidateObjectTypeCount"}
 {"/rva":507656,"/size":0,"/vaddr":6442958600,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmW"}
 {"/rva":509280,"/size":0,"/vaddr":6442960224,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":509312,"/size":0,"/vaddr":6442960256,"@id":"__imp_NtSetValueKey"}
 {"/rva":508976,"/size":0,"/vaddr":6442959920,"@id":"__imp_wcschr"}
-{"/rva":132924,"/size":12,"/vaddr":6442583868,"@id":"memcmp"}
+{"/rva":132844,"/size":12,"/vaddr":6442583788,"@id":"memcmp"}

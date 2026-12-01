@@ -1,12 +1,12 @@
 {"/rva":574432,"/size":0,"/vaddr":6443025376,"@id":"??_C@_0BN@HPNOADFE@AccProvHandleSetAccessRights@"}
 {"/rva":575192,"/size":0,"/vaddr":6443026136,"@id":"??_C@_1BI@FOHOFOCM@?$AAw?$AAu?$AAa?$AAu?$AAe?$AAn?$AAg?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":279476,"/size":40,"/vaddr":6442730420,"@id":"?ConvertAccessRightToAccessMask@@YAXKPEAK@Z"}
+{"/rva":279380,"/size":40,"/vaddr":6442730324,"@id":"?ConvertAccessRightToAccessMask@@YAXKPEAK@Z"}
 {"/rva":566800,"/size":0,"/vaddr":6443017744,"@id":"?serverint__MIDL_TypeFormatString@@3U_serverint_MIDL_TYPE_FORMAT_STRING@@B"}
-{"/rva":198992,"/size":0,"/vaddr":6442649936,"@id":"CredWriteDomainCredentialsW"}
-{"/rva":191856,"/size":208,"/vaddr":6442642800,"@id":"DecryptFileA"}
+{"/rva":198912,"/size":0,"/vaddr":6442649856,"@id":"CredWriteDomainCredentialsW"}
+{"/rva":191776,"/size":208,"/vaddr":6442642720,"@id":"DecryptFileA"}
 {"/rva":37504,"/size":32,"/vaddr":6442488448,"@id":"RegDeleteValueWStub"}
-{"/procedure_size":12,"/rva":297072,"/size":12,"/vaddr":6442748016,"@id":"SVCCTL_HANDLEA_bind_XFG"}
-{"/rva":239248,"/size":384,"/vaddr":6442690192,"@id":"SaferiIsDllAllowed"}
+{"/procedure_size":12,"/rva":296976,"/size":12,"/vaddr":6442747920,"@id":"SVCCTL_HANDLEA_bind_XFG"}
+{"/rva":239152,"/size":384,"/vaddr":6442690096,"@id":"SaferiIsDllAllowed"}
 {"/rva":578552,"/size":0,"/vaddr":6443029496,"@id":"WmipInternalGuidList"}
 {"/rva":505256,"/size":0,"/vaddr":6442956200,"@id":"WowArmNodeString"}
 {"/rva":505408,"/size":0,"/vaddr":6442956352,"@id":"__imp_CloseHandle"}

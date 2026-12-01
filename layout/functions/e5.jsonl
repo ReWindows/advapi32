@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10032,"/size":397,"@id":"?PerflibciReindexQuery@@YAXPEAU_PERF_QUERY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54000,"/size":344,"@id":"CodeAuthzpImmediateReloadCacheTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19776,"/size":32,"@id":"EVENTLOG_HANDLE_A_unbind_XFG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200528,"/size":32,"@id":"GetServiceDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200448,"/size":32,"@id":"GetServiceDisplayNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120392,"/size":84,"@id":"IsQueryWin32SubsystemHostPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217088,"/size":85,"@id":"LsaValidateProcUniqueLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216992,"/size":85,"@id":"LsaValidateProcUniqueLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122036,"/size":736,"@id":"LsapEncryptAuthInfoAesWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318564,"/size":1340,"@id":"SddlpGetRootDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318468,"/size":1340,"@id":"SddlpGetRootDomainSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116963,"/size":18,"@id":"__imp_load_CryptDuplicateHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117192,"/size":18,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}

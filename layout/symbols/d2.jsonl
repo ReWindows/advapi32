@@ -2,9 +2,9 @@
 {"/rva":579584,"/size":0,"/vaddr":6443030528,"@id":"??_C@_1EK@PENFFGPM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
 {"/rva":553776,"/size":0,"/vaddr":6443004720,"@id":"??_C@_1JI@JGOADMNK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":103424,"/size":68,"/vaddr":6442554368,"@id":"?GetTimeAsLongLong@@YA_JXZ"}
-{"/rva":313788,"/size":56,"/vaddr":6442764732,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":198384,"/size":32,"/vaddr":6442649328,"@id":"CredMarshalCredentialAStub"}
-{"/rva":199632,"/size":0,"/vaddr":6442650576,"@id":"CryptGetUserKey"}
+{"/rva":313692,"/size":56,"/vaddr":6442764636,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/rva":198304,"/size":32,"/vaddr":6442649248,"@id":"CredMarshalCredentialAStub"}
+{"/rva":199552,"/size":0,"/vaddr":6442650496,"@id":"CryptGetUserKey"}
 {"/rva":508384,"/size":0,"/vaddr":6442959328,"@id":"__imp_ControlServiceExW"}
 {"/rva":506328,"/size":0,"/vaddr":6442957272,"@id":"__imp_I_RpcExceptionFilter"}
 {"/rva":117414,"/size":0,"/vaddr":6442568358,"@id":"__tailMerge_cryptbase_dll"}

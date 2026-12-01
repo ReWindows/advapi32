@@ -3,19 +3,19 @@
 {"/rva":568940,"/size":0,"/vaddr":6443019884,"@id":"??_C@_15ELMAKJHJ@?$AAW?$AAD@"}
 {"/rva":573216,"/size":0,"/vaddr":6443024160,"@id":"??_C@_1JO@DGEHNJPJ@?$AA?$CF?$AAH?$AAK?$AAE?$AAY?$AA_?$AAL?$AAO?$AAC?$AAA?$AAL?$AA_?$AAM?$AAA?$AAC@"}
 {"/rva":524936,"/size":0,"/vaddr":6442975880,"@id":"?ADDHELP_STRING@@3QBGB"}
-{"/rva":277776,"/size":96,"/vaddr":6442728720,"@id":"?CleanupConvertNode@@YAXPEAX@Z"}
-{"/rva":313080,"/size":168,"/vaddr":6442764024,"@id":"?StartInfo_To_SECL_STARTUPINFOW@@YAKPEAU_STARTUPINFOW@@PEAU_SECL_STARTUPINFOW@@@Z"}
-{"/rva":200112,"/size":0,"/vaddr":6442651056,"@id":"EqualDomainSid"}
+{"/rva":277680,"/size":96,"/vaddr":6442728624,"@id":"?CleanupConvertNode@@YAXPEAX@Z"}
+{"/rva":312984,"/size":168,"/vaddr":6442763928,"@id":"?StartInfo_To_SECL_STARTUPINFOW@@YAKPEAU_STARTUPINFOW@@PEAU_SECL_STARTUPINFOW@@@Z"}
+{"/rva":200032,"/size":0,"/vaddr":6442650976,"@id":"EqualDomainSid"}
 {"/procedure_size":76,"/rva":105676,"/size":76,"/vaddr":6442556620,"@id":"PerflibciPathIsRelative"}
 {"/rva":18256,"/size":96,"/vaddr":6442469200,"@id":"RegDeleteKeyA"}
 {"/rva":37616,"/size":32,"/vaddr":6442488560,"@id":"RegGetKeySecurityStub"}
-{"/rva":203104,"/size":0,"/vaddr":6442654048,"@id":"RegUnLoadKeyW"}
+{"/rva":203008,"/size":0,"/vaddr":6442653952,"@id":"RegUnLoadKeyW"}
 {"/rva":117408,"/size":133,"/vaddr":6442568352,"@id":"StartTraceA"}
-{"/rva":640882,"/size":0,"/vaddr":6443091826,"@id":"SystemFunction002"}
+{"/rva":640834,"/size":0,"/vaddr":6443091778,"@id":"SystemFunction002"}
 {"/rva":679224,"/size":0,"/vaddr":6443130168,"@id":"__hmod__CRYPT32_dll"}
 {"/rva":507304,"/size":0,"/vaddr":6442958248,"@id":"__imp_EventSetInformation"}
 {"/rva":508448,"/size":0,"/vaddr":6442959392,"@id":"__imp_QueryServiceConfigW"}
 {"/rva":507264,"/size":0,"/vaddr":6442958208,"@id":"__imp_TraceSetInformation"}
 {"/rva":119121,"/size":18,"/vaddr":6442570065,"@id":"__imp_load_CredEnumerateA"}
 {"/rva":116711,"/size":18,"/vaddr":6442567655,"@id":"__imp_load_CryptSignHashA"}
-{"/procedure_size":32,"/rva":134372,"/size":32,"/vaddr":6442585316,"@id":"`operator new'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":134292,"/size":32,"/vaddr":6442585236,"@id":"`operator new'::`1'::catch$0"}

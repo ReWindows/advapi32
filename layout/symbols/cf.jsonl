@@ -1,10 +1,10 @@
 {"/rva":575228,"/size":0,"/vaddr":6443026172,"@id":"??_C@_13NEIAEHFG@?$AA?$CC@"}
 {"/rva":516928,"/size":0,"/vaddr":6442967872,"@id":"??_C@_1BM@FBFHHHJN@?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr?$AAO?$AAr?$AAd?$AAe?$AAr@"}
 {"/rva":578648,"/size":0,"/vaddr":6443029592,"@id":"??_C@_1M@BJMOGEFA@?$AAR?$AAP?$AAC?$AAS?$AAS@"}
-{"/rva":199952,"/size":0,"/vaddr":6442650896,"@id":"CryptVerifySignatureA"}
+{"/rva":199872,"/size":0,"/vaddr":6442650816,"@id":"CryptVerifySignatureA"}
 {"/rva":36544,"/size":32,"/vaddr":6442487488,"@id":"DuplicateTokenStub"}
-{"/procedure_size":34,"/rva":345416,"/size":34,"/vaddr":6442796360,"@id":"ElfClearEventLogFileA$filt$0"}
-{"/rva":201504,"/size":16,"/vaddr":6442652448,"@id":"LsaRemoveAccountRightsStub"}
+{"/procedure_size":34,"/rva":345320,"/size":34,"/vaddr":6442796264,"@id":"ElfClearEventLogFileA$filt$0"}
+{"/rva":201424,"/size":16,"/vaddr":6442652368,"@id":"LsaRemoveAccountRightsStub"}
 {"/rva":38320,"/size":32,"/vaddr":6442489264,"@id":"RegFlushKeyStub"}
 {"/rva":38384,"/size":0,"/vaddr":6442489328,"@id":"StartServiceCtrlDispatcherW"}
 {"/rva":682784,"/size":0,"/vaddr":6443133728,"@id":"WmipEventPumpState"}

@@ -1,11 +1,11 @@
 {"/rva":573392,"/size":0,"/vaddr":6443024336,"@id":"??_C@_17OJFPAGNE@?$AAe?$AAx?$AAe@"}
 {"/rva":572112,"/size":0,"/vaddr":6443023056,"@id":"??_C@_1BK@IDBPDIMA@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAD?$AAl?$AAl@"}
 {"/rva":109840,"/size":0,"/vaddr":6442560784,"@id":"AuditQueryPerUserPolicy"}
-{"/rva":199728,"/size":0,"/vaddr":6442650672,"@id":"CryptSetKeyParam"}
-{"/rva":325152,"/size":452,"/vaddr":6442776096,"@id":"DecodeAttributeName"}
+{"/rva":199648,"/size":0,"/vaddr":6442650592,"@id":"CryptSetKeyParam"}
+{"/rva":325056,"/size":452,"/vaddr":6442776000,"@id":"DecodeAttributeName"}
 {"/rva":38368,"/size":0,"/vaddr":6442489312,"@id":"LsaOpenPolicy#1"}
-{"/rva":423648,"/size":136,"/vaddr":6442874592,"@id":"LsapCreateNullTerminatedServerName"}
-{"/rva":636739,"/size":0,"/vaddr":6443087683,"@id":"PerfStopProvider"}
+{"/rva":423552,"/size":136,"/vaddr":6442874496,"@id":"LsapCreateNullTerminatedServerName"}
+{"/rva":636691,"/size":0,"/vaddr":6443087635,"@id":"PerfStopProvider"}
 {"/rva":683064,"/size":0,"/vaddr":6443134008,"@id":"RootDomInited"}
 {"/rva":508792,"/size":0,"/vaddr":6442959736,"@id":"__imp__ultow_s"}
 {"/rva":679392,"/size":0,"/vaddr":6443130336,"@id":"gDnsDomainSidLookup"}

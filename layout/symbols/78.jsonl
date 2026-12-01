@@ -3,10 +3,10 @@
 {"/rva":99740,"/size":0,"/vaddr":6442550684,"@id":"?_SetCapacity@?$vector@UEXT_OBJ_LIST@@V?$allocator@UEXT_OBJ_LIST@@@utl@@@utl@@AEAA_N_K@Z"}
 {"/rva":14128,"/size":192,"/vaddr":6442465072,"@id":"BaseRegTranslateToMachineClassKey"}
 {"/rva":516856,"/size":0,"/vaddr":6442967800,"@id":"EVENT_REPORTEVENT"}
-{"/rva":346832,"/size":493,"/vaddr":6442797776,"@id":"ElfOpenEventLogA"}
-{"/rva":192960,"/size":208,"/vaddr":6442643904,"@id":"FileEncryptionStatusA"}
-{"/rva":239720,"/size":364,"/vaddr":6442690664,"@id":"SaferpGetExtensionDllName"}
-{"/rva":643768,"/size":0,"/vaddr":6443094712,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
+{"/rva":346736,"/size":493,"/vaddr":6442797680,"@id":"ElfOpenEventLogA"}
+{"/rva":192880,"/size":208,"/vaddr":6442643824,"@id":"FileEncryptionStatusA"}
+{"/rva":239624,"/size":364,"/vaddr":6442690568,"@id":"SaferpGetExtensionDllName"}
+{"/rva":643720,"/size":0,"/vaddr":6443094664,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":507984,"/size":0,"/vaddr":6442958928,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/rva":508144,"/size":0,"/vaddr":6442959088,"@id":"__imp_AllocateLocallyUniqueId"}
 {"/rva":505512,"/size":0,"/vaddr":6442956456,"@id":"__imp_GetModuleHandleW"}

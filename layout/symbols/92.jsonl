@@ -1,11 +1,11 @@
-{"/rva":363096,"/size":240,"/vaddr":6442814040,"@id":"?PerfpExceptionFilter@@YAKKPEBU_EXCEPTION_POINTERS@@PEAUEXT_OBJECT@@K@Z"}
+{"/rva":363000,"/size":240,"/vaddr":6442813944,"@id":"?PerfpExceptionFilter@@YAKKPEBU_EXCEPTION_POINTERS@@PEAUEXT_OBJECT@@K@Z"}
 {"/rva":31312,"/size":700,"/vaddr":6442482256,"@id":"BuildSecurityDescriptorW"}
 {"/rva":63556,"/size":304,"/vaddr":6442514500,"@id":"CacheDomainAndDnsDomainSids"}
 {"/rva":18464,"/size":20,"/vaddr":6442469408,"@id":"CreateRestrictedTokenStub"}
-{"/rva":201392,"/size":0,"/vaddr":6442652336,"@id":"LsaLookupNames2#1"}
-{"/procedure_size":34,"/rva":214117,"/size":34,"/vaddr":6442665061,"@id":"LsaProfileDeleted$filt$0"}
+{"/rva":201312,"/size":0,"/vaddr":6442652256,"@id":"LsaLookupNames2#1"}
+{"/procedure_size":34,"/rva":214021,"/size":34,"/vaddr":6442664965,"@id":"LsaProfileDeleted$filt$0"}
 {"/rva":117776,"/size":16,"/vaddr":6442568720,"@id":"NotifyServiceStatusChangeW"}
-{"/rva":352412,"/size":96,"/vaddr":6442803356,"@id":"WPP_SF_dD"}
+{"/rva":352316,"/size":96,"/vaddr":6442803260,"@id":"WPP_SF_dD"}
 {"/rva":508176,"/size":0,"/vaddr":6442959120,"@id":"__imp_SetPrivateObjectSecurity"}
 {"/rva":507520,"/size":0,"/vaddr":6442958464,"@id":"__imp_SetSecurityDescriptorOwner"}
 {"/rva":118519,"/size":18,"/vaddr":6442569463,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
