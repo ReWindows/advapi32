@@ -1,5 +1,5 @@
-{"/rva":467572,"/size":0,"/vaddr":6442918516,"@id":"??_C@_15CMNDMIPI@?$AAR?$AAA@"}
-{"/rva":466944,"/size":0,"/vaddr":6442917888,"@id":"??_C@_1BG@BBEBHPNB@?$AAW?$AAL?$AAD?$AAP?$AAS?$AAC?$AAR?$AAI?$AAP?$AAT@"}
+{"/rva":467556,"/size":0,"/vaddr":6442918500,"@id":"??_C@_15CMNDMIPI@?$AAR?$AAA@"}
+{"/rva":466928,"/size":0,"/vaddr":6442917872,"@id":"??_C@_1BG@BBEBHPNB@?$AAW?$AAL?$AAD?$AAP?$AAS?$AAC?$AAR?$AAI?$AAP?$AAT@"}
 {"/rva":177072,"/size":144,"/vaddr":6442628016,"@id":"CreateServiceWStub"}
 {"/procedure_size":28,"/rva":121017,"/size":28,"/vaddr":6442571961,"@id":"ElfCloseEventLog$filt$0"}
 {"/rva":231936,"/size":160,"/vaddr":6442682880,"@id":"GetEffectiveRightsFromAclW"}
@@ -8,8 +8,8 @@
 {"/rva":179392,"/size":16,"/vaddr":6442630336,"@id":"LsaRetrievePrivateDataStub"}
 {"/rva":179552,"/size":0,"/vaddr":6442630496,"@id":"MakeAbsoluteSD2"}
 {"/rva":211852,"/size":212,"/vaddr":6442662796,"@id":"__CodeAuthzpEnsureMapped"}
-{"/rva":457264,"/size":0,"/vaddr":6442908208,"@id":"__imp_GetSystemDirectoryW"}
-{"/rva":456264,"/size":0,"/vaddr":6442907208,"@id":"__imp_RegOpenKeyExInternalW"}
-{"/rva":459512,"/size":0,"/vaddr":6442910456,"@id":"__imp_RtlCopySid"}
+{"/rva":457248,"/size":0,"/vaddr":6442908192,"@id":"__imp_GetSystemDirectoryW"}
+{"/rva":456248,"/size":0,"/vaddr":6442907192,"@id":"__imp_RegOpenKeyExInternalW"}
+{"/rva":459496,"/size":0,"/vaddr":6442910440,"@id":"__imp_RtlCopySid"}
 {"/rva":115513,"/size":18,"/vaddr":6442566457,"@id":"__imp_load_CryptImportKey"}
 {"/rva":651272,"/size":0,"/vaddr":6443102216,"@id":"CRYPT32_NULL_THUNK_DATA_DLA"}

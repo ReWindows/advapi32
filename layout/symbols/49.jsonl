@@ -1,6 +1,6 @@
-{"/rva":521120,"/size":0,"/vaddr":6442972064,"@id":"??_C@_15PEJIGKFD@?$AA?$DN?$AA?$DN@"}
-{"/rva":526160,"/size":0,"/vaddr":6442977104,"@id":"??_C@_1BK@JDOKLMCN@?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA6?$AA4?$AAN?$AAo?$AAd?$AAe@"}
-{"/rva":524128,"/size":0,"/vaddr":6442975072,"@id":"??_C@_1EG@HOBPNEJK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":521136,"/size":0,"/vaddr":6442972080,"@id":"??_C@_15PEJIGKFD@?$AA?$DN?$AA?$DN@"}
+{"/rva":526176,"/size":0,"/vaddr":6442977120,"@id":"??_C@_1BK@JDOKLMCN@?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA6?$AA4?$AAN?$AAo?$AAd?$AAe@"}
+{"/rva":524144,"/size":0,"/vaddr":6442975088,"@id":"??_C@_1EG@HOBPNEJK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":236220,"/size":180,"/vaddr":6442687164,"@id":"?SetEntriesInAListW@@YAKKPEAU_ACTRL_ACCESS_ENTRYW@@W4_ACCESS_MODE@@KPEBGPEAU_ACTRL_ALISTW@@PEAPEAU3@@Z"}
 {"/rva":16496,"/size":16,"/vaddr":6442467440,"@id":"ControlTraceWStub"}
 {"/rva":89200,"/size":16,"/vaddr":6442540144,"@id":"CryptGetDefaultProviderWStub"}
@@ -8,9 +8,9 @@
 {"/rva":178576,"/size":0,"/vaddr":6442629520,"@id":"GetSecurityDescriptorRMControl"}
 {"/rva":179776,"/size":0,"/vaddr":6442630720,"@id":"ObjectPrivilegeAuditAlarmW"}
 {"/rva":388540,"/size":76,"/vaddr":6442839484,"@id":"Wow64SelectWowNodePathInternal"}
-{"/rva":552892,"/size":0,"/vaddr":6443003836,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_devices_config_l1_1_1_dll"}
-{"/rva":460744,"/size":0,"/vaddr":6442911688,"@id":"__guard_fids_table"}
-{"/rva":457872,"/size":0,"/vaddr":6442908816,"@id":"__imp_AddAccessAllowedAce"}
-{"/rva":456904,"/size":0,"/vaddr":6442907848,"@id":"__imp_RegOpenKeyExW"}
-{"/rva":459816,"/size":0,"/vaddr":6442910760,"@id":"__imp_RtlSetSaclSecurityDescriptor"}
-{"/rva":457784,"/size":0,"/vaddr":6442908728,"@id":"__imp_SetPrivateObjectSecurityEx"}
+{"/rva":552908,"/size":0,"/vaddr":6443003852,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_devices_config_l1_1_1_dll"}
+{"/rva":460728,"/size":0,"/vaddr":6442911672,"@id":"__guard_fids_table"}
+{"/rva":457856,"/size":0,"/vaddr":6442908800,"@id":"__imp_AddAccessAllowedAce"}
+{"/rva":456888,"/size":0,"/vaddr":6442907832,"@id":"__imp_RegOpenKeyExW"}
+{"/rva":459800,"/size":0,"/vaddr":6442910744,"@id":"__imp_RtlSetSaclSecurityDescriptor"}
+{"/rva":457768,"/size":0,"/vaddr":6442908712,"@id":"__imp_SetPrivateObjectSecurityEx"}

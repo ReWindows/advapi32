@@ -1,5 +1,5 @@
-{"/rva":519848,"/size":0,"/vaddr":6442970792,"@id":"??_C@_0CA@DNOBIDMA@AccProvHandleIsObjectAccessible@"}
-{"/rva":467532,"/size":0,"/vaddr":6442918476,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
+{"/rva":519864,"/size":0,"/vaddr":6442970808,"@id":"??_C@_0CA@DNOBIDMA@AccProvHandleIsObjectAccessible@"}
+{"/rva":467516,"/size":0,"/vaddr":6442918460,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
 {"/rva":6652,"/size":0,"/vaddr":6442457596,"@id":"?PerfpAddCounter@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@@Z"}
 {"/rva":30704,"/size":0,"/vaddr":6442481648,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":625048,"/size":0,"/vaddr":6443075992,"@id":"?hPerflibSectionFile@@3PEAXEA"}
@@ -13,9 +13,9 @@
 {"/rva":88560,"/size":32,"/vaddr":6442539504,"@id":"SaferpGenericTableAllocate"}
 {"/rva":27420,"/size":132,"/vaddr":6442478364,"@id":"StringCchCopyW"}
 {"/rva":81840,"/size":312,"/vaddr":6442532784,"@id":"_DllInitialize"}
-{"/rva":588544,"/size":0,"/vaddr":6443039488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":457712,"/size":0,"/vaddr":6442908656,"@id":"__imp_AreAllAccessesGranted"}
-{"/rva":457680,"/size":0,"/vaddr":6442908624,"@id":"__imp_ConvertToAutoInheritPrivateObjectSecurity"}
-{"/rva":457240,"/size":0,"/vaddr":6442908184,"@id":"__imp_GetLocalTime"}
-{"/rva":458024,"/size":0,"/vaddr":6442908968,"@id":"__imp_GetSecurityDescriptorOwner"}
-{"/rva":552968,"/size":0,"/vaddr":6443003912,"@id":"CRYPT32_NULL_THUNK_DATA_DLN"}
+{"/rva":588560,"/size":0,"/vaddr":6443039504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":457696,"/size":0,"/vaddr":6442908640,"@id":"__imp_AreAllAccessesGranted"}
+{"/rva":457664,"/size":0,"/vaddr":6442908608,"@id":"__imp_ConvertToAutoInheritPrivateObjectSecurity"}
+{"/rva":457224,"/size":0,"/vaddr":6442908168,"@id":"__imp_GetLocalTime"}
+{"/rva":458008,"/size":0,"/vaddr":6442908952,"@id":"__imp_GetSecurityDescriptorOwner"}
+{"/rva":552984,"/size":0,"/vaddr":6443003928,"@id":"CRYPT32_NULL_THUNK_DATA_DLN"}

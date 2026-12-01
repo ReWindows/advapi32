@@ -1,8 +1,8 @@
-{"/rva":467856,"/size":0,"/vaddr":6442918800,"@id":"??_C@_0BF@GIBHBAAP@MsiReinstallProductW@"}
-{"/rva":518312,"/size":0,"/vaddr":6442969256,"@id":"??_C@_1CA@DJNPIFLN@?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAa?$AAb?$AAl?$AAe?$AAT?$AAy?$AAp?$AAe?$AAs@"}
+{"/rva":467840,"/size":0,"/vaddr":6442918784,"@id":"??_C@_0BF@GIBHBAAP@MsiReinstallProductW@"}
+{"/rva":518328,"/size":0,"/vaddr":6442969272,"@id":"??_C@_1CA@DJNPIFLN@?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAa?$AAb?$AAl?$AAe?$AAT?$AAy?$AAp?$AAe?$AAs@"}
 {"/rva":39320,"/size":0,"/vaddr":6442490264,"@id":"?PerflibciGetKeyPerflib@@YAPEAUHKEY__@@XZ"}
 {"/rva":319524,"/size":232,"/vaddr":6442770468,"@id":"?PerfpDeleteErrorLogs@@YAXPEAUERROR_LOG@@@Z"}
-{"/rva":567517,"/size":0,"/vaddr":6443018461,"@id":"AddMandatoryAce"}
+{"/rva":567533,"/size":0,"/vaddr":6443018477,"@id":"AddMandatoryAce"}
 {"/rva":177264,"/size":16,"/vaddr":6442628208,"@id":"CredEncryptAndMarshalBinaryBlobStub"}
 {"/procedure_size":28,"/rva":121091,"/size":28,"/vaddr":6442572035,"@id":"ElfDeregisterEventSource$filt$0"}
 {"/rva":206016,"/size":0,"/vaddr":6442656960,"@id":"GetInformationCodeAuthzLevelW"}
@@ -12,8 +12,8 @@
 {"/rva":625088,"/size":0,"/vaddr":6443076032,"@id":"Microsoft_Windows_PerflibEnableBits"}
 {"/rva":241440,"/size":64,"/vaddr":6442692384,"@id":"SetEntriesInAuditListW"}
 {"/rva":329476,"/size":124,"/vaddr":6442780420,"@id":"WPP_SF_sd"}
-{"/rva":588344,"/size":0,"/vaddr":6443039288,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-4"}
-{"/rva":457704,"/size":0,"/vaddr":6442908648,"@id":"__imp_CreatePrivateObjectSecurityWithMultipleInheritance"}
-{"/rva":455640,"/size":0,"/vaddr":6442906584,"@id":"__imp_GetFileAttributesExW"}
-{"/rva":459112,"/size":0,"/vaddr":6442910056,"@id":"__imp_memset"}
-{"/rva":457208,"/size":0,"/vaddr":6442908152,"@id":"api-ms-win-core-registry-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":588360,"/size":0,"/vaddr":6443039304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-4"}
+{"/rva":457688,"/size":0,"/vaddr":6442908632,"@id":"__imp_CreatePrivateObjectSecurityWithMultipleInheritance"}
+{"/rva":455624,"/size":0,"/vaddr":6442906568,"@id":"__imp_GetFileAttributesExW"}
+{"/rva":459096,"/size":0,"/vaddr":6442910040,"@id":"__imp_memset"}
+{"/rva":457192,"/size":0,"/vaddr":6442908136,"@id":"api-ms-win-core-registry-l1-1-1_NULL_THUNK_DATA"}

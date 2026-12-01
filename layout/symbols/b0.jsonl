@@ -1,4 +1,4 @@
-{"/rva":522080,"/size":0,"/vaddr":6442973024,"@id":"??_C@_0M@NJALGCHB@Application@"}
+{"/rva":522096,"/size":0,"/vaddr":6442973040,"@id":"??_C@_0M@NJALGCHB@Application@"}
 {"/rva":16512,"/size":0,"/vaddr":6442467456,"@id":"AccessCheck"}
 {"/rva":83296,"/size":140,"/vaddr":6442534240,"@id":"CodeAuthzDeinitializeGlobals"}
 {"/rva":309600,"/size":301,"/vaddr":6442760544,"@id":"ElfRegisterEventSourceA"}
@@ -8,6 +8,6 @@
 {"/rva":179968,"/size":0,"/vaddr":6442630912,"@id":"RegDeleteKeyExW"}
 {"/rva":180272,"/size":0,"/vaddr":6442631216,"@id":"RegQueryMultipleValuesW"}
 {"/rva":313796,"/size":120,"/vaddr":6442764740,"@id":"WPP_SF_Z"}
-{"/rva":552796,"/size":0,"/vaddr":6443003740,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l1_1_0_dll"}
+{"/rva":552812,"/size":0,"/vaddr":6443003756,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l1_1_0_dll"}
 {"/rva":652136,"/size":0,"/vaddr":6443103080,"@id":"__imp_CredProfileLoadedEx"}
-{"/rva":457808,"/size":0,"/vaddr":6442908752,"@id":"__imp_MapGenericMask"}
+{"/rva":457792,"/size":0,"/vaddr":6442908736,"@id":"__imp_MapGenericMask"}

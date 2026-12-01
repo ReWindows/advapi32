@@ -10,7 +10,7 @@
 {"/rva":250736,"/size":32,"/vaddr":6442701680,"@id":"UpdateTraceA"}
 {"/rva":345264,"/size":876,"/vaddr":6442796208,"@id":"WmiMofEnumerateResourcesW"}
 {"/rva":651768,"/size":0,"/vaddr":6443102712,"@id":"__imp_CryptCATAdminCalcHashFromFileHandle"}
-{"/rva":460624,"/size":0,"/vaddr":6442911568,"@id":"__imp_RtlNtStatusToDosError"}
-{"/rva":457600,"/size":0,"/vaddr":6442908544,"@id":"__imp_SetSecurityDescriptorRMControl"}
-{"/rva":457408,"/size":0,"/vaddr":6442908352,"@id":"__imp_StartTraceW"}
-{"/rva":455600,"/size":0,"/vaddr":6442906544,"@id":"__imp_WriteFile"}
+{"/rva":460608,"/size":0,"/vaddr":6442911552,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":457584,"/size":0,"/vaddr":6442908528,"@id":"__imp_SetSecurityDescriptorRMControl"}
+{"/rva":457392,"/size":0,"/vaddr":6442908336,"@id":"__imp_StartTraceW"}
+{"/rva":455584,"/size":0,"/vaddr":6442906528,"@id":"__imp_WriteFile"}

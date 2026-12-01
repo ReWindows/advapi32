@@ -1,10 +1,10 @@
-{"/rva":523288,"/size":0,"/vaddr":6442974232,"@id":"??_C@_03HCMCBFLP@_?$CFd@"}
-{"/rva":521176,"/size":0,"/vaddr":6442972120,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
-{"/rva":524040,"/size":0,"/vaddr":6442974984,"@id":"??_C@_1BM@MJPODMGG@?$AAN?$AAO?$AAT?$AA_?$AAC?$AAO?$AAN?$AAN?$AAE?$AAC?$AAT?$AAE?$AAD@"}
-{"/rva":466880,"/size":0,"/vaddr":6442917824,"@id":"?ExportValue@@3QBGB"}
+{"/rva":523304,"/size":0,"/vaddr":6442974248,"@id":"??_C@_03HCMCBFLP@_?$CFd@"}
+{"/rva":521192,"/size":0,"/vaddr":6442972136,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
+{"/rva":524056,"/size":0,"/vaddr":6442975000,"@id":"??_C@_1BM@MJPODMGG@?$AAN?$AAO?$AAT?$AA_?$AAC?$AAO?$AAN?$AAN?$AAE?$AAC?$AAT?$AAE?$AAD@"}
+{"/rva":466864,"/size":0,"/vaddr":6442917808,"@id":"?ExportValue@@3QBGB"}
 {"/rva":623384,"/size":0,"/vaddr":6443074328,"@id":"?pfnTranslateMessage@@3P6AHPEBUtagMSG@@@ZEA"}
 {"/procedure_size":28,"/rva":261803,"/size":28,"/vaddr":6442712747,"@id":"EnumDependentServicesA$filt$0"}
-{"/rva":576154,"/size":0,"/vaddr":6443027098,"@id":"I_ScSendPnPMessage"}
+{"/rva":576170,"/size":0,"/vaddr":6443027114,"@id":"I_ScSendPnPMessage"}
 {"/rva":87600,"/size":16,"/vaddr":6442538544,"@id":"InitializeSecurityDescriptorStub"}
 {"/procedure_size":28,"/rva":189923,"/size":28,"/vaddr":6442640867,"@id":"LsaQueryInfoTrustedDomain$filt$0"}
 {"/rva":60252,"/size":292,"/vaddr":6442511196,"@id":"LsaQueryInformationPolicy"}
@@ -14,7 +14,7 @@
 {"/rva":114176,"/size":16,"/vaddr":6442565120,"@id":"SetFileSecurityWStub"}
 {"/procedure_size":346,"/rva":357476,"/size":346,"/vaddr":6442808420,"@id":"WctCalibrateCsWaitSyscallNumber"}
 {"/rva":389088,"/size":1024,"/vaddr":6442840032,"@id":"Wow64RedirectKeyPathInternal"}
-{"/rva":552924,"/size":0,"/vaddr":6443003868,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":552940,"/size":0,"/vaddr":6443003884,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":651592,"/size":0,"/vaddr":6443102536,"@id":"__imp_CryptSetProviderW"}
 {"/rva":652272,"/size":0,"/vaddr":6443103216,"@id":"__imp_GetExplicitEntriesFromAclW"}
 {"/rva":115765,"/size":18,"/vaddr":6442566709,"@id":"__imp_load_CryptDecrypt"}

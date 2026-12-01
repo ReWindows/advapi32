@@ -1,7 +1,7 @@
-{"/rva":521912,"/size":0,"/vaddr":6442972856,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":521928,"/size":0,"/vaddr":6442972872,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
 {"/rva":334940,"/size":84,"/vaddr":6442785884,"@id":"?PerflibDeleteV2ResourceTable@@YAXXZ"}
 {"/rva":358656,"/size":328,"/vaddr":6442809600,"@id":"?WctGetAlpcInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/rva":466512,"/size":0,"/vaddr":6442917456,"@id":"?cszFailureLimit@@3QBGB"}
+{"/rva":466496,"/size":0,"/vaddr":6442917440,"@id":"?cszFailureLimit@@3QBGB"}
 {"/procedure_size":28,"/rva":184577,"/size":28,"/vaddr":6442635521,"@id":"AuditpSetGlobalSacl$filt$0"}
 {"/rva":177616,"/size":16,"/vaddr":6442628560,"@id":"CredReadDomainCredentialsWStub"}
 {"/rva":178256,"/size":16,"/vaddr":6442629200,"@id":"CryptSignHashWStub"}
@@ -9,9 +9,9 @@
 {"/rva":4112,"/size":132,"/vaddr":6442455056,"@id":"PerfCloseQueryHandle"}
 {"/rva":89824,"/size":16,"/vaddr":6442540768,"@id":"RegOpenCurrentUserStub"}
 {"/rva":241504,"/size":1120,"/vaddr":6442692448,"@id":"SetNamedSecurityInfoExA"}
-{"/rva":458168,"/size":0,"/vaddr":6442909112,"@id":"__imp_AddAuditAccessObjectAce"}
-{"/rva":455928,"/size":0,"/vaddr":6442906872,"@id":"__imp_LockResource"}
-{"/rva":456648,"/size":0,"/vaddr":6442907592,"@id":"__imp_PcwEnumerateInstances"}
+{"/rva":458152,"/size":0,"/vaddr":6442909096,"@id":"__imp_AddAuditAccessObjectAce"}
+{"/rva":455912,"/size":0,"/vaddr":6442906856,"@id":"__imp_LockResource"}
+{"/rva":456632,"/size":0,"/vaddr":6442907576,"@id":"__imp_PcwEnumerateInstances"}
 {"/procedure_size":86,"/rva":120112,"/size":86,"/vaddr":6442571056,"@id":"`OpenExtensibleObjects'::`1'::fin$0"}
 {"/rva":622976,"/size":0,"/vaddr":6443073920,"@id":"g_LevelHandleTable"}
-{"/rva":459144,"/size":0,"/vaddr":6442910088,"@id":"msvcrt_NULL_THUNK_DATA"}
+{"/rva":459128,"/size":0,"/vaddr":6442910072,"@id":"msvcrt_NULL_THUNK_DATA"}

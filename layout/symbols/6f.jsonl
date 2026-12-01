@@ -1,6 +1,6 @@
-{"/rva":521888,"/size":0,"/vaddr":6442972832,"@id":"??_C@_1BE@KAFBMKIO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":522152,"/size":0,"/vaddr":6442973096,"@id":"??_C@_1DC@JAFAHIFN@?$AA?$CF?$AAT?$AAE?$AAM?$AAP?$AA?$CF?$AA?2?$AAP?$AAe?$AAr?$AAf?$AAl?$AAi?$AAb?$AA_@"}
-{"/rva":515936,"/size":0,"/vaddr":6442966880,"@id":"??_C@_1GI@JHCBPFLC@?$AA?$HL?$AA?$CF?$AA0?$AA8?$AAl?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4@"}
+{"/rva":521904,"/size":0,"/vaddr":6442972848,"@id":"??_C@_1BE@KAFBMKIO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":522168,"/size":0,"/vaddr":6442973112,"@id":"??_C@_1DC@JAFAHIFN@?$AA?$CF?$AAT?$AAE?$AAM?$AAP?$AA?$CF?$AA?2?$AAP?$AAe?$AAr?$AAf?$AAl?$AAi?$AAb?$AA_@"}
+{"/rva":515952,"/size":0,"/vaddr":6442966896,"@id":"??_C@_1GI@JHCBPFLC@?$AA?$HL?$AA?$CF?$AA0?$AA8?$AAl?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4@"}
 {"/rva":34400,"/size":280,"/vaddr":6442485344,"@id":"?PerflibciInsertRedBlackNode@@YAXPEAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAU1@@Z"}
 {"/rva":324200,"/size":56,"/vaddr":6442775144,"@id":"?PerfpExceptionHandler@@YAXK@Z"}
 {"/rva":252864,"/size":48,"/vaddr":6442703808,"@id":"BaseRegGetVersion"}
@@ -14,6 +14,6 @@
 {"/rva":180416,"/size":0,"/vaddr":6442631360,"@id":"SetAclInformation"}
 {"/rva":175152,"/size":128,"/vaddr":6442626096,"@id":"UsePinForEncryptedFilesW"}
 {"/rva":651432,"/size":0,"/vaddr":6443102376,"@id":"__imp_CryptDecrypt"}
-{"/rva":459216,"/size":0,"/vaddr":6442910160,"@id":"__imp_NtClose"}
-{"/rva":460256,"/size":0,"/vaddr":6442911200,"@id":"__imp_RtlQueryPerformanceCounter"}
+{"/rva":459200,"/size":0,"/vaddr":6442910144,"@id":"__imp_NtClose"}
+{"/rva":460240,"/size":0,"/vaddr":6442911184,"@id":"__imp_RtlQueryPerformanceCounter"}
 {"/rva":651784,"/size":0,"/vaddr":6443102728,"@id":"__imp_WTHelperIsChainedToMicrosoftFromStateData"}

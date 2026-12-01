@@ -1,5 +1,5 @@
-{"/rva":520784,"/size":0,"/vaddr":6442971728,"@id":"??_C@_0L@NBCCOCDA@ldap_initA@"}
-{"/rva":521808,"/size":0,"/vaddr":6442972752,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu@"}
+{"/rva":520800,"/size":0,"/vaddr":6442971744,"@id":"??_C@_0L@NBCCOCDA@ldap_initA@"}
+{"/rva":521824,"/size":0,"/vaddr":6442972768,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu@"}
 {"/rva":623648,"/size":0,"/vaddr":6443074592,"@id":"?pComputerName@@3PEAGEA"}
 {"/rva":625240,"/size":0,"/vaddr":6443076184,"@id":"?pfnLoadStringW@@3P6AHPEAUHINSTANCE__@@IPEAGH@ZEA"}
 {"/rva":623360,"/size":0,"/vaddr":6443074304,"@id":"?pfnPeekMessageW@@3P6AHPEAUtagMSG@@PEAUHWND__@@III@ZEA"}
@@ -8,7 +8,7 @@
 {"/rva":178320,"/size":0,"/vaddr":6442629264,"@id":"EnumDependentServicesW"}
 {"/rva":178608,"/size":16,"/vaddr":6442629552,"@id":"GetServiceKeyNameWStub"}
 {"/rva":113504,"/size":108,"/vaddr":6442564448,"@id":"MakeAbsoluteSDStub"}
-{"/rva":456248,"/size":0,"/vaddr":6442907192,"@id":"__imp_RegDeleteKeyExInternalW"}
-{"/rva":459744,"/size":0,"/vaddr":6442910688,"@id":"__imp_RtlInitAnsiStringEx"}
-{"/rva":456128,"/size":0,"/vaddr":6442907072,"@id":"__imp_SetErrorMode"}
-{"/rva":457232,"/size":0,"/vaddr":6442908176,"@id":"api-ms-win-core-registry-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":456232,"/size":0,"/vaddr":6442907176,"@id":"__imp_RegDeleteKeyExInternalW"}
+{"/rva":459728,"/size":0,"/vaddr":6442910672,"@id":"__imp_RtlInitAnsiStringEx"}
+{"/rva":456112,"/size":0,"/vaddr":6442907056,"@id":"__imp_SetErrorMode"}
+{"/rva":457216,"/size":0,"/vaddr":6442908160,"@id":"api-ms-win-core-registry-l1-1-2_NULL_THUNK_DATA"}
