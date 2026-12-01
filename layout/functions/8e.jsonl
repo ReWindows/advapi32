@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33440,"/size":32,"@id":"AddAccessAllowedAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29520,"/size":32,"@id":"CryptCreateHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193056,"/size":32,"@id":"CryptEnumProviderTypesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341120,"/size":1062,"@id":"ElfReportEventA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193200,"/size":32,"@id":"CryptEnumProviderTypesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342144,"/size":1062,"@id":"ElfReportEventA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52864,"/size":76,"@id":"GetInformationCodeAuthzPolicyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111940,"/size":156,"@id":"LookupAceFlagsInTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199184,"/size":54,"@id":"ProcessIdleTasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118099,"/size":18,"@id":"__imp_load_BCryptSetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111956,"/size":156,"@id":"LookupAceFlagsInTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199328,"/size":54,"@id":"ProcessIdleTasks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118115,"/size":18,"@id":"__imp_load_BCryptSetProperty"}
