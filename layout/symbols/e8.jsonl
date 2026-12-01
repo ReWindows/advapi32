@@ -3,8 +3,8 @@
 {"/rva":226800,"/size":32,"/vaddr":6442677744,"@id":"QueryServiceConfig2WStub"}
 {"/rva":229216,"/size":192,"/vaddr":6442680160,"@id":"SaferGetLevelInformation"}
 {"/rva":197140,"/size":220,"/vaddr":6442648084,"@id":"StringCchCatW"}
-{"/rva":527064,"/size":0,"/vaddr":6442978008,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
-{"/rva":527248,"/size":0,"/vaddr":6442978192,"@id":"__imp_RtlSubAuthorityCountSid"}
-{"/rva":549296,"/size":0,"/vaddr":6443000240,"@id":"__sz_USER32_dll"}
-{"/rva":699960,"/size":0,"/vaddr":6443150904,"@id":"g_pAdminSid"}
-{"/rva":699984,"/size":0,"/vaddr":6443150928,"@id":"g_pServiceSid"}
+{"/rva":526952,"/size":0,"/vaddr":6442977896,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
+{"/rva":527136,"/size":0,"/vaddr":6442978080,"@id":"__imp_RtlSubAuthorityCountSid"}
+{"/rva":549184,"/size":0,"/vaddr":6443000128,"@id":"__sz_USER32_dll"}
+{"/rva":699944,"/size":0,"/vaddr":6443150888,"@id":"g_pAdminSid"}
+{"/rva":699968,"/size":0,"/vaddr":6443150912,"@id":"g_pServiceSid"}

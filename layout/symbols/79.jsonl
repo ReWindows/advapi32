@@ -1,6 +1,6 @@
 {"/rva":260852,"/size":40,"/vaddr":6442711796,"@id":"??1?$unique_ptr@XU?$generic_delete@XUoperator_delete_deallocate@tlx@@@tlx@@@utl@@QEAA@XZ"}
-{"/rva":561352,"/size":0,"/vaddr":6443012296,"@id":"??_C@_1DA@CFFJPNMO@?$AAT?$AAr?$AAa?$AAn?$AAs?$AAp?$AAo?$AAr?$AAt?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa@"}
-{"/rva":567744,"/size":0,"/vaddr":6443018688,"@id":"?ObjListValue@@3QBGB"}
+{"/rva":561224,"/size":0,"/vaddr":6443012168,"@id":"??_C@_1DA@CFFJPNMO@?$AAT?$AAr?$AAa?$AAn?$AAs?$AAp?$AAo?$AAr?$AAt?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa@"}
+{"/rva":567616,"/size":0,"/vaddr":6443018560,"@id":"?ObjListValue@@3QBGB"}
 {"/rva":46032,"/size":172,"/vaddr":6442496976,"@id":"?PerfpConvertToCounterSet@@YAKPEAUPCW_QUERYITEM_BUFFER@@PEAPEAUPERFLIBCI_MULTI_INSTS@@PEAK@Z"}
 {"/rva":99248,"/size":304,"/vaddr":6442550192,"@id":"CodeAuthzReloadCacheTables"}
 {"/rva":263488,"/size":16,"/vaddr":6442714432,"@id":"ControlTraceA"}
@@ -12,10 +12,10 @@
 {"/rva":378432,"/size":1228,"/vaddr":6442829376,"@id":"PerfRegSetValue"}
 {"/rva":199408,"/size":0,"/vaddr":6442650352,"@id":"RegCreateKeyExW"}
 {"/procedure_size":65,"/rva":174884,"/size":65,"/vaddr":6442625828,"@id":"StringLengthWorkerW"}
-{"/rva":657524,"/size":0,"/vaddr":6443108468,"@id":"SystemFunction014"}
-{"/rva":525440,"/size":0,"/vaddr":6442976384,"@id":"__imp_CreateServiceEx"}
-{"/rva":524568,"/size":0,"/vaddr":6442975512,"@id":"__imp_EqualPrefixSid"}
-{"/rva":523216,"/size":0,"/vaddr":6442974160,"@id":"__imp_I_RpcMapWin32Status"}
+{"/rva":657284,"/size":0,"/vaddr":6443108228,"@id":"SystemFunction014"}
+{"/rva":525328,"/size":0,"/vaddr":6442976272,"@id":"__imp_CreateServiceEx"}
+{"/rva":524456,"/size":0,"/vaddr":6442975400,"@id":"__imp_EqualPrefixSid"}
+{"/rva":523104,"/size":0,"/vaddr":6442974048,"@id":"__imp_I_RpcMapWin32Status"}
 {"/procedure_size":12,"/rva":447006,"/size":12,"/vaddr":6442897950,"@id":"`WctGetThreadWaitChainWorker'::`1'::dtor$0"}
-{"/rva":696312,"/size":0,"/vaddr":6443147256,"@id":"gAreChangePasswordFunctionsInitialized"}
-{"/rva":628960,"/size":0,"/vaddr":6443079904,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}
+{"/rva":696296,"/size":0,"/vaddr":6443147240,"@id":"gAreChangePasswordFunctionsInitialized"}
+{"/rva":628720,"/size":0,"/vaddr":6443079664,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}

@@ -1,7 +1,7 @@
-{"/rva":551664,"/size":0,"/vaddr":6443002608,"@id":"??_C@_1BG@MGFCBHLP@?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AA?5?$AAI?$AAD@"}
-{"/rva":554056,"/size":0,"/vaddr":6443005000,"@id":"??_C@_1BO@LOMKAHPC@?$AA?5?$AAr?$AAu?$AAl?$AAe?$AA?0?$AA?5?$AAG?$AAu?$AAi?$AAd?$AA?5?$AA?$DN?$AA?5@"}
-{"/rva":548760,"/size":0,"/vaddr":6442999704,"@id":"??_C@_1CE@GMGHJOGN@?$AA?2?$AA?2?$AA?4?$AA?2?$AAW?$AAM?$AAI?$AAD?$AAa?$AAt?$AAa?$AAD?$AAe?$AAv?$AAi@"}
-{"/rva":697584,"/size":0,"/vaddr":6443148528,"@id":"?szPerflibSectionFile@@3PAGA"}
+{"/rva":551536,"/size":0,"/vaddr":6443002480,"@id":"??_C@_1BG@MGFCBHLP@?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AA?5?$AAI?$AAD@"}
+{"/rva":553928,"/size":0,"/vaddr":6443004872,"@id":"??_C@_1BO@LOMKAHPC@?$AA?5?$AAr?$AAu?$AAl?$AAe?$AA?0?$AA?5?$AAG?$AAu?$AAi?$AAd?$AA?5?$AA?$DN?$AA?5@"}
+{"/rva":548648,"/size":0,"/vaddr":6442999592,"@id":"??_C@_1CE@GMGHJOGN@?$AA?2?$AA?2?$AA?4?$AA?2?$AAW?$AAM?$AAI?$AAD?$AAa?$AAt?$AAa?$AAD?$AAe?$AAv?$AAi@"}
+{"/rva":697568,"/size":0,"/vaddr":6443148512,"@id":"?szPerflibSectionFile@@3PAGA"}
 {"/rva":246048,"/size":32,"/vaddr":6442696992,"@id":"CredDeleteWStub"}
 {"/rva":63328,"/size":360,"/vaddr":6442514272,"@id":"GetPackagePathForMoniker"}
 {"/rva":276224,"/size":32,"/vaddr":6442727168,"@id":"GetSecurityDescriptorRMControlStub"}
@@ -15,7 +15,7 @@
 {"/rva":205504,"/size":48,"/vaddr":6442656448,"@id":"SaferCloseLevel"}
 {"/rva":393900,"/size":160,"/vaddr":6442844844,"@id":"WmipConvertWADToAnsi"}
 {"/rva":398544,"/size":728,"/vaddr":6442849488,"@id":"WmipRegistryToImagePath"}
-{"/rva":624008,"/size":0,"/vaddr":6443074952,"@id":"__DELAY_IMPORT_DESCRIPTOR_wintrust_dll"}
-{"/rva":524728,"/size":0,"/vaddr":6442975672,"@id":"__imp_MakeSelfRelativeSD"}
-{"/rva":525712,"/size":0,"/vaddr":6442976656,"@id":"__imp__errno"}
-{"/rva":628992,"/size":0,"/vaddr":6443079936,"@id":"USER32_NULL_THUNK_DATA_DLB"}
+{"/rva":623768,"/size":0,"/vaddr":6443074712,"@id":"__DELAY_IMPORT_DESCRIPTOR_wintrust_dll"}
+{"/rva":524616,"/size":0,"/vaddr":6442975560,"@id":"__imp_MakeSelfRelativeSD"}
+{"/rva":525600,"/size":0,"/vaddr":6442976544,"@id":"__imp__errno"}
+{"/rva":628752,"/size":0,"/vaddr":6443079696,"@id":"USER32_NULL_THUNK_DATA_DLB"}

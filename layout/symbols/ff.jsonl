@@ -1,8 +1,8 @@
 {"/rva":260852,"/size":0,"/vaddr":6442711796,"@id":"??1?$unique_ptr@U_SYSTEM_PROCESS_INFORMATION@@U?$generic_delete@U_SYSTEM_PROCESS_INFORMATION@@Uoperator_delete_deallocate@tlx@@@tlx@@@utl@@QEAA@XZ"}
-{"/rva":533464,"/size":0,"/vaddr":6442984408,"@id":"??_C@_1BI@OKCMHONL@?$AAp?$AAe?$AAr?$AAf?$AAT?$AAM?$AAP?$AA?4?$AAd?$AAa?$AAt@"}
-{"/rva":535448,"/size":0,"/vaddr":6442986392,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":533352,"/size":0,"/vaddr":6442984296,"@id":"??_C@_1BI@OKCMHONL@?$AAp?$AAe?$AAr?$AAf?$AAT?$AAM?$AAP?$AA?4?$AAd?$AAa?$AAt@"}
+{"/rva":535336,"/size":0,"/vaddr":6442986280,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
 {"/rva":408552,"/size":456,"/vaddr":6442859496,"@id":"?WctGetAlpcInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/rva":567320,"/size":0,"/vaddr":6443018264,"@id":"?cszFailureLimit@@3QBGB"}
+{"/rva":567192,"/size":0,"/vaddr":6443018136,"@id":"?cszFailureLimit@@3QBGB"}
 {"/procedure_size":34,"/rva":445867,"/size":34,"/vaddr":6442896811,"@id":"AuditpSetGlobalSacl$filt$0"}
 {"/rva":275264,"/size":32,"/vaddr":6442726208,"@id":"CredReadDomainCredentialsWStub"}
 {"/rva":275968,"/size":32,"/vaddr":6442726912,"@id":"CryptSignHashWStub"}
@@ -11,10 +11,10 @@
 {"/rva":216976,"/size":32,"/vaddr":6442667920,"@id":"RegOpenCurrentUserStub"}
 {"/rva":329264,"/size":1200,"/vaddr":6442780208,"@id":"SetNamedSecurityInfoExA"}
 {"/rva":214596,"/size":44,"/vaddr":6442665540,"@id":"ULongLongMult"}
-{"/rva":524992,"/size":0,"/vaddr":6442975936,"@id":"__imp_AddAuditAccessObjectAce"}
-{"/rva":522608,"/size":0,"/vaddr":6442973552,"@id":"__imp_LockResource"}
-{"/rva":523304,"/size":0,"/vaddr":6442974248,"@id":"__imp_PcwEnumerateInstances"}
+{"/rva":524880,"/size":0,"/vaddr":6442975824,"@id":"__imp_AddAuditAccessObjectAce"}
+{"/rva":522496,"/size":0,"/vaddr":6442973440,"@id":"__imp_LockResource"}
+{"/rva":523192,"/size":0,"/vaddr":6442974136,"@id":"__imp_PcwEnumerateInstances"}
 {"/procedure_size":113,"/rva":444224,"/size":113,"/vaddr":6442895168,"@id":"`OpenExtensibleObjects'::`1'::fin$0"}
 {"/procedure_size":12,"/rva":446763,"/size":12,"/vaddr":6442897707,"@id":"`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$1"}
-{"/rva":701792,"/size":0,"/vaddr":6443152736,"@id":"g_LevelHandleTable"}
-{"/rva":525904,"/size":0,"/vaddr":6442976848,"@id":"msvcrt_NULL_THUNK_DATA"}
+{"/rva":701728,"/size":0,"/vaddr":6443152672,"@id":"g_LevelHandleTable"}
+{"/rva":525792,"/size":0,"/vaddr":6442976736,"@id":"msvcrt_NULL_THUNK_DATA"}

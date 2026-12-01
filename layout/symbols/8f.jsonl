@@ -1,4 +1,4 @@
-{"/rva":563172,"/size":0,"/vaddr":6443014116,"@id":"??_C@_15NHJLDDPA@?$AAT?$AAX@"}
+{"/rva":563044,"/size":0,"/vaddr":6443013988,"@id":"??_C@_15NHJLDDPA@?$AAT?$AAX@"}
 {"/rva":411412,"/size":1604,"/vaddr":6442862356,"@id":"?WctGetLockInfo@@YAKPEAUWCT_ENTRY@@KPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@KPEAU_SYSTEM_PROCESS_INFORMATION@@P6APEAUHWND__@@K@ZPEAU_WAITCHAIN_NODE_INFO@@PEAK6@Z"}
 {"/rva":341568,"/size":64,"/vaddr":6442792512,"@id":"BaseRegSetKeySecurity"}
 {"/rva":316068,"/size":428,"/vaddr":6442767012,"@id":"CodeAuthzPol_SetInfoDual_DefaultLevel"}
@@ -10,12 +10,12 @@
 {"/rva":460248,"/size":0,"/vaddr":6442911192,"@id":"Feature_UxLabTest__private_requiresFeatures"}
 {"/rva":276288,"/size":32,"/vaddr":6442727232,"@id":"I_ScSetServiceBitsWStub"}
 {"/rva":118400,"/size":420,"/vaddr":6442569344,"@id":"LsaOpenPolicy"}
-{"/rva":568296,"/size":0,"/vaddr":6443019240,"@id":"PERFLIB_COLLECT_PROC_EXCEPTION"}
+{"/rva":568168,"/size":0,"/vaddr":6443019112,"@id":"PERFLIB_COLLECT_PROC_EXCEPTION"}
 {"/procedure_size":62,"/rva":197360,"/size":62,"/vaddr":6442648304,"@id":"PerflibAllocateMemory"}
 {"/rva":198864,"/size":0,"/vaddr":6442649808,"@id":"RegQueryInfoKeyA"}
-{"/rva":658495,"/size":0,"/vaddr":6443109439,"@id":"SystemFunction040"}
+{"/rva":658255,"/size":0,"/vaddr":6443109199,"@id":"SystemFunction040"}
 {"/rva":390512,"/size":432,"/vaddr":6442841456,"@id":"WmiQuerySingleInstanceMultipleA"}
 {"/rva":403432,"/size":180,"/vaddr":6442854376,"@id":"WmipCountedToSzAndTrim"}
 {"/rva":265413,"/size":18,"/vaddr":6442716357,"@id":"__imp_load_CredFindBestCredentialW"}
 {"/rva":264963,"/size":18,"/vaddr":6442715907,"@id":"__imp_load_CredProtectW"}
-{"/rva":524056,"/size":0,"/vaddr":6442975000,"@id":"api-ms-win-eventing-consumer-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":523944,"/size":0,"/vaddr":6442974888,"@id":"api-ms-win-eventing-consumer-l1-1-0_NULL_THUNK_DATA"}

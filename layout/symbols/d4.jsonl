@@ -10,9 +10,9 @@
 {"/rva":241596,"/size":36,"/vaddr":6442692540,"@id":"ValidateUserHandle"}
 {"/rva":379836,"/size":84,"/vaddr":6442830780,"@id":"WPP_SF_qd"}
 {"/rva":388624,"/size":112,"/vaddr":6442839568,"@id":"WmiQueryAllDataA"}
-{"/rva":624200,"/size":0,"/vaddr":6443075144,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_lsalookup_l1_1_0_dll"}
-{"/rva":522368,"/size":0,"/vaddr":6442973312,"@id":"__imp_CreateFileMappingW"}
+{"/rva":623960,"/size":0,"/vaddr":6443074904,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_lsalookup_l1_1_0_dll"}
+{"/rva":522256,"/size":0,"/vaddr":6442973200,"@id":"__imp_CreateFileMappingW"}
 {"/rva":721376,"/size":0,"/vaddr":6443172320,"@id":"__imp_CryptCATAdminReleaseContext"}
-{"/rva":524752,"/size":0,"/vaddr":6442975696,"@id":"__imp_MakeAbsoluteSD"}
-{"/rva":523352,"/size":0,"/vaddr":6442974296,"@id":"__imp_PcwCreateNotifier"}
-{"/rva":522240,"/size":0,"/vaddr":6442973184,"@id":"__imp_QueryPerformanceCounter"}
+{"/rva":524640,"/size":0,"/vaddr":6442975584,"@id":"__imp_MakeAbsoluteSD"}
+{"/rva":523240,"/size":0,"/vaddr":6442974184,"@id":"__imp_PcwCreateNotifier"}
+{"/rva":522128,"/size":0,"/vaddr":6442973072,"@id":"__imp_QueryPerformanceCounter"}

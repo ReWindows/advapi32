@@ -1,8 +1,8 @@
-{"/rva":562840,"/size":0,"/vaddr":6443013784,"@id":"??_C@_15EOFANBEN@?$AAC?$AAC@"}
-{"/rva":553304,"/size":0,"/vaddr":6443004248,"@id":"??_C@_1BA@OEEIJHCA@?$AAa?$AAp?$AAp?$AAm?$AAg?$AAm?$AAt@"}
-{"/rva":545800,"/size":0,"/vaddr":6442996744,"@id":"??_C@_1CE@BGEMHEPM@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":562712,"/size":0,"/vaddr":6443013656,"@id":"??_C@_15EOFANBEN@?$AAC?$AAC@"}
+{"/rva":553176,"/size":0,"/vaddr":6443004120,"@id":"??_C@_1BA@OEEIJHCA@?$AAa?$AAp?$AAp?$AAm?$AAg?$AAm?$AAt@"}
+{"/rva":545688,"/size":0,"/vaddr":6442996632,"@id":"??_C@_1CE@BGEMHEPM@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":240244,"/size":284,"/vaddr":6442691188,"@id":"?KillPerflibFunctionTimer@@YAKPEAX@Z"}
-{"/rva":644825,"/size":0,"/vaddr":6443095769,"@id":"EventUnregister"}
+{"/rva":644585,"/size":0,"/vaddr":6443095529,"@id":"EventUnregister"}
 {"/rva":181796,"/size":1392,"/vaddr":6442632740,"@id":"LsaICLookupSids"}
 {"/rva":286064,"/size":160,"/vaddr":6442737008,"@id":"LsaPurgeLocalSystemAccessTable"}
 {"/rva":176116,"/size":124,"/vaddr":6442627060,"@id":"LsarOpenPolicy3"}
@@ -10,9 +10,9 @@
 {"/rva":277504,"/size":0,"/vaddr":6442728448,"@id":"RegLoadKeyA"}
 {"/rva":394060,"/size":260,"/vaddr":6442845004,"@id":"WmipCountedUnicodeToCountedAnsi"}
 {"/rva":720968,"/size":0,"/vaddr":6443171912,"@id":"__imp_CryptSetKeyParam"}
-{"/rva":526320,"/size":0,"/vaddr":6442977264,"@id":"__imp_RtlLookupElementGenericTable"}
-{"/rva":525128,"/size":0,"/vaddr":6442976072,"@id":"__imp_SetServiceStatus"}
-{"/rva":525792,"/size":0,"/vaddr":6442976736,"@id":"__imp___CxxFrameHandler3"}
+{"/rva":526208,"/size":0,"/vaddr":6442977152,"@id":"__imp_RtlLookupElementGenericTable"}
+{"/rva":525016,"/size":0,"/vaddr":6442975960,"@id":"__imp_SetServiceStatus"}
+{"/rva":525680,"/size":0,"/vaddr":6442976624,"@id":"__imp___CxxFrameHandler3"}
 {"/rva":266384,"/size":32,"/vaddr":6442717328,"@id":"__imp_load_CM_Locate_DevNodeW"}
 {"/rva":265431,"/size":18,"/vaddr":6442716375,"@id":"__imp_load_CredReadDomainCredentialsA"}
 {"/rva":263283,"/size":18,"/vaddr":6442714227,"@id":"__imp_load_WinVerifyTrust"}

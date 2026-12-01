@@ -1,5 +1,5 @@
-{"/rva":533580,"/size":0,"/vaddr":6442984524,"@id":"??_C@_11LOCGONAA@@"}
-{"/rva":699864,"/size":0,"/vaddr":6443150808,"@id":"?gpfnMsiProvideComponentFromDescriptor@@3P6AIPEBGPEAGPEAK2@ZEA"}
+{"/rva":533468,"/size":0,"/vaddr":6442984412,"@id":"??_C@_11LOCGONAA@@"}
+{"/rva":699848,"/size":0,"/vaddr":6443150792,"@id":"?gpfnMsiProvideComponentFromDescriptor@@3P6AIPEBGPEAGPEAK2@ZEA"}
 {"/rva":159588,"/size":300,"/vaddr":6442610532,"@id":"BaseRegGetUserPrefixLength"}
 {"/rva":276160,"/size":32,"/vaddr":6442727104,"@id":"GetDynamicTimeZoneInformationEffectiveYearsStub"}
 {"/rva":205984,"/size":32,"/vaddr":6442656928,"@id":"GetSecurityDescriptorControlStub"}
@@ -9,8 +9,8 @@
 {"/rva":384212,"/size":276,"/vaddr":6442835156,"@id":"McTemplateU0szzq_EtwEventWriteTransfer"}
 {"/rva":372972,"/size":316,"/vaddr":6442823916,"@id":"ReadEventLogW_Client"}
 {"/rva":214192,"/size":32,"/vaddr":6442665136,"@id":"RegDeleteTreeWStub"}
-{"/rva":656942,"/size":0,"/vaddr":6443107886,"@id":"SystemFunction001"}
+{"/rva":656702,"/size":0,"/vaddr":6443107646,"@id":"SystemFunction001"}
 {"/rva":696088,"/size":0,"/vaddr":6443147032,"@id":"__hmod__api_ms_win_devices_config_l1_1_1_dll"}
-{"/rva":526688,"/size":0,"/vaddr":6442977632,"@id":"__imp_RtlDosPathNameToNtPathName_U"}
-{"/rva":527336,"/size":0,"/vaddr":6442978280,"@id":"__imp_RtlLookupFunctionEntry"}
-{"/rva":524680,"/size":0,"/vaddr":6442975624,"@id":"__imp_SetSecurityDescriptorControl"}
+{"/rva":526576,"/size":0,"/vaddr":6442977520,"@id":"__imp_RtlDosPathNameToNtPathName_U"}
+{"/rva":527224,"/size":0,"/vaddr":6442978168,"@id":"__imp_RtlLookupFunctionEntry"}
+{"/rva":524568,"/size":0,"/vaddr":6442975512,"@id":"__imp_SetSecurityDescriptorControl"}

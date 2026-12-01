@@ -1,5 +1,5 @@
-{"/rva":535784,"/size":0,"/vaddr":6442986728,"@id":"??_C@_1CC@OAGDEENH@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
-{"/rva":534512,"/size":0,"/vaddr":6442985456,"@id":"??_C@_1PI@FBFAHOAL@?$AAA?$AAD?$AAE?$AA?$AA?$AAA?$AAD?$AAP?$AA?$AA?$AAB?$AAA?$AAS?$AA?$AA?$AAB?$AAA?$AAT@"}
+{"/rva":535672,"/size":0,"/vaddr":6442986616,"@id":"??_C@_1CC@OAGDEENH@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
+{"/rva":534400,"/size":0,"/vaddr":6442985344,"@id":"??_C@_1PI@FBFAHOAL@?$AAA?$AAD?$AAE?$AA?$AA?$AAA?$AAD?$AAP?$AA?$AA?$AAB?$AAA?$AAS?$AA?$AA?$AAB?$AAA?$AAT@"}
 {"/rva":49748,"/size":720,"/vaddr":6442500692,"@id":"?PerflibciReindexQuery@@YAXPEAU_PERF_QUERY@@@Z"}
 {"/rva":85280,"/size":488,"/vaddr":6442536224,"@id":"CodeAuthzpImmediateReloadCacheTables"}
 {"/rva":201792,"/size":32,"/vaddr":6442652736,"@id":"CryptDestroyHashStub"}
@@ -8,10 +8,10 @@
 {"/rva":294408,"/size":736,"/vaddr":6442745352,"@id":"LsapEncryptAuthInfoAesWorker"}
 {"/rva":341920,"/size":96,"/vaddr":6442792864,"@id":"PerflibV2EnumerateCounterSetInstances"}
 {"/rva":355892,"/size":1228,"/vaddr":6442806836,"@id":"SddlpGetRootDomainSid"}
-{"/rva":660436,"/size":0,"/vaddr":6443111380,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
-{"/rva":523600,"/size":0,"/vaddr":6442974544,"@id":"__imp_RegCreateKeyExA"}
-{"/rva":525784,"/size":0,"/vaddr":6442976728,"@id":"__imp___CxxFrameHandler4"}
+{"/rva":660196,"/size":0,"/vaddr":6443111140,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
+{"/rva":523488,"/size":0,"/vaddr":6442974432,"@id":"__imp_RegCreateKeyExA"}
+{"/rva":525672,"/size":0,"/vaddr":6442976616,"@id":"__imp___CxxFrameHandler4"}
 {"/rva":263072,"/size":18,"/vaddr":6442714016,"@id":"__imp_load_CryptDuplicateHash"}
 {"/rva":263301,"/size":18,"/vaddr":6442714245,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}
-{"/rva":700060,"/size":0,"/vaddr":6443151004,"@id":"fWaitSddlLookup"}
-{"/rva":701992,"/size":0,"/vaddr":6443152936,"@id":"g_bNeedCacheReload"}
+{"/rva":700044,"/size":0,"/vaddr":6443150988,"@id":"fWaitSddlLookup"}
+{"/rva":701928,"/size":0,"/vaddr":6443152872,"@id":"g_bNeedCacheReload"}

@@ -11,10 +11,10 @@
 {"/rva":271824,"/size":112,"/vaddr":6442722768,"@id":"QueryRecoveryAgentsOnEncryptedFile"}
 {"/rva":277440,"/size":0,"/vaddr":6442728384,"@id":"RegDisablePredefinedCacheEx"}
 {"/rva":307288,"/size":524,"/vaddr":6442758232,"@id":"SaferpCreateNewSingleIdentification"}
-{"/rva":657868,"/size":0,"/vaddr":6443108812,"@id":"SystemFunction023"}
+{"/rva":657628,"/size":0,"/vaddr":6443108572,"@id":"SystemFunction023"}
 {"/rva":400556,"/size":448,"/vaddr":6442851500,"@id":"WmipDeliverAllEvents"}
-{"/rva":522656,"/size":0,"/vaddr":6442973600,"@id":"__imp_GetFileSize"}
-{"/rva":524640,"/size":0,"/vaddr":6442975584,"@id":"__imp_GetKernelObjectSecurity"}
-{"/rva":526128,"/size":0,"/vaddr":6442977072,"@id":"__imp_LdrLoadDll"}
-{"/rva":525888,"/size":0,"/vaddr":6442976832,"@id":"__imp_wcsncpy_s"}
-{"/rva":549344,"/size":0,"/vaddr":6443000288,"@id":"__sz_api_ms_win_security_lsalookup_l1_1_0_dll"}
+{"/rva":522544,"/size":0,"/vaddr":6442973488,"@id":"__imp_GetFileSize"}
+{"/rva":524528,"/size":0,"/vaddr":6442975472,"@id":"__imp_GetKernelObjectSecurity"}
+{"/rva":526016,"/size":0,"/vaddr":6442976960,"@id":"__imp_LdrLoadDll"}
+{"/rva":525776,"/size":0,"/vaddr":6442976720,"@id":"__imp_wcsncpy_s"}
+{"/rva":549232,"/size":0,"/vaddr":6443000176,"@id":"__sz_api_ms_win_security_lsalookup_l1_1_0_dll"}
