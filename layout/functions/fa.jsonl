@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":386104,"/size":68,"@id":"?WctCleanupWinsock@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80356,"/size":96,"@id":"CallExtObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390408,"/size":68,"@id":"?WctCleanupWinsock@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80628,"/size":96,"@id":"CallExtObj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6816,"/size":88,"@id":"KeySemanticsRemovePrefix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115424,"/size":96,"@id":"OpenEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215616,"/size":149,"@id":"LsaSetForestTrustInformation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115696,"/size":96,"@id":"OpenEventLogW"}

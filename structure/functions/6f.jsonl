@@ -1,6 +1,7 @@
 {"@id":"BaseRegGetVersion","symbol_ids":["BaseRegGetVersion"]}
 {"@id":"CreateWellKnownSid","symbol_ids":["CreateWellKnownSid","CreateWellKnownSidStub"]}
 {"@id":"LocalOpenLocalMachine","symbol_ids":["LocalOpenLocalMachine"]}
+{"@id":"LsaInvokeTrustScanner$filt$0","symbol_ids":["LsaInvokeTrustScanner$filt$0"]}
 {"@id":"RegDeleteKeyTransactedW","symbol_ids":["RegDeleteKeyTransactedW"]}
 {"@id":"SetAclInformation","symbol_ids":["SetAclInformation","SetAclInformationStub"]}
 {"@id":"UsePinForEncryptedFilesW","symbol_ids":["UsePinForEncryptedFilesW"]}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":254120,"/size":100,"@id":"?ResizeTempBuffer@@YAPEAGPEAGAEAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196928,"/size":16,"@id":"AdjustTokenGroups"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198256,"/size":16,"@id":"CredReadW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198976,"/size":16,"@id":"GetExplicitEntriesFromAclA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182112,"/size":48,"@id":"NotifyChangeEventLog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258456,"/size":100,"@id":"?ResizeTempBuffer@@YAPEAGPEAGAEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197152,"/size":16,"@id":"AdjustTokenGroups"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198480,"/size":16,"@id":"CredReadW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255264,"/size":16,"@id":"GetExplicitEntriesFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182320,"/size":48,"@id":"NotifyChangeEventLog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36624,"/size":400,"@id":"PerflibciQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10228,"/size":108,"@id":"PerfpUpdateCounterIndices"}
