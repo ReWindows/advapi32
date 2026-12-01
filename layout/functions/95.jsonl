@@ -1,5 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43440,"/size":3447,"@id":"?PerflibciBuildCounterSet@@YAPEAU_PERFLIBCI_COUNTERSET_NODE@@PEAUHKEY__@@PEAGPEAKPEAU_PERFLIBCI_PROVIDER_NODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190224,"/size":16,"@id":"CredWriteW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308812,"/size":3440,"@id":"LocalGetRelativeAttributeForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287632,"/size":96,"@id":"LogonUserExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328428,"/size":84,"@id":"WppCleanupUm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190928,"/size":16,"@id":"CredWriteW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309516,"/size":3440,"@id":"LocalGetRelativeAttributeForString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288336,"/size":96,"@id":"LogonUserExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121440,"/size":151,"@id":"LsaQueryLocalSystemAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329132,"/size":84,"@id":"WppCleanupUm"}
