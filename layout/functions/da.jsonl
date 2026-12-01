@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28984,"/size":125,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203520,"/size":192,"@id":"AuditQueryGlobalSaclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207504,"/size":192,"@id":"AuditQueryGlobalSaclA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94032,"/size":48,"@id":"EVENTLOG_HANDLE_A_unbind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133088,"/size":48,"@id":"EnumerateTraceGuids$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137072,"/size":48,"@id":"EnumerateTraceGuids$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76104,"/size":120,"@id":"LsapIsLocalServerName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298816,"/size":208,"@id":"ObjectPrivilegeAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280092,"/size":532,"@id":"Rpc_OpenPredefHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275712,"/size":20,"@id":"UpdateTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302816,"/size":208,"@id":"ObjectPrivilegeAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284092,"/size":532,"@id":"Rpc_OpenPredefHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279712,"/size":20,"@id":"UpdateTraceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119908,"/size":32,"@id":"_DllMainCRTStartupForGS2"}

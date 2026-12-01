@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272068,"/size":464,"@id":"?ConvertAListWToAlistAInplace@@YAKPEAU_ACTRL_ALISTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276068,"/size":464,"@id":"?ConvertAListWToAlistAInplace@@YAKPEAU_ACTRL_ALISTW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95584,"/size":136,"@id":"?PerflibciInitialize@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401104,"/size":232,"@id":"?WctGetThreadWaitChainWorker@@YAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194128,"/size":32,"@id":"CredProfileUnloaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194736,"/size":32,"@id":"CredpConvertTargetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315856,"/size":212,"@id":"EncloseSubCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320452,"/size":1704,"@id":"GetPrintableOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423516,"/size":676,"@id":"PathReplaceGreedy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405104,"/size":232,"@id":"?WctGetThreadWaitChainWorker@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198112,"/size":32,"@id":"CredProfileUnloaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198720,"/size":32,"@id":"CredpConvertTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319856,"/size":212,"@id":"EncloseSubCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324452,"/size":1704,"@id":"GetPrintableOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427516,"/size":676,"@id":"PathReplaceGreedy"}
