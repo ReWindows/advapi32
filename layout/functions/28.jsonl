@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":110992,"/size":32,"@id":"AuditQuerySystemPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269728,"/size":32,"@id":"BuildImpersonateTrusteeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111552,"/size":32,"@id":"AuditQuerySystemPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270096,"/size":32,"@id":"BuildImpersonateTrusteeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34908,"/size":148,"@id":"ElfDeregisterEventSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202432,"/size":32,"@id":"EnumDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409712,"/size":152,"@id":"LsapDsMarshalAuthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101204,"/size":47,"@id":"PerfpUnlockExtObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202800,"/size":32,"@id":"EnumDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126344,"/size":40,"@id":"Feature_2330382653__private_IsEnabledDeviceUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410080,"/size":152,"@id":"LsapDsMarshalAuthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101764,"/size":47,"@id":"PerfpUnlockExtObject"}

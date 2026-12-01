@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":236336,"/size":644,"@id":"?Report@CEventsBase@@QEAAXKHGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236704,"/size":644,"@id":"?Report@CEventsBase@@QEAAXKHGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46896,"/size":32,"@id":"CryptDestroyHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335076,"/size":324,"@id":"GetValueType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310912,"/size":384,"@id":"LookupPrivilegeNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335444,"/size":324,"@id":"GetValueType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311280,"/size":384,"@id":"LookupPrivilegeNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46368,"/size":32,"@id":"RevertToSelf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251284,"/size":700,"@id":"SaferpSetSingleIdentificationPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118565,"/size":18,"@id":"__imp_load_CryptEnumProvidersW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118619,"/size":18,"@id":"__imp_load_CryptGetKeyParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251652,"/size":700,"@id":"SaferpSetSingleIdentificationPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119125,"/size":18,"@id":"__imp_load_CryptEnumProvidersW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119179,"/size":18,"@id":"__imp_load_CryptGetKeyParam"}

@@ -1,12 +1,12 @@
-{"/rva":579400,"/size":0,"/vaddr":6443030344,"@id":"??_C@_0BK@JIAIIJCC@AccProvIsObjectAccessible@"}
-{"/rva":581048,"/size":0,"/vaddr":6443031992,"@id":"??_C@_15BDDEIMMC@?$AA?$HM?$AA?$HM@"}
-{"/rva":54264,"/size":0,"/vaddr":6442505208,"@id":"?_SetCapacity@?$vector@UEXT_OBJ_LIST@@V?$allocator@UEXT_OBJ_LIST@@@utl@@@utl@@AEAA_N_K@Z"}
-{"/rva":415104,"/size":192,"/vaddr":6442866048,"@id":"BaseRegTranslateToMachineClassKey"}
+{"/rva":579416,"/size":0,"/vaddr":6443030360,"@id":"??_C@_0BK@JIAIIJCC@AccProvIsObjectAccessible@"}
+{"/rva":581064,"/size":0,"/vaddr":6443032008,"@id":"??_C@_15BDDEIMMC@?$AA?$HM?$AA?$HM@"}
+{"/rva":54824,"/size":0,"/vaddr":6442505768,"@id":"?_SetCapacity@?$vector@UEXT_OBJ_LIST@@V?$allocator@UEXT_OBJ_LIST@@@utl@@@utl@@AEAA_N_K@Z"}
+{"/rva":415472,"/size":192,"/vaddr":6442866416,"@id":"BaseRegTranslateToMachineClassKey"}
 {"/rva":521008,"/size":0,"/vaddr":6442971952,"@id":"EVENT_REPORTEVENT"}
-{"/rva":348284,"/size":439,"/vaddr":6442799228,"@id":"ElfOpenEventLogA"}
-{"/rva":195856,"/size":208,"/vaddr":6442646800,"@id":"FileEncryptionStatusA"}
-{"/rva":245320,"/size":364,"/vaddr":6442696264,"@id":"SaferpGetExtensionDllName"}
-{"/rva":648940,"/size":0,"/vaddr":6443099884,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
+{"/rva":348652,"/size":439,"/vaddr":6442799596,"@id":"ElfOpenEventLogA"}
+{"/rva":196224,"/size":208,"/vaddr":6442647168,"@id":"FileEncryptionStatusA"}
+{"/rva":245688,"/size":364,"/vaddr":6442696632,"@id":"SaferpGetExtensionDllName"}
+{"/rva":649020,"/size":0,"/vaddr":6443099964,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":511688,"/size":0,"/vaddr":6442962632,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/rva":512344,"/size":0,"/vaddr":6442963288,"@id":"__imp_AllocateLocallyUniqueId"}
 {"/rva":509704,"/size":0,"/vaddr":6442960648,"@id":"__imp_GetModuleHandleW"}
@@ -14,5 +14,5 @@
 {"/rva":510712,"/size":0,"/vaddr":6442961656,"@id":"__imp_PcwSendNotification"}
 {"/rva":510904,"/size":0,"/vaddr":6442961848,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":512976,"/size":0,"/vaddr":6442963920,"@id":"__imp_strchr"}
-{"/rva":117704,"/size":218,"/vaddr":6442568648,"@id":"__security_init_cookie"}
+{"/rva":118264,"/size":218,"/vaddr":6442569208,"@id":"__security_init_cookie"}
 {"/rva":511192,"/size":0,"/vaddr":6442962136,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
