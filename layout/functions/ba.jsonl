@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100160,"/size":16,"@id":"CreateRestrictedToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99472,"/size":16,"@id":"DuplicateTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99200,"/size":16,"@id":"InitializeAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190048,"/size":128,"@id":"LsaICLookupNamesWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328868,"/size":88,"@id":"WPP_SF_dq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12384,"/size":84,"@id":"IsSaferCloseLevelPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10112,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_ansi_l1_1_0_dll"}

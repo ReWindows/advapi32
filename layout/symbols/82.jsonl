@@ -1,11 +1,4 @@
-{"/rva":300252,"/size":128,"/vaddr":6442751196,"@id":"GetNextNoneWhiteSpace"}
-{"/procedure_size":28,"/rva":203180,"/size":28,"/vaddr":6442654124,"@id":"LsaEnumerateTrustedDomainsEx$filt$0"}
-{"/rva":201264,"/size":506,"/vaddr":6442652208,"@id":"LsaSetInformationTrustedDomain"}
-{"/rva":204464,"/size":530,"/vaddr":6442655408,"@id":"LsaSetTrustedDomainInfoByName"}
-{"/procedure_size":50,"/rva":131680,"/size":50,"/vaddr":6442582624,"@id":"QueryExtensibleData$filt$0"}
-{"/rva":273888,"/size":294,"/vaddr":6442724832,"@id":"QueryServiceLockStatusA"}
-{"/rva":191264,"/size":0,"/vaddr":6442642208,"@id":"RegUnLoadKeyA"}
-{"/rva":648216,"/size":0,"/vaddr":6443099160,"@id":"__imp_BCryptCreateHash"}
-{"/rva":459632,"/size":0,"/vaddr":6442910576,"@id":"__imp_RtlGetCurrentTransaction"}
-{"/rva":128816,"/size":32,"/vaddr":6442579760,"@id":"__imp_load_CredWriteA"}
-{"/rva":124928,"/size":32,"/vaddr":6442575872,"@id":"__imp_load_CryptGetProvParam"}
+{"/rva":18352,"/size":0,"/vaddr":6442469296,"@id":"??_C@_1EI@LBEOPKNK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?9?$AAe?$AAv?$AAe?$AAn?$AAt?$AAl?$AAo?$AAg?$AA?9?$AAl?$AA1?$AA?9@"}
+{"/rva":5920,"/size":0,"/vaddr":6442456864,"@id":"OpenBackupEventLogA#1"}
+{"/rva":5456,"/size":0,"/vaddr":6442456400,"@id":"QueryUsersOnEncryptedFile#1"}
+{"/rva":60990,"/size":0,"/vaddr":6442511934,"@id":"RegUnLoadKeyA"}

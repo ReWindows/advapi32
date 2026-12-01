@@ -1,5 +1,3 @@
-{"@id":"CodeAuthzInitialize","symbol_ids":["CodeAuthzInitialize"]}
-{"@id":"LocalGetStringForSid","symbol_ids":["LocalGetStringForSid"]}
-{"@id":"LsapCreatePrivateHandleFromPrivateHandle","symbol_ids":["LsapCreatePrivateHandleFromPrivateHandle"]}
-{"@id":"PerflibciQueryV2Provider","symbol_ids":["PerflibciQueryV2Provider"]}
-{"@id":"QueryServiceConfig2A","symbol_ids":["QueryServiceConfig2A","QueryServiceConfig2AStub"]}
+{"@id":"ReadEncryptedFileRaw#1","symbol_ids":["ReadEncryptedFileRaw"]}
+{"@id":"WriteEncryptedFileRaw#1","symbol_ids":["WriteEncryptedFileRaw"]}
+{"@id":"__imp_load_OpenEventLogW","symbol_ids":["__imp_load_OpenEventLogW"]}

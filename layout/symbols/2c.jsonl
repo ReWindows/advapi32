@@ -1,14 +1,3 @@
-{"/rva":98912,"/size":16,"/vaddr":6442549856,"@id":"AddAccessAllowedAceStub"}
-{"/rva":188560,"/size":16,"/vaddr":6442639504,"@id":"CredFindBestCredentialAStub"}
-{"/rva":111452,"/size":84,"/vaddr":6442562396,"@id":"ElfGetTheRpcHandle"}
-{"/rva":98960,"/size":16,"/vaddr":6442549904,"@id":"FreeSidStub"}
-{"/rva":301964,"/size":400,"/vaddr":6442752908,"@id":"GetOperatorIndexByName"}
-{"/rva":572662,"/size":0,"/vaddr":6443023606,"@id":"I_QueryTagInformation"}
-{"/rva":453056,"/size":0,"/vaddr":6442904000,"@id":"Operators"}
-{"/rva":38944,"/size":3372,"/vaddr":6442489888,"@id":"PerflibciBuildCounterSet"}
-{"/rva":190848,"/size":0,"/vaddr":6442641792,"@id":"QueryServiceDynamicInformation"}
-{"/rva":115504,"/size":80,"/vaddr":6442566448,"@id":"RegOpenKeyA"}
-{"/rva":100400,"/size":16,"/vaddr":6442551344,"@id":"SetThreadTokenStub"}
-{"/rva":618008,"/size":0,"/vaddr":6443068952,"@id":"__hmod__api_ms_win_security_lsalookup_l1_1_1_dll"}
-{"/rva":648264,"/size":0,"/vaddr":6443099208,"@id":"__imp_BCryptGenerateSymmetricKey"}
-{"/rva":454872,"/size":0,"/vaddr":6442905816,"@id":"__imp_GetComputerNameW"}
+{"/rva":11088,"/size":0,"/vaddr":6442462032,"@id":"IsCloseEventLogPresent"}
+{"/rva":55438,"/size":0,"/vaddr":6442506382,"@id":"QueryServiceDynamicInformation"}
+{"/rva":58922,"/size":0,"/vaddr":6442509866,"@id":"RegOpenKeyA"}

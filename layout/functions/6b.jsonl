@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":242624,"/size":32,"@id":"BuildImpersonateTrusteeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93344,"/size":192,"@id":"CloseCodeAuthzLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99184,"/size":16,"@id":"DeleteAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198208,"/size":85,"@id":"LsaGetSystemAccessAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193696,"/size":16,"@id":"ProcessIdleTasksW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98992,"/size":32,"@id":"SaferpGenericTableAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79872,"/size":128,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90976,"/size":608,"@id":"_DllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126640,"/size":128,"@id":"__tailMerge_CRYPTBASE_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7904,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12096,"/size":32,"@id":"__imp_load_SaferCloseLevel"}
