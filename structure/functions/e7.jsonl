@@ -1,8 +1,1 @@
-{"@id":"ClearEventLogA","symbol_ids":["ClearEventLogA"]}
-{"@id":"ConvertSecurityDescriptorToAccessNamedW","symbol_ids":["ConvertSecurityDescriptorToAccessNamedW","ConvertSecurityDescriptorToAccessW"]}
-{"@id":"CryptHashData","symbol_ids":["CryptHashData","CryptHashDataStub"]}
-{"@id":"GetLocalManagedApplicationData","symbol_ids":["GetLocalManagedApplicationData"]}
-{"@id":"LsaQueryTrustedDomainInfo$filt$0","symbol_ids":["LsaQueryTrustedDomainInfo$filt$0"]}
-{"@id":"NotifyServiceStatusChangeA","symbol_ids":["NotifyServiceStatusChangeA","NotifyServiceStatusChangeAStub"]}
-{"@id":"OpenTraceA","symbol_ids":["OpenTraceA"]}
-{"@id":"RegGetKeySecurity","symbol_ids":["RegGetKeySecurity","RegGetKeySecurityStub"]}
+{"@id":"ClearEventLogA","symbol_ids":["ClearEventLogA","ClearEventLogA_Forwarder"]}

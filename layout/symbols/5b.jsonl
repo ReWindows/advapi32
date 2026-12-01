@@ -1,14 +1,3 @@
-{"/rva":517112,"/size":0,"/vaddr":6442968056,"@id":"??_C@_1BK@KDEBHAFE@?$AAL?$AAa?$AAs?$AAt?$AA?5?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr@"}
-{"/rva":681848,"/size":0,"/vaddr":6443132792,"@id":"?PerfpErrorLog@@3UERROR_LOG@@A"}
-{"/rva":230788,"/size":744,"/vaddr":6442681732,"@id":"?_DebugMsg@@YAXKKZZ"}
-{"/procedure_size":238,"/rva":113916,"/size":238,"/vaddr":6442564860,"@id":"ConvertStringAToStringW"}
-{"/rva":416600,"/size":264,"/vaddr":6442867544,"@id":"EndpointConn_np"}
-{"/rva":263056,"/size":176,"/vaddr":6442714000,"@id":"GetNamedSecurityInfoA"}
-{"/procedure_size":34,"/rva":126779,"/size":34,"/vaddr":6442577723,"@id":"LsaQueryForestTrustInformation2$filt$0"}
-{"/rva":350144,"/size":416,"/vaddr":6442801088,"@id":"PerfRegEnumValue"}
-{"/rva":276768,"/size":608,"/vaddr":6442727712,"@id":"TrusteeAccessToObjectA"}
-{"/rva":395836,"/size":464,"/vaddr":6442846780,"@id":"WmipEnumerateGuids"}
-{"/rva":507248,"/size":0,"/vaddr":6442958192,"@id":"__imp_ControlTraceW"}
-{"/rva":709064,"/size":0,"/vaddr":6443160008,"@id":"__imp_CryptCATCatalogInfoFromContext"}
-{"/rva":507176,"/size":0,"/vaddr":6442958120,"@id":"__imp_EventAccessQuery"}
-{"/rva":509736,"/size":0,"/vaddr":6442960680,"@id":"__imp_RtlAddAccessDeniedObjectAce"}
+{"/rva":63522,"/size":0,"/vaddr":6442514466,"@id":"GetNamedSecurityInfoA"}
+{"/rva":76281,"/size":0,"/vaddr":6442527225,"@id":"PerfRegEnumValue"}
+{"/rva":19131,"/size":18,"/vaddr":6442470075,"@id":"__imp_load_GetCurrentHwProfileW"}
