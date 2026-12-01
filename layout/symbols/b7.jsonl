@@ -3,12 +3,12 @@
 {"/rva":527136,"/size":0,"/vaddr":6442978080,"@id":"??_C@_1BM@MNNICOHD@?$AA?$CJ?$AA?5?$AAi?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAe?$AAd?$AA?5?$AA?$AA@"}
 {"/rva":420752,"/size":0,"/vaddr":6442871696,"@id":"??_C@_1HI@MEIHDIIM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc@"}
 {"/rva":524000,"/size":0,"/vaddr":6442974944,"@id":"CodeAuthzpBuildRestrictedTokenTable"}
-{"/rva":116080,"/size":128,"/vaddr":6442567024,"@id":"ElfCloseEventLog"}
-{"/rva":310972,"/size":304,"/vaddr":6442761916,"@id":"LocalGetStringForControl"}
+{"/rva":116416,"/size":128,"/vaddr":6442567360,"@id":"ElfCloseEventLog"}
+{"/rva":310844,"/size":304,"/vaddr":6442761788,"@id":"LocalGetStringForControl"}
 {"/rva":66784,"/size":1120,"/vaddr":6442517728,"@id":"PerfOpenKey"}
-{"/rva":114128,"/size":16,"/vaddr":6442565072,"@id":"StartServiceWStub"}
-{"/rva":361440,"/size":448,"/vaddr":6442812384,"@id":"WmiSetSingleInstanceW"}
-{"/rva":338080,"/size":136,"/vaddr":6442789024,"@id":"WppControlCallback"}
+{"/rva":114464,"/size":16,"/vaddr":6442565408,"@id":"StartServiceWStub"}
+{"/rva":361312,"/size":448,"/vaddr":6442812256,"@id":"WmiSetSingleInstanceW"}
+{"/rva":337952,"/size":136,"/vaddr":6442788896,"@id":"WppControlCallback"}
 {"/rva":412168,"/size":0,"/vaddr":6442863112,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":411608,"/size":0,"/vaddr":6442862552,"@id":"__imp_AuditQueryGlobalSaclW"}
 {"/rva":412784,"/size":0,"/vaddr":6442863728,"@id":"__imp_QueryServiceConfig2A"}

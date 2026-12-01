@@ -1,11 +1,11 @@
 {"/rva":527776,"/size":0,"/vaddr":6442978720,"@id":"??_C@_1BC@PHIHPDEN@?$AAI?$AAt?$AAe?$AAm?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
 {"/rva":537760,"/size":0,"/vaddr":6442988704,"@id":"??_C@_1EK@BFDNIFFD@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2?$AA?$CK?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA3?$AA2@"}
 {"/rva":528272,"/size":0,"/vaddr":6442979216,"@id":"??_C@_1PI@FBFAHOAL@?$AAA?$AAD?$AAE?$AA?$AA?$AAA?$AAD?$AAP?$AA?$AA?$AAB?$AAA?$AAS?$AA?$AA?$AAB?$AAA?$AAT?$AA?$AA?$AAC?$AAH?$AAM?$AA?$AA?$AAC?$AAM?$AAD?$AA?$AA?$AAC?$AAO?$AAM?$AA?$AA?$AAC?$AAP?$AAL?$AA?$AA@"}
-{"/rva":121456,"/size":0,"/vaddr":6442572400,"@id":"CryptSignHashA"}
-{"/rva":103168,"/size":0,"/vaddr":6442554112,"@id":"ImpersonateSelf"}
-{"/rva":103168,"/size":16,"/vaddr":6442554112,"@id":"ImpersonateSelfStub"}
-{"/rva":118240,"/size":196,"/vaddr":6442569184,"@id":"LsapCreateBindingHandleForLocal"}
+{"/rva":121792,"/size":0,"/vaddr":6442572736,"@id":"CryptSignHashA"}
+{"/rva":103504,"/size":0,"/vaddr":6442554448,"@id":"ImpersonateSelf"}
+{"/rva":103504,"/size":16,"/vaddr":6442554448,"@id":"ImpersonateSelfStub"}
+{"/rva":118576,"/size":196,"/vaddr":6442569520,"@id":"LsapCreateBindingHandleForLocal"}
 {"/rva":22444,"/size":124,"/vaddr":6442473388,"@id":"PerflibciSetObjectsValidityState"}
-{"/rva":113848,"/size":280,"/vaddr":6442564792,"@id":"WsdpInitiateShutdown"}
+{"/rva":114184,"/size":280,"/vaddr":6442565128,"@id":"WsdpInitiateShutdown"}
 {"/rva":634280,"/size":0,"/vaddr":6443085224,"@id":"__hmod__WINTRUST_dll"}
 {"/rva":664120,"/size":0,"/vaddr":6443115064,"@id":"__imp_CM_Locate_DevNodeW"}

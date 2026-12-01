@@ -1,12 +1,12 @@
 {"/rva":529816,"/size":0,"/vaddr":6442980760,"@id":"??_C@_0BJ@GNOIFOJE@AccProvGetTrusteesAccess?$AA@"}
 {"/rva":529968,"/size":0,"/vaddr":6442980912,"@id":"??_C@_0BP@BAEHALCH@AccProvHandleGrantAccessRights?$AA@"}
-{"/rva":249952,"/size":368,"/vaddr":6442700896,"@id":"BuildSecurityDescriptorA"}
-{"/rva":119888,"/size":152,"/vaddr":6442570832,"@id":"DestroyPerflibFunctionTimer"}
-{"/rva":588622,"/size":0,"/vaddr":6443039566,"@id":"GetTraceEnableFlags"}
-{"/rva":102560,"/size":0,"/vaddr":6442553504,"@id":"ImpersonateLoggedOnUser"}
+{"/rva":249824,"/size":368,"/vaddr":6442700768,"@id":"BuildSecurityDescriptorA"}
+{"/rva":120224,"/size":152,"/vaddr":6442571168,"@id":"DestroyPerflibFunctionTimer"}
+{"/rva":588606,"/size":0,"/vaddr":6443039550,"@id":"GetTraceEnableFlags"}
+{"/rva":102896,"/size":0,"/vaddr":6442553840,"@id":"ImpersonateLoggedOnUser"}
 {"/rva":421240,"/size":0,"/vaddr":6442872184,"@id":"ObjListValue"}
 {"/rva":24400,"/size":3056,"/vaddr":6442475344,"@id":"SaferpEnforceDefaultLevelDefinitions"}
-{"/rva":100720,"/size":0,"/vaddr":6442551664,"@id":"SetSecurityInfo"}
+{"/rva":101056,"/size":0,"/vaddr":6442552000,"@id":"SetSecurityInfo"}
 {"/rva":638592,"/size":0,"/vaddr":6443089536,"@id":"WmipKMHandle"}
 {"/rva":664224,"/size":0,"/vaddr":6443115168,"@id":"__imp_CredMarshalCredentialA"}
 {"/rva":410264,"/size":0,"/vaddr":6442861208,"@id":"__imp_DosDateTimeToFileTime"}

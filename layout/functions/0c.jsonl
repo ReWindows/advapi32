@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":198064,"/size":16,"@id":"CredGetSessionTypes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198704,"/size":16,"@id":"CryptEnumProvidersW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199920,"/size":112,"@id":"LsaSetSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96192,"/size":128,"@id":"RegQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197936,"/size":16,"@id":"CredGetSessionTypes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198576,"/size":16,"@id":"CryptEnumProvidersW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199792,"/size":112,"@id":"LsaSetSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96528,"/size":128,"@id":"RegQueryInfoKeyW"}

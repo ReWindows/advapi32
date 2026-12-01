@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202908,"/size":288,"@id":"?StartSeclogonService@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218576,"/size":144,"@id":"?StringDuplicate@@YAPEAGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203952,"/size":304,"@id":"AuditComputeEffectivePolicyByToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202780,"/size":288,"@id":"?StartSeclogonService@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218448,"/size":144,"@id":"?StringDuplicate@@YAPEAGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203824,"/size":304,"@id":"AuditComputeEffectivePolicyByToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80644,"/size":172,"@id":"ValidateObjectTypeCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129268,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129604,"/size":12,"@id":"memcmp"}

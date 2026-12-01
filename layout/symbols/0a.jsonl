@@ -1,11 +1,11 @@
 {"/rva":530448,"/size":0,"/vaddr":6442981392,"@id":"??_C@_0BM@NCADCKIN@SetupDiEnumDeviceInterfaces?$AA@"}
 {"/rva":418880,"/size":0,"/vaddr":6442869824,"@id":"??_C@_0CD@GMHHCECA@MsiProvideComponentFromDescripto@"}
-{"/rva":583727,"/size":0,"/vaddr":6443034671,"@id":"CreateTraceInstanceId"}
-{"/rva":198256,"/size":16,"/vaddr":6442649200,"@id":"CredProtectWStub"}
-{"/rva":277052,"/size":392,"/vaddr":6442727996,"@id":"EtwpGetStorageDeviceDescriptor"}
-{"/rva":113216,"/size":0,"/vaddr":6442564160,"@id":"GetKernelObjectSecurity"}
-{"/rva":300880,"/size":121,"/vaddr":6442751824,"@id":"GetServiceDisplayNameA"}
-{"/procedure_size":81,"/rva":203564,"/size":81,"/vaddr":6442654508,"@id":"ItCliUnregisterIdleTask$filt$0"}
+{"/rva":583711,"/size":0,"/vaddr":6443034655,"@id":"CreateTraceInstanceId"}
+{"/rva":198128,"/size":16,"/vaddr":6442649072,"@id":"CredProtectWStub"}
+{"/rva":276924,"/size":392,"/vaddr":6442727868,"@id":"EtwpGetStorageDeviceDescriptor"}
+{"/rva":113552,"/size":0,"/vaddr":6442564496,"@id":"GetKernelObjectSecurity"}
+{"/rva":300752,"/size":121,"/vaddr":6442751696,"@id":"GetServiceDisplayNameA"}
+{"/procedure_size":81,"/rva":203436,"/size":81,"/vaddr":6442654380,"@id":"ItCliUnregisterIdleTask$filt$0"}
 {"/rva":412024,"/size":0,"/vaddr":6442862968,"@id":"__imp_AddAccessAllowedObjectAce"}
 {"/rva":663816,"/size":0,"/vaddr":6443114760,"@id":"__imp_CryptSetProviderExW"}
 {"/rva":414392,"/size":0,"/vaddr":6442865336,"@id":"__imp_RtlDestroyQueryDebugBuffer"}

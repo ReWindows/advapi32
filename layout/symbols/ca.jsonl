@@ -1,9 +1,9 @@
-{"/rva":102880,"/size":0,"/vaddr":6442553824,"@id":"BuildTrusteeWithSidA"}
-{"/rva":198176,"/size":0,"/vaddr":6442649120,"@id":"CredMarshalCredentialW"}
-{"/rva":125168,"/size":16,"/vaddr":6442576112,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/procedure_size":445,"/rva":406120,"/size":445,"/vaddr":6442857064,"@id":"LookupRedirectionNode"}
+{"/rva":103216,"/size":0,"/vaddr":6442554160,"@id":"BuildTrusteeWithSidA"}
+{"/rva":198048,"/size":0,"/vaddr":6442648992,"@id":"CredMarshalCredentialW"}
+{"/rva":125504,"/size":16,"/vaddr":6442576448,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/procedure_size":445,"/rva":405992,"/size":445,"/vaddr":6442856936,"@id":"LookupRedirectionNode"}
 {"/rva":527760,"/size":0,"/vaddr":6442978704,"@id":"MS_Software_Restriction_Policies_Provider"}
-{"/rva":596578,"/size":0,"/vaddr":6443047522,"@id":"RemoveTraceCallback"}
+{"/rva":596562,"/size":0,"/vaddr":6443047506,"@id":"RemoveTraceCallback"}
 {"/rva":635008,"/size":0,"/vaddr":6443085952,"@id":"WPP_MAIN_CB"}
 {"/rva":663712,"/size":0,"/vaddr":6443114656,"@id":"__imp_CryptAcquireContextA"}
 {"/rva":410184,"/size":0,"/vaddr":6442861128,"@id":"__imp_EnumUILanguagesW"}
@@ -11,4 +11,4 @@
 {"/rva":409664,"/size":0,"/vaddr":6442860608,"@id":"__imp_LoadLibraryExW"}
 {"/rva":414128,"/size":0,"/vaddr":6442865072,"@id":"__imp_NtWaitForSingleObject"}
 {"/rva":410664,"/size":0,"/vaddr":6442861608,"@id":"__imp_RpcSsDestroyClientContext"}
-{"/rva":127680,"/size":32,"/vaddr":6442578624,"@id":"__imp_load_CredpConvertTargetInfo"}
+{"/rva":128016,"/size":32,"/vaddr":6442578960,"@id":"__imp_load_CredpConvertTargetInfo"}
