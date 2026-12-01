@@ -1,14 +1,2 @@
-{"/rva":492120,"/size":0,"/vaddr":6442943064,"@id":"??_C@_0BH@FKDFOAHE@ElfOpenBackupEventLogA?$AA@"}
-{"/rva":532420,"/size":0,"/vaddr":6442983364,"@id":"??_C@_15IGNKAAHD@?$AAR?$AAC?$AA?$AA@"}
-{"/rva":539976,"/size":0,"/vaddr":6442990920,"@id":"??_C@_1BM@FJMGANEC@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
-{"/rva":490720,"/size":0,"/vaddr":6442941664,"@id":"??_C@_1EI@ELGCODIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?9?$AAl?$AA1?$AA?9@"}
-{"/rva":368536,"/size":660,"/vaddr":6442819480,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAPEAXPEAW4_WCT_OBJECT_TYPE@@@Z"}
-{"/rva":188768,"/size":16,"/vaddr":6442639712,"@id":"CredpEncodeCredentialStub"}
-{"/rva":330520,"/size":248,"/vaddr":6442781464,"@id":"KillPerflibFunctionTimer"}
-{"/rva":190032,"/size":16,"/vaddr":6442640976,"@id":"LsaLookupSids2Stub"}
-{"/rva":394532,"/size":56,"/vaddr":6442845476,"@id":"LsarCreateSecret2"}
-{"/rva":9584,"/size":80,"/vaddr":6442460528,"@id":"RegEnumKeyExAStub"}
-{"/procedure_size":3,"/rva":131888,"/size":3,"/vaddr":6442582832,"@id":"_TlgDefineProvider_annotation__Tlgg_hEventLogEventCountsProviderProv"}
-{"/rva":473016,"/size":0,"/vaddr":6442923960,"@id":"__imp_RegKrnGetHKEY_ClassesRootAddress"}
-{"/rva":476920,"/size":0,"/vaddr":6442927864,"@id":"__imp_RtlWaitOnAddress"}
-{"/rva":475512,"/size":0,"/vaddr":6442926456,"@id":"__imp_StartServiceCtrlDispatcherA"}
+{"/rva":9280,"/size":32,"/vaddr":6442460224,"@id":"__imp_load_DecryptFileW"}
+{"/rva":9840,"/size":32,"/vaddr":6442460784,"@id":"__imp_load_FreeEncryptionCertificateHashList"}
