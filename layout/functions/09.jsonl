@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9120,"/size":320,"@id":"ReadEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291040,"/size":496,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288288,"/size":134,"@id":"GetServiceKeyNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320812,"/size":208,"@id":"GetStringOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416836,"/size":160,"@id":"LsaQuerySecret#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414180,"/size":248,"@id":"LsaSetInformationPolicy#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333424,"/size":144,"@id":"ReadEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359848,"/size":196,"@id":"WPP_SF_Ssd"}

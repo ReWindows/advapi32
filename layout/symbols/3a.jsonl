@@ -1,2 +1,15 @@
-{"/rva":29568,"/size":0,"/vaddr":6442480512,"@id":"??_C@_1CA@IFDOBCIL@?$AAS?$AAa?$AAf?$AAe?$AAr?$AAC?$AAl?$AAo?$AAs?$AAe?$AAL?$AAe?$AAv?$AAe?$AAl@"}
-{"/rva":19412,"/size":84,"/vaddr":6442470356,"@id":"IsInstallApplicationPresent"}
+{"/rva":507432,"/size":0,"/vaddr":6442958376,"@id":"??_C@_19DKBMCHGL@?$AAA?$AAP?$AAP?$AAX@"}
+{"/rva":216320,"/size":2296,"/vaddr":6442667264,"@id":"?InstallApplicationInternal@@YAKPEAU_INSTALLDATA@@@Z"}
+{"/rva":488752,"/size":0,"/vaddr":6442939696,"@id":"?__midl_frag8@@3U__midl_frag8_t@@B"}
+{"/rva":193520,"/size":32,"/vaddr":6442644464,"@id":"CryptContextAddRefStub"}
+{"/rva":114080,"/size":32,"/vaddr":6442565024,"@id":"GetSecurityDescriptorLengthStub"}
+{"/rva":327096,"/size":2276,"/vaddr":6442778040,"@id":"LocalGetStringForRelativeAttribute"}
+{"/procedure_size":34,"/rva":205570,"/size":34,"/vaddr":6442656514,"@id":"LsaGetQuotasForAccount$filt$0"}
+{"/rva":696520,"/size":0,"/vaddr":6443147464,"@id":"__imp_CryptGenRandom"}
+{"/rva":495272,"/size":0,"/vaddr":6442946216,"@id":"__imp_ResetEvent"}
+{"/rva":499016,"/size":0,"/vaddr":6442949960,"@id":"__imp_RtlGetFullPathName_U"}
+{"/rva":121379,"/size":18,"/vaddr":6442572323,"@id":"__imp_load_CryptSetProviderW"}
+{"/rva":124888,"/size":139,"/vaddr":6442575832,"@id":"__imp_load_GetSecurityInfo"}
+{"/rva":122533,"/size":18,"/vaddr":6442573477,"@id":"__imp_load_SystemFunction002"}
+{"/procedure_size":44,"/rva":131488,"/size":44,"/vaddr":6442582432,"@id":"`CloseExtObjectLibrary'::`1'::filt$0"}
+{"/rva":595976,"/size":0,"/vaddr":6443046920,"@id":"api-ms-win-devices-config-l1-1-1_NULL_THUNK_DATA_DLN"}
