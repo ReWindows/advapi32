@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":294768,"/size":16,"@id":"?I_ScGetCurrentGroupStateW@@YAKPEAUSC_HANDLE__@@PEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301424,"/size":16,"@id":"?I_ScGetCurrentGroupStateW@@YAKPEAUSC_HANDLE__@@PEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30096,"/size":32,"@id":"CopySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324932,"/size":140,"@id":"GetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331588,"/size":140,"@id":"GetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36640,"/size":80,"@id":"GetNamedSecurityInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220657,"/size":34,"@id":"LsaGetDeviceRegistrationInfo$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415168,"/size":32,"@id":"RegConn_nb_tcp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391072,"/size":136,"@id":"WmipMakeEventCallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118728,"/size":18,"@id":"__imp_load_LookupAccountSidLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106128,"/size":76,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226929,"/size":34,"@id":"LsaGetDeviceRegistrationInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421824,"/size":32,"@id":"RegConn_nb_tcp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397728,"/size":136,"@id":"WmipMakeEventCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118744,"/size":18,"@id":"__imp_load_LookupAccountSidLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106152,"/size":80,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

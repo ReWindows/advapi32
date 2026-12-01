@@ -3,5 +3,6 @@
 {"@id":"GetStringOperandValue","symbol_ids":["GetStringOperandValue"]}
 {"@id":"LsaQuerySecret#1","symbol_ids":["LsaQuerySecret"]}
 {"@id":"LsaSetInformationPolicy#1","symbol_ids":["LsaSetInformationPolicy"]}
+{"@id":"LsapSetSecretAes","symbol_ids":["LsapSetSecretAes"]}
 {"@id":"ReadEventLogW","symbol_ids":["ReadEventLogW"]}
 {"@id":"WPP_SF_Ssd","symbol_ids":["WPP_SF_Ssd"]}
