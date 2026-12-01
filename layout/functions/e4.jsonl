@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368328,"/size":264,"@id":"?WctInitPackage@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179440,"/size":16,"@id":"CredpConvertCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179488,"/size":16,"@id":"CredpDecodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174144,"/size":128,"@id":"DecryptFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284288,"/size":60,"@id":"LocalConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188032,"/size":262,"@id":"LsaGetAppliedCAPIDs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194832,"/size":98,"@id":"LsaQueryForestTrustInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338196,"/size":140,"@id":"RtlStringCbCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6048,"/size":256,"@id":"DecryptFileW"}

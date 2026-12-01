@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":365592,"/size":440,"@id":"?WctGetSocketInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178016,"/size":16,"@id":"AreAnyAccessesGranted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264681,"/size":28,"@id":"GetServiceDisplayNameA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190545,"/size":28,"@id":"LsaOpenAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385080,"/size":28,"@id":"LsaSetSecret_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353764,"/size":104,"@id":"WmipInternalNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115296,"/size":32,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117413,"/size":18,"@id":"__imp_load_CryptCATAdminEnumCatalogFromHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19756,"/size":20,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19091,"/size":18,"@id":"__imp_load_CommandLineFromMsiDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19512,"/size":18,"@id":"__imp_load_SaferIdentifyLevel"}

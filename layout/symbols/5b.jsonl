@@ -1,11 +1,3 @@
-{"/rva":202860,"/size":656,"/vaddr":6442653804,"@id":"?_DebugMsg@@YAXKKZZ"}
-{"/procedure_size":225,"/rva":109696,"/size":225,"/vaddr":6442560640,"@id":"ConvertStringAToStringW"}
-{"/rva":376632,"/size":232,"/vaddr":6442827576,"@id":"EndpointConn_np"}
-{"/rva":233520,"/size":160,"/vaddr":6442684464,"@id":"GetNamedSecurityInfoA"}
-{"/rva":314048,"/size":384,"/vaddr":6442764992,"@id":"PerfRegEnumValue"}
-{"/rva":246352,"/size":592,"/vaddr":6442697296,"@id":"TrusteeAccessToObjectA"}
-{"/rva":356696,"/size":500,"/vaddr":6442807640,"@id":"WmipEnumerateGuids"}
-{"/rva":457352,"/size":0,"/vaddr":6442908296,"@id":"__imp_ControlTraceW"}
-{"/rva":651776,"/size":0,"/vaddr":6443102720,"@id":"__imp_CryptCATCatalogInfoFromContext"}
-{"/rva":457328,"/size":0,"/vaddr":6442908272,"@id":"__imp_EventAccessQuery"}
-{"/rva":459824,"/size":0,"/vaddr":6442910768,"@id":"__imp_RtlAddAccessDeniedObjectAce"}
+{"/rva":59552,"/size":0,"/vaddr":6442510496,"@id":"GetNamedSecurityInfoA"}
+{"/rva":73601,"/size":0,"/vaddr":6442524545,"@id":"PerfRegEnumValue"}
+{"/rva":18587,"/size":18,"/vaddr":6442469531,"@id":"__imp_load_GetCurrentHwProfileW"}
