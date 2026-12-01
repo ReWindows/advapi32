@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":120336,"/size":148,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182112,"/size":48,"@id":"GetOldestEventLogRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129986,"/size":28,"@id":"LsaICLookupSids$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334976,"/size":96,"@id":"PerfRegEnumKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85520,"/size":244,"@id":"PerfpInitializeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297376,"/size":336,"@id":"RegSetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361216,"/size":192,"@id":"WmiSetSingleInstanceA"}

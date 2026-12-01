@@ -1,0 +1,12 @@
+{"/rva":532848,"/size":0,"/vaddr":6442983792,"@id":"??_C@_13MGDFOILI@?$AA?$CB?$AA?$AA@"}
+{"/rva":249856,"/size":0,"/vaddr":6442700800,"@id":"BuildImpersonateExplicitAccessWithNameA"}
+{"/rva":304512,"/size":128,"/vaddr":6442755456,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/rva":198064,"/size":16,"/vaddr":6442649008,"@id":"CredIsMarshaledCredentialWStub"}
+{"/procedure_size":28,"/rva":330701,"/size":28,"/vaddr":6442781645,"@id":"ElfClearEventLogFileW$filt$0"}
+{"/rva":69700,"/size":436,"/vaddr":6442520644,"@id":"GetQueryType"}
+{"/rva":93296,"/size":16,"/vaddr":6442544240,"@id":"RegQueryValueExWStub"}
+{"/rva":601460,"/size":0,"/vaddr":6443052404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-audit-l1-1-1"}
+{"/rva":601160,"/size":0,"/vaddr":6443052104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-2"}
+{"/rva":412544,"/size":0,"/vaddr":6442863488,"@id":"__imp_GetServiceDisplayNameW"}
+{"/rva":412488,"/size":0,"/vaddr":6442863432,"@id":"__imp_QueryServiceDynamicInformation"}
+{"/rva":413296,"/size":0,"/vaddr":6442864240,"@id":"__imp_RtlFreeHandle"}

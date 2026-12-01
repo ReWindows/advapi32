@@ -1,0 +1,15 @@
+{"/rva":196880,"/size":16,"/vaddr":6442647824,"@id":"AddAccessDeniedAceStub"}
+{"/rva":197168,"/size":0,"/vaddr":6442648112,"@id":"AuditSetGlobalSaclW"}
+{"/rva":287952,"/size":48,"/vaddr":6442738896,"@id":"BaseRegLoadKey"}
+{"/rva":117168,"/size":112,"/vaddr":6442568112,"@id":"ChangeServiceConfigWStub"}
+{"/rva":272844,"/size":844,"/vaddr":6442723788,"@id":"EtwpGetDriveLetter"}
+{"/rva":419328,"/size":0,"/vaddr":6442870272,"@id":"ExtPath"}
+{"/rva":102144,"/size":0,"/vaddr":6442553088,"@id":"GetSecurityDescriptorDacl"}
+{"/rva":286560,"/size":256,"/vaddr":6442737504,"@id":"InitiateShutdownA"}
+{"/rva":210928,"/size":92,"/vaddr":6442661872,"@id":"LsaRemovePrivilegesFromAccount"}
+{"/rva":405052,"/size":56,"/vaddr":6442855996,"@id":"LsapCrUnicodeToClearValue"}
+{"/rva":103200,"/size":16,"/vaddr":6442554144,"@id":"MakeSelfRelativeSDStub"}
+{"/rva":83048,"/size":192,"/vaddr":6442533992,"@id":"PerflibciNotifyQuery"}
+{"/rva":103120,"/size":0,"/vaddr":6442554064,"@id":"StartTraceW"}
+{"/rva":374880,"/size":116,"/vaddr":6442825824,"@id":"WmipQueryInstanceInfo"}
+{"/rva":412344,"/size":0,"/vaddr":6442863288,"@id":"__imp_GetTokenInformation"}
