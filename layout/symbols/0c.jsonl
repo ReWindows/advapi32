@@ -1,6 +1,6 @@
-{"/rva":54482,"/size":0,"/vaddr":6442505426,"@id":"CredGetSessionTypes"}
-{"/rva":57216,"/size":0,"/vaddr":6442508160,"@id":"CryptEnumProvidersW"}
-{"/rva":71976,"/size":0,"/vaddr":6442522920,"@id":"LsaSetSecret"}
-{"/rva":81404,"/size":0,"/vaddr":6442532348,"@id":"RegQueryInfoKeyW"}
-{"/rva":89246,"/size":0,"/vaddr":6442540190,"@id":"TraceQueryInformation"}
+{"/rva":54562,"/size":0,"/vaddr":6442505506,"@id":"CredGetSessionTypes"}
+{"/rva":57296,"/size":0,"/vaddr":6442508240,"@id":"CryptEnumProvidersW"}
+{"/rva":72056,"/size":0,"/vaddr":6442523000,"@id":"LsaSetSecret"}
+{"/rva":81484,"/size":0,"/vaddr":6442532428,"@id":"RegQueryInfoKeyW"}
+{"/rva":89326,"/size":0,"/vaddr":6442540270,"@id":"TraceQueryInformation"}
 {"/rva":18726,"/size":0,"/vaddr":6442469670,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_0_dll"}

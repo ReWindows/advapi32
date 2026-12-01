@@ -1,6 +1,7 @@
-{"/rva":49322,"/size":0,"/vaddr":6442500266,"@id":"BaseRegOpenKey"}
+{"/rva":49402,"/size":0,"/vaddr":6442500346,"@id":"BaseRegOpenKey"}
 {"/rva":96112,"/size":0,"/vaddr":6442547056,"@id":"HotPatchSpareGlobal14"}
-{"/rva":76832,"/size":0,"/vaddr":6442527776,"@id":"QuerySecurityAccessMask"}
-{"/rva":83441,"/size":0,"/vaddr":6442534385,"@id":"RegisterServiceCtrlHandlerW"}
-{"/rva":26352,"/size":0,"/vaddr":6442477296,"@id":"__sz_ext_ms_win_advapi32_eventlog_l1_1_1_dll"}
+{"/rva":76912,"/size":0,"/vaddr":6442527856,"@id":"QuerySecurityAccessMask"}
+{"/rva":83521,"/size":0,"/vaddr":6442534465,"@id":"RegisterServiceCtrlHandlerW"}
+{"/rva":25592,"/size":0,"/vaddr":6442476536,"@id":"__guard_eh_cont_table"}
+{"/rva":26384,"/size":0,"/vaddr":6442477328,"@id":"__sz_ext_ms_win_advapi32_eventlog_l1_1_1_dll"}
 {"/rva":25312,"/size":0,"/vaddr":6442476256,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

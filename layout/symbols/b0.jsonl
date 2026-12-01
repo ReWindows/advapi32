@@ -1,7 +1,7 @@
-{"/rva":45716,"/size":0,"/vaddr":6442496660,"@id":"AccessCheck"}
-{"/rva":63639,"/size":0,"/vaddr":6442514583,"@id":"GetSecurityDescriptorGroup"}
+{"/rva":45796,"/size":0,"/vaddr":6442496740,"@id":"AccessCheck"}
+{"/rva":63719,"/size":0,"/vaddr":6442514663,"@id":"GetSecurityDescriptorGroup"}
 {"/rva":17656,"/size":0,"/vaddr":6442468600,"@id":"IsQueryRecoveryAgentsOnEncryptedFilePresent"}
-{"/rva":66706,"/size":0,"/vaddr":6442517650,"@id":"LogonUserA"}
-{"/rva":78839,"/size":0,"/vaddr":6442529783,"@id":"RegDeleteKeyExW"}
-{"/rva":81557,"/size":0,"/vaddr":6442532501,"@id":"RegQueryMultipleValuesW"}
+{"/rva":66786,"/size":0,"/vaddr":6442517730,"@id":"LogonUserA"}
+{"/rva":78919,"/size":0,"/vaddr":6442529863,"@id":"RegDeleteKeyExW"}
+{"/rva":81637,"/size":0,"/vaddr":6442532581,"@id":"RegQueryMultipleValuesW"}
 {"/rva":102800,"/size":0,"/vaddr":6442553744,"@id":"__imp_CheckForHiberboot"}
