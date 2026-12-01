@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46204,"/size":788,"@id":"?PerfpCollectKernelData@@YAKPEAU_PERF_QUERY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194456,"/size":440,"@id":"?PerfpCreateProvider@@YAKPEAPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_QUERY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272304,"/size":32,"@id":"CredIsProtectedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454213,"/size":34,"@id":"LsaGetRemoteUserName$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443460,"/size":204,"@id":"LsapFallBackIsAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454229,"/size":34,"@id":"LsaGetRemoteUserName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443476,"/size":204,"@id":"LsapFallBackIsAllowed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188736,"/size":32,"@id":"RegGetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400304,"/size":128,"@id":"WmiReceiveNotificationsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401472,"/size":492,"@id":"WmiSetSingleItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400320,"/size":128,"@id":"WmiReceiveNotificationsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401488,"/size":492,"@id":"WmiSetSingleItemW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265676,"/size":18,"@id":"__imp_load_CredBackupCredentials"}

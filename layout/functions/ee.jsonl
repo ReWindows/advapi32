@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":282624,"/size":240,"@id":"LsaOpenAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233024,"/size":192,"@id":"RegisterWaitChainCOMCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305532,"/size":1332,"@id":"SaferpSetSingleIdentificationHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398336,"/size":240,"@id":"WmiQuerySingleInstanceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405448,"/size":64,"@id":"WmipCopyMRString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398352,"/size":240,"@id":"WmiQuerySingleInstanceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405464,"/size":64,"@id":"WmipCopyMRString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263371,"/size":18,"@id":"__imp_load_WTHelperGetProvCertFromChain"}

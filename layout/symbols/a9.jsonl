@@ -3,11 +3,11 @@
 {"/rva":194896,"/size":0,"/vaddr":6442645840,"@id":"CopySid"}
 {"/rva":702780,"/size":0,"/vaddr":6443153724,"@id":"DefaultGuestMachine"}
 {"/rva":175552,"/size":0,"/vaddr":6442626496,"@id":"GetNamedSecurityInfoW"}
-{"/procedure_size":34,"/rva":454027,"/size":34,"/vaddr":6442904971,"@id":"LsaGetDeviceRegistrationInfo$filt$0"}
-{"/rva":436208,"/size":32,"/vaddr":6442887152,"@id":"RegConn_nb_tcp"}
+{"/procedure_size":34,"/rva":454043,"/size":34,"/vaddr":6442904987,"@id":"LsaGetDeviceRegistrationInfo$filt$0"}
+{"/rva":436224,"/size":32,"/vaddr":6442887168,"@id":"RegConn_nb_tcp"}
 {"/rva":274800,"/size":32,"/vaddr":6442725744,"@id":"RegDeleteTreeAStub"}
-{"/rva":409660,"/size":124,"/vaddr":6442860604,"@id":"WmipMakeEventCallbacks"}
-{"/rva":532696,"/size":0,"/vaddr":6442983640,"@id":"__imp_GetCurrentProcess"}
-{"/rva":532360,"/size":0,"/vaddr":6442983304,"@id":"__imp_I_RpcSNCHOption"}
-{"/rva":533072,"/size":0,"/vaddr":6442984016,"@id":"__imp_RegEnumKeyExA"}
+{"/rva":409676,"/size":124,"/vaddr":6442860620,"@id":"WmipMakeEventCallbacks"}
+{"/rva":532648,"/size":0,"/vaddr":6442983592,"@id":"__imp_GetCurrentProcess"}
+{"/rva":532312,"/size":0,"/vaddr":6442983256,"@id":"__imp_I_RpcSNCHOption"}
+{"/rva":533024,"/size":0,"/vaddr":6442983968,"@id":"__imp_RegEnumKeyExA"}
 {"/rva":264840,"/size":139,"/vaddr":6442715784,"@id":"__imp_load_LookupAccountSidLocalA"}

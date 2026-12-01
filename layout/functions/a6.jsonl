@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169088,"/size":108,"@id":"CreateProcessWithTokenW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237760,"/size":32,"@id":"CryptGetProvParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454688,"/size":112,"@id":"LogonSecondaryUserIntoSessionW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454704,"/size":112,"@id":"LogonSecondaryUserIntoSessionW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60236,"/size":268,"@id":"PerfpSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213728,"/size":144,"@id":"RegCreateKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275376,"/size":32,"@id":"SetSecurityDescriptorRMControl"}

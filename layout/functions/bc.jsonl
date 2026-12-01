@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":333428,"/size":228,"@id":"?ConvertExplicitAccessAToExplicitAccessW@@YAKKPEAU_EXPLICIT_ACCESS_A@@PEAPEAU_EXPLICIT_ACCESS_W@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367932,"/size":216,"@id":"AppendCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367948,"/size":216,"@id":"AppendCondition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226928,"/size":32,"@id":"CryptEncrypt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383452,"/size":180,"@id":"ElfRpcReportEventW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383468,"/size":180,"@id":"ElfRpcReportEventW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273488,"/size":32,"@id":"EventAccessRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199440,"/size":32,"@id":"GetAclInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361224,"/size":76,"@id":"GetUshortStringSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361240,"/size":76,"@id":"GetUshortStringSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343904,"/size":320,"@id":"InitiateSystemShutdownExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196960,"/size":76,"@id":"StringCchPrintfW"}

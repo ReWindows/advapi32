@@ -4,10 +4,10 @@
 {"/rva":708088,"/size":0,"/vaddr":6443159032,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/rva":319200,"/size":0,"/vaddr":6442770144,"@id":"BuildTrusteeWithObjectsAndNameA"}
 {"/rva":301932,"/size":756,"/vaddr":6442752876,"@id":"CodeAuthzpComputeImageHash"}
-{"/rva":368876,"/size":308,"/vaddr":6442819820,"@id":"EncodeAttributeName"}
-{"/rva":446892,"/size":536,"/vaddr":6442897836,"@id":"LsapCrGenerateHMACWithSHA512"}
-{"/rva":410604,"/size":520,"/vaddr":6442861548,"@id":"WmipReceiveNotifications"}
-{"/rva":534280,"/size":0,"/vaddr":6442985224,"@id":"__imp_AdjustTokenPrivileges"}
-{"/rva":531936,"/size":0,"/vaddr":6442982880,"@id":"__imp_DeviceIoControl"}
-{"/rva":536752,"/size":0,"/vaddr":6442987696,"@id":"__imp_RtlFreeAnsiString"}
-{"/rva":535104,"/size":0,"/vaddr":6442986048,"@id":"__imp_memcpy"}
+{"/rva":368892,"/size":308,"/vaddr":6442819836,"@id":"EncodeAttributeName"}
+{"/rva":446908,"/size":536,"/vaddr":6442897852,"@id":"LsapCrGenerateHMACWithSHA512"}
+{"/rva":410620,"/size":520,"/vaddr":6442861564,"@id":"WmipReceiveNotifications"}
+{"/rva":534232,"/size":0,"/vaddr":6442985176,"@id":"__imp_AdjustTokenPrivileges"}
+{"/rva":531888,"/size":0,"/vaddr":6442982832,"@id":"__imp_DeviceIoControl"}
+{"/rva":536704,"/size":0,"/vaddr":6442987648,"@id":"__imp_RtlFreeAnsiString"}
+{"/rva":535056,"/size":0,"/vaddr":6442986000,"@id":"__imp_memcpy"}

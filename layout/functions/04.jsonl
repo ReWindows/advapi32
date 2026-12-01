@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":140464,"/size":10960,"@id":"?AllocateAndInitializeExtObject@@YAPEAUEXT_OBJECT@@PEAUHKEY__@@0PEAU_UNICODE_STRING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358788,"/size":152,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423628,"/size":432,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423644,"/size":432,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194928,"/size":32,"@id":"AllocateAndInitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366384,"/size":224,"@id":"ConvertStringSDToSDRootDomainA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366400,"/size":224,"@id":"ConvertStringSDToSDRootDomainA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227508,"/size":204,"@id":"LsaEnumerateAccountsWithUserRight#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454504,"/size":26,"@id":"LsaSetCAPs$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441440,"/size":124,"@id":"LsaSetSecret#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454520,"/size":26,"@id":"LsaSetCAPs$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441456,"/size":124,"@id":"LsaSetSecret#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91664,"/size":632,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262998,"/size":18,"@id":"__imp_load_CryptAcquireContextW"}

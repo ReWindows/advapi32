@@ -1,4 +1,4 @@
-{"/rva":544920,"/size":0,"/vaddr":6442995864,"@id":"??_C@_1BC@KFLLKCKJ@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAs@"}
+{"/rva":544872,"/size":0,"/vaddr":6442995816,"@id":"??_C@_1BC@KFLLKCKJ@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAs@"}
 {"/rva":353464,"/size":476,"/vaddr":6442804408,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":239264,"/size":20,"/vaddr":6442690208,"@id":"AddAccessDeniedAceStub"}
 {"/rva":259712,"/size":0,"/vaddr":6442710656,"@id":"AuditSetGlobalSaclW"}
@@ -7,8 +7,8 @@
 {"/rva":205984,"/size":0,"/vaddr":6442656928,"@id":"GetSecurityDescriptorDacl"}
 {"/rva":336880,"/size":336,"/vaddr":6442787824,"@id":"InitiateShutdownA"}
 {"/rva":284688,"/size":128,"/vaddr":6442735632,"@id":"LsaRemovePrivilegesFromAccount"}
-{"/rva":445516,"/size":64,"/vaddr":6442896460,"@id":"LsapCrUnicodeToClearValue"}
+{"/rva":445532,"/size":64,"/vaddr":6442896476,"@id":"LsapCrUnicodeToClearValue"}
 {"/rva":213936,"/size":32,"/vaddr":6442664880,"@id":"MakeSelfRelativeSDStub"}
-{"/procedure_size":34,"/rva":454926,"/size":34,"/vaddr":6442905870,"@id":"ReadEventLogW_Client$filt$0"}
+{"/procedure_size":34,"/rva":454942,"/size":34,"/vaddr":6442905886,"@id":"ReadEventLogW_Client$filt$0"}
 {"/rva":231376,"/size":0,"/vaddr":6442682320,"@id":"StartTraceW"}
-{"/rva":534048,"/size":0,"/vaddr":6442984992,"@id":"__imp_GetTokenInformation"}
+{"/rva":534000,"/size":0,"/vaddr":6442984944,"@id":"__imp_GetTokenInformation"}

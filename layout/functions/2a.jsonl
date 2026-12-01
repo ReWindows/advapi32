@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":350624,"/size":128,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273328,"/size":32,"@id":"CryptSignHashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225584,"/size":32,"@id":"ImpersonateSelf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360768,"/size":128,"@id":"LogoffSecondaryUserFromSessionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360784,"/size":128,"@id":"LogoffSecondaryUserFromSessionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163664,"/size":240,"@id":"LsapCreateBindingHandleForLocal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194364,"/size":86,"@id":"PerflibciSetObjectsValidityState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225896,"/size":40,"@id":"WsdpInitiateShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455304,"/size":12,"@id":"`WctGetThreadWaitChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455320,"/size":12,"@id":"`WctGetThreadWaitChain'::`1'::dtor$2"}

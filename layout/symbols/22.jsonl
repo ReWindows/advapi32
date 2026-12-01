@@ -3,10 +3,10 @@
 {"/rva":261104,"/size":56,"/vaddr":6442712048,"@id":"BaseRegReleaseKeySemantics"}
 {"/rva":339104,"/size":64,"/vaddr":6442790048,"@id":"BaseRegUnLoadKey"}
 {"/rva":257648,"/size":0,"/vaddr":6442708592,"@id":"CredWriteA"}
-{"/rva":573184,"/size":0,"/vaddr":6443024128,"@id":"LegalAttributeCharEnd"}
+{"/rva":573136,"/size":0,"/vaddr":6443024080,"@id":"LegalAttributeCharEnd"}
 {"/rva":610571,"/size":0,"/vaddr":6443061515,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":63688,"/size":1588,"/vaddr":6442514632,"@id":"__CodeAuthzpIdentifyOneCodeAuthzLevel"}
-{"/rva":531496,"/size":0,"/vaddr":6442982440,"@id":"__imp_FormatMessageW"}
-{"/rva":532216,"/size":0,"/vaddr":6442983160,"@id":"__imp_GetUserDefaultUILanguage"}
+{"/rva":531448,"/size":0,"/vaddr":6442982392,"@id":"__imp_FormatMessageW"}
+{"/rva":532168,"/size":0,"/vaddr":6442983112,"@id":"__imp_GetUserDefaultUILanguage"}
 {"/rva":266181,"/size":18,"/vaddr":6442717125,"@id":"__imp_load_GetNamedSecurityInfoW"}
 {"/rva":639840,"/size":0,"/vaddr":6443090784,"@id":"api-ms-win-devices-config-l1-1-1_NULL_THUNK_DATA_DLB"}

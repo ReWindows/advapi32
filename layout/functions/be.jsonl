@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206196,"/size":272,"@id":"?PerfGetLangId@@YAXKEPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346784,"/size":448,"@id":"AccessCheckAndAuditAlarmA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237152,"/size":72,"@id":"LogonUserW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455504,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442392,"/size":320,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455520,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442408,"/size":320,"@id":"LsaStorePrivateData_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175664,"/size":112,"@id":"RegOpenKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404228,"/size":288,"@id":"WmipBuildMUIPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404244,"/size":288,"@id":"WmipBuildMUIPath"}

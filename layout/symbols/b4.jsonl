@@ -1,6 +1,6 @@
-{"/rva":572528,"/size":0,"/vaddr":6443023472,"@id":"??_C@_0BE@MHAIEGPK@LdapMapErrorToWin32@"}
-{"/rva":572288,"/size":0,"/vaddr":6443023232,"@id":"??_C@_0BH@PNCBBPAM@1?42?4840?4113556?41?44?4529@"}
-{"/rva":577416,"/size":0,"/vaddr":6443028360,"@id":"?CollectTimeout@@3QBGB"}
+{"/rva":572480,"/size":0,"/vaddr":6443023424,"@id":"??_C@_0BE@MHAIEGPK@LdapMapErrorToWin32@"}
+{"/rva":572240,"/size":0,"/vaddr":6443023184,"@id":"??_C@_0BH@PNCBBPAM@1?42?4840?4113556?41?44?4529@"}
+{"/rva":577368,"/size":0,"/vaddr":6443028312,"@id":"?CollectTimeout@@3QBGB"}
 {"/rva":704568,"/size":0,"/vaddr":6443155512,"@id":"?ComputerNameLength@@3KA"}
 {"/rva":334020,"/size":380,"/vaddr":6442784964,"@id":"?ConvertTrusteeWToTrusteeA@@YAKPEAU_TRUSTEE_W@@PEAPEAU_TRUSTEE_A@@@Z"}
 {"/rva":267008,"/size":112,"/vaddr":6442717952,"@id":"AddUsersToEncryptedFile"}
@@ -11,6 +11,6 @@
 {"/procedure_size":99,"/rva":60636,"/size":99,"/vaddr":6442511580,"@id":"PerflibiIsEqualCounter"}
 {"/procedure_size":618,"/rva":61656,"/size":618,"/vaddr":6442512600,"@id":"SaferpQueryFilenameFromHandle"}
 {"/rva":670776,"/size":0,"/vaddr":6443121720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
-{"/rva":535768,"/size":0,"/vaddr":6442986712,"@id":"__imp_NtRenameKey"}
-{"/rva":534688,"/size":0,"/vaddr":6442985632,"@id":"__imp_QueryUserServiceNameForContext"}
-{"/procedure_size":12,"/rva":455376,"/size":12,"/vaddr":6442906320,"@id":"`WctLoadUser32'::`1'::dtor$0"}
+{"/rva":535720,"/size":0,"/vaddr":6442986664,"@id":"__imp_NtRenameKey"}
+{"/rva":534640,"/size":0,"/vaddr":6442985584,"@id":"__imp_QueryUserServiceNameForContext"}
+{"/procedure_size":12,"/rva":455392,"/size":12,"/vaddr":6442906336,"@id":"`WctLoadUser32'::`1'::dtor$0"}

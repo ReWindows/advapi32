@@ -1,12 +1,12 @@
-{"/rva":557128,"/size":0,"/vaddr":6443008072,"@id":"??_C@_0BB@DHHKBNMB@TranslateMessage@"}
-{"/rva":565584,"/size":0,"/vaddr":6443016528,"@id":"??_C@_0BN@PJHEHIIL@AccProvHandleIsAccessAudited@"}
-{"/rva":556032,"/size":0,"/vaddr":6443006976,"@id":"??_C@_1BO@NFNDPLAO@?$AAM?$AAa?$AAr?$AAt?$AAa?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":557080,"/size":0,"/vaddr":6443008024,"@id":"??_C@_0BB@DHHKBNMB@TranslateMessage@"}
+{"/rva":565536,"/size":0,"/vaddr":6443016480,"@id":"??_C@_0BN@PJHEHIIL@AccProvHandleIsAccessAudited@"}
+{"/rva":555984,"/size":0,"/vaddr":6443006928,"@id":"??_C@_1BO@NFNDPLAO@?$AAM?$AAa?$AAr?$AAt?$AAa?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":40336,"/size":64,"/vaddr":6442491280,"@id":"?PerflibciLocalReleaseMutex@@YAKPEAX@Z"}
 {"/rva":177812,"/size":412,"/vaddr":6442628756,"@id":"?PerfpThrottleError@@YAKKPEAUHKEY__@@PEAUERROR_LOG@@@Z"}
 {"/rva":707888,"/size":0,"/vaddr":6443158832,"@id":"?pfnDispatchMessageW@@3P6A_JPEBUtagMSG@@@ZEA"}
 {"/rva":90976,"/size":200,"/vaddr":6442541920,"@id":"CreateGlobalSids"}
 {"/rva":224304,"/size":128,"/vaddr":6442675248,"@id":"CreateProcessAsUserAStub"}
-{"/rva":402384,"/size":320,"/vaddr":6442853328,"@id":"EnumUILanguageCallback"}
+{"/rva":402400,"/size":320,"/vaddr":6442853344,"@id":"EnumUILanguageCallback"}
 {"/rva":200832,"/size":32,"/vaddr":6442651776,"@id":"ImpersonateLoggedOnUserStub"}
 {"/rva":226128,"/size":32,"/vaddr":6442677072,"@id":"IsWellKnownSidStub"}
 {"/rva":279488,"/size":112,"/vaddr":6442730432,"@id":"LsaClearAuditLog"}

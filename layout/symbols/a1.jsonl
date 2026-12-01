@@ -1,8 +1,8 @@
 {"/rva":350752,"/size":140,"/vaddr":6442801696,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
-{"/rva":557088,"/size":0,"/vaddr":6443008032,"@id":"??_C@_1BA@IMLGMNLL@?$AAW?$AAi?$AAn?$AAS?$AAt?$AAa?$AA0@"}
-{"/rva":541856,"/size":0,"/vaddr":6442992800,"@id":"?GLOBAL_STRING@@3QBGB"}
+{"/rva":557040,"/size":0,"/vaddr":6443007984,"@id":"??_C@_1BA@IMLGMNLL@?$AAW?$AAi?$AAn?$AAS?$AAt?$AAa?$AA0@"}
+{"/rva":541808,"/size":0,"/vaddr":6442992752,"@id":"?GLOBAL_STRING@@3QBGB"}
 {"/rva":175268,"/size":284,"/vaddr":6442626212,"@id":"?SetupLocalRPCSecurity@@YAKPEAX@Z"}
-{"/rva":416100,"/size":368,"/vaddr":6442867044,"@id":"?WctCheckChain@@YAHPEAU_SYSTEM_PROCESS_INFORMATION@@PEAKPEAU_WAITCHAIN_NODE_INFO@@@Z"}
+{"/rva":416116,"/size":368,"/vaddr":6442867060,"@id":"?WctCheckChain@@YAHPEAU_SYSTEM_PROCESS_INFORMATION@@PEAKPEAU_WAITCHAIN_NODE_INFO@@@Z"}
 {"/rva":252404,"/size":56,"/vaddr":6442703348,"@id":"?WctDereferenceEntry@@YAHPEAUWCT_ENTRY@@@Z"}
 {"/procedure_size":446,"/rva":134052,"/size":446,"/vaddr":6442584996,"@id":"CleanupV2Resources"}
 {"/rva":224304,"/size":0,"/vaddr":6442675248,"@id":"CreateProcessAsUserA"}
@@ -11,7 +11,7 @@
 {"/rva":324896,"/size":640,"/vaddr":6442775840,"@id":"GetSecurityInfoExA"}
 {"/rva":273840,"/size":0,"/vaddr":6442724784,"@id":"LsaAddAccountRights#1"}
 {"/rva":125948,"/size":2264,"/vaddr":6442576892,"@id":"LsaICLookupNames"}
-{"/procedure_size":34,"/rva":452148,"/size":34,"/vaddr":6442903092,"@id":"LsaLookupPrivilegeValue$filt$0"}
+{"/procedure_size":34,"/rva":452164,"/size":34,"/vaddr":6442903108,"@id":"LsaLookupPrivilegeValue$filt$0"}
 {"/rva":709196,"/size":0,"/vaddr":6443160140,"@id":"Microsoft_Windows_EventlogEnableBits"}
 {"/rva":158168,"/size":308,"/vaddr":6442609112,"@id":"Wow64NtOpenKey"}
 {"/rva":264153,"/size":18,"/vaddr":6442715097,"@id":"__imp_load_GetThreadDesktop"}

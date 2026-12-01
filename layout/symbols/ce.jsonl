@@ -1,5 +1,5 @@
-{"/rva":557408,"/size":0,"/vaddr":6443008352,"@id":"??_C@_0BF@GIBHBAAP@MsiReinstallProductW@"}
-{"/rva":544520,"/size":0,"/vaddr":6442995464,"@id":"??_C@_1CA@DJNPIFLN@?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAa?$AAb?$AAl?$AAe?$AAT?$AAy?$AAp?$AAe?$AAs@"}
+{"/rva":557360,"/size":0,"/vaddr":6443008304,"@id":"??_C@_0BF@GIBHBAAP@MsiReinstallProductW@"}
+{"/rva":544472,"/size":0,"/vaddr":6442995416,"@id":"??_C@_1CA@DJNPIFLN@?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAa?$AAb?$AAl?$AAe?$AAT?$AAy?$AAp?$AAe?$AAs@"}
 {"/rva":354600,"/size":40,"/vaddr":6442805544,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":12964,"/size":252,"/vaddr":6442463908,"@id":"?PerflibciGetKeyPerflib@@YAPEAUHKEY__@@XZ"}
 {"/rva":12344,"/size":264,"/vaddr":6442463288,"@id":"?PerfpDeleteErrorLogs@@YAXPEAUERROR_LOG@@@Z"}
@@ -11,9 +11,9 @@
 {"/rva":274256,"/size":0,"/vaddr":6442725200,"@id":"LsaLookupSids2"}
 {"/rva":708672,"/size":0,"/vaddr":6443159616,"@id":"Microsoft_Windows_PerflibEnableBits"}
 {"/rva":326592,"/size":64,"/vaddr":6442777536,"@id":"SetEntriesInAuditListW"}
-{"/rva":393244,"/size":132,"/vaddr":6442844188,"@id":"WPP_SF_sd"}
+{"/rva":393260,"/size":132,"/vaddr":6442844204,"@id":"WPP_SF_sd"}
 {"/rva":670436,"/size":0,"/vaddr":6443121380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-4"}
-{"/rva":533608,"/size":0,"/vaddr":6442984552,"@id":"__imp_CreatePrivateObjectSecurityWithMultipleInheritance"}
-{"/rva":531504,"/size":0,"/vaddr":6442982448,"@id":"__imp_GetFileAttributesExW"}
-{"/rva":535168,"/size":0,"/vaddr":6442986112,"@id":"__imp_memset"}
-{"/rva":533152,"/size":0,"/vaddr":6442984096,"@id":"api-ms-win-core-registry-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":533560,"/size":0,"/vaddr":6442984504,"@id":"__imp_CreatePrivateObjectSecurityWithMultipleInheritance"}
+{"/rva":531456,"/size":0,"/vaddr":6442982400,"@id":"__imp_GetFileAttributesExW"}
+{"/rva":535120,"/size":0,"/vaddr":6442986064,"@id":"__imp_memset"}
+{"/rva":533104,"/size":0,"/vaddr":6442984048,"@id":"api-ms-win-core-registry-l1-1-1_NULL_THUNK_DATA"}
