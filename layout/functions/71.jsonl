@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7744,"/size":272,"@id":"OpenEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205136,"/size":32,"@id":"CredGetTargetInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206096,"/size":32,"@id":"CredpEncodeSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135332,"/size":12,"@id":"Feature_2746195256__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345808,"/size":144,"@id":"OpenEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96576,"/size":64,"@id":"RegOpenKeyTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325840,"/size":452,"@id":"SddlFilterSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397200,"/size":532,"@id":"WmipNotificationRegistration"}

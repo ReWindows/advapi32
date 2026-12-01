@@ -1,1 +1,7 @@
-{"@id":"OpenEventLogA","symbol_ids":["OpenEventLogA","OpenEventLogA_Forwarder"]}
+{"@id":"CredGetTargetInfoW","symbol_ids":["CredGetTargetInfoW","CredGetTargetInfoWStub"]}
+{"@id":"CredpEncodeSecret","symbol_ids":["CredpEncodeSecret","CredpEncodeSecretStub"]}
+{"@id":"Feature_2746195256__private_IsEnabledFallback","symbol_ids":["Feature_2746195256__private_IsEnabledFallback"]}
+{"@id":"OpenEventLogA","symbol_ids":["OpenEventLogA"]}
+{"@id":"RegOpenKeyTransactedW","symbol_ids":["RegOpenKeyTransactedW"]}
+{"@id":"SddlFilterSacl","symbol_ids":["SddlFilterSacl"]}
+{"@id":"WmipNotificationRegistration","symbol_ids":["WmipNotificationRegistration"]}

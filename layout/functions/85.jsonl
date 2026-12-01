@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":202320,"/size":128,"@id":"AccessCheckAndAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393956,"/size":324,"@id":"AnsiToUnicode#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271856,"/size":384,"@id":"ConvertAccessToSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97472,"/size":128,"@id":"CreateProcessAsUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204496,"/size":144,"@id":"CreateServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208384,"/size":16,"@id":"LsaOpenSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221696,"/size":154,"@id":"LsaQuerySecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433692,"/size":280,"@id":"LsapCrDecryptValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208640,"/size":32,"@id":"MakeSelfRelativeSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63196,"/size":52,"@id":"McGenEventRegister_EtwEventRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209936,"/size":32,"@id":"RegSaveKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347100,"/size":230,"@id":"TestSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414224,"/size":128,"@id":"WctSyscallCalibratorThreadProc"}

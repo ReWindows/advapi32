@@ -1,4 +1,11 @@
-{"/rva":18528,"/size":84,"/vaddr":6442469472,"@id":"IsReadEventLogWPresent"}
-{"/rva":72612,"/size":0,"/vaddr":6442523556,"@id":"LsaSetLocalSystemAccess"}
-{"/rva":77613,"/size":0,"/vaddr":6442528557,"@id":"QueryServiceConfig2A"}
-{"/rva":18714,"/size":139,"/vaddr":6442469658,"@id":"__imp_load_OpenEventLogW"}
+{"/rva":577896,"/size":0,"/vaddr":6443028840,"@id":"??_C@_1CI@JIJBAPOC@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAa?$AAx?$AAP?$AAr?$AAi?$AAv?$AAi@"}
+{"/rva":574848,"/size":0,"/vaddr":6443025792,"@id":"??_C@_1HC@DIPLOEMO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":580808,"/size":0,"/vaddr":6443031752,"@id":"?NULL_STRING@@3QBGB"}
+{"/rva":680184,"/size":0,"/vaddr":6443131128,"@id":"?dwBoostPriority@@3KA"}
+{"/rva":89216,"/size":48,"/vaddr":6442540160,"@id":"CodeAuthzInitialize"}
+{"/rva":323880,"/size":260,"/vaddr":6442774824,"@id":"LocalGetStringForSid"}
+{"/rva":126448,"/size":150,"/vaddr":6442577392,"@id":"LsaSetLocalSystemAccess"}
+{"/rva":224012,"/size":88,"/vaddr":6442674956,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
+{"/rva":209088,"/size":0,"/vaddr":6442660032,"@id":"QueryServiceConfig2A"}
+{"/rva":566736,"/size":0,"/vaddr":6443017680,"@id":"__WIL_WNF_WIL_MACHINE_FEATURE_STORE"}
+{"/rva":713208,"/size":0,"/vaddr":6443164152,"@id":"__imp_WTHelperGetProvCertFromChain"}
