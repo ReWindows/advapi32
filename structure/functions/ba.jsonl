@@ -1,5 +1,2 @@
-{"@id":"CreateRestrictedToken","symbol_ids":["CreateRestrictedToken","CreateRestrictedTokenStub"]}
-{"@id":"DuplicateTokenEx","symbol_ids":["DuplicateTokenEx","DuplicateTokenExStub"]}
-{"@id":"InitializeAcl","symbol_ids":["InitializeAcl","InitializeAclStub"]}
-{"@id":"LsaICLookupNamesWithCreds","symbol_ids":["LsaICLookupNamesWithCreds","LsaICLookupNamesWithCredsStub"]}
-{"@id":"WPP_SF_dq","symbol_ids":["WPP_SF_dq"]}
+{"@id":"IsSaferCloseLevelPresent","symbol_ids":["IsSaferCloseLevelPresent","IsSaferComputeTokenFromLevelPresent","IsSaferCreateLevelPresent","IsSaferIdentifyLevelPresent","IsSaferiCompareTokenLevelsPresent","IsSaferiIsExecutableFileTypePresent","IsSaferiSearchMatchingHashRulesPresent"]}
+{"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_ansi_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_advapi32_eventlog_ansi_l1_1_0_dll"]}
