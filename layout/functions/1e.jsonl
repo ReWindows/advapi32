@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":271504,"/size":16,"@id":"?CompStringNode@@YAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195184,"/size":16,"@id":"LsaSetInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423264,"/size":93,"@id":"LspUpdatePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96840,"/size":102,"@id":"Perflib004Update"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47560,"/size":600,"@id":"PerfpInitializeInstallationMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131232,"/size":16,"@id":"QueryTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266160,"/size":80,"@id":"SetEntriesInAccessListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124456,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?RtlReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276432,"/size":16,"@id":"?CompStringNode@@YAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200112,"/size":16,"@id":"LsaSetInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428192,"/size":93,"@id":"LspUpdatePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97240,"/size":102,"@id":"Perflib004Update"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47960,"/size":600,"@id":"PerfpInitializeInstallationMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136672,"/size":16,"@id":"QueryTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271088,"/size":80,"@id":"SetEntriesInAccessListA"}

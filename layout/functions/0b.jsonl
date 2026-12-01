@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19376,"/size":32,"@id":"InitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126874,"/size":91,"@id":"LsaGetUserName$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114272,"/size":128,"@id":"MakeAbsoluteSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126100,"/size":28,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125552,"/size":204,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3924006207@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19776,"/size":32,"@id":"InitializeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132314,"/size":91,"@id":"LsaGetUserName$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114672,"/size":128,"@id":"MakeAbsoluteSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131544,"/size":24,"@id":"memset"}

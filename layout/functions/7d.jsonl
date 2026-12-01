@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200560,"/size":184,"@id":"AuditSetGlobalSaclA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122372,"/size":624,"@id":"LsapEncryptDataWithAES"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123884,"/size":92,"@id":"OpenUsersInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286976,"/size":384,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426360,"/size":120,"@id":"Wow64DetectMachineTypeInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426480,"/size":420,"@id":"Wow64DetermineEnvironment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205488,"/size":184,"@id":"AuditSetGlobalSaclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122772,"/size":624,"@id":"LsapEncryptDataWithAES"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129328,"/size":92,"@id":"OpenUsersInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291904,"/size":384,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431288,"/size":120,"@id":"Wow64DetectMachineTypeInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431408,"/size":420,"@id":"Wow64DetermineEnvironment"}
