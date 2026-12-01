@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":269452,"/size":520,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284868,"/size":784,"@id":"AccProvpLoadDllEntryPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349585,"/size":34,"@id":"ElfOpenEventLogA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225664,"/size":119,"@id":"LsaSetDomainInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100912,"/size":120,"@id":"McTemplateU0uzr0_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7664,"/size":200,"@id":"PerfQueryCounterData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123227,"/size":18,"@id":"__imp_load_GetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143472,"/size":50,"@id":"`QueryV1Provider'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18092,"/size":84,"@id":"IsBackupEventLogAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17740,"/size":84,"@id":"IsCloseEncryptedFileRawPresent"}

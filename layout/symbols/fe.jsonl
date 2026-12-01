@@ -1,12 +1,4 @@
-{"/rva":515688,"/size":0,"/vaddr":6442966632,"@id":"??_C@_1CG@KIHJPCIJ@?$AAT?$AAr?$AAa?$AAn?$AAs?$AAp?$AAa?$AAr?$AAe?$AAn?$AAt?$AAE?$AAn?$AAa?$AAb@"}
-{"/rva":417016,"/size":104,"/vaddr":6442867960,"@id":"?ScMapRpcError@@YAKKK@Z"}
-{"/rva":202768,"/size":0,"/vaddr":6442653712,"@id":"AuditComputeEffectivePolicyBySid"}
-{"/rva":204336,"/size":0,"/vaddr":6442655280,"@id":"CredIsMarshaledCredentialW"}
-{"/rva":682792,"/size":0,"/vaddr":6443133736,"@id":"FnSamCloseHandle"}
-{"/rva":395536,"/size":280,"/vaddr":6442846480,"@id":"WmipEventPumpIoCompletion"}
-{"/rva":391504,"/size":524,"/vaddr":6442842448,"@id":"WmipProcessMofAddRemoveEvent"}
-{"/rva":508728,"/size":0,"/vaddr":6442959672,"@id":"__imp_EtwEventUnregister"}
-{"/rva":509320,"/size":0,"/vaddr":6442960264,"@id":"__imp_RtlDllShutdownInProgress"}
-{"/rva":509056,"/size":0,"/vaddr":6442960000,"@id":"__imp_RtlGetSaclSecurityDescriptor"}
-{"/rva":681104,"/size":0,"/vaddr":6443132048,"@id":"g_wil_details_ntdllModuleHandle"}
-{"/rva":505984,"/size":0,"/vaddr":6442956928,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":47727,"/size":0,"/vaddr":6442498671,"@id":"AuditComputeEffectivePolicyBySid"}
+{"/rva":54802,"/size":0,"/vaddr":6442505746,"@id":"CredIsMarshaledCredentialW"}
+{"/rva":6656,"/size":272,"/vaddr":6442457600,"@id":"RemoveUsersFromEncryptedFile_Forwarder"}
+{"/rva":25368,"/size":0,"/vaddr":6442476312,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
