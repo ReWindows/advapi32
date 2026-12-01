@@ -1,14 +1,3 @@
-{"/rva":568120,"/size":0,"/vaddr":6443019064,"@id":"??_C@_1BG@PNKCIOIN@?$AAN?$AAo?$AAt?$AA_?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
-{"/rva":571368,"/size":0,"/vaddr":6443022312,"@id":"??_C@_1BK@DNMDBNPI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAi?$AAp?$AAx@"}
-{"/rva":196464,"/size":176,"/vaddr":6442647408,"@id":"AccessCheckByTypeResultListAndAuditAlarmWStub"}
-{"/rva":253264,"/size":508,"/vaddr":6442704208,"@id":"CodeAuthzpConvertWildcardStringSidToSidW"}
-{"/rva":199392,"/size":32,"/vaddr":6442650336,"@id":"CredUnprotectAStub"}
-{"/rva":200320,"/size":0,"/vaddr":6442651264,"@id":"CryptSetProvParam"}
-{"/rva":327784,"/size":1944,"/vaddr":6442778728,"@id":"LocalGetConditionForString"}
-{"/rva":201600,"/size":0,"/vaddr":6442652544,"@id":"LsaEnumerateAccountRights#1"}
-{"/procedure_size":34,"/rva":219647,"/size":34,"/vaddr":6442670591,"@id":"LsaQueryForestTrustInformation$filt$0"}
-{"/rva":499528,"/size":0,"/vaddr":6442950472,"@id":"__imp_GetModuleFileNameW"}
-{"/rva":502176,"/size":0,"/vaddr":6442953120,"@id":"__imp_GetServiceKeyNameW"}
-{"/rva":502656,"/size":0,"/vaddr":6442953600,"@id":"__imp_iswctype"}
-{"/rva":121837,"/size":18,"/vaddr":6442572781,"@id":"__imp_load_CryptGenRandom"}
-{"/rva":125143,"/size":18,"/vaddr":6442576087,"@id":"__imp_load_SetNamedSecurityInfoW"}
+{"/rva":27872,"/size":0,"/vaddr":6442478816,"@id":"??_C@_1EK@LPIEHDPG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
+{"/rva":58456,"/size":0,"/vaddr":6442509400,"@id":"CryptSetProvParam"}
+{"/rva":39072,"/size":0,"/vaddr":6442490016,"@id":"ext-ms-win-advapi32-idletask-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,11 +1,5 @@
-{"/rva":565904,"/size":0,"/vaddr":6443016848,"@id":"??_C@_17OJFPAGNE@?$AAe?$AAx?$AAe@"}
-{"/rva":564624,"/size":0,"/vaddr":6443015568,"@id":"??_C@_1BK@IDBPDIMA@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAD?$AAl?$AAl@"}
-{"/rva":120160,"/size":0,"/vaddr":6442571104,"@id":"AuditQueryPerUserPolicy"}
-{"/rva":200288,"/size":0,"/vaddr":6442651232,"@id":"CryptSetKeyParam"}
-{"/rva":320316,"/size":452,"/vaddr":6442771260,"@id":"DecodeAttributeName"}
-{"/rva":114128,"/size":0,"/vaddr":6442565072,"@id":"LsaOpenPolicy#1"}
-{"/rva":419632,"/size":136,"/vaddr":6442870576,"@id":"LsapCreateNullTerminatedServerName"}
-{"/rva":628115,"/size":0,"/vaddr":6443079059,"@id":"PerfStopProvider"}
-{"/rva":674900,"/size":0,"/vaddr":6443125844,"@id":"RootDomInited"}
-{"/rva":502648,"/size":0,"/vaddr":6442953592,"@id":"__imp__ultow_s"}
-{"/rva":671168,"/size":0,"/vaddr":6443122112,"@id":"gDnsDomainSidLookup"}
+{"/rva":48380,"/size":0,"/vaddr":6442499324,"@id":"AuditQueryPerUserPolicy"}
+{"/rva":58384,"/size":0,"/vaddr":6442509328,"@id":"CryptSetKeyParam"}
+{"/rva":19792,"/size":0,"/vaddr":6442470736,"@id":"IsSaferGetLevelInformationPresent"}
+{"/rva":76433,"/size":0,"/vaddr":6442527377,"@id":"PerfStopProvider"}
+{"/rva":27520,"/size":0,"/vaddr":6442478464,"@id":"__sz_ext_ms_win_advapi32_safer_l1_1_0_dll"}
