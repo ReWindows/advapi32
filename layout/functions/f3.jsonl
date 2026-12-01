@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355620,"/size":160,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436460,"/size":540,"@id":"?WctGetMutantInfo@@YAKPEAXPEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344960,"/size":448,"@id":"EnumDependentServicesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337616,"/size":352,"@id":"InitiateSystemShutdownExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155952,"/size":12,"@id":"LsaLookupNames2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15700,"/size":60,"@id":"PerflibciFreeLocalQueryHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404120,"/size":136,"@id":"WPP_SF_diii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444164,"/size":385,"@id":"WctWaitUntilThreadIsBlocked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204032,"/size":176,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344928,"/size":442,"@id":"EnumDependentServicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337584,"/size":341,"@id":"InitiateSystemShutdownExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155952,"/size":5,"@id":"LsaLookupNames2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92288,"/size":198,"@id":"sub_00016880"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202388,"/size":610,"@id":"sub_00031694"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407908,"/size":156,"@id":"sub_00063964"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453769,"/size":34,"@id":"sub_0006EC89"}

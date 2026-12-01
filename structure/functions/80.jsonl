@@ -1,9 +1,8 @@
-{"@id":"?GetBindingHandle@@YAKPEAPEAX@Z","symbol_ids":["?GetBindingHandle@@YAKPEAPEAX@Z"]}
-{"@id":"?To_SECL_BLOB_W@@YAKPEAXPEAU_SECL_BLOB@@@Z","symbol_ids":["?To_SECL_BLOB_W@@YAKPEAXPEAU_SECL_BLOB@@@Z"]}
-{"@id":"CryptGetHashParam","symbol_ids":["CryptGetHashParam","CryptGetHashParamStub"]}
+{"@id":"CryptGetHashParam","symbol_ids":["CryptGetHashParam"]}
 {"@id":"LookupPrivilegeValueW","symbol_ids":["LookupPrivilegeValueW"]}
-{"@id":"ValidateSafeBuffer","symbol_ids":["ValidateSafeBuffer"]}
-{"@id":"WevtInitialize","symbol_ids":["WevtInitialize"]}
-{"@id":"WmipInternalProvider","symbol_ids":["WmipInternalProvider"]}
-{"@id":"__imp_load_CredGetTargetInfoW","symbol_ids":["__imp_load_CredGetTargetInfoW"]}
-{"@id":"`WctGetLockInfo'::`1'::dtor$0","symbol_ids":["`WctGetLockInfo'::`1'::dtor$0","`WctGetSmbInfo'::`1'::dtor$0"]}
+{"@id":"sub_0000E9B8","symbol_ids":["sub_0000E9B8"]}
+{"@id":"sub_000487C8","symbol_ids":["sub_000487C8"]}
+{"@id":"sub_000564AC","symbol_ids":["sub_000564AC"]}
+{"@id":"sub_000653BC","symbol_ids":["sub_000653BC"]}
+{"@id":"sub_0006E94E","symbol_ids":["sub_0006E94E"]}
+{"@id":"sub_0006F1FC","symbol_ids":["sub_0006F1FC"]}

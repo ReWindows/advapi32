@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":265972,"/size":12,"@id":"??3@YAXPEAXAEBUnothrow_t@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35888,"/size":1276,"@id":"?PerfpAddInstance@@YAKPEAUPERFLIBCI_MULTI_INSTS@@PEAUPCW_INSTANCE_BUFFER@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442032,"/size":356,"@id":"?WctInitClient@@YAKKKPEAU_WCT_CLIENT_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339072,"/size":80,"@id":"BaseRegSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215936,"/size":32,"@id":"CryptDestroyKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398588,"/size":180,"@id":"ElfRpcReportEventExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264005,"/size":18,"@id":"__imp_load_BCryptCreateHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339040,"/size":62,"@id":"BaseRegSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215936,"/size":7,"@id":"CryptDestroyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235636,"/size":636,"@id":"sub_00039874"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246748,"/size":280,"@id":"sub_0003C3DC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414848,"/size":42,"@id":"sub_00065480"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434876,"/size":67,"@id":"sub_0006A2BC"}

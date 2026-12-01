@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59832,"/size":500,"@id":"?CloseExtObjectLibrary@@YAKPEAUEXT_OBJECT@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208788,"/size":272,"@id":"?PerfGetLangId@@YAXKEPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346880,"/size":448,"@id":"AccessCheckAndAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237056,"/size":72,"@id":"LogonUserW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472031,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458604,"/size":332,"@id":"LsaStorePrivateData_Old"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178112,"/size":112,"@id":"RegOpenKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419496,"/size":288,"@id":"WmipBuildMUIPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346848,"/size":430,"@id":"AccessCheckAndAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237056,"/size":63,"@id":"LogonUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178112,"/size":99,"@id":"RegOpenKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290120,"/size":701,"@id":"sub_00046D48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300548,"/size":311,"@id":"sub_00049604"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312576,"/size":468,"@id":"sub_0004C500"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445776,"/size":118,"@id":"sub_0006CD50"}

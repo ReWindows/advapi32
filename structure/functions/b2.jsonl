@@ -1,6 +1,10 @@
-{"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z","symbol_ids":["?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"]}
 {"@id":"LsaQueryInfoTrustedDomain","symbol_ids":["LsaQueryInfoTrustedDomain"]}
-{"@id":"LsapCreateNullTerminatedString","symbol_ids":["LsapCreateNullTerminatedString"]}
-{"@id":"PerflibciCloseLocalQueryHandle","symbol_ids":["PerflibciCloseLocalQueryHandle"]}
-{"@id":"RegDisableReflectionKey","symbol_ids":["RegDisableReflectionKey","RegEnableReflectionKey","SaferpIsAllowed"]}
-{"@id":"RegFlushKey","symbol_ids":["RegFlushKey","RegFlushKeyStub"]}
+{"@id":"RegDisableReflectionKey","symbol_ids":["RegDisableReflectionKey","RegEnableReflectionKey"]}
+{"@id":"RegFlushKey","symbol_ids":["RegFlushKey"]}
+{"@id":"sub_00016BE4","symbol_ids":["sub_00016BE4"]}
+{"@id":"sub_00019DE8","symbol_ids":["sub_00019DE8"]}
+{"@id":"sub_00048C00","symbol_ids":["sub_00048C00"]}
+{"@id":"sub_0005F954","symbol_ids":["sub_0005F954"]}
+{"@id":"sub_0005FC08","symbol_ids":["sub_0005FC08"]}
+{"@id":"sub_0006CB14","symbol_ids":["sub_0006CB14"]}
+{"@id":"sub_0006F766","symbol_ids":["sub_0006F766"]}

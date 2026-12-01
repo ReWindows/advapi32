@@ -1,13 +1,4 @@
-{"/rva":561304,"/size":0,"/vaddr":6443012248,"@id":"??_C@_15PEJIGKFD@?$AA?$DN?$AA?$DN@"}
-{"/rva":597024,"/size":0,"/vaddr":6443047968,"@id":"??_C@_1EG@HOBPNEJK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
-{"/rva":320952,"/size":184,"/vaddr":6442771896,"@id":"?SetEntriesInAListW@@YAKKPEAU_ACTRL_ACCESS_ENTRYW@@W4_ACCESS_MODE@@KPEBGPEAU_ACTRL_ALISTW@@PEAPEAU3@@Z"}
-{"/rva":214560,"/size":32,"/vaddr":6442665504,"@id":"ControlTraceWStub"}
-{"/rva":231568,"/size":32,"/vaddr":6442682512,"@id":"CryptGetDefaultProviderWStub"}
-{"/rva":273024,"/size":0,"/vaddr":6442723968,"@id":"GetSecurityDescriptorRMControl"}
-{"/rva":274032,"/size":0,"/vaddr":6442724976,"@id":"ObjectPrivilegeAuditAlarmW"}
-{"/rva":651632,"/size":0,"/vaddr":6443102576,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_devices_config_l1_1_1_dll"}
-{"/rva":554296,"/size":0,"/vaddr":6443005240,"@id":"__guard_fids_table"}
-{"/rva":550360,"/size":0,"/vaddr":6443001304,"@id":"__imp_AddAccessAllowedAce"}
-{"/rva":549440,"/size":0,"/vaddr":6443000384,"@id":"__imp_RegOpenKeyExW"}
-{"/rva":552224,"/size":0,"/vaddr":6443003168,"@id":"__imp_RtlSetSaclSecurityDescriptor"}
-{"/rva":550272,"/size":0,"/vaddr":6443001216,"@id":"__imp_SetPrivateObjectSecurityEx"}
+{"/rva":272992,"/size":7,"/vaddr":6442723936,"@id":"GetSecurityDescriptorRMControl"}
+{"/rva":274000,"/size":7,"/vaddr":6442724944,"@id":"ObjectPrivilegeAuditAlarmW"}
+{"/procedure_size":119,"/rva":262918,"/size":119,"/vaddr":6442713862,"@id":"sub_00040306"}
+{"/procedure_size":199,"/rva":438732,"/size":199,"/vaddr":6442889676,"@id":"sub_0006B1CC"}

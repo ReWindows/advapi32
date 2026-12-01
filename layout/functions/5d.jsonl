@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":317232,"/size":160,"@id":"GetAuditedPermissionsFromAclW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294352,"/size":816,"@id":"GetLocalManagedApplications"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298076,"/size":60,"@id":"InstallUnmanageApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252316,"/size":292,"@id":"LspReadPrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336496,"/size":32,"@id":"QueryTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383272,"/size":40,"@id":"SddlpUuidFromString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404348,"/size":104,"@id":"WPP_SF_dqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475152,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317200,"/size":154,"@id":"GetAuditedPermissionsFromAclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294320,"/size":807,"@id":"GetLocalManagedApplications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336464,"/size":10,"@id":"QueryTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59556,"/size":79,"@id":"sub_0000E8A4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377648,"/size":104,"@id":"sub_0005C330"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389164,"/size":98,"@id":"sub_0005F02C"}

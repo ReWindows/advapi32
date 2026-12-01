@@ -1,9 +1,5 @@
-{"/rva":575008,"/size":0,"/vaddr":6443025952,"@id":"??_C@_1EI@LLNCKGIP@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
-{"/rva":296224,"/size":648,"/vaddr":6442747168,"@id":"?ApplyDebugSettings@@YAXXZ"}
-{"/rva":252724,"/size":104,"/vaddr":6442703668,"@id":"GetKeyPath"}
-{"/rva":674523,"/size":0,"/vaddr":6443125467,"@id":"I_ScIsSecurityProcess"}
-{"/rva":754440,"/size":0,"/vaddr":6443205384,"@id":"__imp_CredIsProtectedA"}
-{"/rva":547736,"/size":0,"/vaddr":6442998680,"@id":"__imp_FreeLibrary"}
-{"/rva":548496,"/size":0,"/vaddr":6442999440,"@id":"__imp_LoadLibraryExA"}
-{"/rva":549264,"/size":0,"/vaddr":6443000208,"@id":"__imp_RegCreateKeyExW"}
-{"/rva":552936,"/size":0,"/vaddr":6443003880,"@id":"__imp_RtlMakeSelfRelativeSD"}
+{"/rva":657205,"/size":0,"/vaddr":6443108149,"@id":"I_ScIsSecurityProcess"}
+{"/procedure_size":922,"/rva":26848,"/size":922,"/vaddr":6442477792,"@id":"sub_000068E0"}
+{"/procedure_size":1620,"/rva":98192,"/size":1620,"/vaddr":6442549136,"@id":"sub_00017F90"}
+{"/procedure_size":34,"/rva":454566,"/size":34,"/vaddr":6442905510,"@id":"sub_0006EFA6"}
+{"/procedure_size":34,"/rva":454946,"/size":34,"/vaddr":6442905890,"@id":"sub_0006F122"}

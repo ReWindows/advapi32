@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":237952,"/size":32,"@id":"AuditQuerySystemPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272800,"/size":32,"@id":"EnumDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447072,"/size":152,"@id":"LsapDsMarshalAuthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59556,"/size":79,"@id":"PerfpUnlockExtObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237952,"/size":7,"@id":"AuditQuerySystemPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272768,"/size":7,"@id":"EnumDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239832,"/size":160,"@id":"sub_0003A8D8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383776,"/size":322,"@id":"sub_0005DB20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440928,"/size":551,"@id":"sub_0006BA60"}

@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":350984,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177008,"/size":892,"@id":"?PerflibTimerFunction@@YAKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272192,"/size":32,"@id":"CredUnprotectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244400,"/size":336,"@id":"LsaManageSidNameMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242992,"/size":368,"@id":"NpGetUserName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224432,"/size":32,"@id":"SetNamedSecurityInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467716,"/size":104,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272160,"/size":7,"@id":"CredUnprotectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244400,"/size":329,"@id":"LsaManageSidNameMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242992,"/size":360,"@id":"NpGetUserName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224432,"/size":7,"@id":"SetNamedSecurityInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263093,"/size":119,"@id":"sub_000403B5"}

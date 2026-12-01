@@ -1,8 +1,7 @@
-{"@id":"CodeAuthzFullyQualifyFilename","symbol_ids":["CodeAuthzFullyQualifyFilename"]}
 {"@id":"DeregisterEventSource","symbol_ids":["DeregisterEventSource"]}
-{"@id":"LsaCreateSecret","symbol_ids":["LsaCreateSecret","LsaCreateSecretStub"]}
+{"@id":"LsaCreateSecret","symbol_ids":["LsaCreateSecret"]}
 {"@id":"LsaSetCAPs","symbol_ids":["LsaSetCAPs"]}
-{"@id":"OpenTraceW","symbol_ids":["OpenTraceW","OpenTraceWStub"]}
-{"@id":"RegOpenKeyExA","symbol_ids":["RegOpenKeyExA","RegOpenKeyExAStub"]}
-{"@id":"__imp_load_BCryptDestroyKey","symbol_ids":["__imp_load_BCryptDestroyKey"]}
-{"@id":"__imp_load_CredpConvertCredential","symbol_ids":["__imp_load_CredpConvertCredential"]}
+{"@id":"OpenTraceW","symbol_ids":["OpenTraceW"]}
+{"@id":"RegOpenKeyExA","symbol_ids":["RegOpenKeyExA"]}
+{"@id":"sub_0004CF4C","symbol_ids":["sub_0004CF4C"]}
+{"@id":"sub_0006F1C2","symbol_ids":["sub_0006F1C2"]}

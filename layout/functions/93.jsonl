@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":333960,"/size":116,"@id":"?ConvertTrusteeAToTrusteeW@@YAKPEAU_TRUSTEE_A@@PEAU_TRUSTEE_W@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39412,"/size":356,"@id":"?PerflibciInitDataProperties@@YAXPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@PEAUPERFLIBCI_DATABLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259232,"/size":20,"@id":"CredReadA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198672,"/size":44,"@id":"GetUserNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243776,"/size":20,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195880,"/size":572,"@id":"WmipOpenKernelGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105308,"/size":652,"@id":"__CodeAuthzpCheckIdentityHashRules"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224264,"/size":168,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471813,"/size":12,"@id":"`WctGetThreadWaitChain'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259232,"/size":7,"@id":"CredReadA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198672,"/size":36,"@id":"GetUserNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243776,"/size":7,"@id":"RegisterServiceCtrlHandlerExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7660,"/size":449,"@id":"sub_00001DEC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176880,"/size":121,"@id":"sub_0002B2F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339328,"/size":90,"@id":"sub_00052D80"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360724,"/size":70,"@id":"sub_00058114"}

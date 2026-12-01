@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224048,"/size":216,"@id":"??$Write@U?$_tlgWrapBuffer@U_UNICODE_STRING@@@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapBuffer@U_UNICODE_STRING@@@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40420,"/size":120,"@id":"?PerfpUpdateCounterIndices@@YAXPEAXPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364528,"/size":20,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368072,"/size":208,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319216,"/size":96,"@id":"BuildTrusteeWithObjectsAndNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301852,"/size":756,"@id":"CodeAuthzpComputeImageHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384284,"/size":304,"@id":"EncodeAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463308,"/size":564,"@id":"LsapCrGenerateHMACWithSHA512"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425916,"/size":524,"@id":"WmipReceiveNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319184,"/size":76,"@id":"BuildTrusteeWithObjectsAndNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451196,"/size":700,"@id":"sub_0006E27C"}

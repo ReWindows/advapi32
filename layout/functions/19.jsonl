@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4168,"/size":216,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@33@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228288,"/size":32,"@id":"IsTokenRestricted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231620,"/size":876,"@id":"ReportEventW_Client"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383312,"/size":40,"@id":"SddlpUuidToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260008,"/size":68,"@id":"WPP_SF_q"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266055,"/size":18,"@id":"__imp_load_SystemFunction005"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228288,"/size":7,"@id":"IsTokenRestricted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155964,"/size":115,"@id":"sub_0002613C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176448,"/size":149,"@id":"sub_0002B140"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203060,"/size":965,"@id":"sub_00031934"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223488,"/size":366,"@id":"sub_00036900"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381472,"/size":306,"@id":"sub_0005D220"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382068,"/size":927,"@id":"sub_0005D474"}

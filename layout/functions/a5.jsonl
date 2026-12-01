@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":267984,"/size":16,"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202016,"/size":48,"@id":"CheckForHiberboot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179504,"/size":140,"@id":"CodeAuthzGuidIdentsEntireTableFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454732,"/size":400,"@id":"LsaCreateSecret#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430976,"/size":478,"@id":"WctCalibrateWFSOSyscallNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202016,"/size":42,"@id":"CheckForHiberboot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216452,"/size":81,"@id":"sub_00034D84"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353516,"/size":31,"@id":"sub_000564EC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411628,"/size":174,"@id":"sub_000647EC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448908,"/size":1010,"@id":"sub_0006D98C"}

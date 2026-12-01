@@ -1,12 +1,4 @@
-{"/rva":559712,"/size":0,"/vaddr":6443010656,"@id":"??_C@_1BA@ICOLHCKI@?$AA?2?$AAH?$AAa?$AAs?$AAh?$AAe?$AAs@"}
-{"/rva":594184,"/size":0,"/vaddr":6443045128,"@id":"??_C@_1BG@IBEMJDPO@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAi?$AAn?$AAg@"}
-{"/rva":40180,"/size":240,"/vaddr":6442491124,"@id":"?PerfpAllocateCounterSetMultiInsts@@YAKPEAPEAUPERFLIBCI_MULTI_INSTS@@_K@Z"}
-{"/rva":273744,"/size":0,"/vaddr":6442724688,"@id":"LsaRetrievePrivateData#1"}
-{"/rva":174096,"/size":256,"/vaddr":6442625040,"@id":"McGenControlCallbackV2"}
-{"/rva":594360,"/size":0,"/vaddr":6443045304,"@id":"PERFLIB_BUFFER_OVERFLOW"}
-{"/rva":594424,"/size":0,"/vaddr":6443045368,"@id":"PERFLIB_LIBRARY_TEMP_DISABLED"}
-{"/rva":238832,"/size":0,"/vaddr":6442689776,"@id":"RegDeleteKeyValueW"}
-{"/rva":559192,"/size":0,"/vaddr":6443010136,"@id":"WPP_268e67c0a25b3e0647c4a3b3acad50ad_Traceguids"}
-{"/rva":258652,"/size":116,"/vaddr":6442709596,"@id":"WPP_SF_S"}
-{"/rva":687720,"/size":0,"/vaddr":6443138664,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-1"}
-{"/rva":547864,"/size":0,"/vaddr":6442998808,"@id":"__imp_OutputDebugStringW"}
+{"/rva":238832,"/size":7,"/vaddr":6442689776,"@id":"RegDeleteKeyValueW"}
+{"/procedure_size":146,"/rva":65468,"/size":146,"/vaddr":6442516412,"@id":"sub_0000FFBC"}
+{"/procedure_size":126,"/rva":353052,"/size":126,"/vaddr":6442803996,"@id":"sub_0005631C"}
+{"/procedure_size":209,"/rva":368168,"/size":209,"/vaddr":6442819112,"@id":"sub_00059E28"}

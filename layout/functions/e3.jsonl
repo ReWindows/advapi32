@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":434656,"/size":184,"@id":"?WctGetCurrentModule@@YA?AV?$unique_any@U?$handle_traits@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@Z$0A@@tlx@@@tlx@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270544,"/size":32,"@id":"AddAccessDeniedObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286512,"/size":464,"@id":"LsaCreateTrustedDomainEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458372,"/size":232,"@id":"LsaStorePrivateDataAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264661,"/size":18,"@id":"__imp_load_CredProtectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270512,"/size":7,"@id":"AddAccessDeniedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286480,"/size":458,"@id":"LsaCreateTrustedDomainEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164960,"/size":1540,"@id":"sub_00028460"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244904,"/size":82,"@id":"sub_0003BCA8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254528,"/size":2547,"@id":"sub_0003E240"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262536,"/size":6,"@id":"sub_00040188"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308480,"/size":361,"@id":"sub_0004B500"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445500,"/size":107,"@id":"sub_0006CC3C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452772,"/size":134,"@id":"sub_0006E8A4"}

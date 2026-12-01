@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362008,"/size":104,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240032,"/size":20,"@id":"CryptDuplicateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152352,"/size":80,"@id":"RegEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110308,"/size":380,"@id":"SddlAddMandatoryAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266092,"/size":324,"@id":"UnicodeToMultiByte"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263081,"/size":139,"@id":"__imp_load_SystemFunction040"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240032,"/size":7,"@id":"CryptDuplicateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152352,"/size":67,"@id":"RegEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18280,"/size":104,"@id":"sub_00004768"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194720,"/size":62,"@id":"sub_0002F8A0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369100,"/size":295,"@id":"sub_0005A1CC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370400,"/size":73,"@id":"sub_0005A6E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443940,"/size":241,"@id":"sub_0006C624"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445416,"/size":77,"@id":"sub_0006CBE8"}

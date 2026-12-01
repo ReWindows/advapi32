@@ -1,6 +1,8 @@
-{"@id":"AssertThreadPrivilege","symbol_ids":["AssertThreadPrivilege"]}
-{"@id":"CredWriteW","symbol_ids":["CredWriteW","CredWriteWStub"]}
-{"@id":"LocalGetRelativeAttributeForString","symbol_ids":["LocalGetRelativeAttributeForString"]}
+{"@id":"CredWriteW","symbol_ids":["CredWriteW"]}
 {"@id":"LogonUserExW","symbol_ids":["LogonUserExW"]}
 {"@id":"LsaQueryLocalSystemAccess","symbol_ids":["LsaQueryLocalSystemAccess"]}
-{"@id":"WppCleanupUm","symbol_ids":["WppCleanupUm"]}
+{"@id":"sub_000091C0","symbol_ids":["sub_000091C0"]}
+{"@id":"sub_00040EF7","symbol_ids":["sub_00040EF7"]}
+{"@id":"sub_00047868","symbol_ids":["sub_00047868"]}
+{"@id":"sub_0004A7C4","symbol_ids":["sub_0004A7C4"]}
+{"@id":"sub_0006F60D","symbol_ids":["sub_0006F60D"]}

@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":353812,"/size":40,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354256,"/size":112,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271648,"/size":32,"@id":"CredGetTargetInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272448,"/size":32,"@id":"CredpEncodeSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391312,"/size":128,"@id":"OpenEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181792,"/size":64,"@id":"RegOpenKeyTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230084,"/size":444,"@id":"SddlFilterSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425112,"/size":624,"@id":"WmipNotificationRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271616,"/size":7,"@id":"CredGetTargetInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272416,"/size":7,"@id":"CredpEncodeSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376128,"/size":116,"@id":"OpenEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181792,"/size":17,"@id":"RegOpenKeyTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10704,"/size":252,"@id":"sub_000029D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361780,"/size":882,"@id":"sub_00058534"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452930,"/size":6,"@id":"sub_0006E942"}

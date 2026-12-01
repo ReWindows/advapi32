@@ -1,7 +1,6 @@
-{"@id":"EnumDependentServicesA$filt$0","symbol_ids":["EnumDependentServicesA$filt$0","LsaICLookupNamesWithCreds$filt$0","LsaICLookupSidsWithCreds$filt$0"]}
-{"@id":"LsaQueryInformationPolicy","symbol_ids":["LsaQueryInformationPolicy","LsaQueryInformationPolicyStub"]}
-{"@id":"SaferpQueryActualDriveLetterFromDriveLetter","symbol_ids":["SaferpQueryActualDriveLetterFromDriveLetter"]}
-{"@id":"SetEntriesInAclW","symbol_ids":["SetEntriesInAclW","SetEntriesInAclWStub"]}
-{"@id":"WctCalibrateCsWaitSyscallNumber","symbol_ids":["WctCalibrateCsWaitSyscallNumber"]}
-{"@id":"Wow64RedirectKeyPathInternal","symbol_ids":["Wow64RedirectKeyPathInternal"]}
-{"@id":"__imp_load_CryptDecrypt","symbol_ids":["__imp_load_CryptDecrypt"]}
+{"@id":"LsaQueryInformationPolicy","symbol_ids":["LsaQueryInformationPolicy"]}
+{"@id":"SetEntriesInAclW","symbol_ids":["SetEntriesInAclW"]}
+{"@id":"sub_000134F4","symbol_ids":["sub_000134F4"]}
+{"@id":"sub_0003A3E4","symbol_ids":["sub_0003A3E4"]}
+{"@id":"sub_00057FF8","symbol_ids":["sub_00057FF8"]}
+{"@id":"sub_0005FE10","symbol_ids":["sub_0005FE10"]}

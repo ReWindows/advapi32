@@ -1,5 +1,3 @@
-{"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z","symbol_ids":["?GetDebugLogFileName@@YAHPEAGJ@Z"]}
-{"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"]}
 {"@id":"GetManagedApplicationCategories","symbol_ids":["GetManagedApplicationCategories"]}
-{"@id":"SetSecurityDescriptorOwner","symbol_ids":["SetSecurityDescriptorOwner","SetSecurityDescriptorOwnerStub"]}
-{"@id":"SetServiceObjectSecurity","symbol_ids":["SetServiceObjectSecurity","SetServiceObjectSecurityStub"]}
+{"@id":"SetSecurityDescriptorOwner","symbol_ids":["SetSecurityDescriptorOwner"]}
+{"@id":"SetServiceObjectSecurity","symbol_ids":["SetServiceObjectSecurity"]}

@@ -1,8 +1,8 @@
-{"/rva":356460,"/size":68,"/vaddr":6442807404,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/rva":437000,"/size":900,"/vaddr":6442887944,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAV?$unique_any@Ufile_handle_traits@tlx@@@tlx@@PEAW4_WCT_OBJECT_TYPE@@@Z"}
-{"/rva":270960,"/size":32,"/vaddr":6442721904,"@id":"AuditSetPerUserPolicyStub"}
-{"/rva":274224,"/size":0,"/vaddr":6442725168,"@id":"RegDeleteTreeA"}
-{"/rva":684104,"/size":0,"/vaddr":6443135048,"@id":"SetTraceCallback"}
-{"/rva":684559,"/size":0,"/vaddr":6443135503,"@id":"SystemFunction006"}
-{"/rva":426440,"/size":196,"/vaddr":6442877384,"@id":"WmipRemoveFromGNList"}
-{"/rva":549984,"/size":0,"/vaddr":6443000928,"@id":"api-ms-win-security-audit-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":274192,"/size":7,"/vaddr":6442725136,"@id":"RegDeleteTreeA"}
+{"/rva":666818,"/size":0,"/vaddr":6443117762,"@id":"SetTraceCallback"}
+{"/rva":667273,"/size":0,"/vaddr":6443118217,"@id":"SystemFunction006"}
+{"/procedure_size":259,"/rva":181524,"/size":259,"/vaddr":6442632468,"@id":"sub_0002C514"}
+{"/procedure_size":101,"/rva":199444,"/size":101,"/vaddr":6442650388,"@id":"sub_00030B14"}
+{"/procedure_size":119,"/rva":354552,"/size":119,"/vaddr":6442805496,"@id":"sub_000568F8"}
+{"/procedure_size":484,"/rva":412104,"/size":484,"/vaddr":6442863048,"@id":"sub_000649C8"}
+{"/procedure_size":6,"/rva":453248,"/size":6,"/vaddr":6442904192,"@id":"sub_0006EA80"}
