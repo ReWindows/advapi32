@@ -1,10 +1,11 @@
 {"/rva":543072,"/size":0,"/vaddr":6442994016,"@id":"??_C@_1BI@PDFAFEGC@?$AAL?$AAo?$AAg?$AAF?$AAi?$AAl?$AAe?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":190320,"/size":0,"/vaddr":6442641264,"@id":"CredGetSessionTypes"}
-{"/rva":191632,"/size":0,"/vaddr":6442642576,"@id":"CryptEnumProvidersW"}
-{"/procedure_size":34,"/rva":200528,"/size":34,"/vaddr":6442651472,"@id":"LsaConfigureAutoLogonCredentials$filt$0"}
-{"/rva":193680,"/size":0,"/vaddr":6442644624,"@id":"LsaSetSecret"}
-{"/rva":123820,"/size":224,"/vaddr":6442574764,"@id":"LsapWriteAuthInfoDataToHMAC"}
-{"/rva":26880,"/size":0,"/vaddr":6442477824,"@id":"RegQueryInfoKeyW"}
+{"/rva":191840,"/size":0,"/vaddr":6442642784,"@id":"CredGetSessionTypes"}
+{"/rva":193152,"/size":0,"/vaddr":6442644096,"@id":"CryptEnumProvidersW"}
+{"/procedure_size":34,"/rva":202048,"/size":34,"/vaddr":6442652992,"@id":"LsaConfigureAutoLogonCredentials$filt$0"}
+{"/rva":195200,"/size":0,"/vaddr":6442646144,"@id":"LsaSetSecret"}
+{"/rva":123500,"/size":224,"/vaddr":6442574444,"@id":"LsapWriteAuthInfoDataToHMAC"}
+{"/rva":123772,"/size":92,"/vaddr":6442574716,"@id":"OpenLocalMachineInternal"}
+{"/rva":26832,"/size":0,"/vaddr":6442477776,"@id":"RegQueryInfoKeyW"}
 {"/rva":631248,"/size":0,"/vaddr":6443082192,"@id":"TraceQueryInformation"}
 {"/rva":697152,"/size":0,"/vaddr":6443148096,"@id":"__imp_CredEncryptAndMarshalBinaryBlob"}
 {"/rva":497744,"/size":0,"/vaddr":6442948688,"@id":"__imp_ImpersonateAnonymousToken"}

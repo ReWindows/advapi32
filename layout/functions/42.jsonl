@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":347752,"/size":272,"@id":"?DisablePerfLibrary@@YAXPEAUEXT_OBJECT@@KK_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35680,"/size":32,"@id":"DuplicateToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21432,"/size":472,"@id":"ElfCreateReconnInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254048,"/size":768,"@id":"LookupSecurityDescriptorPartsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200798,"/size":34,"@id":"LsaCreateAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193136,"/size":16,"@id":"LsaEnumerateAccountsWithUserRight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207487,"/size":34,"@id":"LsaSetCAPs$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194496,"/size":32,"@id":"RegDeleteKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349224,"/size":272,"@id":"?DisablePerfLibrary@@YAXPEAUEXT_OBJECT@@KK_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36176,"/size":32,"@id":"DuplicateToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21384,"/size":472,"@id":"ElfCreateReconnInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255568,"/size":768,"@id":"LookupSecurityDescriptorPartsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202318,"/size":34,"@id":"LsaCreateAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194656,"/size":16,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209007,"/size":34,"@id":"LsaSetCAPs$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196016,"/size":32,"@id":"RegDeleteKeyValueA"}

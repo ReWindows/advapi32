@@ -1,11 +1,12 @@
 {"/rva":516928,"/size":0,"/vaddr":6442967872,"@id":"??_C@_0BB@MHCIADG@ElfOpenEventLogA@"}
-{"/rva":558028,"/size":0,"/vaddr":6443008972,"@id":"??_C@_15FCNJEDMF@?$AAG?$AAX@"}
+{"/rva":558108,"/size":0,"/vaddr":6443009052,"@id":"??_C@_15FCNJEDMF@?$AAG?$AAX@"}
 {"/rva":506888,"/size":0,"/vaddr":6442957832,"@id":"?EventLogLevel@@3QBGB"}
 {"/rva":668736,"/size":0,"/vaddr":6443119680,"@id":"?pfnMsgWaitForMultipleObjects@@3P6AKKPEBQEAXHKK@ZEA"}
 {"/rva":670768,"/size":0,"/vaddr":6443121712,"@id":"?szPerflibSectionName@@3PAGA"}
-{"/rva":199040,"/size":184,"/vaddr":6442649984,"@id":"AuditSetGlobalSaclA"}
-{"/rva":122692,"/size":624,"/vaddr":6442573636,"@id":"LsapEncryptDataWithAES"}
-{"/rva":285504,"/size":384,"/vaddr":6442736448,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
+{"/rva":200560,"/size":184,"/vaddr":6442651504,"@id":"AuditSetGlobalSaclA"}
+{"/rva":122372,"/size":624,"/vaddr":6442573316,"@id":"LsapEncryptDataWithAES"}
+{"/rva":123884,"/size":92,"/vaddr":6442574828,"@id":"OpenUsersInternal"}
+{"/rva":286976,"/size":384,"/vaddr":6442737920,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
 {"/rva":673000,"/size":0,"/vaddr":6443123944,"@id":"WmipEventPumpBuffer"}
 {"/rva":426360,"/size":120,"/vaddr":6442877304,"@id":"Wow64DetectMachineTypeInternal"}
 {"/rva":426480,"/size":420,"/vaddr":6442877424,"@id":"Wow64DetermineEnvironment"}

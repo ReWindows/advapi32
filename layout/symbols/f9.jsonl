@@ -1,12 +1,12 @@
-{"/rva":558084,"/size":0,"/vaddr":6443009028,"@id":"??_C@_15HNHIJDOI@?$AAK?$AAW@"}
-{"/rva":561304,"/size":0,"/vaddr":6443012248,"@id":"??_C@_19LBCANDKL@?$AAh?$AAa?$AAs?$AAh@"}
-{"/rva":567248,"/size":0,"/vaddr":6443018192,"@id":"??_C@_1BK@DHFJHPDK@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2@"}
+{"/rva":558164,"/size":0,"/vaddr":6443009108,"@id":"??_C@_15HNHIJDOI@?$AAK?$AAW@"}
+{"/rva":561384,"/size":0,"/vaddr":6443012328,"@id":"??_C@_19LBCANDKL@?$AAh?$AAa?$AAs?$AAh@"}
+{"/rva":567328,"/size":0,"/vaddr":6443018272,"@id":"??_C@_1BK@DHFJHPDK@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2@"}
 {"/rva":515024,"/size":0,"/vaddr":6442965968,"@id":"?DefaultLangId@@3QBGB"}
-{"/rva":277376,"/size":112,"/vaddr":6442728320,"@id":"BaseRegCreateKey"}
-{"/rva":47676,"/size":756,"/vaddr":6442498620,"@id":"CodeAuthzLevelObjpLoadTable"}
-{"/procedure_size":569,"/rva":79376,"/size":569,"/vaddr":6442530320,"@id":"PerflibciGuidFromString"}
-{"/rva":281040,"/size":64,"/vaddr":6442731984,"@id":"RegOpenKeyTransactedA"}
-{"/rva":275168,"/size":32,"/vaddr":6442726112,"@id":"StopTraceA"}
+{"/rva":278896,"/size":112,"/vaddr":6442729840,"@id":"BaseRegCreateKey"}
+{"/rva":48172,"/size":756,"/vaddr":6442499116,"@id":"CodeAuthzLevelObjpLoadTable"}
+{"/procedure_size":569,"/rva":79056,"/size":569,"/vaddr":6442530000,"@id":"PerflibciGuidFromString"}
+{"/rva":282512,"/size":64,"/vaddr":6442733456,"@id":"RegOpenKeyTransactedA"}
+{"/rva":276688,"/size":32,"/vaddr":6442727632,"@id":"StopTraceA"}
 {"/rva":697112,"/size":0,"/vaddr":6443148056,"@id":"__imp_CredFree"}
 {"/rva":697144,"/size":0,"/vaddr":6443148088,"@id":"__imp_CredpEncodeSecret"}
 {"/rva":696440,"/size":0,"/vaddr":6443147384,"@id":"__imp_CryptHashData"}
@@ -14,4 +14,4 @@
 {"/rva":500696,"/size":0,"/vaddr":6442951640,"@id":"__imp_NtSetInformationKey"}
 {"/rva":500424,"/size":0,"/vaddr":6442951368,"@id":"__imp_RtlAddAccessAllowedAce"}
 {"/rva":495440,"/size":0,"/vaddr":6442946384,"@id":"__imp_WideCharToMultiByte"}
-{"/rva":124640,"/size":16,"/vaddr":6442575584,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":126192,"/size":16,"/vaddr":6442577136,"@id":"_guard_xfg_dispatch_icall_nop"}
