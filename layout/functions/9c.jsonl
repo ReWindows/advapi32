@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":346368,"/size":804,"@id":"?StartPerflibFunctionTimer@@YAPEAXPEAUOPEN_PROC_WAIT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116128,"/size":572,"@id":"ElfOpenEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94160,"/size":32,"@id":"GetSidSubAuthority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191600,"/size":16,"@id":"LsaDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415040,"/size":300,"@id":"LsapDuplicateSecretName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193744,"/size":32,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233304,"/size":112,"@id":"SaferpSetExistingSingleIdentification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124103,"/size":18,"@id":"__imp_load_CredGetTargetInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351040,"/size":804,"@id":"?StartPerflibFunctionTimer@@YAPEAXPEAUOPEN_PROC_WAIT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116336,"/size":572,"@id":"ElfOpenEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94368,"/size":32,"@id":"GetSidSubAuthority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195328,"/size":16,"@id":"LsaDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419712,"/size":300,"@id":"LsapDuplicateSecretName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126048,"/size":740,"@id":"LsapEncryptAuthInfoAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197472,"/size":32,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237976,"/size":112,"@id":"SaferpSetExistingSingleIdentification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124329,"/size":18,"@id":"__imp_load_CredGetTargetInfoA"}

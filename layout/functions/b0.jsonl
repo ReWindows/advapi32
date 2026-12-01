@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17232,"/size":80,"@id":"AccessCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89244,"/size":152,"@id":"CodeAuthzDeinitializeGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334384,"/size":364,"@id":"ElfRegisterEventSourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114080,"/size":32,"@id":"GetSecurityDescriptorGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295712,"/size":72,"@id":"LogonUserA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192960,"/size":32,"@id":"RegDeleteKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193488,"/size":32,"@id":"RegQueryMultipleValuesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125272,"/size":984,"@id":"ReportInitiateShutdownHelperTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338988,"/size":128,"@id":"WPP_SF_Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89452,"/size":152,"@id":"CodeAuthzDeinitializeGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339056,"/size":364,"@id":"ElfRegisterEventSourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114288,"/size":32,"@id":"GetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300384,"/size":72,"@id":"LogonUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196688,"/size":32,"@id":"RegDeleteKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197216,"/size":32,"@id":"RegQueryMultipleValuesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128876,"/size":980,"@id":"ReportInitiateShutdownHelperTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343660,"/size":128,"@id":"WPP_SF_Z"}

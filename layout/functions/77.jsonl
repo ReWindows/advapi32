@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":343524,"/size":284,"@id":"?KillPerflibFunctionTimer@@YAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191872,"/size":16,"@id":"LsaICLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193296,"/size":32,"@id":"RegLoadKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370908,"/size":260,"@id":"WmipCountedUnicodeToCountedAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124912,"/size":144,"@id":"__imp_load_CM_Locate_DevNodeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124085,"/size":18,"@id":"__imp_load_CredReadDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121837,"/size":139,"@id":"__imp_load_WinVerifyTrust"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348196,"/size":284,"@id":"?KillPerflibFunctionTimer@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195600,"/size":16,"@id":"LsaICLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130240,"/size":116,"@id":"LsarOpenPolicy3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197024,"/size":32,"@id":"RegLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375580,"/size":260,"@id":"WmipCountedUnicodeToCountedAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125136,"/size":144,"@id":"__imp_load_CM_Locate_DevNodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124311,"/size":18,"@id":"__imp_load_CredReadDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122045,"/size":139,"@id":"__imp_load_WinVerifyTrust"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":244980,"/size":288,"@id":"CodeAuthzPol_SetInfoRegistry_MachineDword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188896,"/size":32,"@id":"CredIsProtectedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190624,"/size":32,"@id":"DestroyPrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71200,"/size":396,"@id":"FContainCallBackAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201744,"/size":98,"@id":"LsaGetQuotasForAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106272,"/size":2300,"@id":"QueryV1Provider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193056,"/size":32,"@id":"RegDeleteTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249652,"/size":288,"@id":"CodeAuthzPol_SetInfoRegistry_MachineDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192624,"/size":32,"@id":"CredIsProtectedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194352,"/size":32,"@id":"DestroyPrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71408,"/size":396,"@id":"FContainCallBackAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205472,"/size":98,"@id":"LsaGetQuotasForAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106480,"/size":2300,"@id":"QueryV1Provider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196784,"/size":32,"@id":"RegDeleteTreeW"}
