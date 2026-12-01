@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":265632,"/size":64,"@id":"BaseRegOpenKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188512,"/size":16,"@id":"CredReadByTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321350,"/size":28,"@id":"ElfOpenBackupEventLogA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132192,"/size":28,"@id":"LsaOpenPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199953,"/size":28,"@id":"LsaOpenTrustedDomain$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190496,"/size":16,"@id":"QuerySecurityAccessMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101776,"/size":16,"@id":"RegisterServiceCtrlHandlerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355652,"/size":196,"@id":"WmipGetLanguageList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130096,"/size":128,"@id":"__tailMerge_api_ms_win_security_credentials_l2_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12320,"/size":16,"@id":"SaferiCompareTokenLevels#1"}
