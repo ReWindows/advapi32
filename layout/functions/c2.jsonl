@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":257856,"/size":200,"@id":"?ConvertSDToAccessW@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTW@@2PEAPEAG3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196528,"/size":112,"@id":"AccessCheckByType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196640,"/size":16,"@id":"AddAccessAllowedObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282652,"/size":480,"@id":"EtwpLogPhysicalDiskInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216373,"/size":28,"@id":"LsaSetTrustedDomainInfoByName$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82976,"/size":196,"@id":"PerfpCollectKernelData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122800,"/size":64,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257792,"/size":200,"@id":"?ConvertSDToAccessW@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTW@@2PEAPEAG3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196464,"/size":112,"@id":"AccessCheckByType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196576,"/size":16,"@id":"AddAccessAllowedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282588,"/size":480,"@id":"EtwpLogPhysicalDiskInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216325,"/size":28,"@id":"LsaSetTrustedDomainInfoByName$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82980,"/size":196,"@id":"PerfpCollectKernelData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123184,"/size":64,"@id":"__raise_securityfailure"}

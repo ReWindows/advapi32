@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":254272,"/size":128,"@id":"GetAuditedPermissionsFromAclA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215002,"/size":28,"@id":"LsaSetDomainInformationPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216345,"/size":28,"@id":"LsaSetTrustedDomainInfoByName$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131679,"/size":28,"@id":"NotifyBootConfigStatus$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200320,"/size":16,"@id":"RegLoadAppKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254224,"/size":128,"@id":"GetAuditedPermissionsFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214954,"/size":28,"@id":"LsaSetDomainInformationPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216297,"/size":28,"@id":"LsaSetTrustedDomainInfoByName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132063,"/size":28,"@id":"NotifyBootConfigStatus$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200272,"/size":16,"@id":"RegLoadAppKeyA"}

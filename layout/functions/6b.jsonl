@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":256896,"/size":32,"@id":"BuildImpersonateTrusteeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93984,"/size":192,"@id":"CloseCodeAuthzLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103920,"/size":16,"@id":"DeleteAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208064,"/size":85,"@id":"LsaGetSystemAccessAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203552,"/size":16,"@id":"ProcessIdleTasksW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102288,"/size":32,"@id":"SaferpGenericTableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256832,"/size":32,"@id":"BuildImpersonateTrusteeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94368,"/size":192,"@id":"CloseCodeAuthzLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104304,"/size":16,"@id":"DeleteAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208016,"/size":85,"@id":"LsaGetSystemAccessAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203504,"/size":16,"@id":"ProcessIdleTasksW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102672,"/size":32,"@id":"SaferpGenericTableAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74160,"/size":128,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91248,"/size":640,"@id":"_DllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125696,"/size":128,"@id":"__tailMerge_CRYPTBASE_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91632,"/size":640,"@id":"_DllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126080,"/size":128,"@id":"__tailMerge_CRYPTBASE_dll"}

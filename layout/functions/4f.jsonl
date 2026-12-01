@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8668,"/size":348,"@id":"??0CLoadMsi@@QEAA@AEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385016,"/size":336,"@id":"?WctGetSmbInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196864,"/size":16,"@id":"AuditEnumerateSubCategories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198496,"/size":16,"@id":"CryptHashSessionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352576,"/size":76,"@id":"ExtpAlignBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406060,"/size":364,"@id":"LsaSetSecret_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385400,"/size":336,"@id":"?WctGetSmbInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196800,"/size":16,"@id":"AuditEnumerateSubCategories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198432,"/size":16,"@id":"CryptHashSessionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352960,"/size":76,"@id":"ExtpAlignBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406476,"/size":364,"@id":"LsaSetSecret_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87236,"/size":200,"@id":"PerflibciIsLocalQueryFromMachine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360112,"/size":832,"@id":"WmiExecuteMethodW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360496,"/size":832,"@id":"WmiExecuteMethodW"}

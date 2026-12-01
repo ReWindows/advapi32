@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91888,"/size":48,"@id":"CodeAuthzInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315164,"/size":240,"@id":"LocalGetStringForSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212760,"/size":80,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356368,"/size":1492,"@id":"PerflibciQueryV2Provider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200064,"/size":16,"@id":"QueryServiceConfig2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92272,"/size":48,"@id":"CodeAuthzInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315100,"/size":240,"@id":"LocalGetStringForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212712,"/size":80,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356752,"/size":1492,"@id":"PerflibciQueryV2Provider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200016,"/size":16,"@id":"QueryServiceConfig2A"}
