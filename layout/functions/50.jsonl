@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":173648,"/size":16,"@id":"CredUnmarshalCredentialW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302036,"/size":60,"@id":"ElfGetUseLegacyReportEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298920,"/size":1552,"@id":"LocalpGetStringForCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173632,"/size":16,"@id":"CredUnmarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302020,"/size":60,"@id":"ElfGetUseLegacyReportEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298904,"/size":1552,"@id":"LocalpGetStringForCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115045,"/size":28,"@id":"LsaGetUserName$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91248,"/size":16,"@id":"SetThreadToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178576,"/size":32,"@id":"UnregisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178560,"/size":32,"@id":"UnregisterIdleTask"}

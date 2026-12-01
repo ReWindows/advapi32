@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":68572,"/size":144,"@id":"GetNextNumberFromList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174928,"/size":16,"@id":"LsaICLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317688,"/size":204,"@id":"PerfpExceptionHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175936,"/size":16,"@id":"RegLoadKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336048,"/size":256,"@id":"WmipCountedUnicodeToCountedAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174912,"/size":16,"@id":"LsaICLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317672,"/size":48,"@id":"PerfpExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175920,"/size":16,"@id":"RegLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336032,"/size":256,"@id":"WmipCountedUnicodeToCountedAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114160,"/size":144,"@id":"__imp_load_CM_Locate_DevNodeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112439,"/size":12,"@id":"__imp_load_CloseDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113475,"/size":12,"@id":"__imp_load_CredReadDomainCredentialsA"}

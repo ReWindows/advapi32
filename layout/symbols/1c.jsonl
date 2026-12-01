@@ -1,9 +1,9 @@
 {"/rva":460728,"/size":0,"/vaddr":6442911672,"@id":"??_C@_1BC@FCJNIDNL@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$AA@"}
-{"/rva":173984,"/size":0,"/vaddr":6442624928,"@id":"CryptGetDefaultProviderA"}
-{"/rva":244224,"/size":32,"/vaddr":6442695168,"@id":"FlushTraceA"}
+{"/rva":173968,"/size":0,"/vaddr":6442624912,"@id":"CryptGetDefaultProviderA"}
+{"/rva":244208,"/size":32,"/vaddr":6442695152,"@id":"FlushTraceA"}
 {"/rva":108000,"/size":0,"/vaddr":6442558944,"@id":"LsaClose#1"}
 {"/rva":10540,"/size":112,"/vaddr":6442461484,"@id":"PerflibciIsLocalQueryFromHandle"}
-{"/rva":176160,"/size":16,"/vaddr":6442627104,"@id":"SetAclInformationStub"}
+{"/rva":176144,"/size":16,"/vaddr":6442627088,"@id":"SetAclInformationStub"}
 {"/rva":578380,"/size":0,"/vaddr":6443029324,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
 {"/rva":578520,"/size":0,"/vaddr":6443029464,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-1"}
 {"/rva":447176,"/size":0,"/vaddr":6442898120,"@id":"__imp_LocalUnlock"}

@@ -1,8 +1,9 @@
 {"/rva":458144,"/size":0,"/vaddr":6442909088,"@id":"??_C@_1FG@CGKNOKNN@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn@"}
 {"/rva":107840,"/size":0,"/vaddr":6442558784,"@id":"CryptVerifySignatureA"}
 {"/rva":91264,"/size":16,"/vaddr":6442542208,"@id":"DuplicateTokenStub"}
-{"/rva":175184,"/size":16,"/vaddr":6442626128,"@id":"LsaRemoveAccountRightsStub"}
-{"/rva":312880,"/size":888,"/vaddr":6442763824,"@id":"PerflibTimerFunction"}
+{"/procedure_size":28,"/rva":301678,"/size":28,"/vaddr":6442752622,"@id":"ElfClearEventLogFileA$filt$0"}
+{"/rva":175168,"/size":16,"/vaddr":6442626112,"@id":"LsaRemoveAccountRightsStub"}
+{"/rva":312864,"/size":888,"/vaddr":6442763808,"@id":"PerflibTimerFunction"}
 {"/rva":99952,"/size":16,"/vaddr":6442550896,"@id":"RegFlushKeyStub"}
 {"/rva":91056,"/size":0,"/vaddr":6442542000,"@id":"StartServiceCtrlDispatcherW"}
 {"/rva":618400,"/size":0,"/vaddr":6443069344,"@id":"WmipEventPumpState"}

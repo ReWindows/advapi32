@@ -3,12 +3,12 @@
 {"/rva":511136,"/size":0,"/vaddr":6442962080,"@id":"??_C@_1BE@EKOFFKD@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
 {"/rva":505840,"/size":0,"/vaddr":6442956784,"@id":"??_C@_1BG@MGFCBHLP@?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AA?5?$AAI?$AAD?$AA?$AA@"}
 {"/rva":514976,"/size":0,"/vaddr":6442965920,"@id":"??_C@_1HG@DJPIFFNN@?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo@"}
-{"/rva":229352,"/size":92,"/vaddr":6442680296,"@id":"?ResizeTempBuffer@@YAPEAGPEAGAEAKK@Z"}
-{"/rva":172208,"/size":0,"/vaddr":6442623152,"@id":"AdjustTokenGroups"}
-{"/rva":173360,"/size":16,"/vaddr":6442624304,"@id":"CredGetTargetInfoAStub"}
+{"/rva":229336,"/size":92,"/vaddr":6442680280,"@id":"?ResizeTempBuffer@@YAPEAGPEAGAEAKK@Z"}
+{"/rva":172192,"/size":0,"/vaddr":6442623136,"@id":"AdjustTokenGroups"}
+{"/rva":173344,"/size":16,"/vaddr":6442624288,"@id":"CredGetTargetInfoAStub"}
 {"/rva":109984,"/size":0,"/vaddr":6442560928,"@id":"CredReadW"}
-{"/rva":226256,"/size":0,"/vaddr":6442677200,"@id":"GetExplicitEntriesFromAclA"}
-{"/rva":268448,"/size":64,"/vaddr":6442719392,"@id":"NotifyChangeEventLog"}
+{"/rva":226240,"/size":0,"/vaddr":6442677184,"@id":"GetExplicitEntriesFromAclA"}
+{"/rva":268432,"/size":64,"/vaddr":6442719376,"@id":"NotifyChangeEventLog"}
 {"/rva":42080,"/size":396,"/vaddr":6442493024,"@id":"PerflibciQueryValue"}
 {"/rva":10652,"/size":96,"/vaddr":6442461596,"@id":"PerfpUpdateCounterIndices"}
 {"/rva":643312,"/size":0,"/vaddr":6443094256,"@id":"__imp_CryptEnumProvidersA"}

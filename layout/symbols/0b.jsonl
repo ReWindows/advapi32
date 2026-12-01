@@ -1,6 +1,7 @@
 {"/rva":513864,"/size":0,"/vaddr":6442964808,"@id":"??_C@_1BK@JKILGBNI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAt?$AAc?$AAp?$AA?$AA@"}
 {"/rva":566251,"/size":0,"/vaddr":6443017195,"@id":"I_ScQueryServiceConfig"}
 {"/rva":99984,"/size":0,"/vaddr":6442550928,"@id":"InitializeSid"}
+{"/procedure_size":79,"/rva":115073,"/size":79,"/vaddr":6442566017,"@id":"LsaGetUserName$fin$1"}
 {"/rva":108016,"/size":16,"/vaddr":6442558960,"@id":"LsaOpenPolicyStub"}
 {"/rva":106016,"/size":0,"/vaddr":6442556960,"@id":"MakeAbsoluteSD"}
 {"/rva":18944,"/size":116,"/vaddr":6442469888,"@id":"RegQueryInfoKeyAStub"}

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196208,"/size":52,"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194608,"/size":112,"@id":"GetManagedApplicationCategories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196192,"/size":52,"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194592,"/size":112,"@id":"GetManagedApplicationCategories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89904,"/size":16,"@id":"SetSecurityDescriptorOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176240,"/size":16,"@id":"SetServiceObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176224,"/size":16,"@id":"SetServiceObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321752,"/size":83,"@id":"WidenProcName"}

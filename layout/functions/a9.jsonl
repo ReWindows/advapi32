@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":256816,"/size":16,"@id":"?I_ScGetCurrentGroupStateW@@YAKPEAUSC_HANDLE__@@PEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256800,"/size":16,"@id":"?I_ScGetCurrentGroupStateW@@YAKPEAUSC_HANDLE__@@PEAGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87968,"/size":16,"@id":"CopySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286008,"/size":112,"@id":"GetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285992,"/size":112,"@id":"GetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99712,"/size":80,"@id":"GetNamedSecurityInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364704,"/size":32,"@id":"RegConn_nb_tcp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343240,"/size":108,"@id":"WmipMakeEventCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364688,"/size":32,"@id":"RegConn_nb_tcp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343224,"/size":108,"@id":"WmipMakeEventCallbacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113030,"/size":12,"@id":"__imp_load_LookupAccountSidLocalA"}

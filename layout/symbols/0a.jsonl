@@ -1,8 +1,9 @@
 {"/rva":456240,"/size":0,"/vaddr":6442907184,"@id":"??_C@_0CD@GMHHCECA@MsiProvideComponentFromDescripto@"}
 {"/rva":560807,"/size":0,"/vaddr":6443011751,"@id":"CreateTraceInstanceId"}
-{"/rva":173536,"/size":16,"/vaddr":6442624480,"@id":"CredProtectWStub"}
+{"/rva":173520,"/size":16,"/vaddr":6442624464,"@id":"CredProtectWStub"}
 {"/rva":99888,"/size":0,"/vaddr":6442550832,"@id":"GetKernelObjectSecurity"}
-{"/rva":258592,"/size":160,"/vaddr":6442709536,"@id":"GetServiceDisplayNameA"}
+{"/rva":258576,"/size":121,"/vaddr":6442709520,"@id":"GetServiceDisplayNameA"}
+{"/procedure_size":81,"/rva":178312,"/size":81,"/vaddr":6442629256,"@id":"ItCliUnregisterIdleTask$filt$0"}
 {"/rva":56752,"/size":224,"/vaddr":6442507696,"@id":"StringCbCopyExA"}
 {"/rva":449080,"/size":0,"/vaddr":6442900024,"@id":"__imp_AddAccessAllowedObjectAce"}
 {"/rva":643432,"/size":0,"/vaddr":6443094376,"@id":"__imp_CryptSetProviderExW"}

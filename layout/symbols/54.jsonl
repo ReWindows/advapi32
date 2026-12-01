@@ -2,11 +2,13 @@
 {"/rva":465904,"/size":0,"/vaddr":6442916848,"@id":"??_C@_1EO@OAMAPFNA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAt?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?9@"}
 {"/rva":514736,"/size":0,"/vaddr":6442965680,"@id":"??_C@_1FA@JLMFPFOH@?$AA?2?$AA?$HL?$AAF?$AAE?$AA1?$AA0?$AAD?$AA3?$AA9?$AAB?$AA?9?$AAA?$AA7?$AAF?$AA1?$AA?9?$AA4?$AA1?$AA2?$AAc?$AA?9?$AA8?$AA3?$AAB?$AAA?$AA?9?$AAD?$AA0?$AA0?$AA7?$AA8?$AA8@"}
 {"/rva":617352,"/size":0,"/vaddr":6443068296,"@id":"?pfnGetUserObjectInformationW@@3P6AHPEAXH0KPEAK@ZEA"}
-{"/rva":172128,"/size":0,"/vaddr":6442623072,"@id":"AddAccessDeniedAce"}
-{"/rva":172448,"/size":0,"/vaddr":6442623392,"@id":"ChangeServiceConfig2A"}
+{"/rva":172112,"/size":0,"/vaddr":6442623056,"@id":"AddAccessDeniedAce"}
+{"/rva":172432,"/size":0,"/vaddr":6442623376,"@id":"ChangeServiceConfig2A"}
 {"/rva":102332,"/size":132,"/vaddr":6442553276,"@id":"ElfAssertThreadPrivilege"}
-{"/rva":302320,"/size":224,"/vaddr":6442753264,"@id":"ElfOldestRecord"}
+{"/rva":302304,"/size":189,"/vaddr":6442753248,"@id":"ElfOldestRecord"}
 {"/rva":563991,"/size":0,"/vaddr":6443014935,"@id":"EventWriteTransfer"}
+{"/procedure_size":28,"/rva":180629,"/size":28,"/vaddr":6442631573,"@id":"LsaAddPrivilegesToAccount$filt$0"}
+{"/procedure_size":28,"/rva":190095,"/size":28,"/vaddr":6442641039,"@id":"LsaSetTrustedDomainInformation$filt$0"}
 {"/rva":617120,"/size":0,"/vaddr":6443068064,"@id":"MSChapChangePassword"}
 {"/rva":512288,"/size":0,"/vaddr":6442963232,"@id":"WPP_429d17c882313861b94c715afac9464c_Traceguids"}
 {"/rva":578620,"/size":0,"/vaddr":6443029564,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-private-l1-1-1"}

@@ -4,6 +4,7 @@
 {"@id":"GetEventLogInformation","symbol_ids":["GetEventLogInformation"]}
 {"@id":"LookupAccessMaskInTable","symbol_ids":["LookupAccessMaskInTable"]}
 {"@id":"LsaFreeMemory","symbol_ids":["LsaFreeMemory","LsaFreeMemoryStub"]}
+{"@id":"LsapFreePrivateHandle$filt$0","symbol_ids":["LsapFreePrivateHandle$filt$0"]}
 {"@id":"RegEnumValueA","symbol_ids":["RegEnumValueA","RegEnumValueAStub"]}
 {"@id":"SaferSetPolicyInformation","symbol_ids":["SaferSetPolicyInformation","SetInformationCodeAuthzPolicyW"]}
 {"@id":"__imp_load_CredReadByTokenHandle","symbol_ids":["__imp_load_CredReadByTokenHandle"]}

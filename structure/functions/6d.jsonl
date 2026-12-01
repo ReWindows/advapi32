@@ -4,6 +4,7 @@
 {"@id":"CredFindBestCredentialA","symbol_ids":["CredFindBestCredentialA","CredFindBestCredentialAStub"]}
 {"@id":"CredUnmarshalCredentialA","symbol_ids":["CredUnmarshalCredentialA","CredUnmarshalCredentialAStub"]}
 {"@id":"GetPerflibKeyValue","symbol_ids":["GetPerflibKeyValue"]}
+{"@id":"LsaQuerySecret_Old$filt$1","symbol_ids":["LsaQuerySecret_Old$filt$1"]}
 {"@id":"NewShutdownCallback","symbol_ids":["NewShutdownCallback"]}
 {"@id":"UnicodeToAnsi","symbol_ids":["UnicodeToAnsi"]}
 {"@id":"WmipCopyCountedString","symbol_ids":["WmipCopyCountedString"]}

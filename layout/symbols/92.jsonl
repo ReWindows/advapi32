@@ -2,10 +2,10 @@
 {"/rva":104128,"/size":488,"/vaddr":6442555072,"@id":"BuildSecurityDescriptorW"}
 {"/rva":38972,"/size":284,"/vaddr":6442489916,"@id":"CacheDomainAndDnsDomainSids"}
 {"/rva":19440,"/size":16,"/vaddr":6442470384,"@id":"CreateRestrictedTokenStub"}
-{"/rva":175072,"/size":0,"/vaddr":6442626016,"@id":"LsaLookupNames2#1"}
+{"/rva":175056,"/size":0,"/vaddr":6442626000,"@id":"LsaLookupNames2#1"}
 {"/rva":112224,"/size":16,"/vaddr":6442563168,"@id":"NotifyServiceStatusChangeW"}
 {"/rva":618248,"/size":0,"/vaddr":6443069192,"@id":"PerflibResourceTableLock"}
-{"/rva":308648,"/size":84,"/vaddr":6442759592,"@id":"WPP_SF_dD"}
+{"/rva":308632,"/size":84,"/vaddr":6442759576,"@id":"WPP_SF_dD"}
 {"/rva":447184,"/size":0,"/vaddr":6442898128,"@id":"__imp_GetComputerNameA"}
 {"/rva":448920,"/size":0,"/vaddr":6442899864,"@id":"__imp_SetPrivateObjectSecurity"}
 {"/rva":449512,"/size":0,"/vaddr":6442900456,"@id":"__imp_SetSecurityDescriptorOwner"}

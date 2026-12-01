@@ -1,6 +1,7 @@
 {"/rva":106240,"/size":0,"/vaddr":6442557184,"@id":"BuildTrusteeWithSidA"}
-{"/rva":173456,"/size":0,"/vaddr":6442624400,"@id":"CredMarshalCredentialW"}
+{"/rva":173440,"/size":0,"/vaddr":6442624384,"@id":"CredMarshalCredentialW"}
 {"/rva":566339,"/size":0,"/vaddr":6443017283,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/procedure_size":486,"/rva":380256,"/size":486,"/vaddr":6442831200,"@id":"LookupRedirectionNode"}
 {"/rva":508024,"/size":0,"/vaddr":6442958968,"@id":"MS_Software_Restriction_Policies_Provider"}
 {"/rva":573842,"/size":0,"/vaddr":6443024786,"@id":"RemoveTraceCallback"}
 {"/rva":614048,"/size":0,"/vaddr":6443064992,"@id":"WPP_MAIN_CB"}

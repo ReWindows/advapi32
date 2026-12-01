@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":225200,"/size":48,"@id":"BuildImpersonateExplicitAccessWithNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274464,"/size":128,"@id":"ConvertSDToStringSDRootDomainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306344,"/size":56,"@id":"ElfSetUseLegacyReportEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62592,"/size":400,"@id":"GetQueryType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225184,"/size":48,"@id":"BuildImpersonateExplicitAccessWithNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274448,"/size":128,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301884,"/size":28,"@id":"ElfClearEventLogFileW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306328,"/size":56,"@id":"ElfSetUseLegacyReportEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62592,"/size":324,"@id":"GetQueryType"}

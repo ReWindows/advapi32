@@ -1,6 +1,7 @@
 {"/rva":100512,"/size":0,"/vaddr":6442551456,"@id":"BuildExplicitAccessWithNameA"}
 {"/rva":91040,"/size":16,"/vaddr":6442541984,"@id":"CryptGenRandomStub"}
-{"/rva":181744,"/size":128,"/vaddr":6442632688,"@id":"LsaEnumeratePrivilegesOfAccount"}
+{"/rva":181728,"/size":89,"/vaddr":6442632672,"@id":"LsaEnumeratePrivilegesOfAccount"}
+{"/procedure_size":28,"/rva":182028,"/size":28,"/vaddr":6442632972,"@id":"LsaEnumerateTrustedDomains$filt$0"}
 {"/rva":87376,"/size":304,"/vaddr":6442538320,"@id":"RegQueryValueW"}
 {"/rva":576780,"/size":0,"/vaddr":6443027724,"@id":"SystemFunction034"}
 {"/rva":643808,"/size":0,"/vaddr":6443094752,"@id":"__imp_CredReadA"}

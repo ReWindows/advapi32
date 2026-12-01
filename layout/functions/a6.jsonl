@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19520,"/size":104,"@id":"CreateProcessWithTokenW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174016,"/size":16,"@id":"CryptGetProvParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310796,"/size":200,"@id":"PerfpSendNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248896,"/size":128,"@id":"RegCreateKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176224,"/size":16,"@id":"SetSecurityDescriptorRMControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174000,"/size":16,"@id":"CryptGetProvParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310780,"/size":200,"@id":"PerfpSendNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248880,"/size":128,"@id":"RegCreateKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176208,"/size":16,"@id":"SetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113307,"/size":12,"@id":"__imp_load_CredWriteDomainCredentialsA"}

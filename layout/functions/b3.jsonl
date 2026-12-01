@@ -1,7 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47504,"/size":1056,"@id":"CodeAuthzFullyQualifyFilename"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91808,"/size":48,"@id":"DeregisterEventSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174640,"/size":16,"@id":"LsaCreateSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185840,"/size":288,"@id":"LsaSetCAPs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305261,"/size":28,"@id":"ElfRegisterEventSourceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174624,"/size":16,"@id":"LsaCreateSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185824,"/size":213,"@id":"LsaSetCAPs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374424,"/size":28,"@id":"LsaSetSecret_Old$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91104,"/size":16,"@id":"OpenTraceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87856,"/size":16,"@id":"RegOpenKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112753,"/size":12,"@id":"__imp_load_BCryptDestroyKey"}

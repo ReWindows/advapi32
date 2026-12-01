@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":351488,"/size":132,"@id":"?WctGetComServerActivationInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@PEAU_WAITCHAIN_NODE_INFO@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272112,"/size":656,"@id":"AddConditionalAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351472,"/size":132,"@id":"?WctGetComServerActivationInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@PEAU_WAITCHAIN_NODE_INFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272096,"/size":656,"@id":"AddConditionalAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97008,"/size":400,"@id":"EnumerateTraceGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291288,"/size":40,"@id":"IsValueSizeFixed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346464,"/size":348,"@id":"WmipGetDevInstInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291272,"/size":40,"@id":"IsValueSizeFixed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180752,"/size":28,"@id":"LsaClearAuditLog$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322624,"/size":276,"@id":"PerflibciBuildPerfCounterBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346448,"/size":348,"@id":"WmipGetDevInstInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113752,"/size":12,"@id":"__imp_load_CredEncryptAndMarshalBinaryBlob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113223,"/size":12,"@id":"__imp_load_CredMarshalCredentialW"}

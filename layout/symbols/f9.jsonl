@@ -1,11 +1,11 @@
 {"/rva":514152,"/size":0,"/vaddr":6442965096,"@id":"??_C@_1BE@JDLPANCI@?$AAl?$AAo?$AAc?$AAa?$AAl?$AAh?$AAo?$AAs?$AAt?$AA?$AA@"}
 {"/rva":515504,"/size":0,"/vaddr":6442966448,"@id":"??_C@_1FM@HBIDDIMP@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2?$AA?$CK?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
-{"/rva":246176,"/size":112,"/vaddr":6442697120,"@id":"BaseRegCreateKey"}
+{"/rva":246160,"/size":112,"/vaddr":6442697104,"@id":"BaseRegCreateKey"}
 {"/rva":79712,"/size":704,"/vaddr":6442530656,"@id":"CodeAuthzLevelObjpLoadTable"}
 {"/rva":51424,"/size":640,"/vaddr":6442502368,"@id":"PerflibciGuidFromString"}
 {"/rva":618392,"/size":0,"/vaddr":6443069336,"@id":"PerfpCachedBinding"}
-{"/rva":249168,"/size":64,"/vaddr":6442700112,"@id":"RegOpenKeyTransactedA"}
-{"/rva":244304,"/size":32,"/vaddr":6442695248,"@id":"StopTraceA"}
+{"/rva":249152,"/size":64,"/vaddr":6442700096,"@id":"RegOpenKeyTransactedA"}
+{"/rva":244288,"/size":32,"/vaddr":6442695232,"@id":"StopTraceA"}
 {"/rva":643864,"/size":0,"/vaddr":6443094808,"@id":"__imp_CredFree"}
 {"/rva":643952,"/size":0,"/vaddr":6443094896,"@id":"__imp_CredpEncodeSecret"}
 {"/rva":643192,"/size":0,"/vaddr":6443094136,"@id":"__imp_CryptHashData"}

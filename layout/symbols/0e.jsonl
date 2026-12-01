@@ -1,9 +1,10 @@
 {"/rva":503452,"/size":0,"/vaddr":6442954396,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX?$AA?$AA@"}
 {"/rva":91088,"/size":16,"/vaddr":6442542032,"@id":"CloseTraceStub"}
 {"/rva":99712,"/size":80,"/vaddr":6442550656,"@id":"GetNamedSecurityInfoWStub"}
-{"/rva":174688,"/size":16,"/vaddr":6442625632,"@id":"LsaEnumerateAccountsWithUserRightStub"}
-{"/rva":50048,"/size":992,"/vaddr":6442500992,"@id":"SaferpLogResultsToFile"}
-{"/rva":236128,"/size":784,"/vaddr":6442687072,"@id":"SetNamedSecurityInfoExW"}
+{"/procedure_size":28,"/rva":258857,"/size":28,"/vaddr":6442709801,"@id":"GetServiceKeyNameA$filt$0"}
+{"/rva":174672,"/size":16,"/vaddr":6442625616,"@id":"LsaEnumerateAccountsWithUserRightStub"}
+{"/rva":50048,"/size":256,"/vaddr":6442500992,"@id":"SaferpLogResultsToFile"}
+{"/rva":236112,"/size":784,"/vaddr":6442687056,"@id":"SetNamedSecurityInfoExW"}
 {"/rva":602176,"/size":0,"/vaddr":6443053120,"@id":"WPP_GLOBAL_Control"}
 {"/rva":47168,"/size":192,"/vaddr":6442498112,"@id":"__CodeAuthzpCheckIdentityPathRules"}
 {"/rva":644128,"/size":0,"/vaddr":6443095072,"@id":"__imp_BCryptDestroyHash"}

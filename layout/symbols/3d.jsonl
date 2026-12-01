@@ -1,10 +1,11 @@
 {"/rva":458248,"/size":0,"/vaddr":6442909192,"@id":"??_C@_1BA@ICOLHCKI@?$AA?2?$AAH?$AAa?$AAs?$AAh?$AAe?$AAs?$AA?$AA@"}
-{"/rva":358008,"/size":240,"/vaddr":6442808952,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
-{"/rva":244256,"/size":32,"/vaddr":6442695200,"@id":"FlushTraceW"}
+{"/rva":357992,"/size":240,"/vaddr":6442808936,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
+{"/rva":244240,"/size":32,"/vaddr":6442695184,"@id":"FlushTraceW"}
+{"/procedure_size":28,"/rva":186646,"/size":28,"/vaddr":6442637590,"@id":"LsaSetInformationTrustedDomain$filt$1"}
 {"/rva":89496,"/size":88,"/vaddr":6442540440,"@id":"PerflibciRotateLeft"}
-{"/rva":175664,"/size":16,"/vaddr":6442626608,"@id":"QueryServiceDynamicInformationStub"}
+{"/rva":175648,"/size":16,"/vaddr":6442626592,"@id":"QueryServiceDynamicInformationStub"}
 {"/rva":89936,"/size":8,"/vaddr":6442540880,"@id":"RegisterIdleTask"}
-{"/rva":259760,"/size":16,"/vaddr":6442710704,"@id":"SVCCTL_HANDLEA_bind"}
+{"/rva":259744,"/size":16,"/vaddr":6442710688,"@id":"SVCCTL_HANDLEA_bind"}
 {"/rva":643504,"/size":0,"/vaddr":6443094448,"@id":"__imp_CloseWindowStation"}
 {"/rva":451200,"/size":0,"/vaddr":6442902144,"@id":"__imp_RtlAdjustPrivilege"}
 {"/rva":112306,"/size":0,"/vaddr":6442563250,"@id":"__tailMerge_USER32_dll"}
