@@ -1,2 +1,13 @@
-{"/rva":42596,"/size":0,"/vaddr":6442493540,"@id":"FlushTraceW"}
-{"/rva":66160,"/size":0,"/vaddr":6442517104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":464992,"/size":0,"/vaddr":6442915936,"@id":"??_C@_1BA@ICOLHCKI@?$AA?2?$AAH?$AAa?$AAs?$AAh?$AAe?$AAs?$AA?$AA@"}
+{"/rva":369872,"/size":244,"/vaddr":6442820816,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
+{"/rva":258848,"/size":32,"/vaddr":6442709792,"@id":"FlushTraceW"}
+{"/procedure_size":28,"/rva":201798,"/size":28,"/vaddr":6442652742,"@id":"LsaSetInformationTrustedDomain$filt$1"}
+{"/rva":24180,"/size":88,"/vaddr":6442475124,"@id":"PerflibciRotateLeft"}
+{"/rva":190848,"/size":16,"/vaddr":6442641792,"@id":"QueryServiceDynamicInformationStub"}
+{"/rva":108848,"/size":12,"/vaddr":6442559792,"@id":"RegisterIdleTask"}
+{"/rva":274624,"/size":16,"/vaddr":6442725568,"@id":"SVCCTL_HANDLEA_bind"}
+{"/rva":647600,"/size":0,"/vaddr":6443098544,"@id":"__imp_CloseWindowStation"}
+{"/rva":458968,"/size":0,"/vaddr":6442909912,"@id":"__imp_RtlAdjustPrivilege"}
+{"/rva":127184,"/size":128,"/vaddr":6442578128,"@id":"__tailMerge_USER32_dll"}
+{"/rva":614296,"/size":0,"/vaddr":6443065240,"@id":"dwExtCtrOpenProcWaitMs"}
+{"/rva":550312,"/size":0,"/vaddr":6443001256,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}

@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9088,"/size":16,"@id":"SetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28172,"/size":332,"@id":"CodeAuthzpImmediateReloadCacheTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189600,"/size":16,"@id":"GetServiceDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287468,"/size":1060,"@id":"SddlpGetRootDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125984,"/size":32,"@id":"__imp_load_CryptDuplicateHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126272,"/size":32,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}

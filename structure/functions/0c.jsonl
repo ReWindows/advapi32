@@ -1,1 +1,4 @@
-{"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_0_dll","symbol_ids":["__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_0_dll"]}
+{"@id":"CredGetSessionTypes","symbol_ids":["CredGetSessionTypes","CredGetSessionTypesStub"]}
+{"@id":"CryptEnumProvidersW","symbol_ids":["CryptEnumProvidersW","CryptEnumProvidersWStub"]}
+{"@id":"LsaSetSecret","symbol_ids":["LsaSetSecret","LsaSetSecretStub"]}
+{"@id":"RegQueryInfoKeyW","symbol_ids":["RegQueryInfoKeyW","RegQueryInfoKeyWStub"]}
