@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":198064,"/size":16,"@id":"CredBackupCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122304,"/size":16,"@id":"CryptGetKeyParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189680,"/size":368,"@id":"LookupPrivilegeDisplayNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73384,"/size":496,"@id":"PerflibCheckPerfFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9680,"/size":80,"@id":"RegEnumKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200704,"/size":16,"@id":"RegGetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359164,"/size":196,"@id":"StringCchCatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197664,"/size":16,"@id":"CredBackupCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122512,"/size":16,"@id":"CryptGetKeyParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189280,"/size":368,"@id":"LookupPrivilegeDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73352,"/size":496,"@id":"PerflibCheckPerfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9648,"/size":80,"@id":"RegEnumKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200304,"/size":16,"@id":"RegGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358796,"/size":196,"@id":"StringCchCatA"}

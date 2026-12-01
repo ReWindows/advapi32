@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23468,"/size":328,"@id":"CodeAuthzPol_GetInfoRegistry_MachineDword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308336,"/size":144,"@id":"ConvertSDToStringSDDomainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118176,"/size":16,"@id":"CryptGenKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294896,"/size":112,"@id":"RegOverridePredefKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301312,"/size":384,"@id":"RegSaveKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249024,"/size":32,"@id":"SaferpGenericTableFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231604,"/size":184,"@id":"__CodeAuthzpFetchIdentsForLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23436,"/size":328,"@id":"CodeAuthzPol_GetInfoRegistry_MachineDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307968,"/size":144,"@id":"ConvertSDToStringSDDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118384,"/size":16,"@id":"CryptGenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294496,"/size":112,"@id":"RegOverridePredefKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300944,"/size":384,"@id":"RegSaveKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248624,"/size":32,"@id":"SaferpGenericTableFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231204,"/size":184,"@id":"__CodeAuthzpFetchIdentsForLevel"}

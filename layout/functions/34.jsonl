@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":269144,"/size":764,"@id":"?ConvertAListAToNamedBasedW@@YAKPEAU_ACTRL_ALISTA@@AEAVCSList@@HPEAPEAU_ACTRL_ALISTW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197600,"/size":16,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198496,"/size":16,"@id":"CredRestoreCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190848,"/size":352,"@id":"ObjectOpenAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268744,"/size":764,"@id":"?ConvertAListAToNamedBasedW@@YAKPEAU_ACTRL_ALISTA@@AEAVCSList@@HPEAPEAU_ACTRL_ALISTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197200,"/size":16,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198096,"/size":16,"@id":"CredRestoreCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190448,"/size":352,"@id":"ObjectOpenAuditAlarmA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93968,"/size":16,"@id":"RegOpenKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28404,"/size":368,"@id":"SaferpPol_GetInfoCommon_DefaultLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127600,"/size":32,"@id":"__imp_load_CredReadW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125376,"/size":32,"@id":"__imp_load_CryptCATAdminReleaseContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129232,"/size":20,"@id":"__imp_load_SetEntriesInAclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28372,"/size":368,"@id":"SaferpPol_GetInfoCommon_DefaultLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127808,"/size":32,"@id":"__imp_load_CredReadW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125584,"/size":32,"@id":"__imp_load_CryptCATAdminReleaseContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129440,"/size":20,"@id":"__imp_load_SetEntriesInAclW"}
