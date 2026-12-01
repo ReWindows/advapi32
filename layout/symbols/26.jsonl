@@ -2,9 +2,8 @@
 {"/rva":503332,"/size":0,"/vaddr":6442954276,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW?$AA?$AA@"}
 {"/rva":457228,"/size":0,"/vaddr":6442908172,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA?$AA?$AA@"}
 {"/rva":507816,"/size":0,"/vaddr":6442958760,"@id":"??_C@_1BE@JFNOEEFJ@?$AAU?$AAn?$AAt?$AAr?$AAu?$AAs?$AAt?$AAe?$AAd?$AA?$AA@"}
-{"/procedure_size":28,"/rva":179996,"/size":28,"/vaddr":6442630940,"@id":"AuditpQueryGlobalSacl$filt$0"}
 {"/rva":17536,"/size":16,"/vaddr":6442468480,"@id":"EnableTraceEx2Stub"}
-{"/rva":187136,"/size":84,"/vaddr":6442638080,"@id":"LsaSetSystemAccessAccount"}
+{"/rva":187136,"/size":112,"/vaddr":6442638080,"@id":"LsaSetSystemAccessAccount"}
 {"/rva":268512,"/size":224,"/vaddr":6442719456,"@id":"OpenBackupEventLogA"}
 {"/rva":326488,"/size":156,"/vaddr":6442777432,"@id":"PerfpConvertToCounterSet"}
 {"/rva":207888,"/size":300,"/vaddr":6442658832,"@id":"SaferpLoadV2"}

@@ -1,12 +1,10 @@
 {"/rva":197096,"/size":312,"/vaddr":6442648040,"@id":"?Bind@@YAKXZ"}
 {"/rva":105292,"/size":156,"/vaddr":6442556236,"@id":"AccProvpGetProviderCapabilities"}
 {"/rva":84496,"/size":16,"/vaddr":6442535440,"@id":"EtwDllInitialize"}
-{"/procedure_size":28,"/rva":115180,"/size":28,"/vaddr":6442566124,"@id":"LsaQueryInformationPolicy$filt$0"}
 {"/rva":363872,"/size":96,"/vaddr":6442814816,"@id":"NewAbortShutdownCallback"}
 {"/rva":4112,"/size":8,"/vaddr":6442455056,"@id":"PerfAddCounters"}
 {"/rva":364640,"/size":32,"/vaddr":6442815584,"@id":"RegConn_nb_ipx"}
 {"/rva":576424,"/size":0,"/vaddr":6443027368,"@id":"SystemFunction026"}
-{"/procedure_size":28,"/rva":259927,"/size":28,"/vaddr":6442710871,"@id":"UnlockServiceDatabase$filt$0"}
 {"/rva":99536,"/size":96,"/vaddr":6442550480,"@id":"WmiCloseBlock"}
 {"/rva":449608,"/size":0,"/vaddr":6442900552,"@id":"__imp_MakeAbsoluteSD2"}
 {"/rva":451176,"/size":0,"/vaddr":6442902120,"@id":"__imp_RtlGetDaclSecurityDescriptor"}

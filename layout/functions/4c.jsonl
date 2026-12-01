@@ -1,10 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":230064,"/size":112,"@id":"CancelOverlappedAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271424,"/size":352,"@id":"LogonUserCommonA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374019,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370132,"/size":252,"@id":"LsapCreateBindingHandleForLookup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364736,"/size":16,"@id":"RegConn_np"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317452,"/size":156,"@id":"WPP_SF_dZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320224,"/size":156,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320224,"/size":464,"@id":"_TlgWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114079,"/size":12,"@id":"__imp_load_SetSecurityInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110160,"/size":372,"@id":"__report_gsfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364772,"/size":96,"@id":"wRegConn_Netbios"}

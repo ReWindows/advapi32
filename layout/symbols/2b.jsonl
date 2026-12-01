@@ -7,7 +7,6 @@
 {"/rva":174064,"/size":0,"/vaddr":6442625008,"@id":"CryptSetProvParam"}
 {"/rva":291328,"/size":1960,"/vaddr":6442742272,"@id":"LocalGetConditionForString"}
 {"/rva":174672,"/size":0,"/vaddr":6442625616,"@id":"LsaEnumerateAccountRights#1"}
-{"/procedure_size":28,"/rva":188578,"/size":28,"/vaddr":6442639522,"@id":"LsaQueryForestTrustInformation$filt$0"}
 {"/rva":447112,"/size":0,"/vaddr":6442898056,"@id":"__imp_GetModuleFileNameW"}
 {"/rva":449680,"/size":0,"/vaddr":6442900624,"@id":"__imp_GetServiceKeyNameW"}
 {"/rva":450184,"/size":0,"/vaddr":6442901128,"@id":"__imp_iswctype"}

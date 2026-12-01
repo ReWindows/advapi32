@@ -3,7 +3,7 @@
 {"/rva":228224,"/size":0,"/vaddr":6442679168,"@id":"BuildImpersonateTrusteeA"}
 {"/rva":86000,"/size":0,"/vaddr":6442536944,"@id":"CloseCodeAuthzLevel"}
 {"/rva":89648,"/size":0,"/vaddr":6442540592,"@id":"DeleteAce"}
-{"/rva":183024,"/size":85,"/vaddr":6442633968,"@id":"LsaGetSystemAccessAccount"}
+{"/rva":183024,"/size":128,"/vaddr":6442633968,"@id":"LsaGetSystemAccessAccount"}
 {"/rva":178560,"/size":16,"/vaddr":6442629504,"@id":"ProcessIdleTasksW"}
 {"/rva":88880,"/size":32,"/vaddr":6442539824,"@id":"SaferpGenericTableAllocate"}
 {"/rva":59280,"/size":128,"/vaddr":6442510224,"@id":"StringCchCopyW"}

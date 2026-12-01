@@ -6,7 +6,7 @@
 {"/rva":77584,"/size":1196,"/vaddr":6442528528,"@id":"CodeAuthzpInvertAndAddSids"}
 {"/rva":173264,"/size":16,"/vaddr":6442624208,"@id":"CredEnumerateAStub"}
 {"/rva":173328,"/size":0,"/vaddr":6442624272,"@id":"CredFree"}
-{"/rva":302544,"/size":269,"/vaddr":6442753488,"@id":"ElfOpenBackupEventLogA"}
+{"/rva":302544,"/size":304,"/vaddr":6442753488,"@id":"ElfOpenBackupEventLogA"}
 {"/rva":174256,"/size":0,"/vaddr":6442625200,"@id":"EventAccessQuery"}
 {"/rva":231888,"/size":608,"/vaddr":6442682832,"@id":"GetNamedSecurityInfoExA"}
 {"/rva":174384,"/size":0,"/vaddr":6442625328,"@id":"GetSidIdentifierAuthority"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358988,"/size":536,"@id":"?WctIsSocketRestorable@@YAKPEAU_WCT_CLIENT_HANDLE@@_KPEAHHKPEAGPEAT_SOCKADDR_INET@@4@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171696,"/size":176,"@id":"AccessCheckByTypeResultListAndAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15048,"/size":532,"@id":"BaseRegGetKeySemantics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181872,"/size":172,"@id":"LsaEnumerateTrustedDomains"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181872,"/size":208,"@id":"LsaEnumerateTrustedDomains"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377500,"/size":44,"@id":"LsapCrClearValueToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28592,"/size":1584,"@id":"PerflibciLocalQueryCounterSetRegInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255424,"/size":352,"@id":"RegSetValueW"}

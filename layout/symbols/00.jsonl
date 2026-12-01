@@ -3,7 +3,6 @@
 {"/rva":172352,"/size":0,"/vaddr":6442623296,"@id":"AuditQueryGlobalSaclW"}
 {"/rva":225200,"/size":48,"/vaddr":6442676144,"@id":"BuildImpersonateExplicitAccessWithNameW"}
 {"/rva":228288,"/size":80,"/vaddr":6442679232,"@id":"BuildTrusteeWithObjectsAndNameW"}
-{"/procedure_size":249,"/rva":320760,"/size":249,"/vaddr":6442771704,"@id":"GetAccountName"}
 {"/rva":569045,"/size":0,"/vaddr":6443019989,"@id":"MD4Final"}
 {"/rva":570519,"/size":0,"/vaddr":6443021463,"@id":"PerfIncrementULongLongCounterValue"}
 {"/rva":111872,"/size":16,"/vaddr":6442562816,"@id":"QueryAllTracesA"}

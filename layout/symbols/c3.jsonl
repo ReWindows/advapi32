@@ -3,9 +3,6 @@
 {"/rva":458744,"/size":0,"/vaddr":6442909688,"@id":"DLLValue"}
 {"/rva":225696,"/size":128,"/vaddr":6442676640,"@id":"GetAuditedPermissionsFromAclA"}
 {"/rva":458584,"/size":0,"/vaddr":6442909528,"@id":"LastCounter"}
-{"/procedure_size":28,"/rva":189114,"/size":28,"/vaddr":6442640058,"@id":"LsaSetDomainInformationPolicy$filt$0"}
-{"/procedure_size":28,"/rva":189842,"/size":28,"/vaddr":6442640786,"@id":"LsaSetTrustedDomainInfoByName$filt$0"}
-{"/procedure_size":28,"/rva":116065,"/size":28,"/vaddr":6442567009,"@id":"NotifyBootConfigStatus$filt$0"}
 {"/rva":570706,"/size":0,"/vaddr":6443021650,"@id":"PerfQueryInstance"}
 {"/rva":175904,"/size":0,"/vaddr":6442626848,"@id":"RegLoadAppKeyA"}
 {"/rva":87792,"/size":16,"/vaddr":6442538736,"@id":"RegSetValueExWStub"}

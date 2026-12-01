@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89680,"/size":16,"@id":"AdjustTokenPrivileges"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361156,"/size":132,"@id":"BaseRegCloseKeyInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174416,"/size":16,"@id":"I_ScSetServiceBitsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188848,"/size":111,"@id":"LsaQueryTrustedDomainInfoByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188848,"/size":160,"@id":"LsaQueryTrustedDomainInfoByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11136,"/size":1060,"@id":"PerflibciLocalEnumerateCounterSetInstances"}

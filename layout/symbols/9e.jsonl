@@ -4,7 +4,7 @@
 {"/rva":362776,"/size":456,"/vaddr":6442813720,"@id":"BaseRegQueryAndMergeValues"}
 {"/rva":618472,"/size":0,"/vaddr":6443069416,"@id":"FnSamConnect"}
 {"/rva":100016,"/size":16,"/vaddr":6442550960,"@id":"GetAclInformationStub"}
-{"/rva":187728,"/size":85,"/vaddr":6442638672,"@id":"LsaDeleteTrustedDomain"}
+{"/rva":187728,"/size":128,"/vaddr":6442638672,"@id":"LsaDeleteTrustedDomain"}
 {"/rva":283012,"/size":348,"/vaddr":6442733956,"@id":"SddlAddScopedPolicyIDAce"}
 {"/rva":316692,"/size":144,"/vaddr":6442767636,"@id":"WPP_SF_Zd"}
 {"/rva":202308,"/size":1012,"/vaddr":6442653252,"@id":"__CodeAuthzpGetAuthzLevelInfo"}

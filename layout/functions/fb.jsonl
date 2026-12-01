@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173520,"/size":16,"@id":"CredProtectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107968,"/size":16,"@id":"GetSecurityDescriptorLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370792,"/size":420,"@id":"LsapLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59408,"/size":1300,"@id":"PerfGetNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59408,"/size":1884,"@id":"PerfGetNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313768,"/size":436,"@id":"PerfpCheckErrorTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310996,"/size":372,"@id":"PerfpSendStateLessNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249888,"/size":288,"@id":"RemoteRegEnumValueWrapper"}

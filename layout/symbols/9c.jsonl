@@ -4,7 +4,7 @@
 {"/rva":172704,"/size":16,"/vaddr":6442623648,"@id":"ControlServiceExAStub"}
 {"/rva":101808,"/size":460,"/vaddr":6442552752,"@id":"ElfOpenEventLogW"}
 {"/rva":87760,"/size":0,"/vaddr":6442538704,"@id":"GetSidSubAuthority"}
-{"/rva":365172,"/size":103,"/vaddr":6442816116,"@id":"LsaDelete"}
+{"/rva":365172,"/size":132,"/vaddr":6442816116,"@id":"LsaDelete"}
 {"/rva":375340,"/size":300,"/vaddr":6442826284,"@id":"LsapDuplicateSecretName"}
 {"/rva":571049,"/size":0,"/vaddr":6443021993,"@id":"PerfSetULongCounterValue"}
 {"/rva":176144,"/size":0,"/vaddr":6442627088,"@id":"RegisterServiceCtrlHandlerExA"}

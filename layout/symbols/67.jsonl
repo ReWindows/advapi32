@@ -3,7 +3,7 @@
 {"/rva":90560,"/size":0,"/vaddr":6442541504,"@id":"CryptVerifySignatureW"}
 {"/rva":362160,"/size":372,"/vaddr":6442813104,"@id":"ExtractClassKey"}
 {"/rva":103016,"/size":748,"/vaddr":6442553960,"@id":"L32pNotifyMpr"}
-{"/rva":188320,"/size":114,"/vaddr":6442639264,"@id":"LsaQueryDomainInformationPolicy"}
+{"/rva":188320,"/size":160,"/vaddr":6442639264,"@id":"LsaQueryDomainInformationPolicy"}
 {"/rva":26216,"/size":56,"/vaddr":6442477160,"@id":"PerflibciHeapReAlloc"}
 {"/rva":175696,"/size":16,"/vaddr":6442626640,"@id":"RegCopyTreeWStub"}
 {"/rva":91168,"/size":16,"/vaddr":6442542112,"@id":"RegisterServiceCtrlHandlerWStub"}

@@ -4,7 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173296,"/size":16,"@id":"CredFindBestCredentialA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173632,"/size":16,"@id":"CredUnmarshalCredentialA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25836,"/size":340,"@id":"GetPerflibKeyValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373407,"/size":28,"@id":"LsaQuerySecret_Old$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363968,"/size":128,"@id":"NewShutdownCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348588,"/size":132,"@id":"UnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339196,"/size":96,"@id":"WmipCopyCountedString"}

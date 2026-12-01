@@ -5,7 +5,7 @@
 {"/rva":283800,"/size":216,"/vaddr":6442734744,"@id":"AppendCondition"}
 {"/rva":172752,"/size":16,"/vaddr":6442623696,"@id":"ConvertToAutoInheritPrivateObjectSecurityStub"}
 {"/rva":107808,"/size":0,"/vaddr":6442558752,"@id":"CryptEncrypt"}
-{"/rva":301264,"/size":215,"/vaddr":6442752208,"@id":"ElfChangeNotify"}
+{"/rva":301264,"/size":256,"/vaddr":6442752208,"@id":"ElfChangeNotify"}
 {"/rva":174272,"/size":0,"/vaddr":6442625216,"@id":"EventAccessRemove"}
 {"/rva":100016,"/size":0,"/vaddr":6442550960,"@id":"GetAclInformation"}
 {"/rva":103764,"/size":76,"/vaddr":6442554708,"@id":"GetUshortStringSize"}

@@ -4,7 +4,7 @@
 {"/rva":618496,"/size":0,"/vaddr":6443069440,"@id":"FnSamiChangePasswordUser"}
 {"/rva":88912,"/size":0,"/vaddr":6442539856,"@id":"FreeSid"}
 {"/rva":87744,"/size":16,"/vaddr":6442538688,"@id":"GetSidSubAuthorityCountStub"}
-{"/rva":184224,"/size":209,"/vaddr":6442635168,"@id":"LsaOpenAccount"}
+{"/rva":184224,"/size":256,"/vaddr":6442635168,"@id":"LsaOpenAccount"}
 {"/rva":175888,"/size":16,"/vaddr":6442626832,"@id":"RegGetValueAStub"}
 {"/rva":176016,"/size":16,"/vaddr":6442626960,"@id":"RegRestoreKeyAStub"}
 {"/rva":357760,"/size":192,"/vaddr":6442808704,"@id":"RegisterWaitChainCOMCallback"}

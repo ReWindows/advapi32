@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":173808,"/size":16,"@id":"CredpDecodeCredential"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168480,"/size":128,"@id":"DecryptFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280872,"/size":52,"@id":"LocalConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182080,"/size":265,"@id":"LsaGetAppliedCAPIDs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188480,"/size":98,"@id":"LsaQueryForestTrustInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327864,"/size":132,"@id":"RtlStringCbCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182080,"/size":352,"@id":"LsaGetAppliedCAPIDs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188480,"/size":144,"@id":"LsaQueryForestTrustInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327864,"/size":208,"@id":"RtlStringCbCatW"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":168928,"/size":112,"@id":"EncryptFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96992,"/size":16,"@id":"FreeEncryptedFileMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89944,"/size":296,"@id":"ItCliRegisterIdleTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373672,"/size":319,"@id":"LsaRetrievePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373672,"/size":376,"@id":"LsaRetrievePrivateData_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376204,"/size":136,"@id":"LsapStorePrivateData2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176080,"/size":16,"@id":"RegSetKeyValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219140,"/size":176,"@id":"SaferpLoadUnicodeResourceString"}

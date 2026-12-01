@@ -3,7 +3,6 @@
 {"/rva":172368,"/size":0,"/vaddr":6442623312,"@id":"AuditQuerySecurity"}
 {"/rva":228592,"/size":0,"/vaddr":6442679536,"@id":"GetTrusteeNameA"}
 {"/rva":35456,"/size":872,"/vaddr":6442486400,"@id":"InitializeSidLookupTable"}
-{"/procedure_size":28,"/rva":181488,"/size":28,"/vaddr":6442632432,"@id":"LsaEnumerateAccounts$filt$0"}
 {"/rva":107984,"/size":0,"/vaddr":6442558928,"@id":"LsaQueryInformationPolicy#1"}
 {"/rva":90592,"/size":144,"/vaddr":6442541536,"@id":"PerfRegCloseKey"}
 {"/rva":249024,"/size":144,"/vaddr":6442699968,"@id":"RegCreateKeyTransactedA"}

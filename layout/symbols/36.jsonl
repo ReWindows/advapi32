@@ -2,9 +2,8 @@
 {"/rva":225200,"/size":0,"/vaddr":6442676144,"@id":"BuildImpersonateExplicitAccessWithNameA"}
 {"/rva":274464,"/size":128,"/vaddr":6442725408,"@id":"ConvertSDToStringSDRootDomainW"}
 {"/rva":173392,"/size":16,"/vaddr":6442624336,"@id":"CredIsMarshaledCredentialWStub"}
-{"/procedure_size":28,"/rva":301900,"/size":28,"/vaddr":6442752844,"@id":"ElfClearEventLogFileW$filt$0"}
 {"/rva":306344,"/size":56,"/vaddr":6442757288,"@id":"ElfSetUseLegacyReportEvent"}
-{"/rva":62592,"/size":324,"/vaddr":6442513536,"@id":"GetQueryType"}
+{"/rva":62592,"/size":400,"/vaddr":6442513536,"@id":"GetQueryType"}
 {"/rva":85984,"/size":16,"/vaddr":6442536928,"@id":"RegQueryValueExWStub"}
 {"/rva":505008,"/size":0,"/vaddr":6442955952,"@id":"_TraceLoggingMetadata"}
 {"/rva":578760,"/size":0,"/vaddr":6443029704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-audit-l1-1-1"}

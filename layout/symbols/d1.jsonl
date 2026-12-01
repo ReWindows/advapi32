@@ -3,9 +3,8 @@
 {"/rva":351048,"/size":440,"/vaddr":6442801992,"@id":"?WctGetCOMServerInfo@@YAXPEAU_WCT_CLIENT_HANDLE@@PEAU_SYSTEM_PROCESS_INFORMATION@@PEAK2@Z"}
 {"/rva":619800,"/size":0,"/vaddr":6443070744,"@id":"?g_WSAStartup@@3P6AHGPEAUWSAData@@@ZEA"}
 {"/rva":228256,"/size":0,"/vaddr":6442679200,"@id":"BuildTrusteeWithNameA"}
-{"/rva":69616,"/size":716,"/vaddr":6442520560,"@id":"GetCurrentHwProfileW"}
+{"/rva":69616,"/size":928,"/vaddr":6442520560,"@id":"GetCurrentHwProfileW"}
 {"/rva":32192,"/size":1072,"/vaddr":6442483136,"@id":"LocalConvertStringSDToSD_Rev1"}
-{"/procedure_size":28,"/rva":115244,"/size":28,"/vaddr":6442566188,"@id":"LsaClose$filt$0"}
 {"/rva":13728,"/size":232,"/vaddr":6442464672,"@id":"PerfQueryCounterSetRegistrationInfo"}
 {"/rva":90432,"/size":16,"/vaddr":6442541376,"@id":"RegGetValueWStub"}
 {"/rva":315120,"/size":720,"/vaddr":6442766064,"@id":"StartPerflibFunctionTimer"}

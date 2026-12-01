@@ -2,7 +2,6 @@
 {"/rva":619832,"/size":0,"/vaddr":6443070776,"@id":"?g_getsockopt@@3P6AH_KHHPEADPEAH@ZEA"}
 {"/rva":172288,"/size":16,"/vaddr":6442623232,"@id":"AuditEnumeratePerUserPolicyStub"}
 {"/rva":174480,"/size":16,"/vaddr":6442625424,"@id":"IsTokenRestrictedStub"}
-{"/procedure_size":28,"/rva":185267,"/size":28,"/vaddr":6442636211,"@id":"LsaQueryCAPs$filt$0"}
 {"/rva":265664,"/size":144,"/vaddr":6442716608,"@id":"ObjectCloseAuditAlarmA"}
 {"/rva":86608,"/size":224,"/vaddr":6442537552,"@id":"PLSAPR_SERVER_NAME_bind"}
 {"/rva":86832,"/size":80,"/vaddr":6442537776,"@id":"RegEnumValueWStub"}

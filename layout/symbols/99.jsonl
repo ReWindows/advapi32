@@ -6,7 +6,6 @@
 {"/rva":174176,"/size":0,"/vaddr":6442625120,"@id":"EnumDependentServicesW"}
 {"/rva":174368,"/size":16,"/vaddr":6442625312,"@id":"GetServiceKeyNameWStub"}
 {"/rva":106016,"/size":112,"/vaddr":6442556960,"@id":"MakeAbsoluteSDStub"}
-{"/procedure_size":43,"/rva":115463,"/size":43,"/vaddr":6442566407,"@id":"OpenExtObjectLibrary$filt$0"}
 {"/rva":114768,"/size":0,"/vaddr":6442565712,"@id":"__guard_ss_verify_failure_rdx"}
 {"/rva":447568,"/size":0,"/vaddr":6442898512,"@id":"__imp_RegDeleteKeyExInternalW"}
 {"/rva":450960,"/size":0,"/vaddr":6442901904,"@id":"__imp_RtlInitAnsiStringEx"}

@@ -8,7 +8,7 @@
 {"/rva":174288,"/size":16,"/vaddr":6442625232,"@id":"FindFirstFreeAceStub"}
 {"/rva":96992,"/size":0,"/vaddr":6442547936,"@id":"FreeEncryptedFileMetadata"}
 {"/rva":89944,"/size":296,"/vaddr":6442540888,"@id":"ItCliRegisterIdleTask"}
-{"/rva":373672,"/size":319,"/vaddr":6442824616,"@id":"LsaRetrievePrivateData_Old"}
+{"/rva":373672,"/size":376,"/vaddr":6442824616,"@id":"LsaRetrievePrivateData_Old"}
 {"/rva":376204,"/size":136,"/vaddr":6442827148,"@id":"LsapStorePrivateData2"}
 {"/rva":459152,"/size":0,"/vaddr":6442910096,"@id":"OLD_STRING"}
 {"/rva":176080,"/size":0,"/vaddr":6442627024,"@id":"RegSetKeyValueA"}

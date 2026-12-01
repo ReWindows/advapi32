@@ -4,7 +4,7 @@
 {"/rva":168016,"/size":112,"/vaddr":6442618960,"@id":"AddUsersToEncryptedFile"}
 {"/rva":200648,"/size":240,"/vaddr":6442651592,"@id":"CodeAuthzpSidInSidAndAttributes"}
 {"/rva":89696,"/size":16,"/vaddr":6442540640,"@id":"CryptAcquireContextAStub"}
-{"/rva":301936,"/size":72,"/vaddr":6442752880,"@id":"ElfFlushEventLog"}
+{"/rva":301936,"/size":100,"/vaddr":6442752880,"@id":"ElfFlushEventLog"}
 {"/rva":92096,"/size":320,"/vaddr":6442543040,"@id":"ElfRegisterEventSourceW"}
 {"/rva":83472,"/size":96,"/vaddr":6442534416,"@id":"PerflibCompareResources"}
 {"/rva":6428,"/size":116,"/vaddr":6442457372,"@id":"PerflibiIsEqualCounter"}

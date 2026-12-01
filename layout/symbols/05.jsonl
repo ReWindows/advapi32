@@ -5,11 +5,10 @@
 {"/rva":445856,"/size":0,"/vaddr":6442896800,"@id":"ClassesStringKey"}
 {"/rva":173792,"/size":16,"/vaddr":6442624736,"@id":"CredpConvertTargetInfoStub"}
 {"/rva":107824,"/size":16,"/vaddr":6442558768,"@id":"CryptSignHashAStub"}
-{"/procedure_size":28,"/rva":304336,"/size":28,"/vaddr":6442755280,"@id":"ElfReadEventLogW$filt$0"}
 {"/rva":280924,"/size":388,"/vaddr":6442731868,"@id":"LocalGetAceCondition"}
-{"/rva":180560,"/size":85,"/vaddr":6442631504,"@id":"LsaAddPrivilegesToAccount"}
+{"/rva":180560,"/size":128,"/vaddr":6442631504,"@id":"LsaAddPrivilegesToAccount"}
 {"/rva":364096,"/size":144,"/vaddr":6442815040,"@id":"NewShutdownCallbackEx"}
-{"/rva":70544,"/size":544,"/vaddr":6442521488,"@id":"PerfRegQueryInfoKey"}
+{"/rva":70544,"/size":620,"/vaddr":6442521488,"@id":"PerfRegQueryInfoKey"}
 {"/rva":364672,"/size":32,"/vaddr":6442815616,"@id":"RegConn_nb_nb"}
 {"/rva":176096,"/size":16,"/vaddr":6442627040,"@id":"RegSetKeyValueWStub"}
 {"/rva":643664,"/size":0,"/vaddr":6443094608,"@id":"__imp_CredWriteW"}

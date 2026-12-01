@@ -6,12 +6,10 @@
 {"/rva":101456,"/size":48,"/vaddr":6442552400,"@id":"GetEventLogInformation"}
 {"/rva":281840,"/size":148,"/vaddr":6442732784,"@id":"LookupAccessMaskInTable"}
 {"/rva":106144,"/size":0,"/vaddr":6442557088,"@id":"LsaFreeMemory"}
-{"/procedure_size":28,"/rva":115272,"/size":28,"/vaddr":6442566216,"@id":"LsapFreePrivateHandle$filt$0"}
 {"/rva":87712,"/size":16,"/vaddr":6442538656,"@id":"OpenThreadTokenStub"}
 {"/rva":570165,"/size":0,"/vaddr":6443021109,"@id":"PerfDecrementULongLongCounterValue"}
 {"/rva":175808,"/size":0,"/vaddr":6442626752,"@id":"RegEnumValueA"}
 {"/rva":204608,"/size":0,"/vaddr":6442655552,"@id":"SaferSetPolicyInformation"}
-{"/procedure_size":1299,"/rva":95056,"/size":1299,"/vaddr":6442546000,"@id":"ScConvertOffsets64"}
 {"/rva":576826,"/size":0,"/vaddr":6443027770,"@id":"SystemFunction035"}
 {"/rva":449120,"/size":0,"/vaddr":6442900064,"@id":"__imp_GetLengthSid"}
 {"/rva":451072,"/size":0,"/vaddr":6442902016,"@id":"__imp_RtlSetDaclSecurityDescriptor"}

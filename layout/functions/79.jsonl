@@ -2,8 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":111856,"/size":16,"@id":"ControlTraceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173712,"/size":16,"@id":"CredWriteDomainCredentialsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265296,"/size":368,"@id":"LookupPrivilegeNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182901,"/size":102,"@id":"LsaGetRemoteUserName$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357504,"/size":256,"@id":"OpenThreadWaitChainSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307136,"/size":1148,"@id":"PerfRegSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87680,"/size":16,"@id":"RegCreateKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23220,"/size":63,"@id":"StringLengthWorkerW"}

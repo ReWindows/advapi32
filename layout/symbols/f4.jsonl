@@ -9,10 +9,8 @@
 {"/rva":88544,"/size":224,"/vaddr":6442539488,"@id":"EnableTraceEx"}
 {"/rva":227952,"/size":0,"/vaddr":6442678896,"@id":"GetInheritanceSourceA"}
 {"/rva":174944,"/size":0,"/vaddr":6442625888,"@id":"LsaICLookupSidsWithCreds#1"}
-{"/procedure_size":28,"/rva":114984,"/size":28,"/vaddr":6442565928,"@id":"LsaLookupPrivilegeName$filt$0"}
 {"/rva":176032,"/size":0,"/vaddr":6442626976,"@id":"RegRestoreKeyW"}
 {"/rva":108032,"/size":16,"/vaddr":6442558976,"@id":"RegSetKeySecurityStub"}
-{"/procedure_size":75,"/rva":62916,"/size":75,"/vaddr":6442513860,"@id":"TestClientForAccess"}
 {"/rva":316520,"/size":76,"/vaddr":6442767464,"@id":"WPP_SF_qq"}
 {"/rva":448744,"/size":0,"/vaddr":6442899688,"@id":"__imp_AuditEnumeratePerUserPolicy"}
 {"/rva":447064,"/size":0,"/vaddr":6442898008,"@id":"__imp_GetVolumePathNameW"}

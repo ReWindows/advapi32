@@ -5,10 +5,9 @@
 {"/rva":89680,"/size":0,"/vaddr":6442540624,"@id":"AdjustTokenPrivileges"}
 {"/rva":361156,"/size":132,"/vaddr":6442812100,"@id":"BaseRegCloseKeyInternal"}
 {"/rva":174416,"/size":0,"/vaddr":6442625360,"@id":"I_ScSetServiceBitsA"}
-{"/rva":188848,"/size":111,"/vaddr":6442639792,"@id":"LsaQueryTrustedDomainInfoByName"}
+{"/rva":188848,"/size":160,"/vaddr":6442639792,"@id":"LsaQueryTrustedDomainInfoByName"}
 {"/rva":175408,"/size":16,"/vaddr":6442626352,"@id":"ObjectDeleteAuditAlarmWStub"}
 {"/rva":11136,"/size":1060,"/vaddr":6442462080,"@id":"PerflibciLocalEnumerateCounterSetInstances"}
 {"/rva":91072,"/size":16,"/vaddr":6442542016,"@id":"ProcessTraceStub"}
-{"/procedure_size":43,"/rva":23176,"/size":43,"/vaddr":6442474120,"@id":"StringCchLengthW"}
 {"/rva":448120,"/size":0,"/vaddr":6442899064,"@id":"__imp_RegQueryValueExW"}
 {"/rva":450200,"/size":0,"/vaddr":6442901144,"@id":"__imp__wcstoui64"}

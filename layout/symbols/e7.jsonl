@@ -4,7 +4,6 @@
 {"/rva":230752,"/size":0,"/vaddr":6442681696,"@id":"ConvertSecurityDescriptorToAccessNamedW"}
 {"/rva":88784,"/size":0,"/vaddr":6442539728,"@id":"CryptHashData"}
 {"/rva":193344,"/size":544,"/vaddr":6442644288,"@id":"GetLocalManagedApplicationData"}
-{"/procedure_size":28,"/rva":188800,"/size":28,"/vaddr":6442639744,"@id":"LsaQueryTrustedDomainInfo$filt$0"}
 {"/rva":175376,"/size":0,"/vaddr":6442626320,"@id":"NotifyServiceStatusChangeA"}
 {"/rva":244608,"/size":224,"/vaddr":6442695552,"@id":"OpenTraceA"}
 {"/rva":12392,"/size":128,"/vaddr":6442463336,"@id":"PerfpAddInstanceToBuffer"}

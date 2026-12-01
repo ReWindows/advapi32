@@ -4,7 +4,7 @@
 {"/rva":275088,"/size":288,"/vaddr":6442726032,"@id":"ConvertSidToStringSidA"}
 {"/rva":91024,"/size":0,"/vaddr":6442541968,"@id":"EnumerateTraceGuidsEx"}
 {"/rva":89744,"/size":16,"/vaddr":6442540688,"@id":"GetSecurityDescriptorDaclStub"}
-{"/rva":184736,"/size":209,"/vaddr":6442635680,"@id":"LsaOpenTrustedDomain"}
+{"/rva":184736,"/size":256,"/vaddr":6442635680,"@id":"LsaOpenTrustedDomain"}
 {"/rva":360656,"/size":248,"/vaddr":6442811600,"@id":"OpenClassesRootInternal"}
 {"/rva":576336,"/size":0,"/vaddr":6443027280,"@id":"SystemFunction024"}
 {"/rva":328624,"/size":224,"/vaddr":6442779568,"@id":"WmiDevInstToInstanceNameW"}

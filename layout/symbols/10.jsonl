@@ -12,11 +12,9 @@
 {"/rva":87744,"/size":0,"/vaddr":6442538688,"@id":"GetSidSubAuthorityCount"}
 {"/rva":86272,"/size":0,"/vaddr":6442537216,"@id":"GetTokenInformation"}
 {"/rva":113788,"/size":0,"/vaddr":6442564732,"@id":"IsBaseRegGetVersionPresent"}
-{"/rva":184480,"/size":207,"/vaddr":6442635424,"@id":"LsaOpenPolicySce"}
-{"/procedure_size":28,"/rva":185804,"/size":28,"/vaddr":6442636748,"@id":"LsaRemovePrivilegesFromAccount$filt$0"}
+{"/rva":184480,"/size":256,"/vaddr":6442635424,"@id":"LsaOpenPolicySce"}
 {"/rva":175344,"/size":0,"/vaddr":6442626288,"@id":"LsaStorePrivateData#1"}
 {"/rva":177984,"/size":232,"/vaddr":6442628928,"@id":"OperationStart"}
-{"/procedure_size":33,"/rva":115012,"/size":33,"/vaddr":6442565956,"@id":"PerflibCreateSD$filt$0"}
 {"/rva":112256,"/size":16,"/vaddr":6442563200,"@id":"QueryLocalUserServiceName"}
 {"/rva":451008,"/size":0,"/vaddr":6442901952,"@id":"__imp_RtlIsTextUnicode"}
 {"/rva":514480,"/size":0,"/vaddr":6442965424,"@id":"__pfnDliFailureHook2"}

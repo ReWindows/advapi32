@@ -2,8 +2,6 @@
 {"/rva":489664,"/size":0,"/vaddr":6442940608,"@id":"??_C@_19JHEHLFPM@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AA?$AA@"}
 {"/rva":274896,"/size":192,"/vaddr":6442725840,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
 {"/rva":87696,"/size":16,"/vaddr":6442538640,"@id":"CryptGetHashParamStub"}
-{"/procedure_size":28,"/rva":302285,"/size":28,"/vaddr":6442753229,"@id":"ElfNumberOfRecords$filt$0"}
-{"/procedure_size":28,"/rva":304935,"/size":28,"/vaddr":6442755879,"@id":"ElfReconnect$filt$0"}
 {"/rva":114316,"/size":0,"/vaddr":6442565260,"@id":"IsCloseWindowStationPresent"}
 {"/rva":114316,"/size":0,"/vaddr":6442565260,"@id":"IsGetThreadDesktopPresent"}
 {"/rva":371492,"/size":92,"/vaddr":6442822436,"@id":"LsapVerifyReturnedNames"}

@@ -2,8 +2,7 @@
 {"/rva":244960,"/size":128,"/vaddr":6442695904,"@id":"AbortSystemShutdownW"}
 {"/rva":173776,"/size":16,"/vaddr":6442624720,"@id":"CredpConvertOneCredentialSizeStub"}
 {"/rva":17824,"/size":0,"/vaddr":6442468768,"@id":"IsValidSecurityDescriptor"}
-{"/rva":178216,"/size":112,"/vaddr":6442629160,"@id":"ItCliUnregisterIdleTask"}
-{"/procedure_size":28,"/rva":374883,"/size":28,"/vaddr":6442825827,"@id":"LsaStorePrivateData_Old$filt$0"}
+{"/rva":178216,"/size":200,"/vaddr":6442629160,"@id":"ItCliUnregisterIdleTask"}
 {"/rva":103840,"/size":32,"/vaddr":6442554784,"@id":"RegConnectRegistryW"}
 {"/rva":19504,"/size":16,"/vaddr":6442470448,"@id":"RegDeleteValueAStub"}
 {"/rva":448760,"/size":0,"/vaddr":6442899704,"@id":"__imp_AuditLookupSubCategoryNameW"}

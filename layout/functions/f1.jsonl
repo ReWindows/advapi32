@@ -1,7 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172368,"/size":16,"@id":"AuditQuerySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228592,"/size":16,"@id":"GetTrusteeNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35456,"/size":872,"@id":"InitializeSidLookupTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181488,"/size":28,"@id":"LsaEnumerateAccounts$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39256,"/size":248,"@id":"LsaQueryInformationPolicy#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90592,"/size":144,"@id":"PerfRegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249024,"/size":144,"@id":"RegCreateKeyTransactedA"}

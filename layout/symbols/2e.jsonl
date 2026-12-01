@@ -6,8 +6,6 @@
 {"/rva":89728,"/size":16,"/vaddr":6442540672,"@id":"AddAccessAllowedAceExStub"}
 {"/rva":178704,"/size":304,"/vaddr":6442629648,"@id":"AuditComputeEffectivePolicyByToken"}
 {"/rva":106192,"/size":16,"/vaddr":6442557136,"@id":"AuditQuerySystemPolicyStub"}
-{"/procedure_size":114,"/rva":24052,"/size":114,"/vaddr":6442474996,"@id":"To_SECL_BLOB_W"}
-{"/procedure_size":75,"/rva":71088,"/size":75,"/vaddr":6442522032,"@id":"ValidateObjectTypeCount"}
 {"/rva":542928,"/size":0,"/vaddr":6442993872,"@id":"__DELAY_IMPORT_DESCRIPTOR_SspiCli_dll"}
 {"/rva":542864,"/size":0,"/vaddr":6442993808,"@id":"__DELAY_IMPORT_DESCRIPTOR_WINTRUST_dll"}
 {"/rva":448968,"/size":0,"/vaddr":6442899912,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmW"}

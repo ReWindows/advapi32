@@ -11,7 +11,7 @@
 {"/rva":168608,"/size":160,"/vaddr":6442619552,"@id":"DuplicateEncryptionInfoFile"}
 {"/rva":36328,"/size":104,"/vaddr":6442487272,"@id":"LocalGetSDDLDeliminator"}
 {"/rva":34992,"/size":464,"/vaddr":6442485936,"@id":"LookupSidInTable"}
-{"/rva":189152,"/size":124,"/vaddr":6442640096,"@id":"LsaSetForestTrustInformation"}
+{"/rva":189152,"/size":160,"/vaddr":6442640096,"@id":"LsaSetForestTrustInformation"}
 {"/rva":576558,"/size":0,"/vaddr":6443027502,"@id":"SystemFunction029"}
 {"/rva":447544,"/size":0,"/vaddr":6442898488,"@id":"__imp_CreateProcessAsUserW"}
 {"/rva":643904,"/size":0,"/vaddr":6443094848,"@id":"__imp_CredReadByTokenHandle"}

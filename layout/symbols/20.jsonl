@@ -8,7 +8,7 @@
 {"/rva":266496,"/size":208,"/vaddr":6442717440,"@id":"PrivilegedServiceAuditAlarmA"}
 {"/rva":88160,"/size":16,"/vaddr":6442539104,"@id":"RegQueryValueExAStub"}
 {"/rva":176256,"/size":0,"/vaddr":6442627200,"@id":"StartServiceA"}
-{"/rva":259840,"/size":87,"/vaddr":6442710784,"@id":"UnlockServiceDatabase"}
+{"/rva":259840,"/size":128,"/vaddr":6442710784,"@id":"UnlockServiceDatabase"}
 {"/rva":308284,"/size":32,"/vaddr":6442759228,"@id":"WPP_SF_"}
 {"/rva":451968,"/size":0,"/vaddr":6442902912,"@id":"__guard_ss_verify_failure_fptr"}
 {"/rva":448680,"/size":0,"/vaddr":6442899624,"@id":"__imp_EventAccessRemove"}

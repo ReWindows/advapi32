@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88816,"/size":48,"@id":"EVENTLOG_HANDLE_W_unbind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174240,"/size":16,"@id":"EventAccessControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88912,"/size":16,"@id":"FreeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184224,"/size":209,"@id":"LsaOpenAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184224,"/size":256,"@id":"LsaOpenAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357760,"/size":192,"@id":"RegisterWaitChainCOMCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211248,"/size":1224,"@id":"SaferpSetSingleIdentificationHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333216,"/size":208,"@id":"WmiQuerySingleInstanceA"}

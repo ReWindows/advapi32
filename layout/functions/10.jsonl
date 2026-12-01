@@ -6,9 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":87744,"/size":16,"@id":"GetSidSubAuthorityCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86272,"/size":16,"@id":"GetTokenInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113788,"/size":80,"@id":"IsBaseRegGetVersionPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184480,"/size":207,"@id":"LsaOpenPolicySce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185804,"/size":28,"@id":"LsaRemovePrivilegesFromAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184480,"/size":256,"@id":"LsaOpenPolicySce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374468,"/size":144,"@id":"LsaStorePrivateData#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177984,"/size":232,"@id":"OperationStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115012,"/size":33,"@id":"PerflibCreateSD$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112256,"/size":16,"@id":"QueryLocalUserServiceName"}

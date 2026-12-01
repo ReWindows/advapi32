@@ -5,7 +5,7 @@
 {"/rva":173520,"/size":0,"/vaddr":6442624464,"@id":"CredProtectA"}
 {"/rva":107968,"/size":0,"/vaddr":6442558912,"@id":"GetSecurityDescriptorLength"}
 {"/rva":370792,"/size":420,"/vaddr":6442821736,"@id":"LsapLookupSids"}
-{"/rva":59408,"/size":1300,"/vaddr":6442510352,"@id":"PerfGetNames"}
+{"/rva":59408,"/size":1884,"/vaddr":6442510352,"@id":"PerfGetNames"}
 {"/rva":313768,"/size":436,"/vaddr":6442764712,"@id":"PerfpCheckErrorTime"}
 {"/rva":310996,"/size":372,"/vaddr":6442761940,"@id":"PerfpSendStateLessNotification"}
 {"/rva":249888,"/size":288,"/vaddr":6442700832,"@id":"RemoteRegEnumValueWrapper"}

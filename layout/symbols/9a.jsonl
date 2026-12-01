@@ -4,7 +4,5 @@
 {"/rva":173968,"/size":16,"/vaddr":6442624912,"@id":"CryptEnumProvidersWStub"}
 {"/rva":285688,"/size":76,"/vaddr":6442736632,"@id":"GetBinaryOperandLen"}
 {"/rva":228608,"/size":0,"/vaddr":6442679552,"@id":"GetTrusteeTypeA"}
-{"/procedure_size":28,"/rva":187681,"/size":28,"/vaddr":6442638625,"@id":"LsaCreateTrustedDomainEx$filt$0"}
 {"/rva":85984,"/size":0,"/vaddr":6442536928,"@id":"RegQueryValueExW"}
-{"/procedure_size":142,"/rva":193056,"/size":142,"/vaddr":6442644000,"@id":"ReportInstallStatus"}
 {"/rva":210144,"/size":156,"/vaddr":6442661088,"@id":"SetInformationCodeAuthzLevelW"}

@@ -6,7 +6,6 @@
 {"/rva":174112,"/size":16,"/vaddr":6442625056,"@id":"CryptSetProviderExWStub"}
 {"/rva":87840,"/size":16,"/vaddr":6442538784,"@id":"GetLengthSidStub"}
 {"/rva":174640,"/size":16,"/vaddr":6442625584,"@id":"LsaCreateSecretStub"}
-{"/procedure_size":28,"/rva":372701,"/size":28,"/vaddr":6442823645,"@id":"LsaOpenSecret$filt$0"}
 {"/rva":90240,"/size":0,"/vaddr":6442541184,"@id":"QueryServiceConfigW"}
 {"/rva":300584,"/size":120,"/vaddr":6442751528,"@id":"RtlStringCchPrintfW"}
 {"/rva":176208,"/size":16,"/vaddr":6442627152,"@id":"SetSecurityAccessMaskStub"}

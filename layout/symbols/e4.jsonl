@@ -6,9 +6,9 @@
 {"/rva":168480,"/size":128,"/vaddr":6442619424,"@id":"DecryptFileW"}
 {"/rva":174384,"/size":16,"/vaddr":6442625328,"@id":"GetSidIdentifierAuthorityStub"}
 {"/rva":280872,"/size":52,"/vaddr":6442731816,"@id":"LocalConvertStringSidToSid"}
-{"/rva":182080,"/size":265,"/vaddr":6442633024,"@id":"LsaGetAppliedCAPIDs"}
-{"/rva":188480,"/size":98,"/vaddr":6442639424,"@id":"LsaQueryForestTrustInformation"}
-{"/rva":327864,"/size":132,"/vaddr":6442778808,"@id":"RtlStringCbCatW"}
+{"/rva":182080,"/size":352,"/vaddr":6442633024,"@id":"LsaGetAppliedCAPIDs"}
+{"/rva":188480,"/size":144,"/vaddr":6442639424,"@id":"LsaQueryForestTrustInformation"}
+{"/rva":327864,"/size":208,"/vaddr":6442778808,"@id":"RtlStringCbCatW"}
 {"/rva":447256,"/size":0,"/vaddr":6442898200,"@id":"__imp_FileTimeToDosDateTime"}
 {"/rva":451392,"/size":0,"/vaddr":6442902336,"@id":"__imp_RtlCreateBoundaryDescriptor"}
 {"/rva":644048,"/size":0,"/vaddr":6443094992,"@id":"api-ms-win-security-lsalookup-l1-1-1_NULL_THUNK_DATA_DLA"}

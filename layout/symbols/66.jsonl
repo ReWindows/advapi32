@@ -4,12 +4,12 @@
 {"/rva":106208,"/size":0,"/vaddr":6442557152,"@id":"AuditFree"}
 {"/rva":199224,"/size":240,"/vaddr":6442650168,"@id":"CodeAuthzHandleToLevelStruct"}
 {"/rva":174144,"/size":0,"/vaddr":6442625088,"@id":"CryptSignHashW"}
-{"/rva":257248,"/size":650,"/vaddr":6442708192,"@id":"EnumServiceGroupW"}
+{"/rva":257248,"/size":688,"/vaddr":6442708192,"@id":"EnumServiceGroupW"}
 {"/rva":105724,"/size":228,"/vaddr":6442556668,"@id":"LocalGetSidForString"}
-{"/rva":371584,"/size":105,"/vaddr":6442822528,"@id":"LsaAddAccountRights"}
+{"/rva":371584,"/size":136,"/vaddr":6442822528,"@id":"LsaAddAccountRights"}
 {"/rva":364608,"/size":32,"/vaddr":6442815552,"@id":"RegConn_ip_tcp"}
 {"/rva":220128,"/size":68,"/vaddr":6442671072,"@id":"SaferpGuidIdentsTableCompare"}
-{"/rva":223276,"/size":56,"/vaddr":6442674220,"@id":"SaferpIsNetworkVolume"}
+{"/rva":223276,"/size":712,"/vaddr":6442674220,"@id":"SaferpIsNetworkVolume"}
 {"/rva":99936,"/size":16,"/vaddr":6442550880,"@id":"SetKernelObjectSecurityStub"}
 {"/rva":449552,"/size":0,"/vaddr":6442900496,"@id":"__imp_AccessCheck"}
 {"/rva":644080,"/size":0,"/vaddr":6443095024,"@id":"__imp_GetNamedSecurityInfoW"}
