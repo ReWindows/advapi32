@@ -5,5 +5,6 @@
 {"@id":"CredMarshalCredentialA","symbol_ids":["CredMarshalCredentialA","CredMarshalCredentialAStub"]}
 {"@id":"FlushEfsCache","symbol_ids":["FlushEfsCache"]}
 {"@id":"LsaICLookupSidsWithCreds","symbol_ids":["LsaICLookupSidsWithCreds","LsaICLookupSidsWithCredsStub"]}
+{"@id":"LsapCrDecryptDataWithAES","symbol_ids":["LsapCrDecryptDataWithAES"]}
 {"@id":"PerflibciReleaseMutex","symbol_ids":["PerflibciReleaseMutex"]}
 {"@id":"WsdpBindClient$fin$0","symbol_ids":["WsdpBindClient$fin$0"]}
