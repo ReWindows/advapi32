@@ -4,10 +4,10 @@
 {"/rva":556984,"/size":0,"/vaddr":6443007928,"@id":"??_C@_1BC@OGNCNKIA@?$AAS?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA1?$AA9?$AA?$AA@"}
 {"/rva":549032,"/size":0,"/vaddr":6442999976,"@id":"??_C@_1BK@BFIEKNFP@?$AAF?$AAr?$AAi?$AAe?$AAn?$AAd?$AAl?$AAy?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
 {"/rva":556968,"/size":0,"/vaddr":6443007912,"@id":"??_C@_1M@DFKENGJN@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":396000,"/size":64,"/vaddr":6442846944,"@id":"EnumSubtreeStateClear"}
-{"/rva":276172,"/size":464,"/vaddr":6442727116,"@id":"EtwpGetDiskCharacteristics"}
+{"/rva":396068,"/size":64,"/vaddr":6442847012,"@id":"EnumSubtreeStateClear"}
+{"/rva":276156,"/size":464,"/vaddr":6442727100,"@id":"EtwpGetDiskCharacteristics"}
 {"/rva":104816,"/size":16,"/vaddr":6442555760,"@id":"GetFileSecurityWStub"}
-{"/rva":199744,"/size":0,"/vaddr":6442650688,"@id":"ObjectOpenAuditAlarmW"}
+{"/rva":199712,"/size":0,"/vaddr":6442650656,"@id":"ObjectOpenAuditAlarmW"}
 {"/rva":98560,"/size":0,"/vaddr":6442549504,"@id":"OpenProcessToken"}
 {"/rva":86656,"/size":128,"/vaddr":6442537600,"@id":"PerfGetLangId"}
 {"/rva":104624,"/size":16,"/vaddr":6442555568,"@id":"RegCreateKeyExAStub"}

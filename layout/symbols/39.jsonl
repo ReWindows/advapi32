@@ -6,7 +6,7 @@
 {"/rva":392196,"/size":52,"/vaddr":6442843140,"@id":"LsapDsSizeAuthInfo"}
 {"/rva":616806,"/size":0,"/vaddr":6443067750,"@id":"PerfStartProvider"}
 {"/rva":619115,"/size":0,"/vaddr":6443070059,"@id":"RegisterTraceGuidsA"}
-{"/rva":200464,"/size":0,"/vaddr":6442651408,"@id":"SetPrivateObjectSecurity"}
+{"/rva":200432,"/size":0,"/vaddr":6442651376,"@id":"SetPrivateObjectSecurity"}
 {"/rva":422320,"/size":0,"/vaddr":6442873264,"@id":"__imp_LoadResource"}
 {"/rva":425624,"/size":0,"/vaddr":6442876568,"@id":"__imp_NtOpenProcessToken"}
 {"/rva":424256,"/size":0,"/vaddr":6442875200,"@id":"__imp_ObjectDeleteAuditAlarmW"}

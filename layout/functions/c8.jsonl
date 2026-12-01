@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":270620,"/size":224,"@id":"?ConvertStringWToStringA@@YAKPEAGPEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225700,"/size":44,"@id":"?DebugLevelOn@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270604,"/size":224,"@id":"?ConvertStringWToStringA@@YAKPEAGPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225668,"/size":44,"@id":"?DebugLevelOn@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380916,"/size":616,"@id":"?WctGetCOMInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_SYSTEM_PROCESS_INFORMATION@@KPEAU_WAITCHAIN_NODE_INFO@@PEAK3PEAU_WCT_LOCK_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394456,"/size":516,"@id":"BaseRegSaveKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344568,"/size":216,"@id":"GetPerfDllFileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198800,"/size":16,"@id":"ImpersonateNamedPipeClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394524,"/size":516,"@id":"BaseRegSaveKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344552,"/size":216,"@id":"GetPerfDllFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198768,"/size":16,"@id":"ImpersonateNamedPipeClient"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104944,"/size":48,"@id":"LsaLookupSids"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125450,"/size":22,"@id":"OpenTraceW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104688,"/size":16,"@id":"RegDeleteValueW"}

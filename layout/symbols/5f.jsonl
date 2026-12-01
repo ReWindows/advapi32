@@ -1,9 +1,9 @@
 {"/rva":432840,"/size":0,"/vaddr":6442883784,"@id":"??_C@_1BI@HHOOHKAG@?$AAN?$AAe?$AAu?$AAt?$AAr?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":223424,"/size":56,"/vaddr":6442674368,"@id":"?AppmgmtGetHandleForCallingDll@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":197728,"/size":0,"/vaddr":6442648672,"@id":"CredIsProtectedA"}
-{"/procedure_size":28,"/rva":207801,"/size":28,"/vaddr":6442658745,"@id":"LsaGetRemoteUserName$filt$0"}
-{"/rva":408744,"/size":176,"/vaddr":6442859688,"@id":"LsapFallBackIsAllowed"}
-{"/rva":199872,"/size":16,"/vaddr":6442650816,"@id":"ObjectPrivilegeAuditAlarmWStub"}
+{"/rva":223392,"/size":56,"/vaddr":6442674336,"@id":"?AppmgmtGetHandleForCallingDll@@YAPEAUHINSTANCE__@@XZ"}
+{"/rva":197712,"/size":0,"/vaddr":6442648656,"@id":"CredIsProtectedA"}
+{"/procedure_size":28,"/rva":207769,"/size":28,"/vaddr":6442658713,"@id":"LsaGetRemoteUserName$filt$0"}
+{"/rva":408824,"/size":176,"/vaddr":6442859768,"@id":"LsapFallBackIsAllowed"}
+{"/rva":199840,"/size":16,"/vaddr":6442650784,"@id":"ObjectPrivilegeAuditAlarmWStub"}
 {"/rva":99488,"/size":0,"/vaddr":6442550432,"@id":"RegGetValueW"}
 {"/procedure_size":147,"/rva":14828,"/size":147,"/vaddr":6442465772,"@id":"StartInfo_To_SECL_STARTUPINFOW"}
 {"/rva":10544,"/size":16,"/vaddr":6442461488,"@id":"StopTraceWStub"}

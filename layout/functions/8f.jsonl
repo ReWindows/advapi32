@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291968,"/size":48,"@id":"BaseRegSetKeySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248936,"/size":428,"@id":"CodeAuthzPol_SetInfoDual_DefaultLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228172,"/size":292,"@id":"CodeAuthzpCreateLevelHandleFromRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197680,"/size":16,"@id":"CredGetTargetInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303959,"/size":28,"@id":"EnumServiceGroupW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291952,"/size":48,"@id":"BaseRegSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248904,"/size":428,"@id":"CodeAuthzPol_SetInfoDual_DefaultLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228140,"/size":292,"@id":"CodeAuthzpCreateLevelHandleFromRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197664,"/size":16,"@id":"CredGetTargetInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303943,"/size":28,"@id":"EnumServiceGroupW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104736,"/size":16,"@id":"EqualSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105056,"/size":16,"@id":"LsaOpenPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98576,"/size":48,"@id":"PerflibAllocateMemory"}

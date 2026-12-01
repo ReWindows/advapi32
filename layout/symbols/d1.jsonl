@@ -8,8 +8,8 @@
 {"/procedure_size":28,"/rva":130959,"/size":28,"/vaddr":6442581903,"@id":"LsaClose$filt$0"}
 {"/rva":86992,"/size":244,"/vaddr":6442537936,"@id":"PerfQueryCounterSetRegistrationInfo"}
 {"/rva":99488,"/size":16,"/vaddr":6442550432,"@id":"RegGetValueWStub"}
-{"/rva":347652,"/size":692,"/vaddr":6442798596,"@id":"StartPerflibFunctionTimer"}
-{"/rva":232308,"/size":220,"/vaddr":6442683252,"@id":"__CodeAuthzpOpenIdentifierKey"}
+{"/rva":347636,"/size":692,"/vaddr":6442798580,"@id":"StartPerflibFunctionTimer"}
+{"/rva":232276,"/size":220,"/vaddr":6442683220,"@id":"__CodeAuthzpOpenIdentifierKey"}
 {"/rva":423904,"/size":0,"/vaddr":6442874848,"@id":"__imp_AuditFree"}
 {"/rva":689024,"/size":0,"/vaddr":6443139968,"@id":"__imp_CredpDecodeCredential"}
 {"/rva":426408,"/size":0,"/vaddr":6442877352,"@id":"__imp_EtwGetTraceEnableFlags"}

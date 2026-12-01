@@ -1,9 +1,9 @@
 {"/rva":387240,"/size":164,"/vaddr":6442838184,"@id":"?WctGetWaitThreadOrProcInfo@@YAKPEAXW4_WCT_OBJECT_TYPE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"}
 {"/rva":122864,"/size":0,"/vaddr":6442573808,"@id":"ControlService"}
-{"/rva":410404,"/size":56,"/vaddr":6442861348,"@id":"LsarOpenSecret2"}
-{"/rva":194752,"/size":96,"/vaddr":6442645696,"@id":"ReadEncryptedFileRaw"}
-{"/rva":200272,"/size":0,"/vaddr":6442651216,"@id":"RegLoadMUIStringW"}
-{"/rva":263552,"/size":80,"/vaddr":6442714496,"@id":"SetEntriesInAccessListW"}
+{"/rva":410484,"/size":56,"/vaddr":6442861428,"@id":"LsarOpenSecret2"}
+{"/rva":194736,"/size":96,"/vaddr":6442645680,"@id":"ReadEncryptedFileRaw"}
+{"/rva":200240,"/size":0,"/vaddr":6442651184,"@id":"RegLoadMUIStringW"}
+{"/rva":263536,"/size":80,"/vaddr":6442714480,"@id":"SetEntriesInAccessListW"}
 {"/rva":103808,"/size":0,"/vaddr":6442554752,"@id":"SetSecurityDescriptorDacl"}
 {"/rva":372288,"/size":64,"/vaddr":6442823232,"@id":"WmipCloseNotifyee"}
 {"/rva":423280,"/size":0,"/vaddr":6442874224,"@id":"__imp_RegLoadAppKeyW"}

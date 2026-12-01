@@ -1,8 +1,8 @@
 {"/rva":554928,"/size":0,"/vaddr":6443005872,"@id":"??_C@_13MGDFOILI@?$AA?$CB?$AA?$AA@"}
-{"/rva":253648,"/size":0,"/vaddr":6442704592,"@id":"BuildImpersonateExplicitAccessWithNameA"}
-{"/rva":308336,"/size":128,"/vaddr":6442759280,"@id":"ConvertSDToStringSDRootDomainW"}
-{"/rva":197712,"/size":16,"/vaddr":6442648656,"@id":"CredIsMarshaledCredentialWStub"}
-{"/procedure_size":28,"/rva":334525,"/size":28,"/vaddr":6442785469,"@id":"ElfClearEventLogFileW$filt$0"}
+{"/rva":253616,"/size":0,"/vaddr":6442704560,"@id":"BuildImpersonateExplicitAccessWithNameA"}
+{"/rva":308320,"/size":128,"/vaddr":6442759264,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/rva":197696,"/size":16,"/vaddr":6442648640,"@id":"CredIsMarshaledCredentialWStub"}
+{"/procedure_size":28,"/rva":334509,"/size":28,"/vaddr":6442785453,"@id":"ElfClearEventLogFileW$filt$0"}
 {"/rva":69940,"/size":436,"/vaddr":6442520884,"@id":"GetQueryType"}
 {"/rva":94192,"/size":16,"/vaddr":6442545136,"@id":"RegQueryValueExWStub"}
 {"/rva":545992,"/size":0,"/vaddr":6442996936,"@id":"_TraceLoggingMetadata"}

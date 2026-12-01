@@ -3,7 +3,7 @@
 {"/rva":80596,"/size":96,"/vaddr":6442531540,"@id":"CallExtObj"}
 {"/rva":104240,"/size":16,"/vaddr":6442555184,"@id":"CryptVerifySignatureWStub"}
 {"/rva":7032,"/size":88,"/vaddr":6442457976,"@id":"KeySemanticsRemovePrefix"}
-{"/rva":215104,"/size":149,"/vaddr":6442666048,"@id":"LsaSetForestTrustInformation2"}
+{"/rva":215072,"/size":149,"/vaddr":6442666016,"@id":"LsaSetForestTrustInformation2"}
 {"/rva":614724,"/size":0,"/vaddr":6443065668,"@id":"MD5Init"}
 {"/rva":116112,"/size":96,"/vaddr":6442567056,"@id":"OpenEventLogW"}
 {"/rva":433704,"/size":0,"/vaddr":6442884648,"@id":"QueryValue"}

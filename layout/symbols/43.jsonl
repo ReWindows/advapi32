@@ -2,12 +2,12 @@
 {"/rva":555080,"/size":0,"/vaddr":6443006024,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
 {"/rva":663560,"/size":0,"/vaddr":6443114504,"@id":"?gDebugEnabled@@3KA"}
 {"/rva":93888,"/size":304,"/vaddr":6442544832,"@id":"ConvertSidToStringSidW"}
-{"/rva":198112,"/size":0,"/vaddr":6442649056,"@id":"CredpConvertOneCredentialSize"}
+{"/rva":198096,"/size":0,"/vaddr":6442649040,"@id":"CredpConvertOneCredentialSize"}
 {"/rva":556440,"/size":0,"/vaddr":6443007384,"@id":"FOREIGN_STRING"}
 {"/rva":443112,"/size":0,"/vaddr":6442894056,"@id":"MachineStringKey"}
-{"/rva":199664,"/size":16,"/vaddr":6442650608,"@id":"MakeAbsoluteSD2Stub"}
-{"/rva":200016,"/size":0,"/vaddr":6442650960,"@id":"RegCopyTreeW"}
-{"/rva":200208,"/size":16,"/vaddr":6442651152,"@id":"RegLoadAppKeyAStub"}
+{"/rva":199632,"/size":16,"/vaddr":6442650576,"@id":"MakeAbsoluteSD2Stub"}
+{"/rva":199984,"/size":0,"/vaddr":6442650928,"@id":"RegCopyTreeW"}
+{"/rva":200176,"/size":16,"/vaddr":6442651120,"@id":"RegLoadAppKeyAStub"}
 {"/rva":118704,"/size":16,"/vaddr":6442569648,"@id":"SVCCTL_HANDLEW_bind"}
 {"/rva":122816,"/size":16,"/vaddr":6442573760,"@id":"SetSecurityDescriptorControlStub"}
 {"/rva":370040,"/size":308,"/vaddr":6442820984,"@id":"WmipGetMofResourceList"}

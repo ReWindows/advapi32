@@ -3,11 +3,11 @@
 {"/rva":548104,"/size":0,"/vaddr":6442999048,"@id":"??_C@_0M@DPBIDBBE@LoadStringW?$AA@"}
 {"/rva":548992,"/size":0,"/vaddr":6442999936,"@id":"??_C@_1BI@DLMANABL@?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":559568,"/size":0,"/vaddr":6443010512,"@id":"??_C@_1EO@PMMLBCDN@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4@"}
-{"/rva":196672,"/size":16,"/vaddr":6442647616,"@id":"AuditComputeEffectivePolicyBySidStub"}
-{"/rva":229112,"/size":500,"/vaddr":6442680056,"@id":"CodeAuthzpModifyTokenPermissions"}
-{"/rva":198832,"/size":16,"/vaddr":6442649776,"@id":"IsValidAclStub"}
+{"/rva":196656,"/size":16,"/vaddr":6442647600,"@id":"AuditComputeEffectivePolicyBySidStub"}
+{"/rva":229080,"/size":500,"/vaddr":6442680024,"@id":"CodeAuthzpModifyTokenPermissions"}
+{"/rva":198800,"/size":16,"/vaddr":6442649744,"@id":"IsValidAclStub"}
 {"/rva":621410,"/size":0,"/vaddr":6443072354,"@id":"SystemFunction013"}
-{"/rva":195216,"/size":144,"/vaddr":6442646160,"@id":"UsePinForEncryptedFilesA"}
+{"/rva":195200,"/size":144,"/vaddr":6442646144,"@id":"UsePinForEncryptedFilesA"}
 {"/rva":111088,"/size":288,"/vaddr":6442562032,"@id":"WmipBuildGuidObjectAttributes"}
 {"/rva":368820,"/size":856,"/vaddr":6442819764,"@id":"WmipBuildMofAddRemoveEvent"}
 {"/rva":423984,"/size":0,"/vaddr":6442874928,"@id":"__imp_AuditQuerySystemPolicy"}

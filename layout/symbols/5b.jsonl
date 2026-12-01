@@ -1,10 +1,10 @@
-{"/rva":225992,"/size":664,"/vaddr":6442676936,"@id":"?_DebugMsg@@YAXKKZZ"}
-{"/rva":397528,"/size":232,"/vaddr":6442848472,"@id":"EndpointConn_np"}
-{"/rva":254960,"/size":160,"/vaddr":6442705904,"@id":"GetNamedSecurityInfoA"}
-{"/procedure_size":28,"/rva":214365,"/size":28,"/vaddr":6442665309,"@id":"LsaQueryForestTrustInformation2$filt$0"}
+{"/rva":225960,"/size":664,"/vaddr":6442676904,"@id":"?_DebugMsg@@YAXKKZZ"}
+{"/rva":397608,"/size":232,"/vaddr":6442848552,"@id":"EndpointConn_np"}
+{"/rva":254944,"/size":160,"/vaddr":6442705888,"@id":"GetNamedSecurityInfoA"}
+{"/procedure_size":28,"/rva":214333,"/size":28,"/vaddr":6442665277,"@id":"LsaQueryForestTrustInformation2$filt$0"}
 {"/rva":663228,"/size":0,"/vaddr":6443114172,"@id":"NumberOfOpens"}
-{"/rva":339888,"/size":496,"/vaddr":6442790832,"@id":"PerfRegEnumValue"}
-{"/rva":267456,"/size":592,"/vaddr":6442718400,"@id":"TrusteeAccessToObjectA"}
+{"/rva":339872,"/size":496,"/vaddr":6442790816,"@id":"PerfRegEnumValue"}
+{"/rva":267440,"/size":592,"/vaddr":6442718384,"@id":"TrusteeAccessToObjectA"}
 {"/rva":376564,"/size":480,"/vaddr":6442827508,"@id":"WmipEnumerateGuids"}
 {"/rva":624044,"/size":0,"/vaddr":6443074988,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-0"}
 {"/rva":423800,"/size":0,"/vaddr":6442874744,"@id":"__imp_ControlTraceW"}
