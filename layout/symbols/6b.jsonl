@@ -6,7 +6,7 @@
 {"/rva":217024,"/size":85,"/vaddr":6442667968,"@id":"LsaGetSystemAccessAccount"}
 {"/rva":212512,"/size":16,"/vaddr":6442663456,"@id":"ProcessIdleTasksW"}
 {"/rva":97824,"/size":32,"/vaddr":6442548768,"@id":"SaferpGenericTableAllocate"}
-{"/rva":27864,"/size":136,"/vaddr":6442478808,"@id":"StringCchCopyW"}
+{"/procedure_size":58,"/rva":13840,"/size":58,"/vaddr":6442464784,"@id":"StringCchCopyW"}
 {"/rva":88688,"/size":656,"/vaddr":6442539632,"@id":"_DllInitialize"}
 {"/rva":603256,"/size":0,"/vaddr":6443054200,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":411840,"/size":0,"/vaddr":6442862784,"@id":"__imp_AreAllAccessesGranted"}
