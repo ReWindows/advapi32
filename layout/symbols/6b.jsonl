@@ -1,10 +1,10 @@
 {"/rva":431168,"/size":0,"/vaddr":6442882112,"@id":"??_C@_0BD@LPFBFPAK@MsiGetProductInfoW?$AA@"}
 {"/rva":435376,"/size":0,"/vaddr":6442886320,"@id":"??_C@_1GK@GONGFEHN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":256768,"/size":0,"/vaddr":6442707712,"@id":"BuildImpersonateTrusteeA"}
+{"/rva":256752,"/size":0,"/vaddr":6442707696,"@id":"BuildImpersonateTrusteeA"}
 {"/rva":94272,"/size":0,"/vaddr":6442545216,"@id":"CloseCodeAuthzLevel"}
 {"/rva":104208,"/size":0,"/vaddr":6442555152,"@id":"DeleteAce"}
-{"/rva":207952,"/size":85,"/vaddr":6442658896,"@id":"LsaGetSystemAccessAccount"}
-{"/rva":203440,"/size":16,"/vaddr":6442654384,"@id":"ProcessIdleTasksW"}
+{"/rva":207920,"/size":85,"/vaddr":6442658864,"@id":"LsaGetSystemAccessAccount"}
+{"/rva":203408,"/size":16,"/vaddr":6442654352,"@id":"ProcessIdleTasksW"}
 {"/rva":102576,"/size":32,"/vaddr":6442553520,"@id":"SaferpGenericTableAllocate"}
 {"/rva":74160,"/size":128,"/vaddr":6442525104,"@id":"StringCchCopyW"}
 {"/rva":91536,"/size":640,"/vaddr":6442542480,"@id":"_DllInitialize"}

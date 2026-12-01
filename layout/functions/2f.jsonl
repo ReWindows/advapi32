@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":397380,"/size":148,"@id":"BaseBindToMachineShutdownInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397460,"/size":148,"@id":"BaseBindToMachineShutdownInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103824,"/size":220,"@id":"BaseRegOpenClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290608,"/size":272,"@id":"InitiateSystemShutdownA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410672,"/size":52,"@id":"PSECURITY_SOURCE_NAME_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290592,"/size":272,"@id":"InitiateSystemShutdownA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410752,"/size":52,"@id":"PSECURITY_SOURCE_NAME_bind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111904,"/size":16,"@id":"SetSecurityDescriptorSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338988,"/size":164,"@id":"TraceLoggingRegisterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338972,"/size":164,"@id":"TraceLoggingRegisterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17344,"/size":2064,"@id":"__CodeAuthzpCompareCodeAuthzLevelWithToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125056,"/size":32,"@id":"__imp_load_CryptEncrypt"}

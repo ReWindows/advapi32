@@ -3,10 +3,10 @@
 {"/rva":554960,"/size":0,"/vaddr":6443005904,"@id":"??_C@_1BM@FJMGANEC@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
 {"/rva":441184,"/size":0,"/vaddr":6442892128,"@id":"??_C@_1EI@ELGCODIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?9?$AAl?$AA1?$AA?9@"}
 {"/rva":384244,"/size":660,"/vaddr":6442835188,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAPEAXPEAW4_WCT_OBJECT_TYPE@@@Z"}
-{"/rva":198160,"/size":16,"/vaddr":6442649104,"@id":"CredpEncodeCredentialStub"}
-{"/rva":344784,"/size":256,"/vaddr":6442795728,"@id":"KillPerflibFunctionTimer"}
-{"/rva":199440,"/size":16,"/vaddr":6442650384,"@id":"LsaLookupSids2Stub"}
-{"/rva":410176,"/size":56,"/vaddr":6442861120,"@id":"LsarCreateSecret2"}
+{"/rva":198144,"/size":16,"/vaddr":6442649088,"@id":"CredpEncodeCredentialStub"}
+{"/rva":344768,"/size":256,"/vaddr":6442795712,"@id":"KillPerflibFunctionTimer"}
+{"/rva":199408,"/size":16,"/vaddr":6442650352,"@id":"LsaLookupSids2Stub"}
+{"/rva":410256,"/size":56,"/vaddr":6442861200,"@id":"LsarCreateSecret2"}
 {"/rva":9648,"/size":80,"/vaddr":6442460592,"@id":"RegEnumKeyExAStub"}
 {"/procedure_size":3,"/rva":130736,"/size":3,"/vaddr":6442581680,"@id":"_TlgDefineProvider_annotation__Tlgg_hEventLogEventCountsProviderProv"}
 {"/rva":422648,"/size":0,"/vaddr":6442873592,"@id":"__imp_RegKrnGetHKEY_ClassesRootAddress"}

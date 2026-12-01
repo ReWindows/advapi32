@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104608,"/size":16,"@id":"CryptGetDefaultProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334128,"/size":175,"@id":"ElfClearEventLogFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334112,"/size":175,"@id":"ElfClearEventLogFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104816,"/size":16,"@id":"GetFileSecurityW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198720,"/size":16,"@id":"GetServiceKeyNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198688,"/size":16,"@id":"GetServiceKeyNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104480,"/size":16,"@id":"OpenServiceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29252,"/size":88,"@id":"PerflibciRotateRight"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9024,"/size":200,"@id":"PerfpEnumerateKernelInstances"}

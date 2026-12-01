@@ -2,11 +2,11 @@
 {"/rva":540900,"/size":0,"/vaddr":6442991844,"@id":"??_C@_15LEJEIIHF@?$AAF?$AAA?$AA?$AA@"}
 {"/rva":559464,"/size":0,"/vaddr":6443010408,"@id":"??_C@_1CK@GDGDGMEP@?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA3?$AA2?$AAN?$AAo?$AAd?$AAe?$AA?$AA@"}
 {"/rva":385240,"/size":148,"/vaddr":6442836184,"@id":"?WctGetSocketInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/rva":196656,"/size":0,"/vaddr":6442647600,"@id":"AreAnyAccessesGranted"}
-{"/rva":198480,"/size":16,"/vaddr":6442649424,"@id":"DeleteServiceStub"}
-{"/procedure_size":28,"/rva":304777,"/size":28,"/vaddr":6442755721,"@id":"GetServiceDisplayNameA$filt$0"}
-{"/procedure_size":28,"/rva":209489,"/size":28,"/vaddr":6442660433,"@id":"LsaOpenAccount$filt$0"}
-{"/procedure_size":28,"/rva":407288,"/size":28,"/vaddr":6442858232,"@id":"LsaSetSecret_Old$filt$0"}
+{"/rva":196640,"/size":0,"/vaddr":6442647584,"@id":"AreAnyAccessesGranted"}
+{"/rva":198464,"/size":16,"/vaddr":6442649408,"@id":"DeleteServiceStub"}
+{"/procedure_size":28,"/rva":304761,"/size":28,"/vaddr":6442755705,"@id":"GetServiceDisplayNameA$filt$0"}
+{"/procedure_size":28,"/rva":209457,"/size":28,"/vaddr":6442660401,"@id":"LsaOpenAccount$filt$0"}
+{"/procedure_size":28,"/rva":407368,"/size":28,"/vaddr":6442858312,"@id":"LsaSetSecret_Old$filt$0"}
 {"/rva":621234,"/size":0,"/vaddr":6443072178,"@id":"SystemFunction009"}
 {"/rva":663672,"/size":0,"/vaddr":6443114616,"@id":"WmipEventPumpTarget"}
 {"/rva":373556,"/size":104,"/vaddr":6442824500,"@id":"WmipInternalNotification"}

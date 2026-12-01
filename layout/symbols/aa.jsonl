@@ -5,9 +5,9 @@
 {"/rva":104832,"/size":0,"/vaddr":6442555776,"@id":"CryptDecrypt"}
 {"/rva":27592,"/size":252,"/vaddr":6442478536,"@id":"GetCurrentUserSid"}
 {"/rva":118640,"/size":0,"/vaddr":6442569584,"@id":"GetSecurityDescriptorSacl"}
-{"/rva":198832,"/size":0,"/vaddr":6442649776,"@id":"IsValidAcl"}
-{"/rva":214240,"/size":125,"/vaddr":6442665184,"@id":"LsaQueryForestTrustInformation2"}
-{"/rva":199920,"/size":16,"/vaddr":6442650864,"@id":"PrivilegedServiceAuditAlarmWStub"}
+{"/rva":198800,"/size":0,"/vaddr":6442649744,"@id":"IsValidAcl"}
+{"/rva":214208,"/size":125,"/vaddr":6442665152,"@id":"LsaQueryForestTrustInformation2"}
+{"/rva":199888,"/size":16,"/vaddr":6442650832,"@id":"PrivilegedServiceAuditAlarmWStub"}
 {"/rva":688320,"/size":0,"/vaddr":6443139264,"@id":"__imp_CryptEnumProviderTypesW"}
 {"/rva":425584,"/size":0,"/vaddr":6442876528,"@id":"__imp_RtlIsValidIndexHandle"}
 {"/rva":688160,"/size":0,"/vaddr":6443139104,"@id":"__imp_SystemFunction004"}

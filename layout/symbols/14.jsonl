@@ -2,11 +2,12 @@
 {"/rva":554144,"/size":0,"/vaddr":6443005088,"@id":"??_C@_1M@MAEIBGOC@?$AA?2?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":555384,"/size":0,"/vaddr":6443006328,"@id":"??_C@_1M@OEKLHGCN@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
 {"/rva":104736,"/size":16,"/vaddr":6442555680,"@id":"EqualSidStub"}
-{"/procedure_size":28,"/rva":403734,"/size":28,"/vaddr":6442854678,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/rva":392404,"/size":12,"/vaddr":6442843348,"@id":"LocalBaseRegQueryMultipleValues2"}
+{"/procedure_size":28,"/rva":403814,"/size":28,"/vaddr":6442854758,"@id":"LsaEnumerateAccountRights$filt$0"}
 {"/rva":34108,"/size":660,"/vaddr":6442485052,"@id":"PerflibciEnsureCounterSetList"}
 {"/rva":7120,"/size":244,"/vaddr":6442458064,"@id":"PerfpAddCounter"}
 {"/rva":114368,"/size":16,"/vaddr":6442565312,"@id":"SetSecurityDescriptorGroupStub"}
-{"/rva":195072,"/size":144,"/vaddr":6442646016,"@id":"SetUserFileEncryptionKeyEx"}
+{"/rva":195056,"/size":144,"/vaddr":6442646000,"@id":"SetUserFileEncryptionKeyEx"}
 {"/rva":364992,"/size":112,"/vaddr":6442815936,"@id":"WmiReceiveNotificationsW"}
 {"/rva":688784,"/size":0,"/vaddr":6443139728,"@id":"__imp_CredMarshalCredentialW"}
 {"/rva":688760,"/size":0,"/vaddr":6443139704,"@id":"__imp_CredProtectW"}

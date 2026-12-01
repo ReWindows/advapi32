@@ -4,14 +4,14 @@
 {"/rva":548116,"/size":0,"/vaddr":6442999060,"@id":"??_C@_15EFLNJKHH@?$AA?$CF?$AAu?$AA?$AA@"}
 {"/rva":553704,"/size":0,"/vaddr":6443004648,"@id":"??_C@_1CA@EENBKMNE@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAV?$AAi?$AAd?$AAe?$AAo?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":380588,"/size":328,"/vaddr":6442831532,"@id":"?WctGetAlpcInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/procedure_size":28,"/rva":205237,"/size":28,"/vaddr":6442656181,"@id":"AuditpSetGlobalSacl$filt$0"}
-{"/rva":197920,"/size":16,"/vaddr":6442648864,"@id":"CredReadDomainCredentialsWStub"}
+{"/procedure_size":28,"/rva":205205,"/size":28,"/vaddr":6442656149,"@id":"AuditpSetGlobalSacl$filt$0"}
+{"/rva":197904,"/size":16,"/vaddr":6442648848,"@id":"CredReadDomainCredentialsWStub"}
 {"/rva":122832,"/size":16,"/vaddr":6442573776,"@id":"CryptSignHashWStub"}
 {"/rva":60112,"/size":112,"/vaddr":6442511056,"@id":"LsapFreePrivateHandle"}
 {"/rva":88784,"/size":176,"/vaddr":6442539728,"@id":"PerfCloseQueryHandle"}
 {"/rva":120144,"/size":780,"/vaddr":6442571088,"@id":"PerflibciSendCounterUpdateRequest"}
 {"/rva":104848,"/size":16,"/vaddr":6442555792,"@id":"RegOpenCurrentUserStub"}
-{"/rva":263760,"/size":1072,"/vaddr":6442714704,"@id":"SetNamedSecurityInfoExA"}
+{"/rva":263744,"/size":1072,"/vaddr":6442714688,"@id":"SetNamedSecurityInfoExA"}
 {"/rva":424160,"/size":0,"/vaddr":6442875104,"@id":"__imp_AddAuditAccessObjectAce"}
 {"/rva":422600,"/size":0,"/vaddr":6442873544,"@id":"__imp_LockResource"}
 {"/rva":423128,"/size":0,"/vaddr":6442874072,"@id":"__imp_PcwEnumerateInstances"}

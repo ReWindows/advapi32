@@ -2,11 +2,11 @@
 {"/rva":554400,"/size":0,"/vaddr":6443005344,"@id":"??_C@_0L@NBCCOCDA@ldap_initA?$AA@"}
 {"/rva":540820,"/size":0,"/vaddr":6442991764,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT?$AA?$AA@"}
 {"/rva":388880,"/size":128,"/vaddr":6442839824,"@id":"CloseThreadWaitChainSession"}
-{"/rva":197984,"/size":16,"/vaddr":6442648928,"@id":"CredUnmarshalCredentialWStub"}
+{"/rva":197968,"/size":16,"/vaddr":6442648912,"@id":"CredUnmarshalCredentialWStub"}
 {"/rva":99472,"/size":16,"/vaddr":6442550416,"@id":"CryptHashDataStub"}
-{"/rva":255760,"/size":576,"/vaddr":6442706704,"@id":"LookupSecurityDescriptorPartsW"}
+{"/rva":255744,"/size":576,"/vaddr":6442706688,"@id":"LookupSecurityDescriptorPartsW"}
 {"/rva":663168,"/size":0,"/vaddr":6443114112,"@id":"PerfpInit"}
-{"/rva":200320,"/size":16,"/vaddr":6442651264,"@id":"RegRestoreKeyWStub"}
+{"/rva":200288,"/size":16,"/vaddr":6442651232,"@id":"RegRestoreKeyWStub"}
 {"/rva":426176,"/size":0,"/vaddr":6442877120,"@id":"__imp_RtlGetAce"}
 {"/rva":130288,"/size":18,"/vaddr":6442581232,"@id":"__imp_load_BCryptDecrypt"}
 {"/rva":129136,"/size":32,"/vaddr":6442580080,"@id":"__imp_load_CredpConvertOneCredentialSize"}

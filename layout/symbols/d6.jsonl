@@ -1,8 +1,8 @@
 {"/rva":664744,"/size":0,"/vaddr":6443115688,"@id":"?g_InitMutex@@3PEAXEA"}
-{"/rva":408088,"/size":228,"/vaddr":6442859032,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
-{"/procedure_size":28,"/rva":409821,"/size":28,"/vaddr":6442860765,"@id":"LspReadPrivateData$filt$0"}
+{"/rva":408168,"/size":228,"/vaddr":6442859112,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
+{"/procedure_size":28,"/rva":409901,"/size":28,"/vaddr":6442860845,"@id":"LspReadPrivateData$filt$0"}
 {"/rva":76040,"/size":52,"/vaddr":6442526984,"@id":"PerflibciHeapFree"}
-{"/rva":245968,"/size":1296,"/vaddr":6442696912,"@id":"SaferpBuildRestrictedToken"}
+{"/rva":245936,"/size":1296,"/vaddr":6442696880,"@id":"SaferpBuildRestrictedToken"}
 {"/rva":358560,"/size":124,"/vaddr":6442809504,"@id":"StringCbPrintfA"}
 {"/rva":688312,"/size":0,"/vaddr":6443139256,"@id":"__imp_CryptHashSessionKey"}
 {"/rva":424424,"/size":0,"/vaddr":6442875368,"@id":"__imp_EqualSid"}
