@@ -1,11 +1,11 @@
 {"/rva":534572,"/size":0,"/vaddr":6442985516,"@id":"??_C@_15CFPBOLCN@?$AAT?$AAU?$AA?$AA@"}
 {"/rva":10256,"/size":108,"/vaddr":6442461200,"@id":"CreateProcessWithTokenW"}
-{"/rva":207568,"/size":0,"/vaddr":6442658512,"@id":"CryptGetProvParam"}
+{"/rva":207584,"/size":0,"/vaddr":6442658528,"@id":"CryptGetProvParam"}
 {"/rva":116860,"/size":196,"/vaddr":6442567804,"@id":"PerfpSendNotification"}
-{"/rva":292496,"/size":128,"/vaddr":6442743440,"@id":"RegCreateKeyA"}
+{"/rva":292528,"/size":128,"/vaddr":6442743472,"@id":"RegCreateKeyA"}
 {"/rva":209680,"/size":0,"/vaddr":6442660624,"@id":"SetSecurityDescriptorRMControl"}
 {"/rva":668224,"/size":0,"/vaddr":6443119168,"@id":"__imp_CM_Get_DevNode_Registry_PropertyW"}
 {"/rva":667872,"/size":0,"/vaddr":6443118816,"@id":"__imp_CryptCreateHash"}
 {"/rva":409688,"/size":0,"/vaddr":6442860632,"@id":"__imp_EnterCriticalSection"}
-{"/rva":410624,"/size":0,"/vaddr":6442861568,"@id":"__imp_RpcEpResolveBinding"}
+{"/rva":410632,"/size":0,"/vaddr":6442861576,"@id":"__imp_RpcEpResolveBinding"}
 {"/rva":134288,"/size":32,"/vaddr":6442585232,"@id":"__imp_load_CredWriteDomainCredentialsA"}

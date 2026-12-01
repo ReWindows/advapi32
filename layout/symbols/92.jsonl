@@ -7,9 +7,9 @@
 {"/rva":208640,"/size":0,"/vaddr":6442659584,"@id":"LsaLookupNames2#1"}
 {"/rva":132720,"/size":16,"/vaddr":6442583664,"@id":"NotifyServiceStatusChangeW"}
 {"/rva":642672,"/size":0,"/vaddr":6443093616,"@id":"PerflibResourceTableLock"}
-{"/rva":339588,"/size":92,"/vaddr":6442790532,"@id":"WPP_SF_dD"}
+{"/rva":339620,"/size":92,"/vaddr":6442790564,"@id":"WPP_SF_dD"}
 {"/rva":410152,"/size":0,"/vaddr":6442861096,"@id":"__imp_GetComputerNameA"}
-{"/rva":412408,"/size":0,"/vaddr":6442863352,"@id":"__imp_SetPrivateObjectSecurity"}
-{"/rva":412168,"/size":0,"/vaddr":6442863112,"@id":"__imp_SetSecurityDescriptorOwner"}
+{"/rva":412424,"/size":0,"/vaddr":6442863368,"@id":"__imp_SetPrivateObjectSecurity"}
+{"/rva":412176,"/size":0,"/vaddr":6442863120,"@id":"__imp_SetSecurityDescriptorOwner"}
 {"/rva":133456,"/size":32,"/vaddr":6442584400,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
 {"/rva":134992,"/size":32,"/vaddr":6442585936,"@id":"__imp_load_CredUnmarshalCredentialA"}

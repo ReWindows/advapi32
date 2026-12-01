@@ -4,11 +4,11 @@
 {"/rva":419960,"/size":0,"/vaddr":6442870904,"@id":"??_C@_1BK@OACEHMFI@?$AAU?$AAn?$AAr?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
 {"/rva":424192,"/size":0,"/vaddr":6442875136,"@id":"??_C@_1CG@JBLKCOHK@?$AAM?$AAS?$AAV?$AA1?$AA_?$AA0?$AA?3?$AAI?$AAn?$AAt?$AAe?$AAr?$AAa?$AAc?$AAt?$AAi?$AAv?$AAe?$AA?$AA@"}
 {"/rva":420008,"/size":0,"/vaddr":6442870952,"@id":"??_C@_1DA@OEGBFAIE@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAA?$AAp?$AAp?$AAL?$AAo?$AAc?$AAk?$AAe?$AAr?$AA?2?$AAM?$AAD?$AAM?$AA?$AA@"}
-{"/rva":206288,"/size":0,"/vaddr":6442657232,"@id":"ControlServiceExW"}
-{"/rva":220896,"/size":264,"/vaddr":6442671840,"@id":"LsaSetSecurityObject"}
-{"/rva":238160,"/size":284,"/vaddr":6442689104,"@id":"__CodeAuthzpQueryIdentityRegValue"}
+{"/rva":206304,"/size":0,"/vaddr":6442657248,"@id":"ControlServiceExW"}
+{"/rva":220912,"/size":264,"/vaddr":6442671856,"@id":"LsaSetSecurityObject"}
+{"/rva":238176,"/size":284,"/vaddr":6442689120,"@id":"__CodeAuthzpQueryIdentityRegValue"}
 {"/rva":411624,"/size":0,"/vaddr":6442862568,"@id":"__imp_AuditSetPerUserPolicy"}
 {"/rva":668744,"/size":0,"/vaddr":6443119688,"@id":"__imp_BCryptDestroyKey"}
-{"/rva":412384,"/size":0,"/vaddr":6442863328,"@id":"__imp_GetWindowsAccountDomainSid"}
+{"/rva":412400,"/size":0,"/vaddr":6442863344,"@id":"__imp_GetWindowsAccountDomainSid"}
 {"/rva":133424,"/size":32,"/vaddr":6442584368,"@id":"__imp_load_BCryptGenRandom"}
-{"/rva":411456,"/size":0,"/vaddr":6442862400,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":411464,"/size":0,"/vaddr":6442862408,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}

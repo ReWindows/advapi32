@@ -1,10 +1,10 @@
-{"/rva":206272,"/size":0,"/vaddr":6442657216,"@id":"ControlServiceExA"}
-{"/rva":206880,"/size":0,"/vaddr":6442657824,"@id":"CredFindBestCredentialW"}
+{"/rva":206288,"/size":0,"/vaddr":6442657232,"@id":"ControlServiceExA"}
+{"/rva":206896,"/size":0,"/vaddr":6442657840,"@id":"CredFindBestCredentialW"}
 {"/rva":208496,"/size":16,"/vaddr":6442659440,"@id":"LsaICLookupSidsStub"}
 {"/rva":113536,"/size":96,"/vaddr":6442564480,"@id":"NotifyBootConfigStatus"}
 {"/rva":208896,"/size":0,"/vaddr":6442659840,"@id":"ObjectCloseAuditAlarmW"}
 {"/rva":98272,"/size":0,"/vaddr":6442549216,"@id":"OpenSCManagerW"}
 {"/rva":91680,"/size":0,"/vaddr":6442542624,"@id":"RegCloseKey"}
-{"/rva":291744,"/size":132,"/vaddr":6442742688,"@id":"RegConnectRegistryExA"}
+{"/rva":291776,"/size":132,"/vaddr":6442742720,"@id":"RegConnectRegistryExA"}
 {"/rva":668536,"/size":0,"/vaddr":6443119480,"@id":"__imp_CredProfileLoaded"}
-{"/rva":410920,"/size":0,"/vaddr":6442861864,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":410928,"/size":0,"/vaddr":6442861872,"@id":"__imp_GetCurrentProcessId"}

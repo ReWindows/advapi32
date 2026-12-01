@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":276020,"/size":220,"@id":"?ConvertExplicitAccessAToExplicitAccessW@@YAKKPEAU_EXPLICIT_ACCESS_A@@PEAPEAU_EXPLICIT_ACCESS_W@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314964,"/size":204,"@id":"AppendCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276052,"/size":220,"@id":"?ConvertExplicitAccessAToExplicitAccessW@@YAKKPEAU_EXPLICIT_ACCESS_A@@PEAPEAU_EXPLICIT_ACCESS_W@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314996,"/size":204,"@id":"AppendCondition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119088,"/size":16,"@id":"CryptEncrypt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331888,"/size":216,"@id":"ElfChangeNotify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207824,"/size":16,"@id":"EventAccessRemove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331920,"/size":216,"@id":"ElfChangeNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207840,"/size":16,"@id":"EventAccessRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108784,"/size":16,"@id":"GetAclInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113464,"/size":72,"@id":"GetUshortStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299760,"/size":304,"@id":"InitiateSystemShutdownExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113472,"/size":64,"@id":"GetUshortStringSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299792,"/size":304,"@id":"InitiateSystemShutdownExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27404,"/size":124,"@id":"StringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345336,"/size":148,"@id":"WPP_SF_Sd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345368,"/size":148,"@id":"WPP_SF_Sd"}

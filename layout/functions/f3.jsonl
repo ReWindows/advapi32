@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":380368,"/size":404,"@id":"?WctGetMutantInfo@@YAKPEAXPEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300752,"/size":379,"@id":"EnumDependentServicesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289344,"/size":272,"@id":"InitiateSystemShutdownExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397814,"/size":28,"@id":"LsaICLookupSidsWithCreds$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380416,"/size":404,"@id":"?WctGetMutantInfo@@YAKPEAXPEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300784,"/size":379,"@id":"EnumDependentServicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289376,"/size":272,"@id":"InitiateSystemShutdownExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397846,"/size":28,"@id":"LsaICLookupSidsWithCreds$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208640,"/size":16,"@id":"LsaLookupNames2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398185,"/size":28,"@id":"LsaSetInformationPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345660,"/size":132,"@id":"WPP_SF_diii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385176,"/size":214,"@id":"WctWaitUntilThreadIsBlocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398217,"/size":28,"@id":"LsaSetInformationPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345692,"/size":132,"@id":"WPP_SF_diii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385224,"/size":214,"@id":"WctWaitUntilThreadIsBlocked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133136,"/size":128,"@id":"__tailMerge_CRYPT32_dll"}

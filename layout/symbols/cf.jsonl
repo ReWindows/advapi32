@@ -1,13 +1,13 @@
 {"/rva":420912,"/size":0,"/vaddr":6442871856,"@id":"??_C@_1FG@CGKNOKNN@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn@"}
 {"/rva":119888,"/size":0,"/vaddr":6442570832,"@id":"CryptVerifySignatureA"}
 {"/rva":99312,"/size":16,"/vaddr":6442550256,"@id":"DuplicateTokenStub"}
-{"/procedure_size":28,"/rva":332319,"/size":28,"/vaddr":6442783263,"@id":"ElfClearEventLogFileA$filt$0"}
+{"/procedure_size":28,"/rva":332351,"/size":28,"/vaddr":6442783295,"@id":"ElfClearEventLogFileA$filt$0"}
 {"/rva":208704,"/size":16,"/vaddr":6442659648,"@id":"LsaRemoveAccountRightsStub"}
-{"/rva":342032,"/size":884,"/vaddr":6442792976,"@id":"PerflibTimerFunction"}
+{"/rva":342064,"/size":884,"/vaddr":6442793008,"@id":"PerflibTimerFunction"}
 {"/rva":108976,"/size":16,"/vaddr":6442559920,"@id":"RegFlushKeyStub"}
 {"/rva":98928,"/size":0,"/vaddr":6442549872,"@id":"StartServiceCtrlDispatcherW"}
 {"/rva":642808,"/size":0,"/vaddr":6443093752,"@id":"WmipEventPumpState"}
 {"/rva":668616,"/size":0,"/vaddr":6443119560,"@id":"__imp_LookupAccountNameLocalW"}
-{"/rva":410888,"/size":0,"/vaddr":6442861832,"@id":"__imp_SetThreadToken"}
+{"/rva":410896,"/size":0,"/vaddr":6442861840,"@id":"__imp_SetThreadToken"}
 {"/rva":131680,"/size":18,"/vaddr":6442582624,"@id":"__imp_load_CryptHashData"}
-{"/rva":413056,"/size":0,"/vaddr":6442864000,"@id":"__imp_swprintf_s"}
+{"/rva":413064,"/size":0,"/vaddr":6442864008,"@id":"__imp_swprintf_s"}

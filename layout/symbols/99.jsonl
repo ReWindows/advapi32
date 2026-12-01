@@ -1,11 +1,11 @@
 {"/rva":643000,"/size":0,"/vaddr":6443093944,"@id":"?pfnLoadStringW@@3P6AHPEAUHINSTANCE__@@IPEAGH@ZEA"}
 {"/rva":641752,"/size":0,"/vaddr":6443092696,"@id":"?pfnPeekMessageW@@3P6AHPEAUtagMSG@@PEAUHWND__@@III@ZEA"}
 {"/rva":107456,"/size":16,"/vaddr":6442558400,"@id":"AddAceStub"}
-{"/rva":205952,"/size":0,"/vaddr":6442656896,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":205968,"/size":0,"/vaddr":6442656912,"@id":"AuditEnumeratePerUserPolicy"}
 {"/rva":421464,"/size":0,"/vaddr":6442872408,"@id":"DisablePerformanceCounters"}
-{"/rva":207728,"/size":0,"/vaddr":6442658672,"@id":"EnumDependentServicesW"}
+{"/rva":207744,"/size":0,"/vaddr":6442658688,"@id":"EnumDependentServicesW"}
 {"/rva":207936,"/size":16,"/vaddr":6442658880,"@id":"GetServiceKeyNameWStub"}
 {"/rva":97936,"/size":112,"/vaddr":6442548880,"@id":"MakeAbsoluteSDStub"}
-{"/rva":410376,"/size":0,"/vaddr":6442861320,"@id":"__imp_RegDeleteKeyExInternalW"}
-{"/rva":413864,"/size":0,"/vaddr":6442864808,"@id":"__imp_RtlInitAnsiStringEx"}
-{"/rva":410200,"/size":0,"/vaddr":6442861144,"@id":"__imp_SetErrorMode"}
+{"/rva":410384,"/size":0,"/vaddr":6442861328,"@id":"__imp_RegDeleteKeyExInternalW"}
+{"/rva":413872,"/size":0,"/vaddr":6442864816,"@id":"__imp_RtlInitAnsiStringEx"}
+{"/rva":410208,"/size":0,"/vaddr":6442861152,"@id":"__imp_SetErrorMode"}
