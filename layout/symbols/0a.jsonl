@@ -1,3 +1,10 @@
-{"/rva":52094,"/size":0,"/vaddr":6442503038,"@id":"GetKernelObjectSecurity"}
-{"/rva":53209,"/size":0,"/vaddr":6442504153,"@id":"GetServiceDisplayNameA"}
-{"/procedure_size":18,"/rva":12876,"/size":18,"/vaddr":6442463820,"@id":"__DllMainCRTStartup$filt$0"}
+{"/rva":641875,"/size":0,"/vaddr":6443092819,"@id":"CreateTraceInstanceId"}
+{"/rva":275168,"/size":32,"/vaddr":6442726112,"@id":"CredProtectWStub"}
+{"/rva":237600,"/size":0,"/vaddr":6442688544,"@id":"GetKernelObjectSecurity"}
+{"/rva":347952,"/size":160,"/vaddr":6442798896,"@id":"GetServiceDisplayNameA"}
+{"/procedure_size":84,"/rva":445271,"/size":84,"/vaddr":6442896215,"@id":"ItCliUnregisterIdleTask$filt$0"}
+{"/rva":524520,"/size":0,"/vaddr":6442975464,"@id":"__imp_AddAccessAllowedObjectAce"}
+{"/rva":721216,"/size":0,"/vaddr":6443172160,"@id":"__imp_CryptSetProviderExW"}
+{"/rva":522912,"/size":0,"/vaddr":6442973856,"@id":"__imp_GetStagedPackagePathByFullName"}
+{"/rva":527000,"/size":0,"/vaddr":6442977944,"@id":"__imp_RtlDestroyQueryDebugBuffer"}
+{"/rva":525168,"/size":0,"/vaddr":6442976112,"@id":"__imp_SetServiceObjectSecurity"}
