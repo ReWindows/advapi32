@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":351460,"/size":100,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320608,"/size":472,"@id":"?SetEntriesInAListA@@YAKKPEAU_ACTRL_ACCESS_ENTRYA@@W4_ACCESS_MODE@@KPEBDPEAU_ACTRL_ALISTA@@PEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319440,"/size":128,"@id":"BuildTrusteeWithObjectsAndSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272064,"/size":32,"@id":"CredProtectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204576,"/size":32,"@id":"GetSecurityDescriptorLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161276,"/size":476,"@id":"LsapLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15240,"/size":454,"@id":"PerfpSendStateLessNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341472,"/size":304,"@id":"RemoteRegEnumValueWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107244,"/size":388,"@id":"SddlAddProcessTrustLabelAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257276,"/size":100,"@id":"StringCchCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250068,"/size":64,"@id":"WmipFindGuidNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418084,"/size":280,"@id":"WmipInitializeEventPump"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264715,"/size":18,"@id":"__imp_load_CredEnumerateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463232,"/size":288,"@id":"wil_details_GetCurrentFeatureEnabledState"}

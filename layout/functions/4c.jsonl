@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7782,"/size":18,"@id":"__imp_load_SaferGetPolicyInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321264,"/size":112,"@id":"CancelOverlappedAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371416,"/size":456,"@id":"LogonUserCommonA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473735,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239312,"/size":24,"@id":"RegConn_np"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399264,"/size":160,"@id":"WPP_SF_dZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265539,"/size":18,"@id":"__imp_load_SetSecurityInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260736,"/size":424,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257112,"/size":124,"@id":"wRegConn_Netbios"}
