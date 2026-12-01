@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17617,"/size":18,"@id":"__imp_load_ReadEncryptedFileRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96816,"/size":32,"@id":"CryptVerifySignatureW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418592,"/size":408,"@id":"ExtractClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311340,"/size":836,"@id":"L32pNotifyMpr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224880,"/size":127,"@id":"LsaQueryDomainInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128164,"/size":504,"@id":"LsapGenerateHMACWithSHA512"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289136,"/size":64,"@id":"SafeBaseRegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137524,"/size":436,"@id":"wil_details_StagingConfig_QueryFeatureState"}

@@ -1,3 +1,12 @@
-{"/rva":58826,"/size":0,"/vaddr":6442509770,"@id":"CryptSignHashA"}
-{"/rva":65662,"/size":0,"/vaddr":6442516606,"@id":"ImpersonateSelf"}
-{"/rva":19496,"/size":139,"/vaddr":6442470440,"@id":"__imp_load_InstallApplication"}
+{"/rva":573168,"/size":0,"/vaddr":6443024112,"@id":"??_C@_0BJ@IBAGAPBE@AccProvRevokeAuditRights@"}
+{"/rva":566560,"/size":0,"/vaddr":6443017504,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO@"}
+{"/rva":518420,"/size":0,"/vaddr":6442969364,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD@"}
+{"/rva":205984,"/size":0,"/vaddr":6442656928,"@id":"CryptSignHashA"}
+{"/rva":138316,"/size":20,"/vaddr":6442589260,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledFallback"}
+{"/rva":97920,"/size":0,"/vaddr":6442548864,"@id":"ImpersonateSelf"}
+{"/rva":97920,"/size":32,"/vaddr":6442548864,"@id":"ImpersonateSelfStub"}
+{"/rva":432296,"/size":216,"/vaddr":6442883240,"@id":"LsapCreateBindingHandleForLocal"}
+{"/procedure_size":81,"/rva":23244,"/size":81,"/vaddr":6442474188,"@id":"PerflibciSetObjectsValidityState"}
+{"/rva":104632,"/size":396,"/vaddr":6442555576,"@id":"WsdpInitiateShutdown"}
+{"/rva":675064,"/size":0,"/vaddr":6443126008,"@id":"__hmod__WINTRUST_dll"}
+{"/rva":705064,"/size":0,"/vaddr":6443156008,"@id":"__imp_CM_Locate_DevNodeW"}
