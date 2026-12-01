@@ -1,10 +1,10 @@
-{"/rva":518940,"/size":0,"/vaddr":6442969884,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX?$AA?$AA@"}
-{"/rva":103328,"/size":16,"/vaddr":6442554272,"@id":"CloseTraceStub"}
-{"/rva":113376,"/size":80,"/vaddr":6442564320,"@id":"GetNamedSecurityInfoWStub"}
-{"/procedure_size":28,"/rva":301033,"/size":28,"/vaddr":6442751977,"@id":"GetServiceKeyNameA$filt$0"}
-{"/rva":199296,"/size":16,"/vaddr":6442650240,"@id":"LsaEnumerateAccountsWithUserRightStub"}
+{"/rva":519244,"/size":0,"/vaddr":6442970188,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX?$AA?$AA@"}
+{"/rva":104416,"/size":16,"/vaddr":6442555360,"@id":"CloseTraceStub"}
+{"/rva":113488,"/size":80,"/vaddr":6442564432,"@id":"GetNamedSecurityInfoWStub"}
+{"/procedure_size":28,"/rva":301097,"/size":28,"/vaddr":6442752041,"@id":"GetServiceKeyNameA$filt$0"}
+{"/rva":199360,"/size":16,"/vaddr":6442650304,"@id":"LsaEnumerateAccountsWithUserRightStub"}
 {"/rva":46640,"/size":256,"/vaddr":6442497584,"@id":"SaferpLogResultsToFile"}
-{"/rva":260976,"/size":816,"/vaddr":6442711920,"@id":"SetNamedSecurityInfoExW"}
+{"/rva":261024,"/size":816,"/vaddr":6442711968,"@id":"SetNamedSecurityInfoExW"}
 {"/rva":629264,"/size":0,"/vaddr":6443080208,"@id":"WPP_GLOBAL_Control"}
 {"/rva":47968,"/size":208,"/vaddr":6442498912,"@id":"__CodeAuthzpCheckIdentityPathRules"}
 {"/rva":664608,"/size":0,"/vaddr":6443115552,"@id":"__imp_BCryptDestroyHash"}
@@ -12,4 +12,4 @@
 {"/rva":409728,"/size":0,"/vaddr":6442860672,"@id":"__imp_HeapAlloc"}
 {"/rva":410552,"/size":0,"/vaddr":6442861496,"@id":"__imp_LocalReAlloc"}
 {"/rva":414040,"/size":0,"/vaddr":6442864984,"@id":"__imp_NtQuerySystemTime"}
-{"/rva":637312,"/size":0,"/vaddr":6443088256,"@id":"g_TableCritSec"}
+{"/rva":637376,"/size":0,"/vaddr":6443088320,"@id":"g_TableCritSec"}

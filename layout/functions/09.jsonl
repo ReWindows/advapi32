@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":185952,"/size":416,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300912,"/size":121,"@id":"GetServiceKeyNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319608,"/size":204,"@id":"GetStringOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400380,"/size":156,"@id":"LsaQuerySecret#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397588,"/size":229,"@id":"LsaSetInformationPolicy#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182944,"/size":128,"@id":"ReadEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348396,"/size":236,"@id":"WPP_SF_Ssd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186016,"/size":416,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300976,"/size":121,"@id":"GetServiceKeyNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319672,"/size":204,"@id":"GetStringOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400540,"/size":156,"@id":"LsaQuerySecret#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397748,"/size":229,"@id":"LsaSetInformationPolicy#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183008,"/size":128,"@id":"ReadEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349452,"/size":236,"@id":"WPP_SF_Ssd"}

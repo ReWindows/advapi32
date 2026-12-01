@@ -1,10 +1,10 @@
-{"/rva":418944,"/size":0,"/vaddr":6442869888,"@id":"??_C@_0BB@FEPICOJF@MsiSetInternalUI?$AA@"}
+{"/rva":418976,"/size":0,"/vaddr":6442869920,"@id":"??_C@_0BB@FEPICOJF@MsiSetInternalUI?$AA@"}
 {"/rva":5164,"/size":116,"/vaddr":6442456108,"@id":"BaseRegTranslateToMachineClassKey"}
-{"/rva":331824,"/size":483,"/vaddr":6442782768,"@id":"ElfOpenEventLogA"}
-{"/rva":193616,"/size":176,"/vaddr":6442644560,"@id":"FileEncryptionStatusA"}
+{"/rva":331984,"/size":520,"/vaddr":6442782928,"@id":"ElfOpenEventLogA"}
+{"/rva":193680,"/size":176,"/vaddr":6442644624,"@id":"FileEncryptionStatusA"}
 {"/rva":75852,"/size":44,"/vaddr":6442526796,"@id":"PerflibciHeapAlloc"}
-{"/rva":231764,"/size":336,"/vaddr":6442682708,"@id":"SaferpGetExtensionDllName"}
-{"/rva":601020,"/size":0,"/vaddr":6443051964,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
+{"/rva":231828,"/size":336,"/vaddr":6442682772,"@id":"SaferpGetExtensionDllName"}
+{"/rva":601484,"/size":0,"/vaddr":6443052428,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":411984,"/size":0,"/vaddr":6442862928,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
 {"/rva":412160,"/size":0,"/vaddr":6442863104,"@id":"__imp_AllocateLocallyUniqueId"}
 {"/rva":410000,"/size":0,"/vaddr":6442860944,"@id":"__imp_GetModuleHandleW"}
@@ -12,5 +12,5 @@
 {"/rva":410832,"/size":0,"/vaddr":6442861776,"@id":"__imp_PcwSendNotification"}
 {"/rva":411056,"/size":0,"/vaddr":6442862000,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":413072,"/size":0,"/vaddr":6442864016,"@id":"__imp_strchr"}
-{"/rva":122884,"/size":220,"/vaddr":6442573828,"@id":"__security_init_cookie"}
+{"/rva":123028,"/size":220,"/vaddr":6442573972,"@id":"__security_init_cookie"}
 {"/rva":411336,"/size":0,"/vaddr":6442862280,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

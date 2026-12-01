@@ -1,13 +1,13 @@
-{"/rva":525568,"/size":0,"/vaddr":6442976512,"@id":"??_C@_0M@OGOLHKAM@SamOpenUser?$AA@"}
-{"/rva":264744,"/size":16,"/vaddr":6442715688,"@id":"?CompStringNode@@YAHPEAX0@Z"}
-{"/rva":638896,"/size":0,"/vaddr":6443089840,"@id":"?gDebugLevel@@3KA"}
+{"/rva":526032,"/size":0,"/vaddr":6442976976,"@id":"??_C@_0M@OGOLHKAM@SamOpenUser?$AA@"}
+{"/rva":264792,"/size":16,"/vaddr":6442715736,"@id":"?CompStringNode@@YAHPEAX0@Z"}
+{"/rva":638960,"/size":0,"/vaddr":6443089904,"@id":"?gDebugLevel@@3KA"}
 {"/rva":80296,"/size":60,"/vaddr":6442531240,"@id":"GetTimeAsLongLong"}
-{"/rva":397588,"/size":229,"/vaddr":6442848532,"@id":"LsaSetInformationPolicy"}
-{"/rva":118448,"/size":88,"/vaddr":6442569392,"@id":"LspUpdatePrivateData"}
+{"/rva":397748,"/size":229,"/vaddr":6442848692,"@id":"LsaSetInformationPolicy"}
+{"/rva":118592,"/size":88,"/vaddr":6442569536,"@id":"LspUpdatePrivateData"}
 {"/rva":75896,"/size":100,"/vaddr":6442526840,"@id":"Perflib004Update"}
-{"/rva":103424,"/size":16,"/vaddr":6442554368,"@id":"QueryTraceW"}
-{"/rva":259616,"/size":80,"/vaddr":6442710560,"@id":"SetEntriesInAccessListA"}
-{"/rva":639024,"/size":0,"/vaddr":6443089968,"@id":"WmipEventPumpFlags"}
+{"/rva":104512,"/size":16,"/vaddr":6442555456,"@id":"QueryTraceW"}
+{"/rva":259664,"/size":80,"/vaddr":6442710608,"@id":"SetEntriesInAccessListA"}
+{"/rva":639088,"/size":0,"/vaddr":6443090032,"@id":"WmipEventPumpFlags"}
 {"/rva":412296,"/size":0,"/vaddr":6442863240,"@id":"__imp_AddAuditAccessAceEx"}
 {"/rva":664424,"/size":0,"/vaddr":6443115368,"@id":"__imp_CredpEncodeCredential"}
 {"/rva":409712,"/size":0,"/vaddr":6442860656,"@id":"__imp_DelayLoadFailureHook"}
@@ -16,4 +16,4 @@
 {"/rva":410960,"/size":0,"/vaddr":6442861904,"@id":"__imp_OpenProcess"}
 {"/rva":664576,"/size":0,"/vaddr":6443115520,"@id":"__imp_SetEntriesInAclW"}
 {"/rva":411848,"/size":0,"/vaddr":6442862792,"@id":"__imp_SetTokenInformation"}
-{"/rva":637280,"/size":0,"/vaddr":6443088224,"@id":"g_DefaultCodeLevelUser"}
+{"/rva":637344,"/size":0,"/vaddr":6443088288,"@id":"g_DefaultCodeLevelUser"}

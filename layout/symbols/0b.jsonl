@@ -1,9 +1,9 @@
-{"/rva":536240,"/size":0,"/vaddr":6442987184,"@id":"??_C@_1BK@JKILGBNI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAt?$AAc?$AAp?$AA?$AA@"}
-{"/rva":589141,"/size":0,"/vaddr":6443040085,"@id":"I_ScQueryServiceConfig"}
-{"/rva":113328,"/size":0,"/vaddr":6442564272,"@id":"InitializeSid"}
-{"/procedure_size":79,"/rva":130066,"/size":79,"/vaddr":6442581010,"@id":"LsaGetUserName$fin$1"}
-{"/rva":103280,"/size":16,"/vaddr":6442554224,"@id":"LsaOpenPolicyStub"}
-{"/rva":102496,"/size":0,"/vaddr":6442553440,"@id":"MakeAbsoluteSD"}
+{"/rva":536592,"/size":0,"/vaddr":6442987536,"@id":"??_C@_1BK@JKILGBNI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAt?$AAc?$AAp?$AA?$AA@"}
+{"/rva":589605,"/size":0,"/vaddr":6443040549,"@id":"I_ScQueryServiceConfig"}
+{"/rva":113440,"/size":0,"/vaddr":6442564384,"@id":"InitializeSid"}
+{"/procedure_size":79,"/rva":130226,"/size":79,"/vaddr":6442581170,"@id":"LsaGetUserName$fin$1"}
+{"/rva":104368,"/size":16,"/vaddr":6442555312,"@id":"LsaOpenPolicyStub"}
+{"/rva":103584,"/size":0,"/vaddr":6442554528,"@id":"MakeAbsoluteSD"}
 {"/rva":10416,"/size":128,"/vaddr":6442461360,"@id":"RegQueryInfoKeyAStub"}
 {"/rva":413568,"/size":0,"/vaddr":6442864512,"@id":"__imp_RtlDeleteElementGenericTable"}
-{"/rva":129628,"/size":12,"/vaddr":6442580572,"@id":"memset"}
+{"/rva":129772,"/size":12,"/vaddr":6442580716,"@id":"memset"}
