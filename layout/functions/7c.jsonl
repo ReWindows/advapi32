@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17932,"/size":3633,"@id":"?CreateProcessWithLogonCommonW@@YAHPEAXPEBG11K1PEAGK01PEAU_STARTUPINFOW@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21696,"/size":291,"@id":"?c_SeclCreateProcessWithLogonW@@YAKPEAU_SECL_SLI@@PEAU_SECL_SLRI@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392820,"/size":112,"@id":"AnsiSizeForUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122784,"/size":16,"@id":"CreateServiceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215040,"/size":48,"@id":"CredRenameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209520,"/size":704,"@id":"MSChapSrvChangePassword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208224,"/size":32,"@id":"QueryServiceObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120208,"/size":36,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133856,"/size":256,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16688,"/size":36,"@id":"__security_check_cookie"}

@@ -1,8 +1,1 @@
-{"@id":"EVENTLOG_HANDLE_A_bind","symbol_ids":["EVENTLOG_HANDLE_A_bind"]}
-{"@id":"GetNumberOfEventLogRecords","symbol_ids":["GetNumberOfEventLogRecords"]}
-{"@id":"GetPrivateObjectSecurity","symbol_ids":["GetPrivateObjectSecurity","GetPrivateObjectSecurityStub"]}
-{"@id":"LsaICLookupSids#1","symbol_ids":["LsaICLookupSids"]}
-{"@id":"LsarOpenSecret","symbol_ids":["LsarOpenSecret"]}
-{"@id":"RegQueryValueExA","symbol_ids":["RegQueryValueExA","RegQueryValueExAStub"]}
-{"@id":"RemoteRegQueryMultipleValuesWrapper","symbol_ids":["RemoteRegQueryMultipleValuesWrapper"]}
-{"@id":"RemoteRegQueryValueWrapper","symbol_ids":["RemoteRegQueryValueWrapper"]}
+{"@id":"GetNumberOfEventLogRecords","symbol_ids":["GetNumberOfEventLogRecords","GetNumberOfEventLogRecords_Forwarder"]}
