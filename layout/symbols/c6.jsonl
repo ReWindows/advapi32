@@ -1,6 +1,6 @@
-{"/rva":53880,"/size":0,"/vaddr":6442504824,"@id":"CryptGetDefaultProviderW"}
-{"/rva":59343,"/size":0,"/vaddr":6442510287,"@id":"GetFileSecurityW"}
-{"/rva":60831,"/size":0,"/vaddr":6442511775,"@id":"GetServiceKeyNameW"}
+{"/rva":54160,"/size":0,"/vaddr":6442505104,"@id":"CryptGetDefaultProviderW"}
+{"/rva":59623,"/size":0,"/vaddr":6442510567,"@id":"GetFileSecurityW"}
+{"/rva":61111,"/size":0,"/vaddr":6442512055,"@id":"GetServiceKeyNameW"}
 {"/rva":9712,"/size":256,"/vaddr":6442460656,"@id":"NotifyChangeEventLog_Forwarder"}
-{"/rva":71816,"/size":0,"/vaddr":6442522760,"@id":"OpenServiceW"}
+{"/rva":72440,"/size":0,"/vaddr":6442523384,"@id":"OpenServiceW"}
 {"/rva":102768,"/size":0,"/vaddr":6442553712,"@id":"__imp_SaferGetPolicyInformation"}

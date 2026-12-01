@@ -1,9 +1,9 @@
-{"/rva":22872,"/size":0,"/vaddr":6442473816,"@id":"??_C@_1DO@HNCLPPIH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?9?$AAl?$AAs?$AAa?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA2?$AA?$AA@"}
+{"/rva":22888,"/size":0,"/vaddr":6442473832,"@id":"??_C@_1DO@HNCLPPIH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?9?$AAl?$AAs?$AAa?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA2?$AA?$AA@"}
 {"/rva":17548,"/size":0,"/vaddr":6442468492,"@id":"IsOpenBackupEventLogAPresent"}
-{"/rva":65667,"/size":0,"/vaddr":6442516611,"@id":"LookupPrivilegeValueA"}
-{"/rva":66479,"/size":0,"/vaddr":6442517423,"@id":"LsaEnumerateAccountRights"}
-{"/rva":71757,"/size":0,"/vaddr":6442522701,"@id":"OpenServiceA"}
-{"/rva":80477,"/size":0,"/vaddr":6442531421,"@id":"RegSaveKeyA"}
-{"/rva":84045,"/size":0,"/vaddr":6442534989,"@id":"SetSecurityAccessMask"}
-{"/rva":21384,"/size":0,"/vaddr":6442472328,"@id":"__imp_EventUnregister"}
-{"/rva":21160,"/size":0,"/vaddr":6442472104,"@id":"__imp_SetUnhandledExceptionFilter"}
+{"/rva":65947,"/size":0,"/vaddr":6442516891,"@id":"LookupPrivilegeValueA"}
+{"/rva":66759,"/size":0,"/vaddr":6442517703,"@id":"LsaEnumerateAccountRights"}
+{"/rva":72381,"/size":0,"/vaddr":6442523325,"@id":"OpenServiceA"}
+{"/rva":81101,"/size":0,"/vaddr":6442532045,"@id":"RegSaveKeyA"}
+{"/rva":84669,"/size":0,"/vaddr":6442535613,"@id":"SetSecurityAccessMask"}
+{"/rva":21400,"/size":0,"/vaddr":6442472344,"@id":"__imp_EventUnregister"}
+{"/rva":21176,"/size":0,"/vaddr":6442472120,"@id":"__imp_SetUnhandledExceptionFilter"}

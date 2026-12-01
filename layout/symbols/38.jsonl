@@ -1,4 +1,4 @@
-{"/rva":43392,"/size":0,"/vaddr":6442494336,"@id":"AdjustTokenPrivileges"}
-{"/rva":49227,"/size":0,"/vaddr":6442500171,"@id":"CreateAppContainerToken"}
-{"/rva":63031,"/size":0,"/vaddr":6442513975,"@id":"I_ScSetServiceBitsA"}
-{"/rva":69307,"/size":0,"/vaddr":6442520251,"@id":"LsaQueryTrustedDomainInfoByName"}
+{"/rva":43672,"/size":0,"/vaddr":6442494616,"@id":"AdjustTokenPrivileges"}
+{"/rva":49507,"/size":0,"/vaddr":6442500451,"@id":"CreateAppContainerToken"}
+{"/rva":63311,"/size":0,"/vaddr":6442514255,"@id":"I_ScSetServiceBitsA"}
+{"/rva":69852,"/size":0,"/vaddr":6442520796,"@id":"LsaQueryTrustedDomainInfoByName"}

@@ -1,9 +1,9 @@
-{"/rva":25520,"/size":0,"/vaddr":6442476464,"@id":"??_C@_1DG@OBJCBLDK@?$AAS?$AAa?$AAf?$AAe?$AAr?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAT?$AAo?$AAk?$AAe?$AAn?$AAF?$AAr?$AAo?$AAm?$AAL?$AAe?$AAv?$AAe?$AAl?$AA?$AA@"}
+{"/rva":25600,"/size":0,"/vaddr":6442476544,"@id":"??_C@_1DG@OBJCBLDK@?$AAS?$AAa?$AAf?$AAe?$AAr?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAT?$AAo?$AAk?$AAe?$AAn?$AAF?$AAr?$AAo?$AAm?$AAL?$AAe?$AAv?$AAe?$AAl?$AA?$AA@"}
 {"/rva":9456,"/size":256,"/vaddr":6442460400,"@id":"GetNumberOfEventLogRecords_Forwarder"}
-{"/rva":68286,"/size":0,"/vaddr":6442519230,"@id":"LsaNtStatusToWinError"}
+{"/rva":68566,"/size":0,"/vaddr":6442519510,"@id":"LsaNtStatusToWinError"}
 {"/procedure_size":34,"/rva":20046,"/size":34,"/vaddr":6442470990,"@id":"__DllMainCRTStartup$filt$3"}
 {"/rva":95968,"/size":0,"/vaddr":6442546912,"@id":"__hmod__ext_ms_win_advapi32_eventlog_l1_1_1_dll"}
-{"/rva":102672,"/size":0,"/vaddr":6442553616,"@id":"__imp_CommandLineFromMsiDescriptor"}
+{"/rva":102680,"/size":0,"/vaddr":6442553624,"@id":"__imp_CommandLineFromMsiDescriptor"}
 {"/rva":17807,"/size":18,"/vaddr":6442468751,"@id":"__imp_load_ClearEventLogA"}
 {"/rva":102808,"/size":0,"/vaddr":6442553752,"@id":"ext-ms-win-advapi32-shutdown-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":35008,"/size":0,"/vaddr":6442485952,"@id":"ext-ms-win-advapi32-shutdown-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":35256,"/size":0,"/vaddr":6442486200,"@id":"ext-ms-win-advapi32-shutdown-l1-1-0_NULL_THUNK_DATA_DLB"}

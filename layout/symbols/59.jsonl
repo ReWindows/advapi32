@@ -1,8 +1,8 @@
-{"/rva":58099,"/size":0,"/vaddr":6442509043,"@id":"FindFirstFreeAce"}
+{"/rva":58379,"/size":0,"/vaddr":6442509323,"@id":"FindFirstFreeAce"}
 {"/rva":10208,"/size":240,"/vaddr":6442461152,"@id":"GetCurrentHwProfileW_Forwarder"}
 {"/rva":12432,"/size":0,"/vaddr":6442463376,"@id":"SaferIdentifyLevel"}
-{"/rva":84931,"/size":0,"/vaddr":6442535875,"@id":"SetTokenInformation"}
-{"/rva":85627,"/size":0,"/vaddr":6442536571,"@id":"SubscribeServiceChangeNotifications"}
-{"/rva":86429,"/size":0,"/vaddr":6442537373,"@id":"SystemFunction018"}
-{"/rva":21064,"/size":0,"/vaddr":6442472008,"@id":"__imp_ApiSetQueryApiSetPresence"}
-{"/rva":33400,"/size":0,"/vaddr":6442484344,"@id":"ext-ms-win-advapi32-hwprof-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":85555,"/size":0,"/vaddr":6442536499,"@id":"SetTokenInformation"}
+{"/rva":86251,"/size":0,"/vaddr":6442537195,"@id":"SubscribeServiceChangeNotifications"}
+{"/rva":87053,"/size":0,"/vaddr":6442537997,"@id":"SystemFunction018"}
+{"/rva":21080,"/size":0,"/vaddr":6442472024,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":33648,"/size":0,"/vaddr":6442484592,"@id":"ext-ms-win-advapi32-hwprof-l1-1-0_NULL_THUNK_DATA_DLN"}

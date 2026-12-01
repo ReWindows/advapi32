@@ -1,7 +1,7 @@
-{"/rva":42955,"/size":0,"/vaddr":6442493899,"@id":"AddAce"}
-{"/rva":57483,"/size":0,"/vaddr":6442508427,"@id":"EventEnabled"}
-{"/rva":61151,"/size":0,"/vaddr":6442512095,"@id":"GetSidLengthRequired"}
-{"/rva":61882,"/size":0,"/vaddr":6442512826,"@id":"GetWindowsAccountDomainSid"}
+{"/rva":43235,"/size":0,"/vaddr":6442494179,"@id":"AddAce"}
+{"/rva":57763,"/size":0,"/vaddr":6442508707,"@id":"EventEnabled"}
+{"/rva":61431,"/size":0,"/vaddr":6442512375,"@id":"GetSidLengthRequired"}
+{"/rva":62162,"/size":0,"/vaddr":6442513106,"@id":"GetWindowsAccountDomainSid"}
 {"/rva":18764,"/size":84,"/vaddr":6442469708,"@id":"IsUnregisterIdleTaskPresent"}
-{"/rva":88388,"/size":0,"/vaddr":6442539332,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-1"}
+{"/rva":89012,"/size":0,"/vaddr":6442539956,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-1"}
 {"/rva":18327,"/size":18,"/vaddr":6442469271,"@id":"__imp_load_CloseEventLog"}

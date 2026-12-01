@@ -1,6 +1,6 @@
-{"/rva":46778,"/size":0,"/vaddr":6442497722,"@id":"BuildTrusteeWithSidA"}
-{"/rva":51342,"/size":0,"/vaddr":6442502286,"@id":"CredMarshalCredentialW"}
-{"/rva":62596,"/size":0,"/vaddr":6442513540,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/rva":82621,"/size":0,"/vaddr":6442533565,"@id":"RemoveTraceCallback"}
+{"/rva":47058,"/size":0,"/vaddr":6442498002,"@id":"BuildTrusteeWithSidA"}
+{"/rva":51622,"/size":0,"/vaddr":6442502566,"@id":"CredMarshalCredentialW"}
+{"/rva":62876,"/size":0,"/vaddr":6442513820,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/rva":83245,"/size":0,"/vaddr":6442534189,"@id":"RemoveTraceCallback"}
 {"/procedure_size":37,"/rva":20080,"/size":37,"/vaddr":6442471024,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":19530,"/size":142,"/vaddr":6442470474,"@id":"__imp_load_CheckForHiberboot"}

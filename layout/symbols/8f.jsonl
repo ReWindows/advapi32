@@ -1,7 +1,7 @@
-{"/rva":45683,"/size":0,"/vaddr":6442496627,"@id":"BaseRegSetKeySecurity"}
-{"/rva":50860,"/size":0,"/vaddr":6442501804,"@id":"CredGetTargetInfoA"}
-{"/rva":57125,"/size":0,"/vaddr":6442508069,"@id":"EqualSid"}
-{"/rva":68414,"/size":0,"/vaddr":6442519358,"@id":"LsaOpenPolicy"}
-{"/rva":79620,"/size":0,"/vaddr":6442530564,"@id":"RegQueryInfoKeyA"}
-{"/rva":87265,"/size":0,"/vaddr":6442538209,"@id":"SystemFunction040"}
+{"/rva":45963,"/size":0,"/vaddr":6442496907,"@id":"BaseRegSetKeySecurity"}
+{"/rva":51140,"/size":0,"/vaddr":6442502084,"@id":"CredGetTargetInfoA"}
+{"/rva":57405,"/size":0,"/vaddr":6442508349,"@id":"EqualSid"}
+{"/rva":68694,"/size":0,"/vaddr":6442519638,"@id":"LsaOpenPolicy"}
+{"/rva":80244,"/size":0,"/vaddr":6442531188,"@id":"RegQueryInfoKeyA"}
+{"/rva":87889,"/size":0,"/vaddr":6442538833,"@id":"SystemFunction040"}
 {"/rva":102792,"/size":0,"/vaddr":6442553736,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLA"}

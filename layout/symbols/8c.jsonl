@@ -1,7 +1,7 @@
-{"/rva":52031,"/size":0,"/vaddr":6442502975,"@id":"CredUnprotectA"}
-{"/rva":64787,"/size":0,"/vaddr":6442515731,"@id":"LogonUserExA"}
-{"/rva":71254,"/size":0,"/vaddr":6442522198,"@id":"ObjectDeleteAuditAlarmW"}
-{"/rva":84128,"/size":0,"/vaddr":6442535072,"@id":"SetSecurityDescriptorControl"}
-{"/rva":87049,"/size":0,"/vaddr":6442537993,"@id":"SystemFunction033"}
-{"/rva":21224,"/size":0,"/vaddr":6442472168,"@id":"__imp_TerminateProcess"}
+{"/rva":52311,"/size":0,"/vaddr":6442503255,"@id":"CredUnprotectA"}
+{"/rva":65067,"/size":0,"/vaddr":6442516011,"@id":"LogonUserExA"}
+{"/rva":71878,"/size":0,"/vaddr":6442522822,"@id":"ObjectDeleteAuditAlarmW"}
+{"/rva":84752,"/size":0,"/vaddr":6442535696,"@id":"SetSecurityDescriptorControl"}
+{"/rva":87673,"/size":0,"/vaddr":6442538617,"@id":"SystemFunction033"}
+{"/rva":21240,"/size":0,"/vaddr":6442472184,"@id":"__imp_TerminateProcess"}
 {"/rva":17280,"/size":18,"/vaddr":6442468224,"@id":"__imp_load_OpenEncryptedFileRawW"}

@@ -1,11 +1,11 @@
 {"/rva":7328,"/size":256,"/vaddr":6442458272,"@id":"ClearEventLogA_Forwarder"}
 {"/rva":5120,"/size":224,"/vaddr":6442456064,"@id":"CloseEncryptedFileRaw_Forwarder"}
 {"/rva":15456,"/size":0,"/vaddr":6442466400,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA"}
-{"/rva":57553,"/size":0,"/vaddr":6442508497,"@id":"EventProviderEnabled"}
+{"/rva":57833,"/size":0,"/vaddr":6442508777,"@id":"EventProviderEnabled"}
 {"/rva":9200,"/size":0,"/vaddr":6442460144,"@id":"GetOldestEventLogRecord"}
-{"/rva":73533,"/size":0,"/vaddr":6442524477,"@id":"PerfRegEnumKey"}
-{"/rva":80906,"/size":0,"/vaddr":6442531850,"@id":"RegSetValueA"}
-{"/rva":88528,"/size":0,"/vaddr":6442539472,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
+{"/rva":74157,"/size":0,"/vaddr":6442525101,"@id":"PerfRegEnumKey"}
+{"/rva":81530,"/size":0,"/vaddr":6442532474,"@id":"RegSetValueA"}
+{"/rva":89152,"/size":0,"/vaddr":6442540096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
 {"/rva":102528,"/size":0,"/vaddr":6442553472,"@id":"__imp_OpenEventLogA"}
 {"/rva":19542,"/size":0,"/vaddr":6442470486,"@id":"__tailMerge_ext_ms_win_advapi32_shutdown_l1_1_0_dll"}
-{"/rva":34712,"/size":0,"/vaddr":6442485656,"@id":"ext-ms-win-advapi32-eventlog-ansi-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":34960,"/size":0,"/vaddr":6442485904,"@id":"ext-ms-win-advapi32-eventlog-ansi-l1-1-0_NULL_THUNK_DATA_DLB"}
