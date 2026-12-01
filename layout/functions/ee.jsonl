@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205008,"/size":32,"@id":"EventAccessControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":32,"@id":"FreeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218048,"/size":222,"@id":"LsaOpenAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416224,"/size":232,"@id":"RegisterWaitChainCOMCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249720,"/size":1308,"@id":"SaferpSetSingleIdentificationHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385232,"/size":240,"@id":"WmiQuerySingleInstanceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392316,"/size":64,"@id":"WmipCopyMRString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117278,"/size":18,"@id":"__imp_load_WTHelperGetProvCertFromChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199936,"/size":32,"@id":"EventAccessControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34192,"/size":32,"@id":"FreeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212976,"/size":222,"@id":"LsaOpenAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411616,"/size":232,"@id":"RegisterWaitChainCOMCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244648,"/size":1308,"@id":"SaferpSetSingleIdentificationHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380624,"/size":240,"@id":"WmiQuerySingleInstanceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387708,"/size":64,"@id":"WmipCopyMRString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117246,"/size":18,"@id":"__imp_load_WTHelperGetProvCertFromChain"}

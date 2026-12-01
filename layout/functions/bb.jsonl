@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125872,"/size":120,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404300,"/size":160,"@id":"?WctAddEntry@@YAXPEAU_WCT_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201904,"/size":32,"@id":"AuditSetPerUserPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31052,"/size":292,"@id":"EVENTLOG_HANDLE_W_bind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214224,"/size":85,"@id":"LsaEnableUserArso"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":32,"@id":"SetServiceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399692,"/size":160,"@id":"?WctAddEntry@@YAXPEAU_WCT_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196832,"/size":32,"@id":"AuditSetPerUserPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31020,"/size":292,"@id":"EVENTLOG_HANDLE_W_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209152,"/size":85,"@id":"LsaEnableUserArso"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38032,"/size":32,"@id":"SetServiceStatus"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204400,"/size":32,"@id":"CryptGetDefaultProviderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287824,"/size":32,"@id":"FlushTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64608,"/size":144,"@id":"LsaClose#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216456,"/size":34,"@id":"LsaIsUserArsoAllowed$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10468,"/size":108,"@id":"PerflibciIsLocalQueryFromHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116563,"/size":18,"@id":"__imp_load_CryptDestroyHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107896,"/size":56,"@id":"_tlgCreate1Sz_wchar_t"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199328,"/size":32,"@id":"CryptGetDefaultProviderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282752,"/size":32,"@id":"FlushTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64576,"/size":144,"@id":"LsaClose#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211384,"/size":34,"@id":"LsaIsUserArsoAllowed$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10436,"/size":108,"@id":"PerflibciIsLocalQueryFromHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116531,"/size":18,"@id":"__imp_load_CryptDestroyHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107864,"/size":56,"@id":"_tlgCreate1Sz_wchar_t"}
