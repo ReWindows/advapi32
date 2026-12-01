@@ -3,9 +3,11 @@
 {"@id":"BuildImpersonateTrusteeA","symbol_ids":["BuildImpersonateTrusteeA","BuildImpersonateTrusteeW"]}
 {"@id":"CloseCodeAuthzLevel","symbol_ids":["CloseCodeAuthzLevel","SaferCloseLevel"]}
 {"@id":"DeleteAce","symbol_ids":["DeleteAce","DeleteAceStub"]}
+{"@id":"Feature_Servicing_StatusNoSuchDevice__private_IsEnabled","symbol_ids":["Feature_Servicing_StatusNoSuchDevice__private_IsEnabled"]}
 {"@id":"LsaGetSystemAccessAccount","symbol_ids":["LsaGetSystemAccessAccount"]}
 {"@id":"ProcessIdleTasksW","symbol_ids":["ProcessIdleTasksW"]}
 {"@id":"SaferpGenericTableAllocate","symbol_ids":["SaferpGenericTableAllocate"]}
 {"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
 {"@id":"_DllInitialize","symbol_ids":["_DllInitialize"]}
 {"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}
+{"@id":"wil_details_GetNtDllModuleHandle","symbol_ids":["wil_details_GetNtDllModuleHandle"]}

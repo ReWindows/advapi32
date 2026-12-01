@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":270928,"/size":16,"@id":"?CompStringNode@@YAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197184,"/size":16,"@id":"LsaSetInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421108,"/size":93,"@id":"LspUpdatePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274928,"/size":16,"@id":"?CompStringNode@@YAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201168,"/size":16,"@id":"LsaSetInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425108,"/size":93,"@id":"LspUpdatePrivateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26376,"/size":102,"@id":"Perflib004Update"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75400,"/size":616,"@id":"PerfpInitializeInstallationMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119568,"/size":16,"@id":"QueryTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265664,"/size":80,"@id":"SetEntriesInAccessListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269664,"/size":80,"@id":"SetEntriesInAccessListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129664,"/size":332,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
