@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75668,"/size":142,"@id":"?DestroyPerflibFunctionTimer@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131352,"/size":280,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_4192441663@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293168,"/size":80,"@id":"BaseRegOpenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209120,"/size":32,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352963,"/size":34,"@id":"ElfOpenBackupEventLogA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124800,"/size":84,"@id":"IsPerfRegCloseKeyPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148096,"/size":34,"@id":"LsaOpenPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224654,"/size":34,"@id":"LsaOpenTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212672,"/size":32,"@id":"QuerySecurityAccessMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97968,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395284,"/size":220,"@id":"WmipGetLanguageList"}

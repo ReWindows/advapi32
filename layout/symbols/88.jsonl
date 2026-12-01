@@ -1,2 +1,11 @@
-{"/rva":78121,"/size":0,"/vaddr":6442529065,"@id":"RegConnectRegistryExW"}
-{"/rva":83678,"/size":0,"/vaddr":6442534622,"@id":"RegisterTraceGuidsW"}
+{"/rva":252428,"/size":692,"/vaddr":6442703372,"@id":"CodeAuthzpSetAuthzLevelInfo"}
+{"/rva":242288,"/size":0,"/vaddr":6442693232,"@id":"CreateCodeAuthzLevel"}
+{"/rva":209248,"/size":32,"/vaddr":6442660192,"@id":"CredRestoreCredentialsStub"}
+{"/rva":369192,"/size":200,"/vaddr":6442820136,"@id":"McTemplateU0sz_EtwEventWriteTransfer"}
+{"/rva":113328,"/size":100,"/vaddr":6442564272,"@id":"RegConnectRegistryExW"}
+{"/rva":645807,"/size":0,"/vaddr":6443096751,"@id":"RegisterTraceGuidsW"}
+{"/rva":693680,"/size":0,"/vaddr":6443144624,"@id":"WmipEventPumpIo"}
+{"/rva":717184,"/size":0,"/vaddr":6443168128,"@id":"__imp_GetUserNameExA"}
+{"/rva":514144,"/size":0,"/vaddr":6442965088,"@id":"__imp_OpenProcessToken"}
+{"/rva":514088,"/size":0,"/vaddr":6442965032,"@id":"__imp_PcwSetQueryItemUserData"}
+{"/rva":124584,"/size":18,"/vaddr":6442575528,"@id":"__imp_load_CredProfileLoaded"}

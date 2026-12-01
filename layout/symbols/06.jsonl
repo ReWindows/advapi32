@@ -1,1 +1,16 @@
-{"/rva":88385,"/size":0,"/vaddr":6442539329,"@id":"SystemFunction025"}
+{"/rva":584848,"/size":0,"/vaddr":6443035792,"@id":"??_C@_1EG@GFAIDJBN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
+{"/rva":569728,"/size":0,"/vaddr":6443020672,"@id":"??_C@_1O@HECGKAIN@?$AAS?$AAH?$AAA?$AA2?$AA5?$AA6@"}
+{"/rva":96144,"/size":76,"/vaddr":6442547088,"@id":"?PerflibciValidateCode@@YAKXZ"}
+{"/rva":693752,"/size":0,"/vaddr":6443144696,"@id":"?g_getsockopt@@3P6AH_KHHPEADPEAH@ZEA"}
+{"/rva":207264,"/size":32,"/vaddr":6442658208,"@id":"AuditEnumeratePerUserPolicyStub"}
+{"/rva":211280,"/size":32,"/vaddr":6442662224,"@id":"IsTokenRestrictedStub"}
+{"/procedure_size":34,"/rva":224995,"/size":34,"/vaddr":6442675939,"@id":"LsaQueryCAPs$filt$0"}
+{"/rva":312912,"/size":176,"/vaddr":6442763856,"@id":"ObjectCloseAuditAlarmA"}
+{"/rva":50896,"/size":240,"/vaddr":6442501840,"@id":"PLSAPR_SERVER_NAME_bind"}
+{"/rva":92384,"/size":80,"/vaddr":6442543328,"@id":"RegEnumValueWStub"}
+{"/rva":648602,"/size":0,"/vaddr":6443099546,"@id":"SystemFunction025"}
+{"/rva":385280,"/size":512,"/vaddr":6442836224,"@id":"WmiFileHandleToInstanceNameW"}
+{"/rva":717488,"/size":0,"/vaddr":6443168432,"@id":"__imp_CredEnumerateA"}
+{"/rva":516160,"/size":0,"/vaddr":6442967104,"@id":"__imp_OpenServiceA"}
+{"/rva":517552,"/size":0,"/vaddr":6442968496,"@id":"__imp_RtlReleaseSRWLockExclusive"}
+{"/rva":123748,"/size":18,"/vaddr":6442574692,"@id":"__imp_load_LookupAccountNameLocalW"}

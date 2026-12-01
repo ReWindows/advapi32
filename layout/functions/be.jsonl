@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19308,"/size":84,"@id":"IsProcessIdleTasksPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75120,"/size":487,"@id":"?CloseExtObjectLibrary@@YAKPEAUEXT_OBJECT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25236,"/size":126,"@id":"?PerfGetLangId@@YAXKEPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305888,"/size":432,"@id":"AccessCheckAndAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148747,"/size":34,"@id":"ElfGetLogInformation$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113008,"/size":72,"@id":"LogonUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327852,"/size":160,"@id":"LookupAceTypeInTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433220,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433948,"/size":302,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93328,"/size":112,"@id":"RegOpenKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393912,"/size":292,"@id":"WmipBuildMUIPath"}
