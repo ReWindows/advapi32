@@ -1,3 +1,12 @@
-{"/rva":47844,"/size":0,"/vaddr":6442498788,"@id":"AreAllAccessesGranted"}
-{"/rva":82586,"/size":0,"/vaddr":6442533530,"@id":"RegRenameKey"}
-{"/rva":17490,"/size":0,"/vaddr":6442468434,"@id":"__tailMerge_ext_ms_win_advapi32_encryptedfile_l1_1_0_dll"}
+{"/rva":355544,"/size":268,"/vaddr":6442806488,"@id":"?GetPerfDllFileInfo@@YAJPEBGPEAUDLL_VALIDATION_DATA@@@Z"}
+{"/rva":399668,"/size":72,"/vaddr":6442850612,"@id":"?WctCompareNode@@YAHPEAU_WAITCHAIN_NODE_INFO@@0@Z"}
+{"/rva":118108,"/size":520,"/vaddr":6442569052,"@id":"AccProvpInitProviders"}
+{"/rva":198464,"/size":0,"/vaddr":6442649408,"@id":"AreAllAccessesGranted"}
+{"/rva":200800,"/size":32,"/vaddr":6442651744,"@id":"CredWriteDomainCredentialsWStub"}
+{"/rva":201632,"/size":32,"/vaddr":6442652576,"@id":"CryptSetProviderAStub"}
+{"/procedure_size":46,"/rva":216341,"/size":46,"/vaddr":6442667285,"@id":"LsaQueryCAPs$fin$1"}
+{"/rva":287744,"/size":160,"/vaddr":6442738688,"@id":"RegRenameKey"}
+{"/rva":205088,"/size":32,"/vaddr":6442656032,"@id":"SetPrivateObjectSecurityExStub"}
+{"/rva":701328,"/size":0,"/vaddr":6443152272,"@id":"__imp_CredProfileUnloaded"}
+{"/rva":500968,"/size":0,"/vaddr":6442951912,"@id":"__imp_SleepEx"}
+{"/rva":121755,"/size":18,"/vaddr":6442572699,"@id":"__imp_load_CryptDeriveKey"}
