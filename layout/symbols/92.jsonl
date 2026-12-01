@@ -5,8 +5,8 @@
 {"/rva":179312,"/size":0,"/vaddr":6442630256,"@id":"LsaLookupNames2#1"}
 {"/rva":116848,"/size":16,"/vaddr":6442567792,"@id":"NotifyServiceStatusChangeW"}
 {"/rva":313916,"/size":92,"/vaddr":6442764860,"@id":"WPP_SF_dD"}
-{"/rva":455880,"/size":0,"/vaddr":6442906824,"@id":"__imp_GetComputerNameA"}
-{"/rva":458208,"/size":0,"/vaddr":6442909152,"@id":"__imp_SetPrivateObjectSecurity"}
-{"/rva":458072,"/size":0,"/vaddr":6442909016,"@id":"__imp_SetSecurityDescriptorOwner"}
+{"/rva":455896,"/size":0,"/vaddr":6442906840,"@id":"__imp_GetComputerNameA"}
+{"/rva":458224,"/size":0,"/vaddr":6442909168,"@id":"__imp_SetPrivateObjectSecurity"}
+{"/rva":458088,"/size":0,"/vaddr":6442909032,"@id":"__imp_SetSecurityDescriptorOwner"}
 {"/rva":117447,"/size":18,"/vaddr":6442568391,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
 {"/rva":118229,"/size":18,"/vaddr":6442569173,"@id":"__imp_load_CredUnmarshalCredentialA"}

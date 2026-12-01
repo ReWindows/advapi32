@@ -7,7 +7,7 @@
 {"/rva":374672,"/size":32,"/vaddr":6442825616,"@id":"RegConn_nb_tcp"}
 {"/rva":180000,"/size":16,"/vaddr":6442630944,"@id":"RegDeleteTreeAStub"}
 {"/rva":351884,"/size":112,"/vaddr":6442802828,"@id":"WmipMakeEventCallbacks"}
-{"/rva":456776,"/size":0,"/vaddr":6442907720,"@id":"__imp_GetCurrentProcess"}
-{"/rva":456480,"/size":0,"/vaddr":6442907424,"@id":"__imp_I_RpcSNCHOption"}
-{"/rva":456872,"/size":0,"/vaddr":6442907816,"@id":"__imp_RegEnumKeyExA"}
+{"/rva":456792,"/size":0,"/vaddr":6442907736,"@id":"__imp_GetCurrentProcess"}
+{"/rva":456496,"/size":0,"/vaddr":6442907440,"@id":"__imp_I_RpcSNCHOption"}
+{"/rva":456888,"/size":0,"/vaddr":6442907832,"@id":"__imp_RegEnumKeyExA"}
 {"/rva":117766,"/size":18,"/vaddr":6442568710,"@id":"__imp_load_LookupAccountSidLocalA"}

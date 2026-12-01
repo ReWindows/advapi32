@@ -1,5 +1,5 @@
-{"/rva":513276,"/size":0,"/vaddr":6442964220,"@id":"??_C@_15EKKGGDNK@?$AAK?$AAR@"}
-{"/rva":523384,"/size":0,"/vaddr":6442974328,"@id":"??_C@_1BK@NLMOABHB@?$AAM?$AAo?$AAf?$AAI?$AAm?$AAa?$AAg?$AAe?$AAP?$AAa?$AAt?$AAh@"}
+{"/rva":513260,"/size":0,"/vaddr":6442964204,"@id":"??_C@_15EKKGGDNK@?$AAK?$AAR@"}
+{"/rva":523368,"/size":0,"/vaddr":6442974312,"@id":"??_C@_1BK@NLMOABHB@?$AAM?$AAo?$AAf?$AAI?$AAm?$AAa?$AAg?$AAe?$AAP?$AAa?$AAt?$AAh@"}
 {"/rva":624888,"/size":0,"/vaddr":6443075832,"@id":"?g_hGlobalMutex@@3PEAXEA"}
 {"/rva":302832,"/size":464,"/vaddr":6442753776,"@id":"CheckEventLogBuffer"}
 {"/rva":177344,"/size":16,"/vaddr":6442628288,"@id":"CredFreeStub"}
@@ -8,13 +8,13 @@
 {"/rva":240448,"/size":768,"/vaddr":6442691392,"@id":"GetSecurityInfoExW"}
 {"/rva":272816,"/size":260,"/vaddr":6442723760,"@id":"L32GetDefaultDomainName"}
 {"/rva":625280,"/size":0,"/vaddr":6443076224,"@id":"Logon32DomainName"}
-{"/rva":522736,"/size":0,"/vaddr":6442973680,"@id":"PERFLIB_COLLECT_PROC_FAILURE"}
+{"/rva":522720,"/size":0,"/vaddr":6442973664,"@id":"PERFLIB_COLLECT_PROC_FAILURE"}
 {"/rva":113056,"/size":16,"/vaddr":6442564000,"@id":"StartServiceCtrlDispatcherAStub"}
 {"/rva":180544,"/size":0,"/vaddr":6442631488,"@id":"StopTraceW"}
 {"/rva":180560,"/size":0,"/vaddr":6442631504,"@id":"TraceSetInformation"}
 {"/rva":234240,"/size":272,"/vaddr":6442685184,"@id":"TreeSetNamedSecurityInfoW"}
 {"/rva":85728,"/size":144,"/vaddr":6442536672,"@id":"WmiDllInitialize"}
-{"/rva":588640,"/size":0,"/vaddr":6443039584,"@id":"__IMPORT_DESCRIPTOR_KERNEL32"}
-{"/rva":588180,"/size":0,"/vaddr":6443039124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-consumer-l1-1-0"}
-{"/rva":457176,"/size":0,"/vaddr":6442908120,"@id":"__imp_RegDeleteKeyValueA"}
-{"/rva":460336,"/size":0,"/vaddr":6442911280,"@id":"__imp_RtlReleaseRelativeName"}
+{"/rva":588624,"/size":0,"/vaddr":6443039568,"@id":"__IMPORT_DESCRIPTOR_KERNEL32"}
+{"/rva":588164,"/size":0,"/vaddr":6443039108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-consumer-l1-1-0"}
+{"/rva":457192,"/size":0,"/vaddr":6442908136,"@id":"__imp_RegDeleteKeyValueA"}
+{"/rva":460352,"/size":0,"/vaddr":6442911296,"@id":"__imp_RtlReleaseRelativeName"}

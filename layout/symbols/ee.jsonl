@@ -10,8 +10,8 @@
 {"/rva":214932,"/size":1220,"/vaddr":6442665876,"@id":"SaferpSetSingleIdentificationHash"}
 {"/rva":341328,"/size":208,"/vaddr":6442792272,"@id":"WmiQuerySingleInstanceA"}
 {"/rva":347400,"/size":68,"/vaddr":6442798344,"@id":"WmipCopyMRString"}
-{"/rva":455736,"/size":0,"/vaddr":6442906680,"@id":"__imp_FindResourceExW"}
-{"/rva":460176,"/size":0,"/vaddr":6442911120,"@id":"__imp_NtWaitForMultipleObjects"}
+{"/rva":455752,"/size":0,"/vaddr":6442906696,"@id":"__imp_FindResourceExW"}
+{"/rva":460192,"/size":0,"/vaddr":6442911136,"@id":"__imp_NtWaitForMultipleObjects"}
 {"/rva":116318,"/size":18,"/vaddr":6442567262,"@id":"__imp_load_WTHelperGetProvCertFromChain"}
-{"/rva":456344,"/size":0,"/vaddr":6442907288,"@id":"__imp_lstrcmpiW"}
-{"/rva":557456,"/size":0,"/vaddr":6443008400,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/rva":456360,"/size":0,"/vaddr":6442907304,"@id":"__imp_lstrcmpiW"}
+{"/rva":557440,"/size":0,"/vaddr":6443008384,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

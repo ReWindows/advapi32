@@ -8,5 +8,5 @@
 {"/rva":255808,"/size":128,"/vaddr":6442706752,"@id":"RegRenameKey"}
 {"/rva":180432,"/size":16,"/vaddr":6442631376,"@id":"SetPrivateObjectSecurityExStub"}
 {"/rva":652176,"/size":0,"/vaddr":6443103120,"@id":"__imp_CredProfileUnloaded"}
-{"/rva":455856,"/size":0,"/vaddr":6442906800,"@id":"__imp_SleepEx"}
+{"/rva":455872,"/size":0,"/vaddr":6442906816,"@id":"__imp_SleepEx"}
 {"/rva":115675,"/size":18,"/vaddr":6442566619,"@id":"__imp_load_CryptDeriveKey"}

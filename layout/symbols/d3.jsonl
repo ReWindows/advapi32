@@ -1,5 +1,5 @@
-{"/rva":521620,"/size":0,"/vaddr":6442972564,"@id":"??_C@_15DPDOADAK@?$AAT?$AAI@"}
-{"/rva":523280,"/size":0,"/vaddr":6442974224,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2@"}
+{"/rva":521604,"/size":0,"/vaddr":6442972548,"@id":"??_C@_15DPDOADAK@?$AAT?$AAI@"}
+{"/rva":523264,"/size":0,"/vaddr":6442974208,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2@"}
 {"/rva":318224,"/size":848,"/vaddr":6442769168,"@id":"?PerflibTimerFunction@@YAKPEAK@Z"}
 {"/rva":177712,"/size":0,"/vaddr":6442628656,"@id":"CredUnprotectW"}
 {"/procedure_size":34,"/rva":121051,"/size":34,"/vaddr":6442571995,"@id":"ElfReportEventW$filt$0"}
@@ -8,7 +8,7 @@
 {"/rva":274464,"/size":240,"/vaddr":6442725408,"@id":"NpGetUserName"}
 {"/rva":113024,"/size":0,"/vaddr":6442563968,"@id":"SetNamedSecurityInfoW"}
 {"/rva":119596,"/size":100,"/vaddr":6442570540,"@id":"__GSHandlerCheckCommon"}
-{"/rva":457504,"/size":0,"/vaddr":6442908448,"@id":"__imp_AuditQueryPerUserPolicy"}
-{"/rva":459760,"/size":0,"/vaddr":6442910704,"@id":"__imp_RtlOemStringToUnicodeString"}
-{"/rva":557048,"/size":0,"/vaddr":6443007992,"@id":"CRYPTSP_NULL_THUNK_DATA_DLB"}
-{"/rva":457352,"/size":0,"/vaddr":6442908296,"@id":"api-ms-win-eventing-consumer-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":457520,"/size":0,"/vaddr":6442908464,"@id":"__imp_AuditQueryPerUserPolicy"}
+{"/rva":459776,"/size":0,"/vaddr":6442910720,"@id":"__imp_RtlOemStringToUnicodeString"}
+{"/rva":557032,"/size":0,"/vaddr":6443007976,"@id":"CRYPTSP_NULL_THUNK_DATA_DLB"}
+{"/rva":457368,"/size":0,"/vaddr":6442908312,"@id":"api-ms-win-eventing-consumer-l1-1-1_NULL_THUNK_DATA"}

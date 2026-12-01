@@ -1,6 +1,6 @@
-{"/rva":526296,"/size":0,"/vaddr":6442977240,"@id":"??_C@_0BK@HIPGPEMP@RtlWow64GetCurrentMachine@"}
-{"/rva":526272,"/size":0,"/vaddr":6442977216,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":525360,"/size":0,"/vaddr":6442976304,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD@"}
+{"/rva":526280,"/size":0,"/vaddr":6442977224,"@id":"??_C@_0BK@HIPGPEMP@RtlWow64GetCurrentMachine@"}
+{"/rva":526256,"/size":0,"/vaddr":6442977200,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":525344,"/size":0,"/vaddr":6442976288,"@id":"??_C@_1O@HEJDOEN@?$AA?2?$AAC?$AAL?$AAS?$AAI?$AAD@"}
 {"/rva":247900,"/size":224,"/vaddr":6442698844,"@id":"?ConvertExplicitAccessAToExplicitAccessW@@YAKKPEAU_EXPLICIT_ACCESS_A@@PEAPEAU_EXPLICIT_ACCESS_W@@@Z"}
 {"/rva":286052,"/size":208,"/vaddr":6442736996,"@id":"AppendCondition"}
 {"/rva":176752,"/size":16,"/vaddr":6442627696,"@id":"ConvertToAutoInheritPrivateObjectSecurityStub"}
@@ -10,11 +10,11 @@
 {"/rva":109536,"/size":0,"/vaddr":6442560480,"@id":"GetAclInformation"}
 {"/rva":272740,"/size":76,"/vaddr":6442723684,"@id":"GetUshortStringSize"}
 {"/rva":260352,"/size":320,"/vaddr":6442711296,"@id":"InitiateSystemShutdownExW"}
-{"/rva":522688,"/size":0,"/vaddr":6442973632,"@id":"PERFLIB_NOT_TRUSTED_FILE"}
+{"/rva":522672,"/size":0,"/vaddr":6442973616,"@id":"PERFLIB_NOT_TRUSTED_FILE"}
 {"/rva":88356,"/size":124,"/vaddr":6442539300,"@id":"StringCchPrintfW"}
 {"/rva":321540,"/size":120,"/vaddr":6442772484,"@id":"WPP_SF_Sd"}
-{"/rva":458736,"/size":0,"/vaddr":6442909680,"@id":"__imp_RegisterServiceCtrlHandlerA"}
-{"/rva":460488,"/size":0,"/vaddr":6442911432,"@id":"__imp_RtlFreeHeap"}
+{"/rva":458752,"/size":0,"/vaddr":6442909696,"@id":"__imp_RegisterServiceCtrlHandlerA"}
+{"/rva":460504,"/size":0,"/vaddr":6442911448,"@id":"__imp_RtlFreeHeap"}
 {"/rva":651280,"/size":0,"/vaddr":6443102224,"@id":"__imp_SystemFunction028"}
 {"/rva":394608,"/size":0,"/vaddr":6442845552,"@id":"_load_config_used"}
 {"/rva":623520,"/size":0,"/vaddr":6443074464,"@id":"g_pSystemSid"}

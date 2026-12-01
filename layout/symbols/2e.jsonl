@@ -1,4 +1,4 @@
-{"/rva":499240,"/size":0,"/vaddr":6442950184,"@id":"??_C@_1BE@BFHKPIB@?$AAR?$AAu?$AAl?$AAe?$AAC?$AAo?$AAu?$AAn?$AAt@"}
+{"/rva":499256,"/size":0,"/vaddr":6442950200,"@id":"??_C@_1BE@BFHKPIB@?$AAR?$AAu?$AAl?$AAe?$AAC?$AAo?$AAu?$AAn?$AAt@"}
 {"/rva":271796,"/size":288,"/vaddr":6442722740,"@id":"?StartSeclogonService@@YAKXZ"}
 {"/rva":197944,"/size":136,"/vaddr":6442648888,"@id":"?StringDuplicate@@YAPEAGPEBG@Z"}
 {"/rva":87584,"/size":16,"/vaddr":6442538528,"@id":"AddAccessAllowedAceExStub"}
@@ -6,10 +6,10 @@
 {"/rva":109552,"/size":16,"/vaddr":6442560496,"@id":"AuditQuerySystemPolicyStub"}
 {"/procedure_size":114,"/rva":21032,"/size":114,"/vaddr":6442471976,"@id":"To_SECL_BLOB_W"}
 {"/procedure_size":102,"/rva":103312,"/size":102,"/vaddr":6442554256,"@id":"ValidateObjectTypeCount"}
-{"/rva":552652,"/size":0,"/vaddr":6443003596,"@id":"__DELAY_IMPORT_DESCRIPTOR_SspiCli_dll"}
-{"/rva":552588,"/size":0,"/vaddr":6443003532,"@id":"__DELAY_IMPORT_DESCRIPTOR_WINTRUST_dll"}
-{"/rva":458200,"/size":0,"/vaddr":6442909144,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmW"}
-{"/rva":459424,"/size":0,"/vaddr":6442910368,"@id":"__imp_NtQuerySystemInformation"}
-{"/rva":459456,"/size":0,"/vaddr":6442910400,"@id":"__imp_NtSetValueKey"}
-{"/rva":458840,"/size":0,"/vaddr":6442909784,"@id":"__imp_wcschr"}
+{"/rva":552636,"/size":0,"/vaddr":6443003580,"@id":"__DELAY_IMPORT_DESCRIPTOR_SspiCli_dll"}
+{"/rva":552572,"/size":0,"/vaddr":6443003516,"@id":"__DELAY_IMPORT_DESCRIPTOR_WINTRUST_dll"}
+{"/rva":458216,"/size":0,"/vaddr":6442909160,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmW"}
+{"/rva":459440,"/size":0,"/vaddr":6442910384,"@id":"__imp_NtQuerySystemInformation"}
+{"/rva":459472,"/size":0,"/vaddr":6442910416,"@id":"__imp_NtSetValueKey"}
+{"/rva":458856,"/size":0,"/vaddr":6442909800,"@id":"__imp_wcschr"}
 {"/rva":119836,"/size":12,"/vaddr":6442570780,"@id":"memcmp"}
