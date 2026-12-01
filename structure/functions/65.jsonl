@@ -1,12 +1,2 @@
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_792088889@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_792088889@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?PerflibciIsDisabled@@YAEXZ","symbol_ids":["?PerflibciIsDisabled@@YAEXZ"]}
-{"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z","symbol_ids":["?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_792088889@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_792088889@@@details@wil@@QEAA_NXZ"]}
-{"@id":"CodeAuthzpExpandWildcardList","symbol_ids":["CodeAuthzpExpandWildcardList"]}
-{"@id":"EqualPrefixSid","symbol_ids":["EqualPrefixSid","EqualPrefixSidStub"]}
-{"@id":"FreeEncryptionCertificateHashList","symbol_ids":["FreeEncryptionCertificateHashList"]}
-{"@id":"PerflibciBuildPerfObjectType","symbol_ids":["PerflibciBuildPerfObjectType"]}
-{"@id":"RegLoadAppKeyW","symbol_ids":["RegLoadAppKeyW","RegLoadAppKeyWStub"]}
-{"@id":"SaferSetLevelInformation","symbol_ids":["SaferSetLevelInformation","SetInformationCodeAuthzLevelW"]}
-{"@id":"__CodeAuthzpComputeAccessTokenFromCodeAuthzObject","symbol_ids":["__CodeAuthzpComputeAccessTokenFromCodeAuthzObject"]}
-{"@id":"`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$0","symbol_ids":["`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$0","`WctCalibrateWFSOSyscallNumber'::`1'::dtor$0"]}
+{"@id":"FreeEncryptionCertificateHashList","symbol_ids":["FreeEncryptionCertificateHashList","FreeEncryptionCertificateHashList_Forwarder"]}
+{"@id":"SaferSetLevelInformation","symbol_ids":["SaferSetLevelInformation","SaferSetLevelInformation_Forwarder"]}

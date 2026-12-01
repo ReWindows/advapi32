@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":260964,"/size":56,"@id":"??4?$unique_ptr@U_SYSTEM_PROCESS_INFORMATION@@U?$generic_delete@U_SYSTEM_PROCESS_INFORMATION@@Uoperator_delete_deallocate@tlx@@@tlx@@@utl@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272448,"/size":32,"@id":"AuditLookupSubCategoryNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320780,"/size":360,"@id":"CodeAuthzPol_GetInfoCached_LevelListRaw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221792,"/size":512,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159856,"/size":624,"@id":"ConvertSidToStringSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221696,"/size":32,"@id":"EnumerateTraceGuidsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284096,"/size":240,"@id":"LsaOpenTrustedDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450556,"/size":276,"@id":"OpenClassesRootInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145728,"/size":96,"@id":"RtlStringVPrintfWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410496,"/size":224,"@id":"WmiDevInstToInstanceNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12640,"/size":16,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA"}

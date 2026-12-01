@@ -1,16 +1,1 @@
-{"/rva":573200,"/size":0,"/vaddr":6443024144,"@id":"??_C@_1DG@KCMEDP@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAU?$AAn?$AAi?$AAq?$AAu?$AAe?$AAA?$AAc@"}
-{"/rva":374400,"/size":128,"/vaddr":6442825344,"@id":"Advapi32WilDllInitialize"}
-{"/rva":446944,"/size":224,"/vaddr":6442897888,"@id":"CloseThreadWaitChainSession"}
-{"/rva":231824,"/size":32,"/vaddr":6442682768,"@id":"CredUnmarshalCredentialWStub"}
-{"/rva":190864,"/size":32,"/vaddr":6442641808,"@id":"CryptHashDataStub"}
-{"/rva":652432,"/size":0,"/vaddr":6443103376,"@id":"Feature_2257737018__private_descriptor"}
-{"/rva":326176,"/size":672,"/vaddr":6442777120,"@id":"LookupSecurityDescriptorPartsW"}
-{"/rva":276016,"/size":32,"/vaddr":6442726960,"@id":"RegRestoreKeyWStub"}
-{"/rva":548840,"/size":0,"/vaddr":6442999784,"@id":"__imp_CompareStringOrdinal"}
-{"/rva":553024,"/size":0,"/vaddr":6443003968,"@id":"__imp_RtlGetAce"}
-{"/rva":267665,"/size":19,"/vaddr":6442718609,"@id":"__imp_load_BCryptDecrypt"}
-{"/rva":266526,"/size":18,"/vaddr":6442717470,"@id":"__imp_load_CredpConvertOneCredentialSize"}
-{"/rva":267067,"/size":18,"/vaddr":6442718011,"@id":"__imp_load_GetExplicitEntriesFromAclW"}
-{"/rva":552136,"/size":0,"/vaddr":6443003080,"@id":"__imp_wcstok_s"}
-{"/rva":575808,"/size":0,"/vaddr":6443026752,"@id":"__sz_SspiCli_dll"}
-{"/rva":729324,"/size":0,"/vaddr":6443180268,"@id":"g_dwNumHandlesAllocated"}
+{"/rva":40566,"/size":0,"/vaddr":6442491510,"@id":"CloseThreadWaitChainSession"}
