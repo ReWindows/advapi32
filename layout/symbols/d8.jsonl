@@ -1,19 +1,8 @@
-{"/rva":493960,"/size":0,"/vaddr":6442944904,"@id":"??_C@_0BK@LPJAAOIP@MsgWaitForMultipleObjects@"}
-{"/rva":548432,"/size":0,"/vaddr":6442999376,"@id":"??_C@_0CC@OLNLEDEE@AccProvGetAccessInfoPerObjectTy@"}
-{"/rva":541708,"/size":0,"/vaddr":6442992652,"@id":"??_C@_15ELMAKJHJ@?$AAW?$AAD@"}
-{"/rva":547264,"/size":0,"/vaddr":6442998208,"@id":"??_C@_1JO@DGEHNJPJ@?$AA?$CF?$AAH?$AAK?$AAE?$AAY?$AA_?$AAL?$AAO?$AAC?$AAA?$AAL?$AA_?$AAM?$AAA?$AAC@"}
-{"/rva":495064,"/size":0,"/vaddr":6442946008,"@id":"?ADDHELP_STRING@@3QBGB"}
-{"/rva":263024,"/size":96,"/vaddr":6442713968,"@id":"?CleanupConvertNode@@YAXPEAX@Z"}
-{"/rva":21580,"/size":0,"/vaddr":6442472524,"@id":"?StartInfo_To_SECL_STARTUPINFOW@@YAKPEAU_STARTUPINFOW@@PEAU_SECL_STARTUPINFOW@@@Z"}
-{"/rva":188880,"/size":0,"/vaddr":6442639824,"@id":"EqualDomainSid"}
-{"/rva":16176,"/size":96,"/vaddr":6442467120,"@id":"RegDeleteKeyA"}
-{"/rva":118720,"/size":32,"/vaddr":6442569664,"@id":"RegGetKeySecurityStub"}
-{"/rva":191872,"/size":0,"/vaddr":6442642816,"@id":"RegUnLoadKeyW"}
-{"/rva":121504,"/size":133,"/vaddr":6442572448,"@id":"StartTraceA"}
-{"/rva":613456,"/size":0,"/vaddr":6443064400,"@id":"SystemFunction002"}
-{"/rva":650392,"/size":0,"/vaddr":6443101336,"@id":"__hmod__CRYPT32_dll"}
-{"/rva":487264,"/size":0,"/vaddr":6442938208,"@id":"__imp_QueryServiceConfigW"}
-{"/rva":486112,"/size":0,"/vaddr":6442937056,"@id":"__imp_TraceSetInformation"}
-{"/rva":123199,"/size":18,"/vaddr":6442574143,"@id":"__imp_load_CredEnumerateA"}
-{"/rva":120807,"/size":18,"/vaddr":6442571751,"@id":"__imp_load_CryptSignHashA"}
-{"/procedure_size":32,"/rva":126409,"/size":32,"/vaddr":6442577353,"@id":"`operator new'::`1'::catch$0"}
+{"/rva":60697,"/size":0,"/vaddr":6442511641,"@id":"EqualDomainSid"}
+{"/rva":78793,"/size":0,"/vaddr":6442529737,"@id":"RegDeleteKeyA"}
+{"/rva":83005,"/size":0,"/vaddr":6442533949,"@id":"RegUnLoadKeyW"}
+{"/rva":87165,"/size":0,"/vaddr":6442538109,"@id":"StartTraceA"}
+{"/rva":87453,"/size":0,"/vaddr":6442538397,"@id":"SystemFunction002"}
+{"/rva":25512,"/size":0,"/vaddr":6442476456,"@id":"__imp_EventSetInformation"}
+{"/rva":102704,"/size":0,"/vaddr":6442553648,"@id":"__imp_SaferIdentifyLevel"}
+{"/rva":102608,"/size":0,"/vaddr":6442553552,"@id":"ext-ms-win-advapi32-eventlog-l1-1-1_NULL_THUNK_DATA_DLA"}
