@@ -1,12 +1,4 @@
-{"/rva":467912,"/size":0,"/vaddr":6442918856,"@id":"??_C@_0BE@PGOCEOH@MsiAdvertiseScriptW@"}
-{"/rva":13456,"/size":104,"/vaddr":6442464400,"@id":"BaseRegCchSpecialKeyLen"}
-{"/rva":177904,"/size":0,"/vaddr":6442628848,"@id":"CryptDecrypt"}
-{"/rva":77520,"/size":280,"/vaddr":6442528464,"@id":"GetCurrentUserSid"}
-{"/rva":112720,"/size":0,"/vaddr":6442563664,"@id":"GetSecurityDescriptorSacl"}
-{"/rva":178720,"/size":0,"/vaddr":6442629664,"@id":"IsValidAcl"}
-{"/rva":179824,"/size":16,"/vaddr":6442630768,"@id":"PrivilegedServiceAuditAlarmWStub"}
-{"/rva":651480,"/size":0,"/vaddr":6443102424,"@id":"__imp_CryptEnumProviderTypesW"}
-{"/rva":459168,"/size":0,"/vaddr":6442910112,"@id":"__imp_RtlIsValidIndexHandle"}
-{"/rva":651304,"/size":0,"/vaddr":6443102248,"@id":"__imp_SystemFunction004"}
-{"/rva":119848,"/size":12,"/vaddr":6442570792,"@id":"memcpy"}
-{"/rva":553992,"/size":0,"/vaddr":6443004936,"@id":"api-ms-win-security-provider-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":52369,"/size":0,"/vaddr":6442503313,"@id":"CryptDecrypt"}
+{"/rva":59880,"/size":0,"/vaddr":6442510824,"@id":"GetSecurityDescriptorSacl"}
+{"/rva":62232,"/size":0,"/vaddr":6442513176,"@id":"IsValidAcl"}
+{"/rva":91904,"/size":0,"/vaddr":6442542848,"@id":"__hmod__ext_ms_win_advapi32_hwprof_l1_1_0_dll"}
