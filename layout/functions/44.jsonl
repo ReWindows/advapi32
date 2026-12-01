@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11552,"/size":256,"@id":"WriteEncryptedFileRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197472,"/size":48,"@id":"GetUserNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233808,"/size":192,"@id":"SetFileSecurityA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272720,"/size":32,"@id":"WriteEncryptedFileRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68340,"/size":332,"@id":"__CodeAuthzpCompareImagePathHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265696,"/size":18,"@id":"__imp_load_CredProfileLoadedEx"}
