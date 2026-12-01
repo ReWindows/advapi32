@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":115200,"/size":18,"@id":"ChangeServiceConfig2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202800,"/size":32,"@id":"CredDeleteW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120340,"/size":84,"@id":"IsGetProcessWindowStationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18384,"/size":32,"@id":"RegCreateKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27696,"/size":80,"@id":"RegEnumKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207520,"/size":32,"@id":"RegLoadKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401572,"/size":244,"@id":"WmipGetDevInstProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119171,"/size":18,"@id":"__imp_load_CredFindBestCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115168,"/size":18,"@id":"ChangeServiceConfig2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197728,"/size":32,"@id":"CredDeleteW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120308,"/size":84,"@id":"IsGetProcessWindowStationPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18352,"/size":32,"@id":"RegCreateKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27664,"/size":80,"@id":"RegEnumKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202448,"/size":32,"@id":"RegLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396964,"/size":244,"@id":"WmipGetDevInstProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119139,"/size":18,"@id":"__imp_load_CredFindBestCredentialA"}
