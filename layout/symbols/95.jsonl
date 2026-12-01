@@ -1,3 +1,13 @@
-{"/rva":45359,"/size":0,"/vaddr":6442496303,"@id":"CredWriteW"}
-{"/rva":56057,"/size":0,"/vaddr":6442507001,"@id":"LogonUserExW"}
-{"/rva":60960,"/size":0,"/vaddr":6442511904,"@id":"LsaQueryLocalSystemAccess"}
+{"/rva":562292,"/size":0,"/vaddr":6443013236,"@id":"??_C@_15KGPFOBLH@?$AAC?$AAR@"}
+{"/rva":553528,"/size":0,"/vaddr":6443004472,"@id":"??_C@_1BC@FNLOFEIN@?$AA?5?$AA?$CI?$AAP?$AAI?$AAD?$AA?5?$AA?$DN?$AA?5@"}
+{"/rva":684032,"/size":0,"/vaddr":6443134976,"@id":"AdvapiCriticalSections"}
+{"/procedure_size":104,"/rva":369440,"/size":104,"/vaddr":6442820384,"@id":"AssertThreadPrivilege"}
+{"/rva":243376,"/size":0,"/vaddr":6442694320,"@id":"CredWriteW"}
+{"/rva":238528,"/size":20,"/vaddr":6442689472,"@id":"CryptGenKeyStub"}
+{"/rva":362272,"/size":3540,"/vaddr":6442813216,"@id":"LocalGetRelativeAttributeForString"}
+{"/rva":355088,"/size":96,"/vaddr":6442806032,"@id":"LogonUserExW"}
+{"/rva":286352,"/size":192,"/vaddr":6442737296,"@id":"LsaQueryLocalSystemAccess"}
+{"/rva":235600,"/size":20,"/vaddr":6442686544,"@id":"StartServiceCtrlDispatcherWStub"}
+{"/rva":260060,"/size":96,"/vaddr":6442711004,"@id":"WppCleanupUm"}
+{"/rva":524136,"/size":0,"/vaddr":6442975080,"@id":"__imp_CopySid"}
+{"/rva":524824,"/size":0,"/vaddr":6442975768,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

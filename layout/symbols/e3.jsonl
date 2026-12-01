@@ -1,5 +1,12 @@
-{"/rva":35957,"/size":0,"/vaddr":6442486901,"@id":"AddAccessDeniedObjectAce"}
-{"/rva":57533,"/size":0,"/vaddr":6442508477,"@id":"LsaCreateTrustedDomainEx"}
-{"/rva":7172,"/size":20,"/vaddr":6442458116,"@id":"__imp_load_ProcessIdleTasks"}
-{"/rva":5356,"/size":0,"/vaddr":6442456300,"@id":"__tailMerge_ext_ms_win_advapi32_encryptedfile_l1_1_1_dll"}
-{"/rva":94504,"/size":0,"/vaddr":6442545448,"@id":"ext-ms-win-advapi32-idletask-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":535092,"/size":0,"/vaddr":6442986036,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
+{"/rva":545704,"/size":0,"/vaddr":6442996648,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
+{"/rva":411264,"/size":184,"/vaddr":6442862208,"@id":"?WctGetCurrentModule@@YA?AV?$unique_any@U?$handle_traits@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@Z$0A@@tlx@@@tlx@@XZ"}
+{"/rva":273120,"/size":0,"/vaddr":6442724064,"@id":"AddAccessDeniedObjectAce"}
+{"/rva":289088,"/size":464,"/vaddr":6442740032,"@id":"LsaCreateTrustedDomainEx"}
+{"/rva":434980,"/size":232,"/vaddr":6442885924,"@id":"LsaStorePrivateDataAes"}
+{"/rva":721752,"/size":0,"/vaddr":6443172696,"@id":"__imp_CredRestoreCredentials"}
+{"/rva":721128,"/size":0,"/vaddr":6443172072,"@id":"__imp_CryptEnumProvidersW"}
+{"/rva":523496,"/size":0,"/vaddr":6442974440,"@id":"__imp_RegRestoreKeyW"}
+{"/rva":526256,"/size":0,"/vaddr":6442977200,"@id":"__imp_RtlAddAce"}
+{"/rva":264645,"/size":18,"/vaddr":6442715589,"@id":"__imp_load_CredProtectA"}
+{"/rva":523104,"/size":0,"/vaddr":6442974048,"@id":"api-ms-win-core-pcw-l1-1-0_NULL_THUNK_DATA"}

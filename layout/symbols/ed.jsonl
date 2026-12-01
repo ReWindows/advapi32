@@ -1,3 +1,13 @@
-{"/rva":34784,"/size":0,"/vaddr":6442485728,"@id":"AbortSystemShutdownA"}
-{"/rva":54787,"/size":0,"/vaddr":6442505731,"@id":"InitializeSecurityDescriptor"}
-{"/rva":62465,"/size":0,"/vaddr":6442513409,"@id":"LsaSetTrustedDomainInformation"}
+{"/rva":532488,"/size":0,"/vaddr":6442983432,"@id":"??_C@_1BM@DLCGNMPA@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs@"}
+{"/rva":700280,"/size":0,"/vaddr":6443151224,"@id":"?g_LastRefreshTime@@3_KA"}
+{"/rva":339200,"/size":176,"/vaddr":6442790144,"@id":"AbortSystemShutdownA"}
+{"/rva":337740,"/size":180,"/vaddr":6442788684,"@id":"AccProvpGetProviderForPath"}
+{"/rva":237840,"/size":32,"/vaddr":6442688784,"@id":"AreAllAccessesGrantedStub"}
+{"/rva":178652,"/size":288,"/vaddr":6442629596,"@id":"CodeAuthzInitializeGlobals"}
+{"/rva":274032,"/size":0,"/vaddr":6442724976,"@id":"CredEncryptAndMarshalBinaryBlob"}
+{"/rva":198160,"/size":0,"/vaddr":6442649104,"@id":"InitializeSecurityDescriptor"}
+{"/rva":265812,"/size":84,"/vaddr":6442716756,"@id":"IsGetUserObjectInformationWPresent"}
+{"/rva":292480,"/size":248,"/vaddr":6442743424,"@id":"LsaSetTrustedDomainInformation"}
+{"/rva":522464,"/size":0,"/vaddr":6442973408,"@id":"__imp_FreeLibraryWhenCallbackReturns"}
+{"/rva":526544,"/size":0,"/vaddr":6442977488,"@id":"__imp_NtQueryInformationThread"}
+{"/rva":264212,"/size":0,"/vaddr":6442715156,"@id":"__tailMerge_api_ms_win_security_credentials_l1_1_0_dll"}

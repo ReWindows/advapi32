@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":273728,"/size":32,"@id":"ControlServiceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274128,"/size":32,"@id":"CredFindBestCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429940,"/size":324,"@id":"LsaICOpenPolicyWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437292,"/size":116,"@id":"LsarOpenPolicyWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232880,"/size":112,"@id":"NotifyBootConfigStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276416,"/size":32,"@id":"ObjectCloseAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201504,"/size":32,"@id":"OpenSCManagerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174944,"/size":32,"@id":"RegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214736,"/size":176,"@id":"RegConnectRegistryExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374796,"/size":74,"@id":"RevertThreadPrivilege"}

@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7656,"/size":18,"@id":"__imp_load_SaferComputeTokenFromLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232512,"/size":128,"@id":"ChangeServiceConfigW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227440,"/size":32,"@id":"IsWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283904,"/size":112,"@id":"LsaInvokeTrustScanner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171856,"/size":240,"@id":"LsapCreatePrivateHandleFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166768,"/size":304,"@id":"RegDeleteKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343552,"/size":368,"@id":"RemoteRegEnumKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230016,"/size":32,"@id":"SetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237968,"/size":32,"@id":"StartServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176784,"/size":96,"@id":"StateObjectListFind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400480,"/size":72,"@id":"WmipConvertEventToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261992,"/size":18,"@id":"__imp_load_CryptGetDefaultProviderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262460,"/size":18,"@id":"__imp_load_CryptGetUserKey"}
