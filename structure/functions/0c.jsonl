@@ -2,4 +2,5 @@
 {"@id":"CryptEnumProvidersW","symbol_ids":["CryptEnumProvidersW","CryptEnumProvidersWStub"]}
 {"@id":"LsaConfigureAutoLogonCredentials$filt$0","symbol_ids":["LsaConfigureAutoLogonCredentials$filt$0"]}
 {"@id":"LsaSetSecret","symbol_ids":["LsaSetSecret","LsaSetSecretStub"]}
+{"@id":"LsapWriteAuthInfoDataToHMAC","symbol_ids":["LsapWriteAuthInfoDataToHMAC"]}
 {"@id":"RegQueryInfoKeyW","symbol_ids":["RegQueryInfoKeyW","RegQueryInfoKeyWStub"]}

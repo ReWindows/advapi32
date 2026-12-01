@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216100,"/size":736,"@id":"?_DebugMsg@@YAXKKZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405268,"/size":268,"@id":"EndpointConn_np"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249264,"/size":176,"@id":"GetNamedSecurityInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336992,"/size":416,"@id":"PerfRegEnumValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264176,"/size":624,"@id":"TrusteeAccessToObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383084,"/size":460,"@id":"WmipEnumerateGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220836,"/size":736,"@id":"?_DebugMsg@@YAXKKZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410004,"/size":268,"@id":"EndpointConn_np"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254000,"/size":176,"@id":"GetNamedSecurityInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120731,"/size":34,"@id":"LsaQueryForestTrustInformation2$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341728,"/size":416,"@id":"PerfRegEnumValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268912,"/size":624,"@id":"TrusteeAccessToObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387820,"/size":460,"@id":"WmipEnumerateGuids"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70016,"/size":656,"@id":"CodeAuthzFullyQualifyFilename"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70240,"/size":656,"@id":"CodeAuthzFullyQualifyFilename"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21904,"/size":48,"@id":"DeregisterEventSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120624,"/size":34,"@id":"ElfRegisterEventSourceA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189472,"/size":16,"@id":"LsaCreateSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203632,"/size":239,"@id":"LsaSetCAPs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416191,"/size":34,"@id":"LsaSetSecret_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124432,"/size":34,"@id":"ElfRegisterEventSourceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193216,"/size":16,"@id":"LsaCreateSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207376,"/size":239,"@id":"LsaSetCAPs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420927,"/size":34,"@id":"LsaSetSecret_Old$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37072,"/size":32,"@id":"OpenTraceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":32,"@id":"RegOpenKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117827,"/size":18,"@id":"__imp_load_BCryptDestroyKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119108,"/size":18,"@id":"__imp_load_CredpConvertCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118051,"/size":18,"@id":"__imp_load_BCryptDestroyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119350,"/size":18,"@id":"__imp_load_CredpConvertCredential"}

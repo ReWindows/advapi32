@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195608,"/size":232,"@id":"AuditpQueryGlobalSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199352,"/size":232,"@id":"AuditpQueryGlobalSacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38224,"/size":608,"@id":"EnumServicesStatusExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30256,"/size":80,"@id":"GetSecurityInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329780,"/size":76,"@id":"InitAnsiString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419388,"/size":120,"@id":"LsapCreateCapRpcBindingHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78112,"/size":752,"@id":"PerflibciCreateOrFindCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251696,"/size":16,"@id":"TreeResetNamedSecurityInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118357,"/size":18,"@id":"__imp_load_CredDeleteW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118663,"/size":18,"@id":"__imp_load_CredReadDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334516,"/size":76,"@id":"InitAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424124,"/size":120,"@id":"LsapCreateCapRpcBindingHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78336,"/size":752,"@id":"PerflibciCreateOrFindCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256432,"/size":16,"@id":"TreeResetNamedSecurityInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118599,"/size":18,"@id":"__imp_load_CredDeleteW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118905,"/size":18,"@id":"__imp_load_CredReadDomainCredentialsW"}
