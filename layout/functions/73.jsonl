@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4592,"/size":577,"@id":"?PerflibciSendCounterUpdateRequest@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_QUERY_PROVIDER_NODE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204992,"/size":32,"@id":"ControlServiceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138770,"/size":34,"@id":"LsaOpenPolicy$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222720,"/size":299,"@id":"LsaSetSecurityObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247528,"/size":312,"@id":"__CodeAuthzpQueryIdentityRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120601,"/size":18,"@id":"__imp_load_BCryptGenRandom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4592,"/size":976,"@id":"?PerflibciSendCounterUpdateRequest@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_QUERY_PROVIDER_NODE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207888,"/size":32,"@id":"ControlServiceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146114,"/size":34,"@id":"LsaOpenPolicy$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225616,"/size":299,"@id":"LsaSetSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250440,"/size":312,"@id":"__CodeAuthzpQueryIdentityRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126073,"/size":18,"@id":"__imp_load_BCryptGenRandom"}
