@@ -1,14 +1,2 @@
-{"/rva":518472,"/size":0,"/vaddr":6442969416,"@id":"??_C@_13MGDFOILI@?$AA?$CB?$AA?$AA@"}
-{"/rva":239584,"/size":0,"/vaddr":6442690528,"@id":"BuildImpersonateExplicitAccessWithNameA"}
-{"/rva":288992,"/size":128,"/vaddr":6442739936,"@id":"ConvertSDToStringSDRootDomainW"}
-{"/rva":188640,"/size":16,"/vaddr":6442639584,"@id":"CredIsMarshaledCredentialWStub"}
-{"/procedure_size":28,"/rva":315501,"/size":28,"/vaddr":6442766445,"@id":"ElfClearEventLogFileW$filt$0"}
-{"/rva":319980,"/size":52,"/vaddr":6442770924,"@id":"ElfSetUseLegacyReportEvent"}
-{"/rva":71732,"/size":436,"/vaddr":6442522676,"@id":"GetQueryType"}
-{"/rva":93584,"/size":16,"/vaddr":6442544528,"@id":"RegQueryValueExWStub"}
-{"/rva":512664,"/size":0,"/vaddr":6442963608,"@id":"_TraceLoggingMetadata"}
-{"/rva":585372,"/size":0,"/vaddr":6443036316,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-audit-l1-1-1"}
-{"/rva":585052,"/size":0,"/vaddr":6443035996,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-2"}
-{"/rva":457456,"/size":0,"/vaddr":6442908400,"@id":"__imp_GetServiceDisplayNameW"}
-{"/rva":457440,"/size":0,"/vaddr":6442908384,"@id":"__imp_QueryServiceDynamicInformation"}
-{"/rva":458176,"/size":0,"/vaddr":6442909120,"@id":"__imp_RtlFreeHandle"}
+{"/rva":11184,"/size":0,"/vaddr":6442462128,"@id":"IsGetNumberOfEventLogRecordsPresent"}
+{"/rva":19000,"/size":0,"/vaddr":6442469944,"@id":"_TraceLoggingMetadata"}
