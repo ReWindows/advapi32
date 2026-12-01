@@ -1,3 +1,12 @@
-{"/rva":6848,"/size":80,"/vaddr":6442457792,"@id":"CommandLineFromMsiDescriptor_Forwarder"}
-{"/rva":58160,"/size":0,"/vaddr":6442509104,"@id":"RegFlushKey"}
-{"/rva":18932,"/size":0,"/vaddr":6442469876,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":518432,"/size":0,"/vaddr":6442969376,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf?$AA?$AA@"}
+{"/rva":99908,"/size":188,"/vaddr":6442550852,"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"}
+{"/rva":187648,"/size":16,"/vaddr":6442638592,"@id":"AuditEnumerateCategoriesStub"}
+{"/rva":121344,"/size":16,"/vaddr":6442572288,"@id":"LsaCloseStub"}
+{"/rva":200496,"/size":147,"/vaddr":6442651440,"@id":"LsaQueryInfoTrustedDomain"}
+{"/rva":381976,"/size":152,"/vaddr":6442832920,"@id":"LsapCreateNullTerminatedString"}
+{"/rva":82260,"/size":328,"/vaddr":6442533204,"@id":"PerflibciCloseLocalQueryHandle"}
+{"/rva":131200,"/size":0,"/vaddr":6442582144,"@id":"RegDisableReflectionKey"}
+{"/rva":115776,"/size":0,"/vaddr":6442566720,"@id":"RegFlushKey"}
+{"/rva":521656,"/size":0,"/vaddr":6442972600,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":647616,"/size":0,"/vaddr":6443098560,"@id":"__imp_CloseDesktop"}
+{"/rva":523016,"/size":0,"/vaddr":6442973960,"@id":"__real@43f0000000000000"}

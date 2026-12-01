@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11072,"/size":16,"@id":"ReadEventLogW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365552,"/size":1312,"@id":"?WctGetThreadWaitChain@@YAKPEAU_WCT_ENTRY@@KKPEAKPEAU_WAITCHAIN_NODE_INFO@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367248,"/size":200,"@id":"?WctInitClient@@YAKKKPEAU_WCT_CLIENT_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261344,"/size":64,"@id":"BaseRegSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98976,"/size":16,"@id":"CryptDestroyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326848,"/size":528,"@id":"PerfpFindError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356264,"/size":104,"@id":"WmipRunEventPump"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127888,"/size":32,"@id":"__imp_load_BCryptCreateHash"}

@@ -1,1 +1,8 @@
-{"@id":"GetCurrentHwProfileW#1","symbol_ids":["GetCurrentHwProfileW"]}
+{"@id":"ElfDeregisterEventSource$filt$0","symbol_ids":["ElfDeregisterEventSource$filt$0"]}
+{"@id":"ElfFlushEventLog$filt$0","symbol_ids":["ElfFlushEventLog$filt$0"]}
+{"@id":"GetInformationCodeAuthzLevelW","symbol_ids":["GetInformationCodeAuthzLevelW","SaferGetLevelInformation"]}
+{"@id":"GetSecurityDescriptorControl","symbol_ids":["GetSecurityDescriptorControl","GetSecurityDescriptorControlStub"]}
+{"@id":"LsaLookupSids2","symbol_ids":["LsaLookupSids2","LsaLookupSids2Stub"]}
+{"@id":"RtlULongAdd","symbol_ids":["RtlULongAdd"]}
+{"@id":"SetEntriesInAuditListW","symbol_ids":["SetEntriesInAuditListW"]}
+{"@id":"WPP_SF_sd","symbol_ids":["WPP_SF_sd"]}
