@@ -1,8 +1,8 @@
-{"/rva":568928,"/size":0,"/vaddr":6443019872,"@id":"??_C@_1HO@GJKBMELE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":573800,"/size":0,"/vaddr":6443024744,"@id":"??_C@_1M@MAEIBGOC@?$AA?2?$AA?2?$AA?$CF?$AAw?$AAs@"}
-{"/rva":200928,"/size":32,"/vaddr":6442651872,"@id":"CryptGetDefaultProviderAStub"}
+{"/rva":568880,"/size":0,"/vaddr":6443019824,"@id":"??_C@_1HO@GJKBMELE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":573752,"/size":0,"/vaddr":6443024696,"@id":"??_C@_1M@MAEIBGOC@?$AA?2?$AA?2?$AA?$CF?$AAw?$AAs@"}
+{"/rva":200080,"/size":32,"/vaddr":6442651024,"@id":"CryptGetDefaultProviderAStub"}
 {"/procedure_size":37,"/rva":43312,"/size":37,"/vaddr":6442494256,"@id":"PSECURITY_SOURCE_NAME_unbind_XFG"}
-{"/rva":137648,"/size":16,"/vaddr":6442588592,"@id":"RegEnableReflectionKey"}
-{"/rva":196400,"/size":16,"/vaddr":6442647344,"@id":"SetEncryptedFileMetadata"}
-{"/rva":377312,"/size":608,"/vaddr":6442828256,"@id":"WmiQuerySingleInstanceMultipleW"}
-{"/rva":395124,"/size":504,"/vaddr":6442846068,"@id":"WmipSendWmiKMRequest"}
+{"/rva":137168,"/size":16,"/vaddr":6442588112,"@id":"RegEnableReflectionKey"}
+{"/rva":195552,"/size":16,"/vaddr":6442646496,"@id":"SetEncryptedFileMetadata"}
+{"/rva":376464,"/size":608,"/vaddr":6442827408,"@id":"WmiQuerySingleInstanceMultipleW"}
+{"/rva":394276,"/size":504,"/vaddr":6442845220,"@id":"WmipSendWmiKMRequest"}

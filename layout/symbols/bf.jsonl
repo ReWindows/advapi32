@@ -1,9 +1,9 @@
-{"/rva":573448,"/size":0,"/vaddr":6443024392,"@id":"??_C@_0BH@NEPENAND@AccProvCancelOperation@"}
+{"/rva":573400,"/size":0,"/vaddr":6443024344,"@id":"??_C@_0BH@NEPENAND@AccProvCancelOperation@"}
 {"/rva":682008,"/size":0,"/vaddr":6443132952,"@id":"?PerfpCritSect@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":14376,"/size":0,"/vaddr":6442465320,"@id":"?PerfpEnumerateKernelInstances@@YAKPEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_INSTANCE_HEADER@@KPEAK@Z"}
-{"/rva":321104,"/size":84,"/vaddr":6442772048,"@id":"GetStringConditionFromBinary"}
-{"/rva":269488,"/size":20,"/vaddr":6442720432,"@id":"GetTrusteeTypeW"}
-{"/procedure_size":34,"/rva":122886,"/size":34,"/vaddr":6442573830,"@id":"LsaSetForestTrustInformation2$filt$0"}
-{"/rva":203632,"/size":0,"/vaddr":6442654576,"@id":"SetPrivateObjectSecurityEx"}
+{"/rva":320256,"/size":84,"/vaddr":6442771200,"@id":"GetStringConditionFromBinary"}
+{"/rva":268640,"/size":20,"/vaddr":6442719584,"@id":"GetTrusteeTypeW"}
+{"/procedure_size":34,"/rva":122518,"/size":34,"/vaddr":6442573462,"@id":"LsaSetForestTrustInformation2$filt$0"}
+{"/rva":202784,"/size":0,"/vaddr":6442653728,"@id":"SetPrivateObjectSecurityEx"}
 {"/rva":504008,"/size":0,"/vaddr":6442954952,"@id":"Wowx86NodeString"}
-{"/rva":509120,"/size":0,"/vaddr":6442960064,"@id":"__imp_NtReplaceKey"}
+{"/rva":509136,"/size":0,"/vaddr":6442960080,"@id":"__imp_NtReplaceKey"}

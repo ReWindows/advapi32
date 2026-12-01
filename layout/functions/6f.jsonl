@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":88324,"/size":268,"@id":"?PerflibciInsertRedBlackNode@@YAXPEAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361972,"/size":68,"@id":"?PerfpExceptionHandler@@YAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289568,"/size":64,"@id":"BaseRegGetVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87956,"/size":268,"@id":"?PerflibciInsertRedBlackNode@@YAXPEAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361124,"/size":68,"@id":"?PerfpExceptionHandler@@YAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288720,"/size":64,"@id":"BaseRegGetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47248,"/size":32,"@id":"CreateWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409760,"/size":92,"@id":"LocalOpenLocalMachine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122481,"/size":34,"@id":"LsaInvokeTrustScanner$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408912,"/size":92,"@id":"LocalOpenLocalMachine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122113,"/size":34,"@id":"LsaInvokeTrustScanner$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16000,"/size":80,"@id":"RegDeleteKeyTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203600,"/size":32,"@id":"SetAclInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196944,"/size":160,"@id":"UsePinForEncryptedFilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202752,"/size":32,"@id":"SetAclInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196096,"/size":160,"@id":"UsePinForEncryptedFilesW"}
