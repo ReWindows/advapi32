@@ -1,11 +1,1 @@
-{"/rva":214560,"/size":0,"/vaddr":6442665504,"@id":"ControlTraceW#1"}
-{"/rva":657747,"/size":0,"/vaddr":6443108691,"@id":"I_ScValidatePnPService"}
-{"/rva":279872,"/size":208,"/vaddr":6442730816,"@id":"LsaEnumerateAccounts"}
-{"/procedure_size":34,"/rva":455511,"/size":34,"/vaddr":6442906455,"@id":"LsaRemoveAccountRights$filt$0"}
-{"/rva":201504,"/size":32,"/vaddr":6442652448,"@id":"OpenSCManagerWStub"}
-{"/rva":263360,"/size":133,"/vaddr":6442714304,"@id":"QueryUserServiceNameForContext"}
-{"/rva":238832,"/size":20,"/vaddr":6442689776,"@id":"RegDeleteKeyValueWStub"}
-{"/rva":533352,"/size":0,"/vaddr":6442984296,"@id":"__imp_EventRegister"}
-{"/rva":531320,"/size":0,"/vaddr":6442982264,"@id":"__imp_UnhandledExceptionFilter"}
-{"/rva":263969,"/size":18,"/vaddr":6442714913,"@id":"__imp_load_BCryptHashData"}
-{"/rva":556416,"/size":0,"/vaddr":6443007360,"@id":"pszCurrentDockInfo"}
+{"/rva":57969,"/size":0,"/vaddr":6442508913,"@id":"LsaEnumerateAccounts"}
