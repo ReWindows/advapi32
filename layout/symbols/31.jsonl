@@ -1,7 +1,3 @@
-{"/procedure_size":663,"/rva":429648,"/size":663,"/vaddr":6442880592,"@id":"GetThreadWaitChain"}
-{"/procedure_size":235,"/rva":287296,"/size":235,"/vaddr":6442738240,"@id":"LsaOpenTrustedDomainByName"}
-{"/procedure_size":71,"/rva":60596,"/size":71,"/vaddr":6442511540,"@id":"sub_0000ECB4"}
-{"/procedure_size":78,"/rva":106740,"/size":78,"/vaddr":6442557684,"@id":"sub_0001A0F4"}
-{"/procedure_size":183,"/rva":189560,"/size":183,"/vaddr":6442640504,"@id":"sub_0002E478"}
-{"/procedure_size":251,"/rva":438472,"/size":251,"/vaddr":6442889416,"@id":"sub_0006B0C8"}
-{"/procedure_size":84,"/rva":455325,"/size":84,"/vaddr":6442906269,"@id":"sub_0006F29D"}
+{"/rva":53815,"/size":0,"/vaddr":6442504759,"@id":"GetThreadWaitChain"}
+{"/rva":60356,"/size":0,"/vaddr":6442511300,"@id":"LsaOpenTrustedDomainByName"}
+{"/rva":25680,"/size":0,"/vaddr":6442476624,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_msi_l1_1_0_dll"}

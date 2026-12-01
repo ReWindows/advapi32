@@ -1,7 +1,5 @@
-{"/procedure_size":117,"/rva":273872,"/size":117,"/vaddr":6442724816,"@id":"ObjectOpenAuditAlarmW"}
-{"/rva":180448,"/size":7,"/vaddr":6442631392,"@id":"OpenProcessToken"}
-{"/rva":668325,"/size":0,"/vaddr":6443119269,"@id":"SystemFunction031"}
-{"/procedure_size":198,"/rva":401344,"/size":198,"/vaddr":6442852288,"@id":"WmiSetSingleItemA"}
-{"/procedure_size":250,"/rva":92900,"/size":250,"/vaddr":6442543844,"@id":"sub_00016AE4"}
-{"/procedure_size":119,"/rva":261683,"/size":119,"/vaddr":6442712627,"@id":"sub_0003FE33"}
-{"/rva":359760,"/size":45,"/vaddr":6442810704,"@id":"sub_00057D50"}
+{"/rva":6048,"/size":0,"/vaddr":6442456992,"@id":"IsClearEventLogWPresent"}
+{"/rva":63552,"/size":0,"/vaddr":6442514496,"@id":"ObjectOpenAuditAlarmW"}
+{"/rva":63799,"/size":0,"/vaddr":6442514743,"@id":"OpenProcessToken"}
+{"/rva":11120,"/size":80,"/vaddr":6442462064,"@id":"SaferCloseLevel_Forwarder"}
+{"/rva":79551,"/size":0,"/vaddr":6442530495,"@id":"SystemFunction031"}

@@ -1,6 +1,5 @@
-{"/rva":242112,"/size":7,"/vaddr":6442693056,"@id":"AuditFree"}
-{"/rva":272736,"/size":7,"/vaddr":6442723680,"@id":"CryptSignHashW"}
-{"/procedure_size":641,"/rva":164192,"/size":641,"/vaddr":6442615136,"@id":"EnumServiceGroupW"}
-{"/rva":273216,"/size":5,"/vaddr":6442724160,"@id":"LsaAddAccountRights"}
-{"/procedure_size":151,"/rva":61632,"/size":151,"/vaddr":6442512576,"@id":"sub_0000F0C0"}
-{"/procedure_size":177,"/rva":419472,"/size":177,"/vaddr":6442870416,"@id":"sub_00066690"}
+{"/rva":37196,"/size":0,"/vaddr":6442488140,"@id":"AuditFree"}
+{"/rva":48056,"/size":0,"/vaddr":6442499000,"@id":"CryptSignHashW"}
+{"/rva":57005,"/size":0,"/vaddr":6442507949,"@id":"LsaAddAccountRights"}
+{"/rva":87736,"/size":0,"/vaddr":6442538680,"@id":"__hmod__ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":94472,"/size":0,"/vaddr":6442545416,"@id":"ext-ms-win-advapi32-hwprof-l1-1-0_NULL_THUNK_DATA_DLA"}

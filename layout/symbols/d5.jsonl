@@ -1,6 +1,5 @@
-{"/rva":272928,"/size":7,"/vaddr":6442723872,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
-{"/procedure_size":124,"/rva":200256,"/size":124,"/vaddr":6442651200,"@id":"RegCreateKeyW"}
-{"/procedure_size":478,"/rva":394592,"/size":478,"/vaddr":6442845536,"@id":"WmiEnumerateGuids"}
-{"/procedure_size":187,"/rva":228364,"/size":187,"/vaddr":6442679308,"@id":"sub_00037C0C"}
-{"/procedure_size":23,"/rva":414724,"/size":23,"/vaddr":6442865668,"@id":"sub_00065404"}
-{"/procedure_size":478,"/rva":415792,"/size":478,"/vaddr":6442866736,"@id":"sub_00065830"}
+{"/rva":51414,"/size":0,"/vaddr":6442502358,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
+{"/rva":11056,"/size":64,"/vaddr":6442462000,"@id":"InstallApplication_Forwarder"}
+{"/rva":7572,"/size":0,"/vaddr":6442458516,"@id":"IsSaferComputeTokenFromLevelPresent"}
+{"/rva":69631,"/size":0,"/vaddr":6442520575,"@id":"RegCreateKeyW"}
+{"/rva":4404,"/size":276,"/vaddr":6442455348,"@id":"__DllMainCRTStartup"}

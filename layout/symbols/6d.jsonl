@@ -1,11 +1,3 @@
-{"/procedure_size":56,"/rva":277040,"/size":56,"/vaddr":6442727984,"@id":"AuditLookupCategoryGuidFromCategoryId"}
-{"/rva":271488,"/size":7,"/vaddr":6442722432,"@id":"CredFindBestCredentialA"}
-{"/rva":272096,"/size":7,"/vaddr":6442723040,"@id":"CredUnmarshalCredentialA"}
-{"/procedure_size":89,"/rva":279040,"/size":89,"/vaddr":6442729984,"@id":"LsaConfigureAutoLogonCredentials"}
-{"/rva":660694,"/size":0,"/vaddr":6443111638,"@id":"MD5Final"}
-{"/procedure_size":214,"/rva":60952,"/size":214,"/vaddr":6442511896,"@id":"sub_0000EE18"}
-{"/procedure_size":478,"/rva":136816,"/size":478,"/vaddr":6442587760,"@id":"sub_00021670"}
-{"/procedure_size":339,"/rva":196452,"/size":339,"/vaddr":6442647396,"@id":"sub_0002FF64"}
-{"/procedure_size":236,"/rva":277944,"/size":236,"/vaddr":6442728888,"@id":"sub_00043DB8"}
-{"/procedure_size":36,"/rva":350672,"/size":36,"/vaddr":6442801616,"@id":"sub_000559D0"}
-{"/procedure_size":166,"/rva":379180,"/size":166,"/vaddr":6442830124,"@id":"sub_0005C92C"}
+{"/rva":43498,"/size":0,"/vaddr":6442494442,"@id":"CredFindBestCredentialA"}
+{"/rva":44806,"/size":0,"/vaddr":6442495750,"@id":"CredUnmarshalCredentialA"}
+{"/rva":57233,"/size":0,"/vaddr":6442508177,"@id":"LsaConfigureAutoLogonCredentials"}

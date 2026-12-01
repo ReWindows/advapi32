@@ -1,7 +1,8 @@
-{"/procedure_size":131,"/rva":317056,"/size":131,"/vaddr":6442768000,"@id":"GetAuditedPermissionsFromAclA"}
-{"/rva":662283,"/size":0,"/vaddr":6443113227,"@id":"PerfQueryInstance"}
-{"/rva":274256,"/size":7,"/vaddr":6442725200,"@id":"RegLoadAppKeyA"}
-{"/rva":667449,"/size":0,"/vaddr":6443118393,"@id":"SystemFunction010"}
-{"/procedure_size":242,"/rva":14992,"/size":242,"/vaddr":6442465936,"@id":"sub_00003A90"}
-{"/procedure_size":459,"/rva":84804,"/size":459,"/vaddr":6442535748,"@id":"sub_00014B44"}
-{"/rva":199792,"/size":15,"/vaddr":6442650736,"@id":"sub_00030C70"}
+{"/rva":51168,"/size":0,"/vaddr":6442502112,"@id":"GetAuditedPermissionsFromAclA"}
+{"/rva":66022,"/size":0,"/vaddr":6442516966,"@id":"PerfQueryInstance"}
+{"/rva":71256,"/size":0,"/vaddr":6442522200,"@id":"RegLoadAppKeyA"}
+{"/rva":78711,"/size":0,"/vaddr":6442529655,"@id":"SystemFunction010"}
+{"/rva":21408,"/size":0,"/vaddr":6442472352,"@id":"__guard_xfg_check_icall_fptr"}
+{"/rva":94480,"/size":0,"/vaddr":6442545424,"@id":"__imp_RegisterIdleTask"}
+{"/rva":7800,"/size":18,"/vaddr":6442458744,"@id":"__imp_load_SaferSetLevelInformation"}
+{"/rva":4680,"/size":16,"/vaddr":6442455624,"@id":"_decode_pointer"}

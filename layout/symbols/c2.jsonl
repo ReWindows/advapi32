@@ -1,4 +1,4 @@
-{"/procedure_size":108,"/rva":270320,"/size":108,"/vaddr":6442721264,"@id":"AccessCheckByType"}
-{"/rva":270448,"/size":7,"/vaddr":6442721392,"@id":"AddAccessAllowedObjectAce"}
-{"/rva":91424,"/size":149,"/vaddr":6442542368,"@id":"SaferCreateLevel"}
-{"/procedure_size":233,"/rva":446416,"/size":233,"/vaddr":6442897360,"@id":"sub_0006CFD0"}
+{"/rva":35074,"/size":0,"/vaddr":6442486018,"@id":"AccessCheckByType"}
+{"/rva":35730,"/size":0,"/vaddr":6442486674,"@id":"AddAccessAllowedObjectAce"}
+{"/rva":7572,"/size":0,"/vaddr":6442458516,"@id":"IsSaferiIsExecutableFileTypePresent"}
+{"/rva":11328,"/size":0,"/vaddr":6442462272,"@id":"SaferCreateLevel"}

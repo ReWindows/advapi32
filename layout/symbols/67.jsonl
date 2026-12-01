@@ -1,7 +1,6 @@
-{"/rva":237696,"/size":7,"/vaddr":6442688640,"@id":"CryptVerifySignatureW"}
-{"/procedure_size":139,"/rva":287552,"/size":139,"/vaddr":6442738496,"@id":"LsaQueryDomainInformationPolicy"}
-{"/procedure_size":53,"/rva":339184,"/size":53,"/vaddr":6442790128,"@id":"SafeBaseRegGetKeySecurity"}
-{"/procedure_size":276,"/rva":137408,"/size":276,"/vaddr":6442588352,"@id":"sub_000218C0"}
-{"/rva":235284,"/size":82,"/vaddr":6442686228,"@id":"sub_00039714"}
-{"/rva":446712,"/size":56,"/vaddr":6442897656,"@id":"sub_0006D0F8"}
-{"/procedure_size":211,"/rva":448688,"/size":211,"/vaddr":6442899632,"@id":"sub_0006D8B0"}
+{"/rva":48211,"/size":0,"/vaddr":6442499155,"@id":"CryptVerifySignatureW"}
+{"/rva":6048,"/size":84,"/vaddr":6442456992,"@id":"IsOpenBackupEventLogWPresent"}
+{"/rva":60606,"/size":0,"/vaddr":6442511550,"@id":"LsaQueryDomainInformationPolicy"}
+{"/rva":75606,"/size":0,"/vaddr":6442526550,"@id":"SafeBaseRegGetKeySecurity"}
+{"/rva":94408,"/size":0,"/vaddr":6442545352,"@id":"__imp_NotifyChangeEventLog"}
+{"/rva":5137,"/size":18,"/vaddr":6442456081,"@id":"__imp_load_ReadEncryptedFileRaw"}

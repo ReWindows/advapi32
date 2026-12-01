@@ -1,5 +1,4 @@
-{"/procedure_size":110,"/rva":267392,"/size":110,"/vaddr":6442718336,"@id":"EncryptFileW"}
-{"/rva":267952,"/size":3,"/vaddr":6442718896,"@id":"FreeEncryptedFileMetadata"}
-{"/rva":252608,"/size":7,"/vaddr":6442703552,"@id":"RegSetKeyValueA"}
-{"/procedure_size":358,"/rva":167072,"/size":358,"/vaddr":6442618016,"@id":"sub_00028CA0"}
-{"/procedure_size":109,"/rva":200040,"/size":109,"/vaddr":6442650984,"@id":"sub_00030D68"}
+{"/rva":8368,"/size":0,"/vaddr":6442459312,"@id":"EncryptFileW"}
+{"/rva":73477,"/size":0,"/vaddr":6442524421,"@id":"RegSetKeyValueA"}
+{"/rva":80940,"/size":0,"/vaddr":6442531884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":12816,"/size":48,"/vaddr":6442463760,"@id":"_guard_dispatch_icall_nop"}

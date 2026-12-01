@@ -1,10 +1,6 @@
-{"/rva":270928,"/size":7,"/vaddr":6442721872,"@id":"AuditSetPerUserPolicy"}
-{"/rva":654961,"/size":0,"/vaddr":6443105905,"@id":"EventWriteEx"}
-{"/procedure_size":94,"/rva":279760,"/size":94,"/vaddr":6442730704,"@id":"LsaEnableUserArso"}
-{"/rva":208768,"/size":7,"/vaddr":6442659712,"@id":"SetServiceStatus"}
-{"/procedure_size":134,"/rva":171716,"/size":134,"/vaddr":6442622660,"@id":"sub_00029EC4"}
-{"/rva":200448,"/size":59,"/vaddr":6442651392,"@id":"sub_00030F00"}
-{"/procedure_size":119,"/rva":263559,"/size":119,"/vaddr":6442714503,"@id":"sub_00040587"}
-{"/procedure_size":112,"/rva":339424,"/size":112,"/vaddr":6442790368,"@id":"sub_00052DE0"}
-{"/procedure_size":530,"/rva":390056,"/size":530,"/vaddr":6442841000,"@id":"sub_0005F3A8"}
-{"/procedure_size":104,"/rva":407444,"/size":104,"/vaddr":6442858388,"@id":"sub_00063794"}
+{"/rva":37814,"/size":0,"/vaddr":6442488758,"@id":"AuditSetPerUserPolicy"}
+{"/rva":50567,"/size":0,"/vaddr":6442501511,"@id":"EventWriteEx"}
+{"/rva":57810,"/size":0,"/vaddr":6442508754,"@id":"LsaEnableUserArso"}
+{"/rva":77491,"/size":0,"/vaddr":6442528435,"@id":"SetServiceStatus"}
+{"/rva":25584,"/size":0,"/vaddr":6442476528,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_eventlog_l1_1_2_dll"}
+{"/rva":7764,"/size":18,"/vaddr":6442458708,"@id":"__imp_load_SaferRecordEventLogEntry"}

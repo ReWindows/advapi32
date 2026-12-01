@@ -1,9 +1,6 @@
-{"/procedure_size":262,"/rva":156880,"/size":262,"/vaddr":6442607824,"@id":"LookupPrivilegeValueA"}
-{"/rva":260576,"/size":5,"/vaddr":6442711520,"@id":"LsaEnumerateAccountRights"}
-{"/rva":227264,"/size":7,"/vaddr":6442678208,"@id":"OpenServiceA"}
-{"/procedure_size":436,"/rva":342352,"/size":436,"/vaddr":6442793296,"@id":"RegSaveKeyA"}
-{"/rva":274736,"/size":7,"/vaddr":6442725680,"@id":"SetSecurityAccessMask"}
-{"/procedure_size":80,"/rva":276576,"/size":80,"/vaddr":6442727520,"@id":"SystemFunction017"}
-{"/procedure_size":29,"/rva":452496,"/size":29,"/vaddr":6442903440,"@id":"sub_0006E790"}
-{"/procedure_size":34,"/rva":455535,"/size":34,"/vaddr":6442906479,"@id":"sub_0006F36F"}
-{"/procedure_size":34,"/rva":456285,"/size":34,"/vaddr":6442907229,"@id":"sub_0006F65D"}
+{"/rva":5612,"/size":0,"/vaddr":6442456556,"@id":"IsOpenBackupEventLogAPresent"}
+{"/rva":56840,"/size":0,"/vaddr":6442507784,"@id":"LookupPrivilegeValueA"}
+{"/rva":57885,"/size":0,"/vaddr":6442508829,"@id":"LsaEnumerateAccountRights"}
+{"/rva":63997,"/size":0,"/vaddr":6442514941,"@id":"OpenServiceA"}
+{"/rva":73173,"/size":0,"/vaddr":6442524117,"@id":"RegSaveKeyA"}
+{"/rva":76741,"/size":0,"/vaddr":6442527685,"@id":"SetSecurityAccessMask"}

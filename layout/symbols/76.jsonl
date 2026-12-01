@@ -1,9 +1,6 @@
-{"/rva":213936,"/size":7,"/vaddr":6442664880,"@id":"CryptGenRandom"}
-{"/procedure_size":118,"/rva":340352,"/size":118,"/vaddr":6442791296,"@id":"RegCopyTreeA"}
-{"/rva":194160,"/size":7,"/vaddr":6442645104,"@id":"RegEnumKeyExW"}
-{"/procedure_size":654,"/rva":175120,"/size":654,"/vaddr":6442626064,"@id":"RegQueryValueA"}
-{"/procedure_size":298,"/rva":42528,"/size":298,"/vaddr":6442493472,"@id":"sub_0000A620"}
-{"/procedure_size":183,"/rva":104664,"/size":183,"/vaddr":6442555608,"@id":"sub_000198D8"}
-{"/procedure_size":161,"/rva":170392,"/size":161,"/vaddr":6442621336,"@id":"sub_00029998"}
-{"/procedure_size":51,"/rva":176724,"/size":51,"/vaddr":6442627668,"@id":"sub_0002B254"}
-{"/procedure_size":31,"/rva":350496,"/size":31,"/vaddr":6442801440,"@id":"sub_00055920"}
+{"/rva":46659,"/size":0,"/vaddr":6442497603,"@id":"CryptGenRandom"}
+{"/rva":69166,"/size":0,"/vaddr":6442520110,"@id":"RegCopyTreeA"}
+{"/rva":70779,"/size":0,"/vaddr":6442521723,"@id":"RegEnumKeyExW"}
+{"/rva":72606,"/size":0,"/vaddr":6442523550,"@id":"RegQueryValueA"}
+{"/rva":94464,"/size":0,"/vaddr":6442545408,"@id":"__imp_GetCurrentHwProfileW"}
+{"/rva":94384,"/size":0,"/vaddr":6442545328,"@id":"ext-ms-win-advapi32-eventlog-l1-1-0_NULL_THUNK_DATA_DLA"}

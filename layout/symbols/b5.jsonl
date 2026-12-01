@@ -1,7 +1,6 @@
-{"/procedure_size":130,"/rva":230784,"/size":130,"/vaddr":6442681728,"@id":"CreateServiceW"}
-{"/rva":273696,"/size":5,"/vaddr":6442724640,"@id":"LsaRemoveAccountRights"}
-{"/procedure_size":1690,"/rva":309024,"/size":1690,"/vaddr":6442759968,"@id":"SaferiPopulateDefaultsInRegistry"}
-{"/rva":667227,"/size":0,"/vaddr":6443118171,"@id":"SystemFunction005"}
-{"/rva":668145,"/size":0,"/vaddr":6443119089,"@id":"SystemFunction027"}
-{"/rva":50336,"/size":577,"/vaddr":6442501280,"@id":"sub_0000C4A0"}
-{"/procedure_size":441,"/rva":313848,"/size":441,"/vaddr":6442764792,"@id":"sub_0004C9F8"}
+{"/rva":43088,"/size":0,"/vaddr":6442494032,"@id":"CreateServiceW"}
+{"/rva":61451,"/size":0,"/vaddr":6442512395,"@id":"LsaRemoveAccountRights"}
+{"/rva":78489,"/size":0,"/vaddr":6442529433,"@id":"SystemFunction005"}
+{"/rva":79371,"/size":0,"/vaddr":6442530315,"@id":"SystemFunction027"}
+{"/rva":80840,"/size":0,"/vaddr":6442531784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":5901,"/size":0,"/vaddr":6442456845,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_1_dll"}

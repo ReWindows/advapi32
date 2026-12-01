@@ -1,9 +1,5 @@
-{"/rva":199696,"/size":7,"/vaddr":6442650640,"@id":"CryptGetHashParam"}
-{"/procedure_size":280,"/rva":157584,"/size":280,"/vaddr":6442608528,"@id":"LookupPrivilegeValueW"}
-{"/rva":662543,"/size":0,"/vaddr":6443113487,"@id":"PerfSetCounterSetInfo"}
-{"/procedure_size":493,"/rva":59832,"/size":493,"/vaddr":6442510776,"@id":"sub_0000E9B8"}
-{"/procedure_size":232,"/rva":296904,"/size":232,"/vaddr":6442747848,"@id":"sub_000487C8"}
-{"/procedure_size":23,"/rva":353452,"/size":23,"/vaddr":6442804396,"@id":"sub_000564AC"}
-{"/procedure_size":34,"/rva":414652,"/size":34,"/vaddr":6442865596,"@id":"sub_000653BC"}
-{"/rva":452942,"/size":6,"/vaddr":6442903886,"@id":"sub_0006E94E"}
-{"/procedure_size":34,"/rva":455164,"/size":34,"/vaddr":6442906108,"@id":"sub_0006F1FC"}
+{"/rva":46903,"/size":0,"/vaddr":6442497847,"@id":"CryptGetHashParam"}
+{"/rva":56926,"/size":0,"/vaddr":6442507870,"@id":"LookupPrivilegeValueW"}
+{"/rva":66600,"/size":0,"/vaddr":6442517544,"@id":"PerfSetCounterSetInfo"}
+{"/rva":11952,"/size":112,"/vaddr":6442462896,"@id":"SaferSetLevelInformation_Forwarder"}
+{"/rva":94224,"/size":0,"/vaddr":6442545168,"@id":"__imp_QueryUsersOnEncryptedFile"}

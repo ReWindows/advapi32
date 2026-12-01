@@ -1,9 +1,3 @@
-{"/rva":271184,"/size":7,"/vaddr":6442722128,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
-{"/rva":272064,"/size":7,"/vaddr":6442723008,"@id":"CredRestoreCredentials"}
-{"/procedure_size":435,"/rva":349584,"/size":435,"/vaddr":6442800528,"@id":"ObjectOpenAuditAlarmA"}
-{"/rva":171696,"/size":7,"/vaddr":6442622640,"@id":"RegOpenKeyExW"}
-{"/procedure_size":1575,"/rva":9092,"/size":1575,"/vaddr":6442460036,"@id":"sub_00002384"}
-{"/procedure_size":82,"/rva":125056,"/size":82,"/vaddr":6442576000,"@id":"sub_0001E880"}
-{"/procedure_size":119,"/rva":264035,"/size":119,"/vaddr":6442714979,"@id":"sub_00040763"}
-{"/procedure_size":119,"/rva":350716,"/size":119,"/vaddr":6442801660,"@id":"sub_000559FC"}
-{"/procedure_size":34,"/rva":453991,"/size":34,"/vaddr":6442904935,"@id":"sub_0006ED67"}
+{"/rva":42178,"/size":0,"/vaddr":6442493122,"@id":"ConvertToAutoInheritPrivateObjectSecurity"}
+{"/rva":71893,"/size":0,"/vaddr":6442522837,"@id":"RegOpenKeyExW"}
+{"/rva":22592,"/size":0,"/vaddr":6442473536,"@id":"__sz_ext_ms_win_advapi32_eventlog_l1_1_2_dll"}

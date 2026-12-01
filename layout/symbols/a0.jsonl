@@ -1,6 +1,3 @@
-{"/procedure_size":809,"/rva":325520,"/size":809,"/vaddr":6442776464,"@id":"GetSecurityInfoExW"}
-{"/rva":237824,"/size":7,"/vaddr":6442688768,"@id":"StopTraceW"}
-{"/rva":274800,"/size":7,"/vaddr":6442725744,"@id":"TraceSetInformation"}
-{"/procedure_size":267,"/rva":190224,"/size":267,"/vaddr":6442641168,"@id":"TreeSetNamedSecurityInfoW"}
-{"/procedure_size":52,"/rva":15700,"/size":52,"/vaddr":6442466644,"@id":"sub_00003D54"}
-{"/procedure_size":391,"/rva":439548,"/size":391,"/vaddr":6442890492,"@id":"sub_0006B4FC"}
+{"/rva":78238,"/size":0,"/vaddr":6442529182,"@id":"StopTraceW"}
+{"/rva":80404,"/size":0,"/vaddr":6442531348,"@id":"TraceSetInformation"}
+{"/rva":27640,"/size":0,"/vaddr":6442478584,"@id":"ext-ms-win-advapi32-msi-l1-1-0_NULL_THUNK_DATA_DLB"}

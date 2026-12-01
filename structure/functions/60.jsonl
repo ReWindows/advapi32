@@ -1,5 +1,2 @@
-{"@id":"InstallApplication","symbol_ids":["InstallApplication"]}
-{"@id":"LookupAccountSidW","symbol_ids":["LookupAccountSidW"]}
-{"@id":"PrivilegeCheck","symbol_ids":["PrivilegeCheck"]}
-{"@id":"sub_0000890C","symbol_ids":["sub_0000890C"]}
-{"@id":"sub_00011BA0","symbol_ids":["sub_00011BA0"]}
+{"@id":"InstallApplication","symbol_ids":["InstallApplication","InstallApplication_Forwarder"]}
+{"@id":"__imp_load_NotifyChangeEventLog","symbol_ids":["__imp_load_NotifyChangeEventLog"]}

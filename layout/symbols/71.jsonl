@@ -1,8 +1,5 @@
-{"/rva":271616,"/size":7,"/vaddr":6442722560,"@id":"CredGetTargetInfoW"}
-{"/rva":272416,"/size":7,"/vaddr":6442723360,"@id":"CredpEncodeSecret"}
-{"/rva":319408,"/size":9,"/vaddr":6442770352,"@id":"GetMultipleTrusteeW"}
-{"/procedure_size":116,"/rva":376128,"/size":116,"/vaddr":6442827072,"@id":"OpenEventLogA"}
-{"/rva":181792,"/size":17,"/vaddr":6442632736,"@id":"RegOpenKeyTransactedW"}
-{"/procedure_size":252,"/rva":10704,"/size":252,"/vaddr":6442461648,"@id":"sub_000029D0"}
-{"/procedure_size":882,"/rva":361780,"/size":882,"/vaddr":6442812724,"@id":"sub_00058534"}
-{"/rva":452930,"/size":6,"/vaddr":6442903874,"@id":"sub_0006E942"}
+{"/rva":43880,"/size":0,"/vaddr":6442494824,"@id":"CredGetTargetInfoW"}
+{"/rva":9376,"/size":0,"/vaddr":6442460320,"@id":"OpenEventLogA"}
+{"/rva":72037,"/size":0,"/vaddr":6442522981,"@id":"RegOpenKeyTransactedW"}
+{"/rva":25424,"/size":0,"/vaddr":6442476368,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_encryptedfile_l1_1_0_dll"}
+{"/rva":6632,"/size":18,"/vaddr":6442457576,"@id":"__imp_load_OpenBackupEventLogW"}

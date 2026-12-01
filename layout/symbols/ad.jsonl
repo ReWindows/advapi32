@@ -1,10 +1,4 @@
-{"/procedure_size":170,"/rva":270016,"/size":170,"/vaddr":6442720960,"@id":"AccessCheckByTypeResultListAndAuditAlarmW"}
-{"/rva":654751,"/size":0,"/vaddr":6443105695,"@id":"EventRegister"}
-{"/procedure_size":203,"/rva":247040,"/size":203,"/vaddr":6442697984,"@id":"LsaEnumerateTrustedDomains"}
-{"/procedure_size":367,"/rva":238160,"/size":367,"/vaddr":6442689104,"@id":"RegSetValueW"}
-{"/procedure_size":88,"/rva":200156,"/size":88,"/vaddr":6442651100,"@id":"sub_00030DDC"}
-{"/rva":201456,"/size":25,"/vaddr":6442652400,"@id":"sub_000312F0"}
-{"/procedure_size":147,"/rva":294036,"/size":147,"/vaddr":6442744980,"@id":"sub_00047C94"}
-{"/procedure_size":549,"/rva":437592,"/size":549,"/vaddr":6442888536,"@id":"sub_0006AD58"}
-{"/procedure_size":315,"/rva":438148,"/size":315,"/vaddr":6442889092,"@id":"sub_0006AF84"}
-{"/procedure_size":34,"/rva":456845,"/size":34,"/vaddr":6442907789,"@id":"sub_0006F88D"}
+{"/rva":35482,"/size":0,"/vaddr":6442486426,"@id":"AccessCheckByTypeResultListAndAuditAlarmW"}
+{"/rva":50302,"/size":0,"/vaddr":6442501246,"@id":"EventRegister"}
+{"/rva":58325,"/size":0,"/vaddr":6442509269,"@id":"LsaEnumerateTrustedDomains"}
+{"/rva":73784,"/size":0,"/vaddr":6442524728,"@id":"RegSetValueW"}

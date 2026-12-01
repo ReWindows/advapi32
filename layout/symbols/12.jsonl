@@ -1,8 +1,4 @@
-{"/procedure_size":568,"/rva":341776,"/size":568,"/vaddr":6442792720,"@id":"RegReplaceKeyA"}
-{"/procedure_size":158,"/rva":181360,"/size":158,"/vaddr":6442632304,"@id":"SetNamedSecurityInfoA"}
-{"/procedure_size":207,"/rva":4168,"/size":207,"/vaddr":6442455112,"@id":"sub_00001048"}
-{"/procedure_size":225,"/rva":51172,"/size":225,"/vaddr":6442502116,"@id":"sub_0000C7E4"}
-{"/procedure_size":1851,"/rva":130908,"/size":1851,"/vaddr":6442581852,"@id":"sub_0001FF5C"}
-{"/procedure_size":255,"/rva":239336,"/size":255,"/vaddr":6442690280,"@id":"sub_0003A6E8"}
-{"/procedure_size":186,"/rva":300140,"/size":186,"/vaddr":6442751084,"@id":"sub_0004946C"}
-{"/procedure_size":109,"/rva":353184,"/size":109,"/vaddr":6442804128,"@id":"sub_000563A0"}
+{"/rva":72928,"/size":0,"/vaddr":6442523872,"@id":"RegReplaceKeyA"}
+{"/rva":76408,"/size":0,"/vaddr":6442527352,"@id":"SetNamedSecurityInfoA"}
+{"/rva":23280,"/size":0,"/vaddr":6442474224,"@id":"__sz_ext_ms_win_advapi32_msi_l1_1_0_dll"}
+{"/rva":94272,"/size":0,"/vaddr":6442545216,"@id":"ext-ms-win-advapi32-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLA"}

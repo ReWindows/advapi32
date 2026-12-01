@@ -1,8 +1,6 @@
-{"/rva":230560,"/size":7,"/vaddr":6442681504,"@id":"CredFree"}
-{"/rva":272832,"/size":7,"/vaddr":6442723776,"@id":"EventAccessQuery"}
-{"/procedure_size":675,"/rva":323056,"/size":675,"/vaddr":6442774000,"@id":"GetNamedSecurityInfoExA"}
-{"/rva":230720,"/size":7,"/vaddr":6442681664,"@id":"GetSidIdentifierAuthority"}
-{"/rva":217984,"/size":7,"/vaddr":6442668928,"@id":"RegDeleteValueA"}
-{"/procedure_size":88,"/rva":300044,"/size":88,"/vaddr":6442750988,"@id":"sub_0004940C"}
-{"/procedure_size":261,"/rva":310720,"/size":261,"/vaddr":6442761664,"@id":"sub_0004BDC0"}
-{"/procedure_size":287,"/rva":432040,"/size":287,"/vaddr":6442882984,"@id":"sub_000697A8"}
+{"/rva":43657,"/size":0,"/vaddr":6442494601,"@id":"CredFree"}
+{"/rva":49937,"/size":0,"/vaddr":6442500881,"@id":"EventAccessQuery"}
+{"/rva":53514,"/size":0,"/vaddr":6442504458,"@id":"GetSidIdentifierAuthority"}
+{"/rva":6216,"/size":0,"/vaddr":6442457160,"@id":"IsGetOldestEventLogRecordPresent"}
+{"/rva":70365,"/size":0,"/vaddr":6442521309,"@id":"RegDeleteValueA"}
+{"/rva":7692,"/size":18,"/vaddr":6442458636,"@id":"__imp_load_SaferGetLevelInformation"}

@@ -1,9 +1,3 @@
-{"/rva":230688,"/size":7,"/vaddr":6442681632,"@id":"CryptDeriveKey"}
-{"/procedure_size":299,"/rva":280848,"/size":299,"/vaddr":6442731792,"@id":"LsaGetRemoteUserName"}
-{"/rva":661554,"/size":0,"/vaddr":6443112498,"@id":"PerfCreateInstance"}
-{"/procedure_size":80,"/rva":268960,"/size":80,"/vaddr":6442719904,"@id":"SetUserFileEncryptionKey"}
-{"/procedure_size":598,"/rva":80216,"/size":598,"/vaddr":6442531160,"@id":"sub_00013958"}
-{"/rva":194192,"/size":3,"/vaddr":6442645136,"@id":"sub_0002F690"}
-{"/procedure_size":115,"/rva":196800,"/size":115,"/vaddr":6442647744,"@id":"sub_000300C0"}
-{"/procedure_size":443,"/rva":209060,"/size":443,"/vaddr":6442660004,"@id":"sub_000330A4"}
-{"/rva":214084,"/size":40,"/vaddr":6442665028,"@id":"sub_00034444"}
+{"/rva":45789,"/size":0,"/vaddr":6442496733,"@id":"CryptDeriveKey"}
+{"/rva":58653,"/size":0,"/vaddr":6442509597,"@id":"LsaGetRemoteUserName"}
+{"/rva":64909,"/size":0,"/vaddr":6442515853,"@id":"PerfCreateInstance"}

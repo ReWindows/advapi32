@@ -1,8 +1,6 @@
-{"/rva":211360,"/size":36,"/vaddr":6442662304,"@id":"BuildExplicitAccessWithNameA"}
-{"/procedure_size":114,"/rva":280288,"/size":114,"/vaddr":6442731232,"@id":"LsaEnumeratePrivilegesOfAccount"}
-{"/procedure_size":647,"/rva":175792,"/size":647,"/vaddr":6442626736,"@id":"RegQueryValueW"}
-{"/rva":668457,"/size":0,"/vaddr":6443119401,"@id":"SystemFunction034"}
-{"/rva":4104,"/size":54,"/vaddr":6442455048,"@id":"sub_00001008"}
-{"/procedure_size":778,"/rva":335312,"/size":778,"/vaddr":6442786256,"@id":"sub_00051DD0"}
-{"/procedure_size":689,"/rva":446776,"/size":689,"/vaddr":6442897720,"@id":"sub_0006D138"}
-{"/procedure_size":34,"/rva":455495,"/size":34,"/vaddr":6442906439,"@id":"sub_0006F347"}
+{"/rva":38990,"/size":0,"/vaddr":6442489934,"@id":"BuildExplicitAccessWithNameA"}
+{"/rva":58235,"/size":0,"/vaddr":6442509179,"@id":"LsaEnumeratePrivilegesOfAccount"}
+{"/rva":72800,"/size":0,"/vaddr":6442523744,"@id":"RegQueryValueW"}
+{"/rva":79683,"/size":0,"/vaddr":6442530627,"@id":"SystemFunction034"}
+{"/rva":25616,"/size":0,"/vaddr":6442476560,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_hwprof_l1_1_0_dll"}
+{"/rva":94520,"/size":0,"/vaddr":6442545464,"@id":"__imp_InstallApplication"}

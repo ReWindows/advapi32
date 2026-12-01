@@ -1,5 +1,3 @@
-{"/procedure_size":108,"/rva":273088,"/size":108,"/vaddr":6442724032,"@id":"LogonUserExExW"}
-{"/rva":660669,"/size":0,"/vaddr":6443111613,"@id":"MD4Update"}
-{"/procedure_size":139,"/rva":90304,"/size":139,"/vaddr":6442541248,"@id":"SaferiIsExecutableFileType"}
-{"/procedure_size":591,"/rva":191964,"/size":591,"/vaddr":6442642908,"@id":"sub_0002EDDC"}
-{"/rva":260603,"/size":6,"/vaddr":6442711547,"@id":"sub_0003F9FB"}
+{"/rva":56021,"/size":0,"/vaddr":6442506965,"@id":"LogonUserExExW"}
+{"/rva":12304,"/size":0,"/vaddr":6442463248,"@id":"SaferiIsExecutableFileType"}
+{"/rva":94576,"/size":0,"/vaddr":6442545520,"@id":"__imp_SaferSetPolicyInformation"}

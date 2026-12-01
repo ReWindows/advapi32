@@ -1,8 +1,5 @@
-{"/rva":227296,"/size":7,"/vaddr":6442678240,"@id":"ControlService"}
-{"/rva":268816,"/size":20,"/vaddr":6442719760,"@id":"ReadEncryptedFileRaw"}
-{"/rva":226880,"/size":7,"/vaddr":6442677824,"@id":"RegLoadMUIStringW"}
-{"/procedure_size":70,"/rva":326416,"/size":70,"/vaddr":6442777360,"@id":"SetEntriesInAccessListW"}
-{"/rva":199760,"/size":7,"/vaddr":6442650704,"@id":"SetSecurityDescriptorDacl"}
-{"/procedure_size":571,"/rva":49708,"/size":571,"/vaddr":6442500652,"@id":"sub_0000C22C"}
-{"/procedure_size":153,"/rva":358656,"/size":153,"/vaddr":6442809600,"@id":"sub_00057900"}
-{"/procedure_size":149,"/rva":358988,"/size":149,"/vaddr":6442809932,"@id":"sub_00057A4C"}
+{"/rva":40722,"/size":0,"/vaddr":6442491666,"@id":"ControlService"}
+{"/rva":8800,"/size":0,"/vaddr":6442459744,"@id":"ReadEncryptedFileRaw"}
+{"/rva":71563,"/size":0,"/vaddr":6442522507,"@id":"RegLoadMUIStringW"}
+{"/rva":76911,"/size":0,"/vaddr":6442527855,"@id":"SetSecurityDescriptorDacl"}
+{"/rva":21200,"/size":0,"/vaddr":6442472144,"@id":"__imp__initterm"}

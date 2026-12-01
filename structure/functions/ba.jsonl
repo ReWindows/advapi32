@@ -1,6 +1,1 @@
-{"@id":"CreateRestrictedToken","symbol_ids":["CreateRestrictedToken"]}
-{"@id":"DuplicateTokenEx","symbol_ids":["DuplicateTokenEx"]}
-{"@id":"InitializeAcl","symbol_ids":["InitializeAcl"]}
-{"@id":"LsaICLookupNamesWithCreds","symbol_ids":["LsaICLookupNamesWithCreds"]}
-{"@id":"sub_00054950","symbol_ids":["sub_00054950"]}
-{"@id":"sub_000660F4","symbol_ids":["sub_000660F4"]}
+{"@id":"IsSaferCloseLevelPresent","symbol_ids":["IsSaferCloseLevelPresent","IsSaferComputeTokenFromLevelPresent","IsSaferCreateLevelPresent","IsSaferGetLevelInformationPresent","IsSaferGetPolicyInformationPresent","IsSaferIdentifyLevelPresent","IsSaferRecordEventLogEntryPresent","IsSaferSetLevelInformationPresent","IsSaferSetPolicyInformationPresent","IsSaferiCompareTokenLevelsPresent","IsSaferiIsExecutableFileTypePresent","IsSaferiSearchMatchingHashRulesPresent"]}

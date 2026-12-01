@@ -1,11 +1,6 @@
-{"/rva":250880,"/size":7,"/vaddr":6442701824,"@id":"EventAccessControl"}
-{"/rva":201600,"/size":7,"/vaddr":6442652544,"@id":"FreeSid"}
-{"/procedure_size":235,"/rva":282160,"/size":235,"/vaddr":6442733104,"@id":"LsaOpenAccount"}
-{"/procedure_size":195,"/rva":232688,"/size":195,"/vaddr":6442683632,"@id":"RegisterWaitChainCOMCallback"}
-{"/procedure_size":221,"/rva":398480,"/size":221,"/vaddr":6442849424,"@id":"WmiQuerySingleInstanceA"}
-{"/procedure_size":219,"/rva":67872,"/size":219,"/vaddr":6442518816,"@id":"sub_00010920"}
-{"/procedure_size":1590,"/rva":135140,"/size":1590,"/vaddr":6442586084,"@id":"sub_00020FE4"}
-{"/procedure_size":278,"/rva":237412,"/size":278,"/vaddr":6442688356,"@id":"sub_00039F64"}
-{"/procedure_size":96,"/rva":252724,"/size":96,"/vaddr":6442703668,"@id":"sub_0003DB34"}
-{"/procedure_size":76,"/rva":451112,"/size":76,"/vaddr":6442902056,"@id":"sub_0006E228"}
-{"/procedure_size":184,"/rva":454376,"/size":184,"/vaddr":6442905320,"@id":"sub_0006EEE8"}
+{"/rva":9712,"/size":96,"/vaddr":6442460656,"@id":"ClearEventLogW_Forwarder"}
+{"/rva":49863,"/size":0,"/vaddr":6442500807,"@id":"EventAccessControl"}
+{"/rva":50984,"/size":0,"/vaddr":6442501928,"@id":"FreeSid"}
+{"/rva":60080,"/size":0,"/vaddr":6442511024,"@id":"LsaOpenAccount"}
+{"/rva":74668,"/size":0,"/vaddr":6442525612,"@id":"RegisterWaitChainCOMCallback"}
+{"/rva":7674,"/size":18,"/vaddr":6442458618,"@id":"__imp_load_SaferiSearchMatchingHashRules"}

@@ -1,6 +1,4 @@
-{"/rva":272576,"/size":7,"/vaddr":6442723520,"@id":"CryptSetProviderA"}
-{"/rva":667181,"/size":0,"/vaddr":6443118125,"@id":"SystemFunction004"}
-{"/rva":667669,"/size":0,"/vaddr":6443118613,"@id":"SystemFunction015"}
-{"/procedure_size":311,"/rva":233316,"/size":311,"/vaddr":6442684260,"@id":"sub_00038F64"}
-{"/procedure_size":138,"/rva":378108,"/size":138,"/vaddr":6442829052,"@id":"sub_0005C4FC"}
-{"/procedure_size":166,"/rva":443016,"/size":166,"/vaddr":6442893960,"@id":"sub_0006C288"}
+{"/rva":47692,"/size":0,"/vaddr":6442498636,"@id":"CryptSetProviderA"}
+{"/rva":10512,"/size":80,"/vaddr":6442461456,"@id":"GetCurrentHwProfileA_Forwarder"}
+{"/rva":78443,"/size":0,"/vaddr":6442529387,"@id":"SystemFunction004"}
+{"/rva":78931,"/size":0,"/vaddr":6442529875,"@id":"SystemFunction015"}

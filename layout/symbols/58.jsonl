@@ -1,7 +1,4 @@
-{"/procedure_size":183,"/rva":317504,"/size":183,"/vaddr":6442768448,"@id":"GetInheritanceSourceW"}
-{"/rva":662462,"/size":0,"/vaddr":6443113406,"@id":"PerfSetCounterRefValue"}
-{"/rva":228608,"/size":7,"/vaddr":6442679552,"@id":"QueryServiceConfigA"}
-{"/rva":274128,"/size":7,"/vaddr":6442725072,"@id":"QueryTraceProcessingHandle"}
-{"/rva":201248,"/size":7,"/vaddr":6442652192,"@id":"RegNotifyChangeKeyValue"}
-{"/procedure_size":379,"/rva":241712,"/size":379,"/vaddr":6442692656,"@id":"sub_0003B030"}
-{"/procedure_size":349,"/rva":426848,"/size":349,"/vaddr":6442877792,"@id":"sub_00068360"}
+{"/rva":66519,"/size":0,"/vaddr":6442517463,"@id":"PerfSetCounterRefValue"}
+{"/rva":68040,"/size":0,"/vaddr":6442518984,"@id":"QueryServiceConfigA"}
+{"/rva":68589,"/size":0,"/vaddr":6442519533,"@id":"QueryTraceProcessingHandle"}
+{"/rva":71637,"/size":0,"/vaddr":6442522581,"@id":"RegNotifyChangeKeyValue"}

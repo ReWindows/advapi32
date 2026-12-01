@@ -1,7 +1,3 @@
-{"/rva":226752,"/size":44,"/vaddr":6442677696,"@id":"#ordinal1000"}
-{"/rva":270704,"/size":7,"/vaddr":6442721648,"@id":"AuditEnumerateCategories"}
-{"/procedure_size":235,"/rva":279136,"/size":235,"/vaddr":6442730080,"@id":"LsaCreateAccount"}
-{"/rva":662873,"/size":0,"/vaddr":6443113817,"@id":"PerfStartProviderEx"}
-{"/procedure_size":500,"/rva":103804,"/size":500,"/vaddr":6442554748,"@id":"sub_0001957C"}
-{"/rva":228560,"/size":25,"/vaddr":6442679504,"@id":"sub_00037CD0"}
-{"/procedure_size":273,"/rva":409412,"/size":273,"/vaddr":6442860356,"@id":"sub_00063F44"}
+{"/rva":36950,"/size":0,"/vaddr":6442487894,"@id":"AuditEnumerateCategories"}
+{"/rva":57314,"/size":0,"/vaddr":6442508258,"@id":"LsaCreateAccount"}
+{"/rva":66930,"/size":0,"/vaddr":6442517874,"@id":"PerfStartProviderEx"}

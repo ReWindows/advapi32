@@ -1,6 +1,4 @@
-{"/procedure_size":74,"/rva":278672,"/size":74,"/vaddr":6442729616,"@id":"CredIsMarshaledCredentialA"}
-{"/rva":178224,"/size":7,"/vaddr":6442629168,"@id":"OpenThreadToken"}
-{"/procedure_size":238,"/rva":345952,"/size":238,"/vaddr":6442796896,"@id":"QueryServiceLockStatusW"}
-{"/rva":245504,"/size":7,"/vaddr":6442696448,"@id":"RegDeleteKeyExA"}
-{"/rva":358320,"/size":22,"/vaddr":6442809264,"@id":"sub_000577B0"}
-{"/procedure_size":142,"/rva":359600,"/size":142,"/vaddr":6442810544,"@id":"sub_00057CB0"}
+{"/rva":64122,"/size":0,"/vaddr":6442515066,"@id":"OpenThreadToken"}
+{"/rva":69753,"/size":0,"/vaddr":6442520697,"@id":"RegDeleteKeyExA"}
+{"/rva":80026,"/size":0,"/vaddr":6442530970,"@id":"TraceConfigureLastBranchRecord"}
+{"/rva":94360,"/size":0,"/vaddr":6442545304,"@id":"__imp_CloseEventLog"}

@@ -1,4 +1,3 @@
-{"/rva":238832,"/size":7,"/vaddr":6442689776,"@id":"RegDeleteKeyValueW"}
-{"/procedure_size":146,"/rva":65468,"/size":146,"/vaddr":6442516412,"@id":"sub_0000FFBC"}
-{"/procedure_size":126,"/rva":353052,"/size":126,"/vaddr":6442803996,"@id":"sub_0005631C"}
-{"/procedure_size":209,"/rva":368168,"/size":209,"/vaddr":6442819112,"@id":"sub_00059E28"}
+{"/rva":5260,"/size":0,"/vaddr":6442456204,"@id":"IsOpenEncryptedFileRawWPresent"}
+{"/rva":70114,"/size":0,"/vaddr":6442521058,"@id":"RegDeleteKeyValueW"}
+{"/rva":94256,"/size":0,"/vaddr":6442545200,"@id":"__imp_ReadEncryptedFileRaw"}

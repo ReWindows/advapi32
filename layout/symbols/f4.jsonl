@@ -1,9 +1,4 @@
-{"/rva":216432,"/size":7,"/vaddr":6442667376,"@id":"CreatePrivateObjectSecurity"}
-{"/rva":225104,"/size":7,"/vaddr":6442676048,"@id":"CryptContextAddRef"}
-{"/procedure_size":207,"/rva":216176,"/size":207,"/vaddr":6442667120,"@id":"EnableTraceEx"}
-{"/rva":317488,"/size":6,"/vaddr":6442768432,"@id":"GetInheritanceSourceA"}
-{"/rva":274416,"/size":7,"/vaddr":6442725360,"@id":"RegRestoreKeyW"}
-{"/procedure_size":2100,"/rva":23936,"/size":2100,"/vaddr":6442474880,"@id":"sub_00005D80"}
-{"/procedure_size":2185,"/rva":117116,"/size":2185,"/vaddr":6442568060,"@id":"sub_0001C97C"}
-{"/procedure_size":2275,"/rva":158940,"/size":2275,"/vaddr":6442609884,"@id":"sub_00026CDC"}
-{"/procedure_size":155,"/rva":278508,"/size":155,"/vaddr":6442729452,"@id":"sub_00043FEC"}
+{"/rva":42328,"/size":0,"/vaddr":6442493272,"@id":"CreatePrivateObjectSecurity"}
+{"/rva":45586,"/size":0,"/vaddr":6442496530,"@id":"CryptContextAddRef"}
+{"/rva":48828,"/size":0,"/vaddr":6442499772,"@id":"EnableTraceEx"}
+{"/rva":73114,"/size":0,"/vaddr":6442524058,"@id":"RegRestoreKeyW"}

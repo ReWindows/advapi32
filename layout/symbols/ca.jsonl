@@ -1,10 +1,5 @@
-{"/rva":200800,"/size":17,"/vaddr":6442651744,"@id":"BuildTrusteeWithSidA"}
-{"/rva":271776,"/size":7,"/vaddr":6442722720,"@id":"CredMarshalCredentialW"}
-{"/rva":657450,"/size":0,"/vaddr":6443108394,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/rva":665519,"/size":0,"/vaddr":6443116463,"@id":"RemoveTraceCallback"}
-{"/procedure_size":217,"/rva":107844,"/size":217,"/vaddr":6442558788,"@id":"sub_0001A544"}
-{"/procedure_size":318,"/rva":252828,"/size":318,"/vaddr":6442703772,"@id":"sub_0003DB9C"}
-{"/rva":334784,"/size":23,"/vaddr":6442785728,"@id":"sub_00051BC0"}
-{"/procedure_size":98,"/rva":357472,"/size":98,"/vaddr":6442808416,"@id":"sub_00057460"}
-{"/procedure_size":128,"/rva":369688,"/size":128,"/vaddr":6442820632,"@id":"sub_0005A418"}
-{"/procedure_size":34,"/rva":453877,"/size":34,"/vaddr":6442904821,"@id":"sub_0006ECF5"}
+{"/rva":39860,"/size":0,"/vaddr":6442490804,"@id":"BuildTrusteeWithSidA"}
+{"/rva":44285,"/size":0,"/vaddr":6442495229,"@id":"CredMarshalCredentialW"}
+{"/rva":75317,"/size":0,"/vaddr":6442526261,"@id":"RemoveTraceCallback"}
+{"/procedure_size":18,"/rva":12948,"/size":18,"/vaddr":6442463892,"@id":"__DllMainCRTStartup$filt$4"}
+{"/rva":7975,"/size":21,"/vaddr":6442458919,"@id":"__imp_load_CheckForHiberboot"}

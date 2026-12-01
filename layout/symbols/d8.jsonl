@@ -1,9 +1,7 @@
-{"/rva":272800,"/size":7,"/vaddr":6442723744,"@id":"EqualDomainSid"}
-{"/procedure_size":110,"/rva":166640,"/size":110,"/vaddr":6442617584,"@id":"RegDeleteKeyA"}
-{"/rva":274544,"/size":7,"/vaddr":6442725488,"@id":"RegUnLoadKeyW"}
-{"/rva":262912,"/size":6,"/vaddr":6442713856,"@id":"StartTraceA"}
-{"/rva":667089,"/size":0,"/vaddr":6443118033,"@id":"SystemFunction002"}
-{"/rva":250068,"/size":51,"/vaddr":6442701012,"@id":"sub_0003D0D4"}
-{"/procedure_size":121,"/rva":294192,"/size":121,"/vaddr":6442745136,"@id":"sub_00047D30"}
-{"/procedure_size":82,"/rva":355692,"/size":82,"/vaddr":6442806636,"@id":"sub_00056D6C"}
-{"/rva":361432,"/size":62,"/vaddr":6442812376,"@id":"sub_000583D8"}
+{"/rva":49685,"/size":0,"/vaddr":6442500629,"@id":"EqualDomainSid"}
+{"/rva":69691,"/size":0,"/vaddr":6442520635,"@id":"RegDeleteKeyA"}
+{"/rva":73903,"/size":0,"/vaddr":6442524847,"@id":"RegUnLoadKeyW"}
+{"/rva":78063,"/size":0,"/vaddr":6442529007,"@id":"StartTraceA"}
+{"/rva":78351,"/size":0,"/vaddr":6442529295,"@id":"SystemFunction002"}
+{"/rva":94544,"/size":0,"/vaddr":6442545488,"@id":"__imp_SaferIdentifyLevel"}
+{"/rva":94416,"/size":0,"/vaddr":6442545360,"@id":"ext-ms-win-advapi32-eventlog-l1-1-1_NULL_THUNK_DATA_DLA"}

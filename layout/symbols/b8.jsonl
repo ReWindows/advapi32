@@ -1,6 +1,4 @@
-{"/rva":240864,"/size":7,"/vaddr":6442691808,"@id":"AllocateLocallyUniqueId"}
-{"/procedure_size":38,"/rva":252224,"/size":38,"/vaddr":6442703168,"@id":"FreeEncryptedFileKeyInfo"}
-{"/procedure_size":733,"/rva":281408,"/size":733,"/vaddr":6442732352,"@id":"LsaLookupPrivilegeDisplayName"}
-{"/rva":668550,"/size":0,"/vaddr":6443119494,"@id":"SystemFunction036"}
-{"/procedure_size":222,"/rva":295964,"/size":222,"/vaddr":6442746908,"@id":"sub_0004841C"}
-{"/procedure_size":399,"/rva":426128,"/size":399,"/vaddr":6442877072,"@id":"sub_00068090"}
+{"/rva":8112,"/size":96,"/vaddr":6442459056,"@id":"AddUsersToEncryptedFile_Forwarder"}
+{"/rva":36618,"/size":0,"/vaddr":6442487562,"@id":"AllocateLocallyUniqueId"}
+{"/rva":59556,"/size":0,"/vaddr":6442510500,"@id":"LsaLookupPrivilegeDisplayName"}
+{"/rva":79776,"/size":0,"/vaddr":6442530720,"@id":"SystemFunction036"}

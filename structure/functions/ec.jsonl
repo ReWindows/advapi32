@@ -1,8 +1,1 @@
-{"@id":"ControlService","symbol_ids":["ControlService"]}
-{"@id":"ReadEncryptedFileRaw","symbol_ids":["ReadEncryptedFileRaw"]}
-{"@id":"RegLoadMUIStringW","symbol_ids":["RegLoadMUIStringW"]}
-{"@id":"SetEntriesInAccessListW","symbol_ids":["SetEntriesInAccessListW"]}
-{"@id":"SetSecurityDescriptorDacl","symbol_ids":["SetSecurityDescriptorDacl"]}
-{"@id":"sub_0000C22C","symbol_ids":["sub_0000C22C"]}
-{"@id":"sub_00057900","symbol_ids":["sub_00057900"]}
-{"@id":"sub_00057A4C","symbol_ids":["sub_00057A4C"]}
+{"@id":"ReadEncryptedFileRaw","symbol_ids":["ReadEncryptedFileRaw","ReadEncryptedFileRaw_Forwarder"]}

@@ -1,9 +1,2 @@
-{"/procedure_size":175,"/rva":108080,"/size":175,"/vaddr":6442559024,"@id":"ConvertStringSidToSidA"}
-{"/procedure_size":285,"/rva":283200,"/size":285,"/vaddr":6442734144,"@id":"LsaQueryCAPs"}
-{"/rva":233008,"/size":7,"/vaddr":6442683952,"@id":"RegSetKeySecurity"}
-{"/procedure_size":406,"/rva":193028,"/size":406,"/vaddr":6442643972,"@id":"sub_0002F204"}
-{"/rva":257088,"/size":18,"/vaddr":6442708032,"@id":"sub_0003EC40"}
-{"/procedure_size":31,"/rva":265912,"/size":31,"/vaddr":6442716856,"@id":"sub_00040EB8"}
-{"/procedure_size":216,"/rva":293476,"/size":216,"/vaddr":6442744420,"@id":"sub_00047A64"}
-{"/rva":346576,"/size":7,"/vaddr":6442797520,"@id":"sub_000549D0"}
-{"/procedure_size":119,"/rva":388660,"/size":119,"/vaddr":6442839604,"@id":"sub_0005EE34"}
+{"/rva":41998,"/size":0,"/vaddr":6442492942,"@id":"ConvertStringSidToSidA"}
+{"/rva":73411,"/size":0,"/vaddr":6442524355,"@id":"RegSetKeySecurity"}

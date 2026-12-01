@@ -1,6 +1,3 @@
-{"/rva":653990,"/size":0,"/vaddr":6443104934,"@id":"CveEventWrite"}
-{"/procedure_size":73,"/rva":267520,"/size":73,"/vaddr":6442718464,"@id":"EncryptionDisable"}
-{"/procedure_size":548,"/rva":302576,"/size":548,"/vaddr":6442753520,"@id":"SaferRecordEventLogEntry"}
-{"/procedure_size":357,"/rva":223124,"/size":357,"/vaddr":6442674068,"@id":"sub_00036794"}
-{"/procedure_size":40,"/rva":260396,"/size":40,"/vaddr":6442711340,"@id":"sub_0003F92C"}
-{"/procedure_size":113,"/rva":453456,"/size":113,"/vaddr":6442904400,"@id":"sub_0006EB50"}
+{"/rva":48284,"/size":0,"/vaddr":6442499228,"@id":"CveEventWrite"}
+{"/rva":11840,"/size":0,"/vaddr":6442462784,"@id":"SaferRecordEventLogEntry"}
+{"/rva":22064,"/size":0,"/vaddr":6442473008,"@id":"__sz_ext_ms_win_advapi32_encryptedfile_l1_1_1_dll"}

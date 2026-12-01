@@ -1,6 +1,4 @@
-{"/procedure_size":96,"/rva":189312,"/size":96,"/vaddr":6442640256,"@id":"EnumServicesStatusExW"}
-{"/rva":658227,"/size":0,"/vaddr":6443109171,"@id":"IsValidRelativeSecurityDescriptor"}
-{"/rva":274480,"/size":7,"/vaddr":6442725424,"@id":"RegSaveKeyExW"}
-{"/rva":174996,"/size":87,"/vaddr":6442625940,"@id":"sub_0002AB94"}
-{"/procedure_size":114,"/rva":257376,"/size":114,"/vaddr":6442708320,"@id":"sub_0003ED60"}
-{"/procedure_size":62,"/rva":259940,"/size":62,"/vaddr":6442710884,"@id":"sub_0003F764"}
+{"/rva":49388,"/size":0,"/vaddr":6442500332,"@id":"EnumServicesStatusExW"}
+{"/rva":55618,"/size":0,"/vaddr":6442506562,"@id":"IsValidRelativeSecurityDescriptor"}
+{"/rva":73291,"/size":0,"/vaddr":6442524235,"@id":"RegSaveKeyExW"}
+{"/rva":94376,"/size":0,"/vaddr":6442545320,"@id":"__imp_ReadEventLogW"}

@@ -1,4 +1,5 @@
-{"/rva":272992,"/size":7,"/vaddr":6442723936,"@id":"GetSecurityDescriptorRMControl"}
-{"/rva":274000,"/size":7,"/vaddr":6442724944,"@id":"ObjectPrivilegeAuditAlarmW"}
-{"/procedure_size":119,"/rva":262918,"/size":119,"/vaddr":6442713862,"@id":"sub_00040306"}
-{"/procedure_size":199,"/rva":438732,"/size":199,"/vaddr":6442889676,"@id":"sub_0006B1CC"}
+{"/rva":23080,"/size":0,"/vaddr":6442474024,"@id":"??_C@_1DO@MFJHJIOC@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
+{"/rva":52971,"/size":0,"/vaddr":6442503915,"@id":"GetSecurityDescriptorRMControl"}
+{"/rva":63633,"/size":0,"/vaddr":6442514577,"@id":"ObjectPrivilegeAuditAlarmW"}
+{"/rva":8720,"/size":80,"/vaddr":6442459664,"@id":"QueryUsersOnEncryptedFile_Forwarder"}
+{"/rva":21500,"/size":0,"/vaddr":6442472444,"@id":"__guard_fids_table"}

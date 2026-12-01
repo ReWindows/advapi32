@@ -1,5 +1,6 @@
-{"/procedure_size":166,"/rva":189760,"/size":166,"/vaddr":6442640704,"@id":"GetEffectiveRightsFromAclW"}
-{"/procedure_size":164,"/rva":154304,"/size":164,"/vaddr":6442605248,"@id":"LookupAccountNameW"}
-{"/rva":273776,"/size":7,"/vaddr":6442724720,"@id":"MakeAbsoluteSD2"}
-{"/rva":39372,"/size":33,"/vaddr":6442490316,"@id":"sub_000099CC"}
-{"/procedure_size":177,"/rva":138064,"/size":177,"/vaddr":6442589008,"@id":"sub_00021B50"}
+{"/rva":51606,"/size":0,"/vaddr":6442502550,"@id":"GetEffectiveRightsFromAclW"}
+{"/rva":56257,"/size":0,"/vaddr":6442507201,"@id":"LookupAccountNameW"}
+{"/rva":62839,"/size":0,"/vaddr":6442513783,"@id":"MakeAbsoluteSD2"}
+{"/rva":9280,"/size":96,"/vaddr":6442460224,"@id":"OpenBackupEventLogA_Forwarder"}
+{"/rva":94296,"/size":0,"/vaddr":6442545240,"@id":"__imp_AddUsersToEncryptedFile"}
+{"/rva":94288,"/size":0,"/vaddr":6442545232,"@id":"__imp_QueryRecoveryAgentsOnEncryptedFile"}

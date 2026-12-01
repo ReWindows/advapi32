@@ -1,6 +1,1 @@
-{"@id":"LsaDisableUserArso","symbol_ids":["LsaDisableUserArso"]}
-{"@id":"QueryServiceDynamicInformation","symbol_ids":["QueryServiceDynamicInformation"]}
-{"@id":"RegOpenKeyA","symbol_ids":["RegOpenKeyA"]}
-{"@id":"sub_0000D460","symbol_ids":["sub_0000D460"]}
-{"@id":"sub_0001AEE4","symbol_ids":["sub_0001AEE4"]}
-{"@id":"sub_00056488","symbol_ids":["sub_00056488"]}
+{"@id":"IsCloseEventLogPresent","symbol_ids":["IsCloseEventLogPresent","IsOpenEventLogWPresent","IsReadEventLogWPresent"]}

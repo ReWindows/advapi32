@@ -1,8 +1,5 @@
-{"/rva":270768,"/size":7,"/vaddr":6442721712,"@id":"AuditEnumerateSubCategories"}
-{"/rva":272544,"/size":7,"/vaddr":6442723488,"@id":"CryptHashSessionKey"}
-{"/rva":317488,"/size":6,"/vaddr":6442768432,"@id":"TreeSetNamedSecurityInfoA"}
-{"/procedure_size":859,"/rva":250944,"/size":859,"/vaddr":6442701888,"@id":"WmiExecuteMethodW"}
-{"/procedure_size":372,"/rva":16220,"/size":372,"/vaddr":6442467164,"@id":"sub_00003F5C"}
-{"/procedure_size":458,"/rva":62516,"/size":458,"/vaddr":6442513460,"@id":"sub_0000F434"}
-{"/procedure_size":119,"/rva":264871,"/size":119,"/vaddr":6442715815,"@id":"sub_00040AA7"}
-{"/procedure_size":1613,"/rva":419656,"/size":1613,"/vaddr":6442870600,"@id":"sub_00066748"}
+{"/rva":37125,"/size":0,"/vaddr":6442488069,"@id":"AuditEnumerateSubCategories"}
+{"/rva":47256,"/size":0,"/vaddr":6442498200,"@id":"CryptHashSessionKey"}
+{"/rva":94280,"/size":0,"/vaddr":6442545224,"@id":"__imp_RemoveUsersFromEncryptedFile"}
+{"/rva":21232,"/size":0,"/vaddr":6442472176,"@id":"__imp_ResolveDelayLoadedAPI"}
+{"/rva":6614,"/size":18,"/vaddr":6442457558,"@id":"__imp_load_ClearEventLogW"}

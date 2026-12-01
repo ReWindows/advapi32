@@ -1,12 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":232528,"/size":109,"@id":"ChangeServiceConfigW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227456,"/size":7,"@id":"IsWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281296,"/size":105,"@id":"LsaInvokeTrustScanner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166768,"/size":295,"@id":"RegDeleteKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340944,"/size":359,"@id":"RemoteRegEnumKeyWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230032,"/size":7,"@id":"SetSecurityDescriptorGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237984,"/size":7,"@id":"StartServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258392,"/size":112,"@id":"sub_0003F158"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379352,"/size":114,"@id":"sub_0005C9D8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391060,"/size":222,"@id":"sub_0005F794"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415160,"/size":623,"@id":"sub_000655B8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455752,"/size":34,"@id":"sub_0006F448"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7656,"/size":18,"@id":"__imp_load_SaferComputeTokenFromLevel"}

@@ -1,8 +1,6 @@
-{"/procedure_size":94,"/rva":282928,"/size":94,"/vaddr":6442733872,"@id":"LsaProfileDeleted"}
-{"/procedure_size":221,"/rva":375888,"/size":221,"/vaddr":6442826832,"@id":"OpenBackupEventLogW"}
-{"/rva":228160,"/size":7,"/vaddr":6442679104,"@id":"QueryServiceConfig2W"}
-{"/rva":336528,"/size":13,"/vaddr":6442787472,"@id":"UpdateTraceA"}
-{"/procedure_size":913,"/rva":403392,"/size":913,"/vaddr":6442854336,"@id":"WmiMofEnumerateResourcesW"}
-{"/procedure_size":294,"/rva":261160,"/size":294,"/vaddr":6442712104,"@id":"sub_0003FC28"}
-{"/procedure_size":86,"/rva":389072,"/size":86,"/vaddr":6442840016,"@id":"sub_0005EFD0"}
-{"/procedure_size":503,"/rva":422716,"/size":503,"/vaddr":6442873660,"@id":"sub_0006733C"}
+{"/rva":60432,"/size":0,"/vaddr":6442511376,"@id":"LsaProfileDeleted"}
+{"/rva":10176,"/size":0,"/vaddr":6442461120,"@id":"OpenBackupEventLogW"}
+{"/rva":67962,"/size":0,"/vaddr":6442518906,"@id":"QueryServiceConfig2W"}
+{"/rva":80670,"/size":0,"/vaddr":6442531614,"@id":"UpdateTraceA"}
+{"/rva":94344,"/size":0,"/vaddr":6442545288,"@id":"__imp_ClearEventLogA"}
+{"/rva":4696,"/size":16,"/vaddr":6442455640,"@id":"_encoded_null"}

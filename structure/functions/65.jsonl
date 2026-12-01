@@ -1,6 +1,2 @@
-{"@id":"EqualPrefixSid","symbol_ids":["EqualPrefixSid"]}
-{"@id":"FreeEncryptionCertificateHashList","symbol_ids":["FreeEncryptionCertificateHashList"]}
-{"@id":"RegLoadAppKeyW","symbol_ids":["RegLoadAppKeyW"]}
-{"@id":"SaferSetLevelInformation","symbol_ids":["SaferSetLevelInformation","SetInformationCodeAuthzLevelW"]}
-{"@id":"sub_00018948","symbol_ids":["sub_00018948"]}
-{"@id":"sub_00055974","symbol_ids":["sub_00055974"]}
+{"@id":"FreeEncryptionCertificateHashList","symbol_ids":["FreeEncryptionCertificateHashList","FreeEncryptionCertificateHashList_Forwarder"]}
+{"@id":"SaferSetLevelInformation","symbol_ids":["SaferSetLevelInformation","SaferSetLevelInformation_Forwarder"]}

@@ -1,10 +1,1 @@
-{"@id":"GetNumberOfEventLogRecords","symbol_ids":["GetNumberOfEventLogRecords"]}
-{"@id":"GetPrivateObjectSecurity","symbol_ids":["GetPrivateObjectSecurity"]}
-{"@id":"RegQueryValueExA","symbol_ids":["RegQueryValueExA"]}
-{"@id":"RemoteRegQueryMultipleValuesWrapper","symbol_ids":["RemoteRegQueryMultipleValuesWrapper"]}
-{"@id":"RemoteRegQueryValueWrapper","symbol_ids":["RemoteRegQueryValueWrapper"]}
-{"@id":"sub_00022BE0","symbol_ids":["sub_00022BE0"]}
-{"@id":"sub_0002C064","symbol_ids":["sub_0002C064"]}
-{"@id":"sub_00033610","symbol_ids":["sub_00033610"]}
-{"@id":"sub_00036AC8","symbol_ids":["sub_00036AC8"]}
-{"@id":"sub_0004E34C","symbol_ids":["sub_0004E34C"]}
+{"@id":"GetNumberOfEventLogRecords","symbol_ids":["GetNumberOfEventLogRecords","GetNumberOfEventLogRecords_Forwarder"]}

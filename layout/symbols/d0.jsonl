@@ -1,7 +1,7 @@
-{"/rva":252176,"/size":24,"/vaddr":6442703120,"@id":"BaseRegCloseKey"}
-{"/rva":654619,"/size":0,"/vaddr":6443105563,"@id":"EventActivityIdControl"}
-{"/rva":211328,"/size":7,"/vaddr":6442662272,"@id":"GetSecurityDescriptorOwner"}
-{"/rva":189248,"/size":11,"/vaddr":6442640192,"@id":"RegCreateKeyTransactedW"}
-{"/procedure_size":106,"/rva":268848,"/size":106,"/vaddr":6442719792,"@id":"RemoveUsersFromEncryptedFile"}
-{"/rva":668764,"/size":0,"/vaddr":6443119708,"@id":"TraceMessage"}
-{"/procedure_size":92,"/rva":387872,"/size":92,"/vaddr":6442838816,"@id":"sub_0005EB20"}
+{"/rva":38059,"/size":0,"/vaddr":6442489003,"@id":"BaseRegCloseKey"}
+{"/rva":50089,"/size":0,"/vaddr":6442501033,"@id":"EventActivityIdControl"}
+{"/rva":52881,"/size":0,"/vaddr":6442503825,"@id":"GetSecurityDescriptorOwner"}
+{"/rva":8528,"/size":96,"/vaddr":6442459472,"@id":"OpenEncryptedFileRawW_Forwarder"}
+{"/rva":69561,"/size":0,"/vaddr":6442520505,"@id":"RegCreateKeyTransactedW"}
+{"/rva":8896,"/size":0,"/vaddr":6442459840,"@id":"RemoveUsersFromEncryptedFile"}
+{"/rva":80173,"/size":0,"/vaddr":6442531117,"@id":"TraceMessage"}

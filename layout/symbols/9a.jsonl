@@ -1,8 +1,4 @@
-{"/procedure_size":170,"/rva":269648,"/size":170,"/vaddr":6442720592,"@id":"AccessCheckByTypeAndAuditAlarmW"}
-{"/procedure_size":316,"/rva":366128,"/size":316,"/vaddr":6442817072,"@id":"ConvertStringSDToSDDomainA"}
-{"/rva":319520,"/size":9,"/vaddr":6442770464,"@id":"GetTrusteeTypeA"}
-{"/rva":174976,"/size":7,"/vaddr":6442625920,"@id":"RegQueryValueExW"}
-{"/rva":304384,"/size":82,"/vaddr":6442755328,"@id":"SetInformationCodeAuthzLevelW"}
-{"/procedure_size":276,"/rva":233636,"/size":276,"/vaddr":6442684580,"@id":"sub_000390A4"}
-{"/procedure_size":137,"/rva":350844,"/size":137,"/vaddr":6442801788,"@id":"sub_00055A7C"}
-{"/procedure_size":34,"/rva":454080,"/size":34,"/vaddr":6442905024,"@id":"sub_0006EDC0"}
+{"/rva":35156,"/size":0,"/vaddr":6442486100,"@id":"AccessCheckByTypeAndAuditAlarmW"}
+{"/rva":41521,"/size":0,"/vaddr":6442492465,"@id":"ConvertStringSDToSDDomainA"}
+{"/rva":5260,"/size":0,"/vaddr":6442456204,"@id":"IsQueryUsersOnEncryptedFilePresent"}
+{"/rva":72736,"/size":0,"/vaddr":6442523680,"@id":"RegQueryValueExW"}

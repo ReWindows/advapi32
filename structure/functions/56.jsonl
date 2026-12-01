@@ -1,5 +1,2 @@
-{"@id":"EncryptFileW","symbol_ids":["EncryptFileW"]}
-{"@id":"FreeEncryptedFileMetadata","symbol_ids":["FreeEncryptedFileMetadata"]}
-{"@id":"RegSetKeyValueA","symbol_ids":["RegSetKeyValueA"]}
-{"@id":"sub_00028CA0","symbol_ids":["sub_00028CA0"]}
-{"@id":"sub_00030D68","symbol_ids":["sub_00030D68"]}
+{"@id":"EncryptFileW","symbol_ids":["EncryptFileW","EncryptFileW_Forwarder"]}
+{"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}

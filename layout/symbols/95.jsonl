@@ -1,8 +1,3 @@
-{"/rva":243392,"/size":7,"/vaddr":6442694336,"@id":"CredWriteW"}
-{"/procedure_size":89,"/rva":363296,"/size":89,"/vaddr":6442814240,"@id":"LogonUserExW"}
-{"/procedure_size":183,"/rva":283744,"/size":183,"/vaddr":6442734688,"@id":"LsaQueryLocalSystemAccess"}
-{"/procedure_size":537,"/rva":37312,"/size":537,"/vaddr":6442488256,"@id":"sub_000091C0"}
-{"/rva":265975,"/size":6,"/vaddr":6442716919,"@id":"sub_00040EF7"}
-{"/procedure_size":500,"/rva":292968,"/size":500,"/vaddr":6442743912,"@id":"sub_00047868"}
-{"/procedure_size":322,"/rva":305092,"/size":322,"/vaddr":6442756036,"@id":"sub_0004A7C4"}
-{"/procedure_size":34,"/rva":456205,"/size":34,"/vaddr":6442907149,"@id":"sub_0006F60D"}
+{"/rva":45359,"/size":0,"/vaddr":6442496303,"@id":"CredWriteW"}
+{"/rva":56057,"/size":0,"/vaddr":6442507001,"@id":"LogonUserExW"}
+{"/rva":60960,"/size":0,"/vaddr":6442511904,"@id":"LsaQueryLocalSystemAccess"}

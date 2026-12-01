@@ -1,8 +1,4 @@
-{"/rva":259232,"/size":7,"/vaddr":6442710176,"@id":"CredReadA"}
-{"/rva":252704,"/size":7,"/vaddr":6442703648,"@id":"GetExplicitEntriesFromAclW"}
-{"/procedure_size":36,"/rva":198672,"/size":36,"/vaddr":6442649616,"@id":"GetUserNameA"}
-{"/rva":243776,"/size":7,"/vaddr":6442694720,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/procedure_size":449,"/rva":7660,"/size":449,"/vaddr":6442458604,"@id":"sub_00001DEC"}
-{"/procedure_size":121,"/rva":176880,"/size":121,"/vaddr":6442627824,"@id":"sub_0002B2F0"}
-{"/procedure_size":90,"/rva":339328,"/size":90,"/vaddr":6442790272,"@id":"sub_00052D80"}
-{"/procedure_size":70,"/rva":360724,"/size":70,"/vaddr":6442811668,"@id":"sub_00058114"}
+{"/rva":44487,"/size":0,"/vaddr":6442495431,"@id":"CredReadA"}
+{"/rva":51870,"/size":0,"/vaddr":6442502814,"@id":"GetExplicitEntriesFromAclW"}
+{"/rva":54196,"/size":0,"/vaddr":6442505140,"@id":"GetUserNameA"}
+{"/rva":74330,"/size":0,"/vaddr":6442525274,"@id":"RegisterServiceCtrlHandlerExW"}

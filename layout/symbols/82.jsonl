@@ -1,5 +1,4 @@
-{"/procedure_size":865,"/rva":284656,"/size":865,"/vaddr":6442735600,"@id":"LsaSetInformationTrustedDomain"}
-{"/procedure_size":877,"/rva":288976,"/size":877,"/vaddr":6442739920,"@id":"LsaSetTrustedDomainInfoByName"}
-{"/procedure_size":238,"/rva":345696,"/size":238,"/vaddr":6442796640,"@id":"QueryServiceLockStatusA"}
-{"/rva":274512,"/size":7,"/vaddr":6442725456,"@id":"RegUnLoadKeyA"}
-{"/procedure_size":57,"/rva":405544,"/size":57,"/vaddr":6442856488,"@id":"sub_00063028"}
+{"/rva":61983,"/size":0,"/vaddr":6442512927,"@id":"LsaSetInformationTrustedDomain"}
+{"/rva":62373,"/size":0,"/vaddr":6442513317,"@id":"LsaSetTrustedDomainInfoByName"}
+{"/rva":73843,"/size":0,"/vaddr":6442524787,"@id":"RegUnLoadKeyA"}
+{"/rva":11840,"/size":112,"/vaddr":6442462784,"@id":"SaferRecordEventLogEntry_Forwarder"}

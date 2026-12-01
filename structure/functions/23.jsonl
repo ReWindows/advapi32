@@ -1,5 +1,2 @@
-{"@id":"LsaSetDomainInformationPolicy","symbol_ids":["LsaSetDomainInformationPolicy"]}
-{"@id":"PerfQueryCounterData","symbol_ids":["PerfQueryCounterData"]}
-{"@id":"sub_00039B14","symbol_ids":["sub_00039B14"]}
-{"@id":"sub_000580C0","symbol_ids":["sub_000580C0"]}
-{"@id":"sub_0005F0F0","symbol_ids":["sub_0005F0F0"]}
+{"@id":"IsBackupEventLogAPresent","symbol_ids":["IsBackupEventLogAPresent","IsClearEventLogAPresent","IsOpenBackupEventLogAPresent","IsOpenEventLogAPresent","IsReadEventLogAPresent"]}
+{"@id":"IsCloseEncryptedFileRawPresent","symbol_ids":["IsCloseEncryptedFileRawPresent","IsDecryptFileWPresent","IsEncryptFileWPresent","IsFreeEncryptionCertificateHashListPresent","IsOpenEncryptedFileRawWPresent","IsQueryUsersOnEncryptedFilePresent","IsReadEncryptedFileRawPresent","IsWriteEncryptedFileRawPresent"]}

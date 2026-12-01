@@ -1,5 +1,6 @@
-{"/rva":272160,"/size":7,"/vaddr":6442723104,"@id":"CredUnprotectW"}
-{"/procedure_size":329,"/rva":244400,"/size":329,"/vaddr":6442695344,"@id":"LsaManageSidNameMapping"}
-{"/procedure_size":360,"/rva":242992,"/size":360,"/vaddr":6442693936,"@id":"NpGetUserName"}
-{"/rva":224432,"/size":7,"/vaddr":6442675376,"@id":"SetNamedSecurityInfoW"}
-{"/procedure_size":119,"/rva":263093,"/size":119,"/vaddr":6442714037,"@id":"sub_000403B5"}
+{"/rva":45043,"/size":0,"/vaddr":6442495987,"@id":"CredUnprotectW"}
+{"/rva":59929,"/size":0,"/vaddr":6442510873,"@id":"LsaManageSidNameMapping"}
+{"/rva":63320,"/size":0,"/vaddr":6442514264,"@id":"NpGetUserName"}
+{"/rva":76493,"/size":0,"/vaddr":6442527437,"@id":"SetNamedSecurityInfoW"}
+{"/rva":94240,"/size":0,"/vaddr":6442545184,"@id":"__imp_WriteEncryptedFileRaw"}
+{"/rva":5537,"/size":18,"/vaddr":6442456481,"@id":"__imp_load_QueryRecoveryAgentsOnEncryptedFile"}

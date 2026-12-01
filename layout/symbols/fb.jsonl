@@ -1,10 +1,5 @@
-{"/rva":648689,"/size":0,"/vaddr":6443099633,"@id":"A_SHAUpdate"}
-{"/rva":216400,"/size":21,"/vaddr":6442667344,"@id":"BuildTrusteeWithNameW"}
-{"/procedure_size":121,"/rva":319280,"/size":121,"/vaddr":6442770224,"@id":"BuildTrusteeWithObjectsAndSidA"}
-{"/rva":271904,"/size":7,"/vaddr":6442722848,"@id":"CredProtectA"}
-{"/rva":204576,"/size":7,"/vaddr":6442655520,"@id":"GetSecurityDescriptorLength"}
-{"/procedure_size":287,"/rva":341312,"/size":287,"/vaddr":6442792256,"@id":"RemoteRegEnumValueWrapper"}
-{"/procedure_size":222,"/rva":172800,"/size":222,"/vaddr":6442623744,"@id":"sub_0002A300"}
-{"/procedure_size":223,"/rva":230920,"/size":223,"/vaddr":6442681864,"@id":"sub_00038608"}
-{"/rva":346608,"/size":7,"/vaddr":6442797552,"@id":"sub_000549F0"}
-{"/rva":393552,"/size":10,"/vaddr":6442844496,"@id":"sub_00060150"}
+{"/rva":39588,"/size":0,"/vaddr":6442490532,"@id":"BuildTrusteeWithNameW"}
+{"/rva":39676,"/size":0,"/vaddr":6442490620,"@id":"BuildTrusteeWithObjectsAndSidA"}
+{"/rva":44360,"/size":0,"/vaddr":6442495304,"@id":"CredProtectA"}
+{"/rva":52794,"/size":0,"/vaddr":6442503738,"@id":"GetSecurityDescriptorLength"}
+{"/rva":74833,"/size":0,"/vaddr":6442525777,"@id":"RemoteRegEnumValueWrapper"}

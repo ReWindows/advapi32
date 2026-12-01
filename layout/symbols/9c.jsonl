@@ -1,10 +1,6 @@
-{"/rva":201568,"/size":7,"/vaddr":6442652512,"@id":"GetSidSubAuthority"}
-{"/rva":273248,"/size":5,"/vaddr":6442724192,"@id":"LsaDelete"}
-{"/rva":662626,"/size":0,"/vaddr":6443113570,"@id":"PerfSetULongCounterValue"}
-{"/rva":274608,"/size":7,"/vaddr":6442725552,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/rva":668369,"/size":0,"/vaddr":6443119313,"@id":"SystemFunction032"}
-{"/procedure_size":349,"/rva":179644,"/size":349,"/vaddr":6442630588,"@id":"sub_0002BDBC"}
-{"/procedure_size":1359,"/rva":310992,"/size":1359,"/vaddr":6442761936,"@id":"sub_0004BED0"}
-{"/procedure_size":115,"/rva":334816,"/size":115,"/vaddr":6442785760,"@id":"sub_00051BE0"}
-{"/procedure_size":166,"/rva":358816,"/size":166,"/vaddr":6442809760,"@id":"sub_000579A0"}
-{"/procedure_size":421,"/rva":427204,"/size":421,"/vaddr":6442878148,"@id":"sub_000684C4"}
+{"/rva":53665,"/size":0,"/vaddr":6442504609,"@id":"GetSidSubAuthority"}
+{"/rva":57599,"/size":0,"/vaddr":6442508543,"@id":"LsaDelete"}
+{"/rva":66683,"/size":0,"/vaddr":6442517627,"@id":"PerfSetULongCounterValue"}
+{"/rva":74237,"/size":0,"/vaddr":6442525181,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/rva":79595,"/size":0,"/vaddr":6442530539,"@id":"SystemFunction032"}
+{"/rva":21288,"/size":0,"/vaddr":6442472232,"@id":"__imp_DisableThreadLibraryCalls"}

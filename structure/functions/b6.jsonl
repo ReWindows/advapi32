@@ -1,9 +1,1 @@
-{"@id":"LsaCreateTrustedDomain","symbol_ids":["LsaCreateTrustedDomain"]}
-{"@id":"LsaLookupPrivilegeName","symbol_ids":["LsaLookupPrivilegeName"]}
-{"@id":"QueryRecoveryAgentsOnEncryptedFile","symbol_ids":["QueryRecoveryAgentsOnEncryptedFile"]}
-{"@id":"RegDisablePredefinedCacheEx","symbol_ids":["RegDisablePredefinedCacheEx"]}
-{"@id":"sub_00001120","symbol_ids":["sub_00001120"]}
-{"@id":"sub_000296C0","symbol_ids":["sub_000296C0"]}
-{"@id":"sub_00037798","symbol_ids":["sub_00037798"]}
-{"@id":"sub_0003B1F4","symbol_ids":["sub_0003B1F4"]}
-{"@id":"sub_00064D1C","symbol_ids":["sub_00064D1C"]}
+{"@id":"QueryRecoveryAgentsOnEncryptedFile","symbol_ids":["QueryRecoveryAgentsOnEncryptedFile","QueryRecoveryAgentsOnEncryptedFile_Forwarder"]}

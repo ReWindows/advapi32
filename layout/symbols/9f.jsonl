@@ -1,5 +1,4 @@
-{"/rva":655007,"/size":0,"/vaddr":6443105951,"@id":"EventWriteStartScenario"}
-{"/procedure_size":107,"/rva":285712,"/size":107,"/vaddr":6442736656,"@id":"LsaSetQuotasForAccount"}
-{"/procedure_size":103,"/rva":268480,"/size":103,"/vaddr":6442719424,"@id":"OpenEncryptedFileRawW"}
-{"/procedure_size":122,"/rva":56836,"/size":122,"/vaddr":6442507780,"@id":"sub_0000DE04"}
-{"/procedure_size":545,"/rva":218116,"/size":545,"/vaddr":6442669060,"@id":"sub_00035404"}
+{"/rva":5260,"/size":84,"/vaddr":6442456204,"@id":"IsWriteEncryptedFileRawPresent"}
+{"/rva":8528,"/size":0,"/vaddr":6442459472,"@id":"OpenEncryptedFileRawW"}
+{"/rva":21368,"/size":0,"/vaddr":6442472312,"@id":"__imp_DecodePointer"}
+{"/rva":7728,"/size":18,"/vaddr":6442458672,"@id":"__imp_load_SaferiCompareTokenLevels"}

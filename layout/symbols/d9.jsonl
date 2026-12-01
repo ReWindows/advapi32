@@ -1,9 +1,8 @@
-{"/procedure_size":122,"/rva":235376,"/size":122,"/vaddr":6442686320,"@id":"EncryptedFileKeyInfo"}
-{"/rva":197776,"/size":7,"/vaddr":6442648720,"@id":"LsaNtStatusToWinError"}
-{"/rva":276464,"/size":9,"/vaddr":6442727408,"@id":"RegQueryReflectionKey"}
-{"/rva":37856,"/size":42,"/vaddr":6442488800,"@id":"sub_000093E0"}
-{"/procedure_size":565,"/rva":195880,"/size":565,"/vaddr":6442646824,"@id":"sub_0002FD28"}
-{"/procedure_size":49,"/rva":260464,"/size":49,"/vaddr":6442711408,"@id":"sub_0003F970"}
-{"/procedure_size":730,"/rva":291608,"/size":730,"/vaddr":6442742552,"@id":"sub_00047318"}
-{"/procedure_size":63,"/rva":408688,"/size":63,"/vaddr":6442859632,"@id":"sub_00063C70"}
-{"/procedure_size":34,"/rva":453729,"/size":34,"/vaddr":6442904673,"@id":"sub_0006EC61"}
+{"/rva":9888,"/size":96,"/vaddr":6442460832,"@id":"GetNumberOfEventLogRecords_Forwarder"}
+{"/rva":60012,"/size":0,"/vaddr":6442510956,"@id":"LsaNtStatusToWinError"}
+{"/procedure_size":18,"/rva":12930,"/size":18,"/vaddr":6442463874,"@id":"__DllMainCRTStartup$filt$3"}
+{"/rva":87616,"/size":0,"/vaddr":6442538560,"@id":"__hmod__ext_ms_win_advapi32_eventlog_l1_1_1_dll"}
+{"/rva":94512,"/size":0,"/vaddr":6442545456,"@id":"__imp_CommandLineFromMsiDescriptor"}
+{"/rva":5871,"/size":18,"/vaddr":6442456815,"@id":"__imp_load_ClearEventLogA"}
+{"/rva":94648,"/size":0,"/vaddr":6442545592,"@id":"ext-ms-win-advapi32-shutdown-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":27768,"/size":0,"/vaddr":6442478712,"@id":"ext-ms-win-advapi32-shutdown-l1-1-0_NULL_THUNK_DATA_DLB"}

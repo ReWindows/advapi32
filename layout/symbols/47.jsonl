@@ -1,5 +1,3 @@
-{"/procedure_size":188,"/rva":280080,"/size":188,"/vaddr":6442731024,"@id":"LsaEnumeratePrivileges"}
-{"/procedure_size":243,"/rva":288048,"/size":243,"/vaddr":6442738992,"@id":"LsaQueryTrustedDomainInfo"}
-{"/procedure_size":340,"/rva":19008,"/size":340,"/vaddr":6442469952,"@id":"PerfEnumerateCounterSetInstances"}
-{"/procedure_size":557,"/rva":397104,"/size":557,"/vaddr":6442848048,"@id":"WmiQueryAllDataMultipleW"}
-{"/procedure_size":173,"/rva":383404,"/size":173,"/vaddr":6442834348,"@id":"sub_0005D9AC"}
+{"/rva":58149,"/size":0,"/vaddr":6442509093,"@id":"LsaEnumeratePrivileges"}
+{"/rva":61276,"/size":0,"/vaddr":6442512220,"@id":"LsaQueryTrustedDomainInfo"}
+{"/rva":65421,"/size":0,"/vaddr":6442516365,"@id":"PerfEnumerateCounterSetInstances"}

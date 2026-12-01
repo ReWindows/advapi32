@@ -1,8 +1,2 @@
-{"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW","symbol_ids":["AccessCheckByTypeResultListAndAuditAlarmByHandleW"]}
-{"@id":"BackupEventLogW","symbol_ids":["BackupEventLogW"]}
-{"@id":"CryptSetProviderW","symbol_ids":["CryptSetProviderW"]}
-{"@id":"GetAccessPermissionsForObjectW","symbol_ids":["GetAccessPermissionsForObjectW"]}
-{"@id":"GetNamedSecurityInfoExW","symbol_ids":["GetNamedSecurityInfoExW"]}
-{"@id":"sub_00021D18","symbol_ids":["sub_00021D18"]}
-{"@id":"sub_00056538","symbol_ids":["sub_00056538"]}
-{"@id":"sub_00056868","symbol_ids":["sub_00056868"]}
+{"@id":"BackupEventLogW","symbol_ids":["BackupEventLogW","BackupEventLogW_Forwarder"]}
+{"@id":"__imp_load_EncryptFileW","symbol_ids":["__imp_load_EncryptFileW"]}

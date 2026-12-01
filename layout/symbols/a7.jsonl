@@ -1,7 +1,6 @@
-{"/procedure_size":63,"/rva":338656,"/size":63,"/vaddr":6442789600,"@id":"BaseRegOpenKey"}
-{"/rva":271968,"/size":7,"/vaddr":6442722912,"@id":"CredReadByTokenHandle"}
-{"/rva":274064,"/size":7,"/vaddr":6442725008,"@id":"QuerySecurityAccessMask"}
-{"/rva":238656,"/size":7,"/vaddr":6442689600,"@id":"RegisterServiceCtrlHandlerW"}
-{"/procedure_size":440,"/rva":61184,"/size":440,"/vaddr":6442512128,"@id":"sub_0000EF00"}
-{"/procedure_size":309,"/rva":97876,"/size":309,"/vaddr":6442548820,"@id":"sub_00017E54"}
-{"/procedure_size":287,"/rva":170776,"/size":287,"/vaddr":6442621720,"@id":"sub_00029B18"}
+{"/rva":38550,"/size":0,"/vaddr":6442489494,"@id":"BaseRegOpenKey"}
+{"/rva":67810,"/size":0,"/vaddr":6442518754,"@id":"QuerySecurityAccessMask"}
+{"/rva":74419,"/size":0,"/vaddr":6442525363,"@id":"RegisterServiceCtrlHandlerW"}
+{"/rva":21472,"/size":0,"/vaddr":6442472416,"@id":"__guard_eh_cont_table"}
+{"/rva":22256,"/size":0,"/vaddr":6442473200,"@id":"__sz_ext_ms_win_advapi32_eventlog_l1_1_1_dll"}
+{"/rva":21280,"/size":0,"/vaddr":6442472224,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

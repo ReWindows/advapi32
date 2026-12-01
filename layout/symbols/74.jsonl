@@ -1,6 +1,6 @@
-{"/rva":654917,"/size":0,"/vaddr":6443105861,"@id":"EventWriteEndScenario"}
-{"/procedure_size":101,"/rva":295136,"/size":101,"/vaddr":6442746080,"@id":"GetManagedApplicationCategories"}
-{"/rva":68352,"/size":317,"/vaddr":6442519296,"@id":"SaferComputeTokenFromLevel"}
-{"/rva":233040,"/size":7,"/vaddr":6442683984,"@id":"SetSecurityDescriptorOwner"}
-{"/rva":259008,"/size":7,"/vaddr":6442709952,"@id":"SetServiceObjectSecurity"}
-{"/rva":667135,"/size":0,"/vaddr":6443118079,"@id":"SystemFunction003"}
+{"/rva":11200,"/size":0,"/vaddr":6442462144,"@id":"SaferComputeTokenFromLevel"}
+{"/rva":77082,"/size":0,"/vaddr":6442528026,"@id":"SetSecurityDescriptorOwner"}
+{"/rva":77412,"/size":0,"/vaddr":6442528356,"@id":"SetServiceObjectSecurity"}
+{"/rva":78397,"/size":0,"/vaddr":6442529341,"@id":"SystemFunction003"}
+{"/procedure_size":18,"/rva":12912,"/size":18,"/vaddr":6442463856,"@id":"__DllMainCRTStartup$filt$2"}
+{"/rva":94456,"/size":0,"/vaddr":6442545400,"@id":"__imp_GetCurrentHwProfileA"}

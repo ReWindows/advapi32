@@ -1,7 +1,4 @@
-{"/rva":662799,"/size":0,"/vaddr":6443113743,"@id":"PerfStartProvider"}
-{"/rva":665213,"/size":0,"/vaddr":6443116157,"@id":"RegisterTraceGuidsA"}
-{"/rva":274704,"/size":7,"/vaddr":6442725648,"@id":"SetPrivateObjectSecurity"}
-{"/procedure_size":204,"/rva":67660,"/size":204,"/vaddr":6442518604,"@id":"sub_0001084C"}
-{"/procedure_size":197,"/rva":80820,"/size":197,"/vaddr":6442531764,"@id":"sub_00013BB4"}
-{"/procedure_size":445,"/rva":408760,"/size":445,"/vaddr":6442859704,"@id":"sub_00063CB8"}
-{"/procedure_size":34,"/rva":455415,"/size":34,"/vaddr":6442906359,"@id":"sub_0006F2F7"}
+{"/rva":66856,"/size":0,"/vaddr":6442517800,"@id":"PerfStartProvider"}
+{"/rva":74500,"/size":0,"/vaddr":6442525444,"@id":"RegisterTraceGuidsA"}
+{"/rva":12304,"/size":80,"/vaddr":6442463248,"@id":"SaferiIsExecutableFileType_Forwarder"}
+{"/rva":76576,"/size":0,"/vaddr":6442527520,"@id":"SetPrivateObjectSecurity"}

@@ -1,9 +1,2 @@
-{"/rva":263296,"/size":6,"/vaddr":6442714240,"@id":"CreateServiceEx"}
-{"/procedure_size":29,"/rva":278752,"/size":29,"/vaddr":6442729696,"@id":"CredRenameA"}
-{"/procedure_size":712,"/rva":274864,"/size":712,"/vaddr":6442725808,"@id":"MSChapSrvChangePassword"}
-{"/rva":259040,"/size":7,"/vaddr":6442709984,"@id":"QueryServiceObjectSecurity"}
-{"/procedure_size":210,"/rva":170560,"/size":210,"/vaddr":6442621504,"@id":"sub_00029A40"}
-{"/rva":374132,"/size":81,"/vaddr":6442825076,"@id":"sub_0005B574"}
-{"/procedure_size":173,"/rva":379000,"/size":173,"/vaddr":6442829944,"@id":"sub_0005C878"}
-{"/procedure_size":62,"/rva":454308,"/size":62,"/vaddr":6442905252,"@id":"sub_0006EEA4"}
-{"/procedure_size":34,"/rva":454736,"/size":34,"/vaddr":6442905680,"@id":"sub_0006F050"}
+{"/rva":68290,"/size":0,"/vaddr":6442519234,"@id":"QueryServiceObjectSecurity"}
+{"/rva":23952,"/size":0,"/vaddr":6442474896,"@id":"__pfnDefaultDliFailureHook2"}

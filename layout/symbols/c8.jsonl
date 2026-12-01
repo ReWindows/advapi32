@@ -1,8 +1,5 @@
-{"/rva":238128,"/size":7,"/vaddr":6442689072,"@id":"ImpersonateNamedPipeClient"}
-{"/procedure_size":38,"/rva":161232,"/size":38,"/vaddr":6442612176,"@id":"LsaLookupSids"}
-{"/rva":661851,"/size":0,"/vaddr":6443112795,"@id":"PerfDeleteInstance"}
-{"/rva":211408,"/size":7,"/vaddr":6442662352,"@id":"RegDeleteValueW"}
-{"/procedure_size":598,"/rva":395344,"/size":598,"/vaddr":6442846288,"@id":"WmiFileHandleToInstanceNameA"}
-{"/procedure_size":65,"/rva":86340,"/size":65,"/vaddr":6442537284,"@id":"sub_00015144"}
-{"/procedure_size":679,"/rva":351892,"/size":679,"/vaddr":6442802836,"@id":"sub_00055E94"}
-{"/procedure_size":103,"/rva":409692,"/size":103,"/vaddr":6442860636,"@id":"sub_0006405C"}
+{"/rva":54574,"/size":0,"/vaddr":6442505518,"@id":"ImpersonateNamedPipeClient"}
+{"/rva":59787,"/size":0,"/vaddr":6442510731,"@id":"LsaLookupSids"}
+{"/rva":65255,"/size":0,"/vaddr":6442516199,"@id":"PerfDeleteInstance"}
+{"/rva":70429,"/size":0,"/vaddr":6442521373,"@id":"RegDeleteValueW"}
+{"/rva":25520,"/size":0,"/vaddr":6442476464,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_eventlog_l1_1_1_dll"}

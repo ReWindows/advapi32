@@ -1,8 +1,1 @@
-{"@id":"GetEventLogInformation","symbol_ids":["GetEventLogInformation"]}
-{"@id":"LsaFreeMemory","symbol_ids":["LsaFreeMemory"]}
-{"@id":"RegEnumValueA","symbol_ids":["RegEnumValueA"]}
-{"@id":"SaferSetPolicyInformation","symbol_ids":["SaferSetPolicyInformation","SetInformationCodeAuthzPolicyW"]}
-{"@id":"sub_0003B00C","symbol_ids":["sub_0003B00C"]}
-{"@id":"sub_00051B58","symbol_ids":["sub_00051B58"]}
-{"@id":"sub_00063E7C","symbol_ids":["sub_00063E7C"]}
-{"@id":"sub_0006EA90","symbol_ids":["sub_0006EA90"]}
+{"@id":"SaferSetPolicyInformation","symbol_ids":["SaferSetPolicyInformation","SaferSetPolicyInformation_Forwarder"]}

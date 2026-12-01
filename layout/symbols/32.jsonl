@@ -1,8 +1,6 @@
-{"/rva":271392,"/size":7,"/vaddr":6442722336,"@id":"CredBackupCredentials"}
-{"/rva":223104,"/size":7,"/vaddr":6442674048,"@id":"CryptGetKeyParam"}
-{"/procedure_size":419,"/rva":348832,"/size":419,"/vaddr":6442799776,"@id":"LookupPrivilegeDisplayNameW"}
-{"/rva":263344,"/size":6,"/vaddr":6442714288,"@id":"QueryUserServiceName"}
-{"/procedure_size":67,"/rva":194080,"/size":67,"/vaddr":6442645024,"@id":"RegEnumKeyExA"}
-{"/rva":204304,"/size":7,"/vaddr":6442655248,"@id":"RegGetValueA"}
-{"/procedure_size":591,"/rva":168500,"/size":591,"/vaddr":6442619444,"@id":"sub_00029234"}
-{"/procedure_size":432,"/rva":230084,"/size":432,"/vaddr":6442681028,"@id":"sub_000382C4"}
+{"/rva":46975,"/size":0,"/vaddr":6442497919,"@id":"CryptGetKeyParam"}
+{"/rva":7572,"/size":84,"/vaddr":6442458516,"@id":"IsSaferiSearchMatchingHashRulesPresent"}
+{"/rva":56590,"/size":0,"/vaddr":6442507534,"@id":"LookupPrivilegeDisplayNameW"}
+{"/rva":70719,"/size":0,"/vaddr":6442521663,"@id":"RegEnumKeyExA"}
+{"/rva":71138,"/size":0,"/vaddr":6442522082,"@id":"RegGetValueA"}
+{"/rva":94528,"/size":0,"/vaddr":6442545472,"@id":"ext-ms-win-advapi32-msi-l1-1-0_NULL_THUNK_DATA_DLA"}

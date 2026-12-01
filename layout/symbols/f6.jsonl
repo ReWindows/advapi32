@@ -1,5 +1,3 @@
-{"/procedure_size":629,"/rva":79580,"/size":629,"/vaddr":6442530524,"@id":"sub_000136DC"}
-{"/procedure_size":250,"/rva":174096,"/size":250,"/vaddr":6442625040,"@id":"sub_0002A810"}
-{"/procedure_size":459,"/rva":183056,"/size":459,"/vaddr":6442634000,"@id":"sub_0002CB10"}
-{"/procedure_size":250,"/rva":237128,"/size":250,"/vaddr":6442688072,"@id":"sub_00039E48"}
-{"/rva":358372,"/size":22,"/vaddr":6442809316,"@id":"sub_000577E4"}
+{"/rva":9616,"/size":96,"/vaddr":6442460560,"@id":"BackupEventLogW_Forwarder"}
+{"/rva":12528,"/size":68,"/vaddr":6442463472,"@id":"CheckForHiberboot_Forwarder"}
+{"/rva":80980,"/size":0,"/vaddr":6442531924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}

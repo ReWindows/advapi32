@@ -1,8 +1,4 @@
-{"/rva":231536,"/size":7,"/vaddr":6442682480,"@id":"CloseTrace"}
-{"/rva":321744,"/size":56,"/vaddr":6442772688,"@id":"ConvertSecurityDescriptorToAccessNamedA"}
-{"/procedure_size":525,"/rva":348288,"/size":525,"/vaddr":6442799232,"@id":"LookupPrivilegeDisplayNameA"}
-{"/procedure_size":229,"/rva":200864,"/size":229,"/vaddr":6442651808,"@id":"OperationEnd"}
-{"/rva":208736,"/size":7,"/vaddr":6442659680,"@id":"QueryServiceStatusEx"}
-{"/rva":302576,"/size":547,"/vaddr":6442753520,"@id":"SaferiRecordEventLogEntry"}
-{"/procedure_size":182,"/rva":59644,"/size":182,"/vaddr":6442510588,"@id":"sub_0000E8FC"}
-{"/procedure_size":249,"/rva":402196,"/size":249,"/vaddr":6442853140,"@id":"sub_00062314"}
+{"/rva":40631,"/size":0,"/vaddr":6442491575,"@id":"CloseTrace"}
+{"/rva":7572,"/size":0,"/vaddr":6442458516,"@id":"IsSaferIdentifyLevelPresent"}
+{"/rva":56492,"/size":0,"/vaddr":6442507436,"@id":"LookupPrivilegeDisplayNameA"}
+{"/rva":68446,"/size":0,"/vaddr":6442519390,"@id":"QueryServiceStatusEx"}

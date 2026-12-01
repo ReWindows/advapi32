@@ -1,7 +1,5 @@
-{"/procedure_size":154,"/rva":317200,"/size":154,"/vaddr":6442768144,"@id":"GetAuditedPermissionsFromAclW"}
-{"/procedure_size":807,"/rva":294320,"/size":807,"/vaddr":6442745264,"@id":"GetLocalManagedApplications"}
-{"/rva":336464,"/size":10,"/vaddr":6442787408,"@id":"QueryTraceA"}
-{"/rva":668281,"/size":0,"/vaddr":6443119225,"@id":"SystemFunction030"}
-{"/procedure_size":79,"/rva":59556,"/size":79,"/vaddr":6442510500,"@id":"sub_0000E8A4"}
-{"/procedure_size":104,"/rva":377648,"/size":104,"/vaddr":6442828592,"@id":"sub_0005C330"}
-{"/procedure_size":98,"/rva":389164,"/size":98,"/vaddr":6442840108,"@id":"sub_0005F02C"}
+{"/rva":51263,"/size":0,"/vaddr":6442502207,"@id":"GetAuditedPermissionsFromAclW"}
+{"/rva":68516,"/size":0,"/vaddr":6442519460,"@id":"QueryTraceA"}
+{"/rva":79507,"/size":0,"/vaddr":6442530451,"@id":"SystemFunction030"}
+{"/rva":25488,"/size":0,"/vaddr":6442476432,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_eventlog_ansi_l1_1_0_dll"}
+{"/rva":16400,"/size":4080,"/vaddr":6442467344,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

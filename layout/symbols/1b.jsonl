@@ -1,10 +1,6 @@
-{"/rva":204272,"/size":7,"/vaddr":6442655216,"@id":"AddAce"}
-{"/rva":654664,"/size":0,"/vaddr":6443105608,"@id":"EventEnabled"}
-{"/rva":201632,"/size":7,"/vaddr":6442652576,"@id":"GetSidLengthRequired"}
-{"/rva":239248,"/size":7,"/vaddr":6442690192,"@id":"GetWindowsAccountDomainSid"}
-{"/procedure_size":123,"/rva":396704,"/size":123,"/vaddr":6442847648,"@id":"WmiNotificationRegistrationW"}
-{"/procedure_size":3466,"/rva":138832,"/size":3466,"/vaddr":6442589776,"@id":"sub_00021E50"}
-{"/procedure_size":458,"/rva":332996,"/size":458,"/vaddr":6442783940,"@id":"sub_000514C4"}
-{"/procedure_size":326,"/rva":381140,"/size":326,"/vaddr":6442832084,"@id":"sub_0005D0D4"}
-{"/procedure_size":74,"/rva":383244,"/size":74,"/vaddr":6442834188,"@id":"sub_0005D90C"}
-{"/procedure_size":286,"/rva":433048,"/size":286,"/vaddr":6442883992,"@id":"sub_00069B98"}
+{"/rva":36021,"/size":0,"/vaddr":6442486965,"@id":"AddAce"}
+{"/rva":50161,"/size":0,"/vaddr":6442501105,"@id":"EventEnabled"}
+{"/rva":53593,"/size":0,"/vaddr":6442504537,"@id":"GetSidLengthRequired"}
+{"/rva":54324,"/size":0,"/vaddr":6442505268,"@id":"GetWindowsAccountDomainSid"}
+{"/rva":7088,"/size":84,"/vaddr":6442458032,"@id":"IsUnregisterIdleTaskPresent"}
+{"/rva":6475,"/size":139,"/vaddr":6442457419,"@id":"__imp_load_CloseEventLog"}

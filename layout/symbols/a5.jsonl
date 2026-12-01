@@ -1,6 +1,2 @@
-{"/procedure_size":42,"/rva":202016,"/size":42,"/vaddr":6442652960,"@id":"CheckForHiberboot"}
-{"/rva":657283,"/size":0,"/vaddr":6443108227,"@id":"I_ScPnPGetServiceName"}
-{"/procedure_size":81,"/rva":216452,"/size":81,"/vaddr":6442667396,"@id":"sub_00034D84"}
-{"/procedure_size":31,"/rva":353516,"/size":31,"/vaddr":6442804460,"@id":"sub_000564EC"}
-{"/procedure_size":174,"/rva":411628,"/size":174,"/vaddr":6442862572,"@id":"sub_000647EC"}
-{"/procedure_size":1010,"/rva":448908,"/size":1010,"/vaddr":6442899852,"@id":"sub_0006D98C"}
+{"/rva":12528,"/size":0,"/vaddr":6442463472,"@id":"CheckForHiberboot"}
+{"/rva":64338,"/size":0,"/vaddr":6442515282,"@id":"OpenTraceFromBufferStream"}
