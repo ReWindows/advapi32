@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":138832,"/size":32,"@id":"CryptDeriveKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119321,"/size":12,"@id":"EnableTraceEx2#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213376,"/size":344,"@id":"LsaGetRemoteUserName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198864,"/size":112,"@id":"SetUserFileEncryptionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122784,"/size":17,"@id":"__std_terminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124144,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142256,"/size":32,"@id":"CryptDeriveKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119225,"/size":12,"@id":"EnableTraceEx2#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216912,"/size":344,"@id":"LsaGetRemoteUserName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202400,"/size":112,"@id":"SetUserFileEncryptionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122688,"/size":17,"@id":"__std_terminate"}
