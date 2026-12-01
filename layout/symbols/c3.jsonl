@@ -1,0 +1,16 @@
+{"/rva":522760,"/size":0,"/vaddr":6442973704,"@id":"??_C@_1BI@DLEDEKKD@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?4?$AAt?$AAm?$AAp?$AA?$AA@"}
+{"/rva":515984,"/size":0,"/vaddr":6442966928,"@id":"??_C@_1CE@JDDGOBLK@?$AAA?$AAp?$AAp?$AAM?$AAg?$AAm?$AAt?$AAD?$AAe?$AAb?$AAu?$AAg?$AAB?$AAr?$AAe?$AAa?$AAk?$AA?$AA@"}
+{"/rva":232752,"/size":128,"/vaddr":6442683696,"@id":"GetAuditedPermissionsFromAclA"}
+{"/procedure_size":28,"/rva":195466,"/size":28,"/vaddr":6442646410,"@id":"LsaSetDomainInformationPolicy$filt$0"}
+{"/procedure_size":28,"/rva":196194,"/size":28,"/vaddr":6442647138,"@id":"LsaSetTrustedDomainInfoByName$filt$0"}
+{"/procedure_size":28,"/rva":122168,"/size":28,"/vaddr":6442573112,"@id":"NotifyBootConfigStatus$filt$0"}
+{"/rva":581354,"/size":0,"/vaddr":6443032298,"@id":"PerfQueryInstance"}
+{"/rva":181760,"/size":0,"/vaddr":6442632704,"@id":"RegLoadAppKeyA"}
+{"/rva":89712,"/size":16,"/vaddr":6442540656,"@id":"RegSetValueExWStub"}
+{"/rva":586520,"/size":0,"/vaddr":6443037464,"@id":"SystemFunction010"}
+{"/rva":522552,"/size":0,"/vaddr":6442973496,"@id":"WPP_685eceeac0e43666e40e36eb5dc162e8_Traceguids"}
+{"/rva":455312,"/size":0,"/vaddr":6442906256,"@id":"WowAmd64NodeString"}
+{"/rva":651656,"/size":0,"/vaddr":6443102600,"@id":"__imp_GetUserNameExW"}
+{"/rva":458672,"/size":0,"/vaddr":6442909616,"@id":"__imp_QueryServiceConfigA"}
+{"/rva":456912,"/size":0,"/vaddr":6442907856,"@id":"__imp_RegDisablePredefinedCacheEx"}
+{"/rva":651288,"/size":0,"/vaddr":6443102232,"@id":"__imp_SystemFunction040"}

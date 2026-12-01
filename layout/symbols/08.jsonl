@@ -1,0 +1,17 @@
+{"/rva":204424,"/size":640,"/vaddr":6442655368,"@id":"?Report@CEventsBase@@QEAAXKHGZZ"}
+{"/rva":88048,"/size":16,"/vaddr":6442538992,"@id":"CryptAcquireContextWStub"}
+{"/rva":87120,"/size":0,"/vaddr":6442538064,"@id":"CryptDestroyHash"}
+{"/rva":294592,"/size":284,"/vaddr":6442745536,"@id":"GetValueType"}
+{"/rva":271632,"/size":352,"/vaddr":6442722576,"@id":"LookupPrivilegeNameW"}
+{"/rva":86800,"/size":0,"/vaddr":6442537744,"@id":"RevertToSelf"}
+{"/rva":218696,"/size":632,"/vaddr":6442669640,"@id":"SaferpSetSingleIdentificationPath"}
+{"/rva":586564,"/size":0,"/vaddr":6443037508,"@id":"SystemFunction011"}
+{"/rva":457936,"/size":0,"/vaddr":6442908880,"@id":"__imp_DeleteAce"}
+{"/rva":456000,"/size":0,"/vaddr":6442906944,"@id":"__imp_GetFileMUIPath"}
+{"/rva":460576,"/size":0,"/vaddr":6442911520,"@id":"__imp_LdrGetProcedureAddress"}
+{"/rva":460176,"/size":0,"/vaddr":6442911120,"@id":"__imp_RtlInsertElementGenericTableAvl"}
+{"/rva":459840,"/size":0,"/vaddr":6442910784,"@id":"__imp_RtlSetGroupSecurityDescriptor"}
+{"/rva":455832,"/size":0,"/vaddr":6442906776,"@id":"__imp_SizeofResource"}
+{"/rva":116950,"/size":18,"/vaddr":6442567894,"@id":"__imp_load_CryptEnumProvidersW"}
+{"/rva":117004,"/size":18,"/vaddr":6442567948,"@id":"__imp_load_CryptGetKeyParam"}
+{"/rva":652376,"/size":0,"/vaddr":6443103320,"@id":"bcrypt_NULL_THUNK_DATA_DLA"}

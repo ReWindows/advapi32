@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17296,"/size":104,"@id":"BaseRegCchSpecialKeyLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179552,"/size":16,"@id":"CryptDecrypt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70676,"/size":284,"@id":"GetCurrentUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110416,"/size":16,"@id":"GetSecurityDescriptorSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180304,"/size":16,"@id":"IsValidAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120812,"/size":12,"@id":"memcpy"}

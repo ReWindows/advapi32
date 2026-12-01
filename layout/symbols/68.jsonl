@@ -1,0 +1,14 @@
+{"/rva":247184,"/size":208,"/vaddr":6442698128,"@id":"?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z"}
+{"/rva":623616,"/size":0,"/vaddr":6443074560,"@id":"?g_SizeSD@@3KA"}
+{"/rva":178928,"/size":0,"/vaddr":6442629872,"@id":"CredEnumerateA"}
+{"/rva":179104,"/size":0,"/vaddr":6442630048,"@id":"CredMarshalCredentialA"}
+{"/rva":180032,"/size":16,"/vaddr":6442630976,"@id":"EventAccessControlStub"}
+{"/rva":175184,"/size":192,"/vaddr":6442626128,"@id":"FlushEfsCache"}
+{"/rva":380296,"/size":518,"/vaddr":6442831240,"@id":"LsaICLookupSidsWithCreds"}
+{"/rva":181008,"/size":112,"/vaddr":6442631952,"@id":"LsaSetSecretStub"}
+{"/procedure_size":42,"/rva":6332,"/size":42,"/vaddr":6442457276,"@id":"PerflibciReleaseMutex"}
+{"/rva":84464,"/size":16,"/vaddr":6442535408,"@id":"RegOpenKeyExWStub"}
+{"/procedure_size":50,"/rva":121674,"/size":50,"/vaddr":6442572618,"@id":"WsdpBindClient$fin$0"}
+{"/rva":589468,"/size":0,"/vaddr":6443040412,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-private-l1-1-0"}
+{"/rva":459888,"/size":0,"/vaddr":6442910832,"@id":"__imp_EtwEventWriteTransfer"}
+{"/rva":459920,"/size":0,"/vaddr":6442910864,"@id":"__imp_EtwGetTraceLoggerHandle"}

@@ -1,0 +1,11 @@
+{"/rva":465888,"/size":0,"/vaddr":6442916832,"@id":"?DLLValue@@3QBGB"}
+{"/rva":104108,"/size":0,"/vaddr":6442555052,"@id":"?OpenExtObjectLibrary@@YAKPEAU_EXT_OBJECT@@@Z"}
+{"/rva":318356,"/size":204,"/vaddr":6442769300,"@id":"?PerfpSendNotification@@YAKPEAXK0KPEAPEAXPEAK@Z"}
+{"/rva":24088,"/size":0,"/vaddr":6442475032,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
+{"/rva":236112,"/size":16,"/vaddr":6442687056,"@id":"GetTrusteeNameW"}
+{"/procedure_size":28,"/rva":382297,"/size":28,"/vaddr":6442833241,"@id":"LsaAddAccountRights$filt$0"}
+{"/procedure_size":28,"/rva":10704,"/size":28,"/vaddr":6442461648,"@id":"PerflibciWildcardInstance"}
+{"/rva":91456,"/size":0,"/vaddr":6442542400,"@id":"RegOpenCurrentUser"}
+{"/rva":459912,"/size":0,"/vaddr":6442910856,"@id":"__imp_EtwTraceMessage"}
+{"/rva":457768,"/size":0,"/vaddr":6442908712,"@id":"__imp_IsValidAcl"}
+{"/rva":459984,"/size":0,"/vaddr":6442910928,"@id":"__imp_NtQuerySecurityObject"}

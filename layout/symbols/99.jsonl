@@ -1,0 +1,12 @@
+{"/rva":623656,"/size":0,"/vaddr":6443074600,"@id":"?pComputerName@@3PEAGEA"}
+{"/rva":625240,"/size":0,"/vaddr":6443076184,"@id":"?pfnLoadStringW@@3P6AHPEAUHINSTANCE__@@IPEAGH@ZEA"}
+{"/rva":623360,"/size":0,"/vaddr":6443074304,"@id":"?pfnPeekMessageW@@3P6AHPEAUtagMSG@@PEAUHWND__@@III@ZEA"}
+{"/rva":106096,"/size":16,"/vaddr":6442557040,"@id":"AddAceStub"}
+{"/rva":178064,"/size":0,"/vaddr":6442629008,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":179968,"/size":0,"/vaddr":6442630912,"@id":"EnumDependentServicesW"}
+{"/rva":180192,"/size":16,"/vaddr":6442631136,"@id":"GetServiceKeyNameWStub"}
+{"/rva":114848,"/size":112,"/vaddr":6442565792,"@id":"MakeAbsoluteSDStub"}
+{"/rva":456160,"/size":0,"/vaddr":6442907104,"@id":"__imp_RegDeleteKeyExInternalW"}
+{"/rva":459640,"/size":0,"/vaddr":6442910584,"@id":"__imp_RtlInitAnsiStringEx"}
+{"/rva":456016,"/size":0,"/vaddr":6442906960,"@id":"__imp_SetErrorMode"}
+{"/rva":457144,"/size":0,"/vaddr":6442908088,"@id":"api-ms-win-core-registry-l1-1-2_NULL_THUNK_DATA"}
