@@ -14,6 +14,15 @@ pub struct CLoadMsi { _opaque: [u8; 0] }
 pub struct CSList { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_4e4c124ec39f92f1d8674e3458fb02bd { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct tlx { _opaque: [u8; 0] }
 
 #[repr(C)]
