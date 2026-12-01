@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50880,"/size":7728,"@id":"AllocateAndInitializeExtObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333089,"/size":28,"@id":"ElfReadEventLogW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310536,"/size":388,"@id":"LocalGetAceCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205840,"/size":85,"@id":"LsaAddPrivilegesToAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393104,"/size":148,"@id":"NewShutdownCallbackEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333137,"/size":28,"@id":"ElfReadEventLogW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310584,"/size":388,"@id":"LocalGetAceCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205888,"/size":85,"@id":"LsaAddPrivilegesToAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393136,"/size":148,"@id":"NewShutdownCallbackEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111568,"/size":756,"@id":"PerfRegQueryInfoKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393696,"/size":32,"@id":"RegConn_nb_nb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393728,"/size":32,"@id":"RegConn_nb_nb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123120,"/size":32,"@id":"__imp_load_CryptHashSessionKey"}

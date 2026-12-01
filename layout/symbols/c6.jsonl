@@ -1,8 +1,8 @@
 {"/rva":102496,"/size":0,"/vaddr":6442553440,"@id":"CryptGetDefaultProviderW"}
-{"/rva":330304,"/size":175,"/vaddr":6442781248,"@id":"ElfClearEventLogFileA"}
+{"/rva":330352,"/size":175,"/vaddr":6442781296,"@id":"ElfClearEventLogFileA"}
 {"/rva":530736,"/size":0,"/vaddr":6442981680,"@id":"GUID_MOF_RESOURCE_ADDED_NOTIFICATION"}
 {"/rva":102704,"/size":0,"/vaddr":6442553648,"@id":"GetFileSecurityW"}
-{"/rva":199072,"/size":0,"/vaddr":6442650016,"@id":"GetServiceKeyNameW"}
+{"/rva":199104,"/size":0,"/vaddr":6442650048,"@id":"GetServiceKeyNameW"}
 {"/rva":421728,"/size":0,"/vaddr":6442872672,"@id":"HELP_STRING"}
 {"/rva":102368,"/size":0,"/vaddr":6442553312,"@id":"OpenServiceW"}
 {"/rva":29284,"/size":88,"/vaddr":6442480228,"@id":"PerflibciRotateRight"}
@@ -10,6 +10,6 @@
 {"/rva":27456,"/size":168,"/vaddr":6442478400,"@id":"SaferpEnumerateHiddenLevels"}
 {"/rva":527696,"/size":0,"/vaddr":6442978640,"@id":"SrpEvt_AccessDisabledByPolicyOther"}
 {"/rva":663864,"/size":0,"/vaddr":6443114808,"@id":"__imp_CryptEnumProviderTypesA"}
-{"/rva":411168,"/size":0,"/vaddr":6442862112,"@id":"__imp_RegDeleteTreeA"}
+{"/rva":411176,"/size":0,"/vaddr":6442862120,"@id":"__imp_RegDeleteTreeA"}
 {"/rva":124592,"/size":32,"/vaddr":6442575536,"@id":"__imp_load_CryptCATAdminReleaseCatalogContext"}
 {"/rva":128192,"/size":128,"/vaddr":6442579136,"@id":"__tailMerge_api_ms_win_security_provider_l1_1_0_dll"}
