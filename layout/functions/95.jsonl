@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":392516,"/size":104,"@id":"AssertThreadPrivilege"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243344,"/size":32,"@id":"CredWriteW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385224,"/size":3624,"@id":"LocalGetRelativeAttributeForString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378000,"/size":96,"@id":"LogonUserExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284176,"/size":192,"@id":"LsaQueryLocalSystemAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260664,"/size":92,"@id":"WppCleanupUm"}
