@@ -1,0 +1,14 @@
+{"/rva":555840,"/size":0,"/vaddr":6443006784,"@id":"??_C@_1M@MAKFBKFH@?$AAh?$AAo?$AAs?$AAt?$AA?1@"}
+{"/rva":386764,"/size":160,"/vaddr":6442837708,"@id":"?WctAddEntry@@YAXPEAU_WCT_ENTRY@@@Z"}
+{"/rva":185712,"/size":0,"/vaddr":6442636656,"@id":"AuditSetPerUserPolicy"}
+{"/rva":37884,"/size":148,"/vaddr":6442488828,"@id":"EVENTLOG_HANDLE_W_bind"}
+{"/rva":609286,"/size":0,"/vaddr":6443060230,"@id":"EventWriteEx"}
+{"/rva":198016,"/size":85,"/vaddr":6442648960,"@id":"LsaEnableUserArso"}
+{"/rva":190128,"/size":16,"/vaddr":6442641072,"@id":"LsaQuerySecretStub"}
+{"/procedure_size":1159,"/rva":104044,"/size":1159,"/vaddr":6442554988,"@id":"OpenExtObjectLibrary"}
+{"/procedure_size":682,"/rva":97864,"/size":682,"/vaddr":6442548808,"@id":"PerflibCreateSD"}
+{"/rva":36816,"/size":0,"/vaddr":6442487760,"@id":"SetServiceStatus"}
+{"/rva":19120,"/size":32,"/vaddr":6442470064,"@id":"SetTokenInformationStub"}
+{"/rva":624568,"/size":0,"/vaddr":6443075512,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-2"}
+{"/rva":490320,"/size":0,"/vaddr":6442941264,"@id":"__imp_RegGetValueA"}
+{"/rva":493736,"/size":0,"/vaddr":6442944680,"@id":"__imp_RtlAcquireSRWLockShared"}

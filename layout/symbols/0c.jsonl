@@ -1,0 +1,12 @@
+{"/rva":534864,"/size":0,"/vaddr":6442985808,"@id":"??_C@_1BI@PDFAFEGC@?$AAL?$AAo?$AAg?$AAF?$AAi?$AAl?$AAe?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":186832,"/size":0,"/vaddr":6442637776,"@id":"CredGetSessionTypes"}
+{"/rva":188144,"/size":0,"/vaddr":6442639088,"@id":"CryptEnumProvidersW"}
+{"/procedure_size":34,"/rva":197040,"/size":34,"/vaddr":6442647984,"@id":"LsaConfigureAutoLogonCredentials$filt$0"}
+{"/rva":190192,"/size":0,"/vaddr":6442641136,"@id":"LsaSetSecret"}
+{"/rva":26832,"/size":0,"/vaddr":6442477776,"@id":"RegQueryInfoKeyW"}
+{"/rva":622958,"/size":0,"/vaddr":6443073902,"@id":"TraceQueryInformation"}
+{"/rva":688960,"/size":0,"/vaddr":6443139904,"@id":"__imp_CredEncryptAndMarshalBinaryBlob"}
+{"/rva":491200,"/size":0,"/vaddr":6442942144,"@id":"__imp_ImpersonateAnonymousToken"}
+{"/rva":491208,"/size":0,"/vaddr":6442942152,"@id":"__imp_ImpersonateSelf"}
+{"/rva":491496,"/size":0,"/vaddr":6442942440,"@id":"__imp_SetSecurityDescriptorGroup"}
+{"/rva":662192,"/size":0,"/vaddr":6443113136,"@id":"svcctl_handle"}

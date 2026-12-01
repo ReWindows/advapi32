@@ -1,0 +1,16 @@
+{"/rva":655628,"/size":0,"/vaddr":6443106572,"@id":"?lPerflibConfigFlags@@3JA"}
+{"/rva":185520,"/size":32,"/vaddr":6442636464,"@id":"AuditEnumerateSubCategoriesStub"}
+{"/rva":316404,"/size":556,"/vaddr":6442767348,"@id":"GetPrintableAttributeName"}
+{"/rva":202656,"/size":85,"/vaddr":6442653600,"@id":"LsaProfileDeleted"}
+{"/rva":330336,"/size":240,"/vaddr":6442781280,"@id":"OpenBackupEventLogW"}
+{"/procedure_size":590,"/rva":89968,"/size":590,"/vaddr":6442540912,"@id":"PerflibciLoadString"}
+{"/rva":114320,"/size":0,"/vaddr":6442565264,"@id":"QueryServiceConfig2W"}
+{"/procedure_size":120,"/rva":354932,"/size":120,"/vaddr":6442805876,"@id":"ServiceIsTrustedByDefault"}
+{"/rva":35872,"/size":32,"/vaddr":6442486816,"@id":"SetEntriesInAclWStub"}
+{"/rva":270720,"/size":32,"/vaddr":6442721664,"@id":"UpdateTraceA"}
+{"/rva":372624,"/size":936,"/vaddr":6442823568,"@id":"WmiMofEnumerateResourcesW"}
+{"/rva":688632,"/size":0,"/vaddr":6443139576,"@id":"__imp_CryptCATAdminCalcHashFromFileHandle"}
+{"/rva":494104,"/size":0,"/vaddr":6442945048,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":491120,"/size":0,"/vaddr":6442942064,"@id":"__imp_SetSecurityDescriptorRMControl"}
+{"/rva":490864,"/size":0,"/vaddr":6442941808,"@id":"__imp_StartTraceW"}
+{"/rva":489032,"/size":0,"/vaddr":6442939976,"@id":"__imp_WriteFile"}

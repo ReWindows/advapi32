@@ -1,0 +1,18 @@
+{"/rva":556656,"/size":0,"/vaddr":6443007600,"@id":"??_C@_05LJFBFGIE@?$DMSID?$DN@"}
+{"/rva":556528,"/size":0,"/vaddr":6443007472,"@id":"??_C@_0BB@BLMAOMEM@ldap_first_entry@"}
+{"/rva":549904,"/size":0,"/vaddr":6443000848,"@id":"??_C@_15BCCPBLBP@?$AAT?$AAP@"}
+{"/rva":549652,"/size":0,"/vaddr":6443000596,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT@"}
+{"/rva":508016,"/size":0,"/vaddr":6442958960,"@id":"?OpenValue@@3QBGB"}
+{"/rva":664920,"/size":0,"/vaddr":6443115864,"@id":"CachedMachine"}
+{"/rva":187952,"/size":32,"/vaddr":6442638896,"@id":"CryptDeriveKeyStub"}
+{"/rva":37008,"/size":32,"/vaddr":6442487952,"@id":"GetKernelObjectSecurityStub"}
+{"/rva":125920,"/size":80,"/vaddr":6442576864,"@id":"GetNumberOfEventLogRecords"}
+{"/rva":189008,"/size":0,"/vaddr":6442639952,"@id":"GetPrivateObjectSecurity"}
+{"/rva":189888,"/size":0,"/vaddr":6442640832,"@id":"LsaICLookupSids#1"}
+{"/rva":29408,"/size":0,"/vaddr":6442480352,"@id":"RegQueryValueExA"}
+{"/rva":281408,"/size":368,"/vaddr":6442732352,"@id":"RemoteRegQueryMultipleValuesWrapper"}
+{"/rva":278576,"/size":160,"/vaddr":6442729520,"@id":"RemoteRegQueryValueWrapper"}
+{"/rva":621472,"/size":0,"/vaddr":6443072416,"@id":"SystemFunction008"}
+{"/rva":489640,"/size":0,"/vaddr":6442940584,"@id":"__imp_RegKrnGetTermsrvRegistryExtensionFlags"}
+{"/rva":493000,"/size":0,"/vaddr":6442943944,"@id":"__imp_RtlStringFromGUID"}
+{"/procedure_size":214,"/rva":99276,"/size":214,"/vaddr":6442550220,"@id":"utl::vector<EXT_OBJ_LIST,utl::allocator<EXT_OBJ_LIST> >::_SetCapacity"}

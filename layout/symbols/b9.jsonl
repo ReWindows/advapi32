@@ -1,0 +1,17 @@
+{"/rva":499576,"/size":0,"/vaddr":6442950520,"@id":"??_C@_1BC@PGMOPNLK@?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs@"}
+{"/rva":554848,"/size":0,"/vaddr":6443005792,"@id":"??_C@_1CI@NAOMADND@?$AAH?$AAo?$AAn?$AAo?$AAr?$AAU?$AAs?$AAe?$AAr?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi@"}
+{"/rva":508056,"/size":0,"/vaddr":6442959000,"@id":"??_C@_1DA@MPDMDONG@?$AA_?$AAP?$AAe?$AAr?$AAf?$AA_?$AAL?$AAi?$AAb?$AAr?$AAa?$AAr?$AAy?$AA_?$AAL@"}
+{"/rva":554560,"/size":0,"/vaddr":6443005504,"@id":"??_C@_1DG@NGMFIBIF@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAS?$AAi@"}
+{"/rva":552048,"/size":0,"/vaddr":6443002992,"@id":"??_C@_1HA@NAJDKFGF@?$AAC?$AAE?$AAv?$AAe?$AAn?$AAt?$AAs?$AA?3?$AA?3?$AAR?$AAe?$AAp?$AAo?$AAr?$AAt@"}
+{"/rva":29072,"/size":64,"/vaddr":6442480016,"@id":"AppmgmtInitialize"}
+{"/rva":273136,"/size":48,"/vaddr":6442724080,"@id":"BaseRegFlushKey"}
+{"/rva":187792,"/size":32,"/vaddr":6442638736,"@id":"CredpDecodeCredentialStub"}
+{"/rva":29232,"/size":32,"/vaddr":6442480176,"@id":"CryptImportKeyStub"}
+{"/procedure_size":34,"/rva":410589,"/size":34,"/vaddr":6442861533,"@id":"LsaICLookupSids$filt$0"}
+{"/rva":406048,"/size":84,"/vaddr":6442856992,"@id":"MapSAToRpcSA"}
+{"/procedure_size":34,"/rva":286639,"/size":34,"/vaddr":6442737583,"@id":"QueryServiceLockStatusA$filt$1"}
+{"/rva":277648,"/size":288,"/vaddr":6442728592,"@id":"RemoteRegQueryInfoKeyWrapper"}
+{"/rva":328524,"/size":132,"/vaddr":6442779468,"@id":"RtlStringCbLengthW"}
+{"/rva":41216,"/size":368,"/vaddr":6442492160,"@id":"SaferiCompareTokenLevels"}
+{"/rva":688656,"/size":0,"/vaddr":6443139600,"@id":"__imp_WinVerifyTrust"}
+{"/rva":491912,"/size":0,"/vaddr":6442942856,"@id":"api-ms-win-service-core-l1-1-1_NULL_THUNK_DATA"}

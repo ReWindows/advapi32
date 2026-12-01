@@ -1,0 +1,16 @@
+{"/rva":506420,"/size":0,"/vaddr":6442957364,"@id":"??_C@_15CMNDMIPI@?$AAR?$AAA@"}
+{"/rva":506808,"/size":0,"/vaddr":6442957752,"@id":"??_C@_1BG@BBEBHPNB@?$AAW?$AAL?$AAD?$AAP?$AAS?$AAC?$AAR?$AAI?$AAP?$AAT@"}
+{"/rva":186400,"/size":144,"/vaddr":6442637344,"@id":"CreateServiceWStub"}
+{"/procedure_size":34,"/rva":120528,"/size":34,"/vaddr":6442571472,"@id":"ElfCloseEventLog$filt$0"}
+{"/rva":248960,"/size":176,"/vaddr":6442699904,"@id":"GetEffectiveRightsFromAclW"}
+{"/rva":29584,"/size":124,"/vaddr":6442480528,"@id":"LookupAccountNameW"}
+{"/rva":190112,"/size":16,"/vaddr":6442641056,"@id":"LsaOpenSecretStub"}
+{"/rva":190160,"/size":16,"/vaddr":6442641104,"@id":"LsaRetrievePrivateDataStub"}
+{"/rva":190336,"/size":0,"/vaddr":6442641280,"@id":"MakeAbsoluteSD2"}
+{"/rva":229228,"/size":228,"/vaddr":6442680172,"@id":"__CodeAuthzpEnsureMapped"}
+{"/rva":490728,"/size":0,"/vaddr":6442941672,"@id":"__imp_GetSystemDirectoryW"}
+{"/rva":489712,"/size":0,"/vaddr":6442940656,"@id":"__imp_RegOpenKeyExInternalW"}
+{"/rva":492952,"/size":0,"/vaddr":6442943896,"@id":"__imp_RtlCopySid"}
+{"/rva":115753,"/size":18,"/vaddr":6442566697,"@id":"__imp_load_CryptImportKey"}
+{"/rva":662480,"/size":0,"/vaddr":6443113424,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
+{"/rva":688136,"/size":0,"/vaddr":6443139080,"@id":"CRYPT32_NULL_THUNK_DATA_DLA"}

@@ -1,0 +1,15 @@
+{"/rva":662456,"/size":0,"/vaddr":6443113400,"@id":"?gDebugBreak@@3KA"}
+{"/rva":35264,"/size":0,"/vaddr":6442486208,"@id":"AddAce"}
+{"/rva":608989,"/size":0,"/vaddr":6443059933,"@id":"EventEnabled"}
+{"/rva":125248,"/size":0,"/vaddr":6442576192,"@id":"GetSidLengthRequired"}
+{"/rva":189232,"/size":0,"/vaddr":6442640176,"@id":"GetWindowsAccountDomainSid"}
+{"/rva":189760,"/size":0,"/vaddr":6442640704,"@id":"LsaICLookupNamesWithCreds#1"}
+{"/procedure_size":34,"/rva":204802,"/size":34,"/vaddr":6442655746,"@id":"LsaSetQuotasForAccount$filt$0"}
+{"/procedure_size":204,"/rva":98912,"/size":204,"/vaddr":6442549856,"@id":"MonBuildPerfDataBlock"}
+{"/rva":244388,"/size":192,"/vaddr":6442695332,"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities"}
+{"/rva":365632,"/size":144,"/vaddr":6442816576,"@id":"WmiNotificationRegistrationW"}
+{"/rva":238408,"/size":1176,"/vaddr":6442689352,"@id":"__CodeAuthzIsExecutableFileTypeHelper"}
+{"/rva":624248,"/size":0,"/vaddr":6443075192,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-1"}
+{"/rva":658832,"/size":0,"/vaddr":6443109776,"@id":"__hmod__ext_ms_win32_subsystem_query_l1_1_0_dll"}
+{"/rva":659464,"/size":0,"/vaddr":6443110408,"@id":"g_DefaultCodeLevelUserFlags"}
+{"/rva":649016,"/size":0,"/vaddr":6443099960,"@id":"g_ExtensionCallbacks"}
