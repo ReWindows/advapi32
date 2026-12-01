@@ -1,4 +1,12 @@
-{"/rva":35156,"/size":0,"/vaddr":6442486100,"@id":"AccessCheckByTypeAndAuditAlarmW"}
-{"/rva":41521,"/size":0,"/vaddr":6442492465,"@id":"ConvertStringSDToSDDomainA"}
-{"/rva":5260,"/size":0,"/vaddr":6442456204,"@id":"IsQueryUsersOnEncryptedFilePresent"}
-{"/rva":72736,"/size":0,"/vaddr":6442523680,"@id":"RegQueryValueExW"}
+{"/rva":723320,"/size":0,"/vaddr":6443174264,"@id":"?dwThreadAndLibraryTimeout@@3KA"}
+{"/rva":269808,"/size":0,"/vaddr":6442720752,"@id":"AccessCheckByTypeAndAuditAlarmW"}
+{"/rva":374800,"/size":336,"/vaddr":6442825744,"@id":"ConvertStringSDToSDDomainA"}
+{"/rva":259168,"/size":32,"/vaddr":6442710112,"@id":"CryptEnumProvidersWStub"}
+{"/rva":378144,"/size":92,"/vaddr":6442829088,"@id":"GetBinaryOperandLen"}
+{"/rva":319680,"/size":0,"/vaddr":6442770624,"@id":"GetTrusteeTypeA"}
+{"/procedure_size":34,"/rva":472311,"/size":34,"/vaddr":6442923255,"@id":"LsaCreateTrustedDomainEx$filt$0"}
+{"/rva":461248,"/size":56,"/vaddr":6442912192,"@id":"LsarSetInformationTrustedDomain"}
+{"/rva":174976,"/size":0,"/vaddr":6442625920,"@id":"RegQueryValueExW"}
+{"/procedure_size":147,"/rva":294196,"/size":147,"/vaddr":6442745140,"@id":"ReportInstallStatus"}
+{"/rva":304544,"/size":184,"/vaddr":6442755488,"@id":"SetInformationCodeAuthzLevelW"}
+{"/procedure_size":12,"/rva":473348,"/size":12,"/vaddr":6442924292,"@id":"`WctGetCOMServerInfo'::`1'::dtor$1"}
