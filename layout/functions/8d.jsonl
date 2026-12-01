@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10176,"/size":96,"@id":"OpenBackupEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4696,"/size":16,"@id":"_encoded_null"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362904,"/size":144,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367732,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240052,"/size":524,"@id":"GetPrintableAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385488,"/size":96,"@id":"IsLegalAttributeChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282960,"/size":112,"@id":"LsaProfileDeleted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391072,"/size":240,"@id":"OpenBackupEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26848,"/size":922,"@id":"PerflibciLoadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228160,"/size":32,"@id":"QueryServiceConfig2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245236,"/size":120,"@id":"ServiceIsTrustedByDefault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336560,"/size":32,"@id":"UpdateTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418576,"/size":920,"@id":"WmiMofEnumerateResourcesW"}

@@ -1,0 +1,11 @@
+{"/rva":270640,"/size":32,"/vaddr":6442721584,"@id":"AdjustTokenGroupsStub"}
+{"/rva":315752,"/size":792,"/vaddr":6442766696,"@id":"AipGetFileSignature"}
+{"/rva":449904,"/size":100,"/vaddr":6442900848,"@id":"EnumStateClear"}
+{"/rva":461840,"/size":56,"/vaddr":6442912784,"@id":"LsapCrFreeMemoryValue"}
+{"/rva":250556,"/size":324,"/vaddr":6442701500,"@id":"OpenCombinedClassesRoot"}
+{"/rva":548648,"/size":0,"/vaddr":6442999592,"@id":"__imp_DisablePredefinedHandleTableInternal"}
+{"/rva":552464,"/size":0,"/vaddr":6443003408,"@id":"__imp_EtwRegisterTraceGuidsW"}
+{"/rva":549424,"/size":0,"/vaddr":6443000368,"@id":"__imp_RegEnumValueA"}
+{"/rva":553008,"/size":0,"/vaddr":6443003952,"@id":"__imp_RtlCaptureContext"}
+{"/rva":551712,"/size":0,"/vaddr":6443002656,"@id":"__imp_RtlFreeSid"}
+{"/procedure_size":184,"/rva":469560,"/size":184,"/vaddr":6442920504,"@id":"`CreateProcessWithLogonCommonW'::`1'::fin$0"}

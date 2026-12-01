@@ -1,1 +1,14 @@
-{"/rva":25984,"/size":0,"/vaddr":6442476928,"@id":"ext-ms-win-advapi32-eventlog-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":224048,"/size":216,"/vaddr":6442674992,"@id":"??$Write@U?$_tlgWrapBuffer@U_UNICODE_STRING@@@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapBuffer@U_UNICODE_STRING@@@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z"}
+{"/rva":40420,"/size":120,"/vaddr":6442491364,"@id":"?PerfpUpdateCounterIndices@@YAXPEAXPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@@Z"}
+{"/rva":364528,"/size":20,"/vaddr":6442815472,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
+{"/rva":368072,"/size":208,"/vaddr":6442819016,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
+{"/rva":728816,"/size":0,"/vaddr":6443179760,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
+{"/rva":319216,"/size":0,"/vaddr":6442770160,"@id":"BuildTrusteeWithObjectsAndNameA"}
+{"/rva":301852,"/size":756,"/vaddr":6442752796,"@id":"CodeAuthzpComputeImageHash"}
+{"/rva":384284,"/size":304,"/vaddr":6442835228,"@id":"EncodeAttributeName"}
+{"/rva":463308,"/size":564,"/vaddr":6442914252,"@id":"LsapCrGenerateHMACWithSHA512"}
+{"/rva":425916,"/size":524,"/vaddr":6442876860,"@id":"WmipReceiveNotifications"}
+{"/rva":550664,"/size":0,"/vaddr":6443001608,"@id":"__imp_AdjustTokenPrivileges"}
+{"/rva":548320,"/size":0,"/vaddr":6442999264,"@id":"__imp_DeviceIoControl"}
+{"/rva":553144,"/size":0,"/vaddr":6443004088,"@id":"__imp_RtlFreeAnsiString"}
+{"/rva":551504,"/size":0,"/vaddr":6443002448,"@id":"__imp_memcpy"}
