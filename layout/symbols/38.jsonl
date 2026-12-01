@@ -3,12 +3,12 @@
 {"/rva":636284,"/size":0,"/vaddr":6443087228,"@id":"?g_WFSO_Id@@3KA"}
 {"/rva":194560,"/size":400,"/vaddr":6442645504,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
 {"/rva":95040,"/size":0,"/vaddr":6442545984,"@id":"AdjustTokenPrivileges"}
-{"/rva":389808,"/size":140,"/vaddr":6442840752,"@id":"BaseRegCloseKeyInternal"}
+{"/rva":389840,"/size":140,"/vaddr":6442840784,"@id":"BaseRegCloseKeyInternal"}
 {"/rva":207968,"/size":0,"/vaddr":6442658912,"@id":"I_ScSetServiceBitsA"}
-{"/rva":222928,"/size":111,"/vaddr":6442673872,"@id":"LsaQueryTrustedDomainInfoByName"}
+{"/rva":222944,"/size":111,"/vaddr":6442673888,"@id":"LsaQueryTrustedDomainInfoByName"}
 {"/rva":208912,"/size":16,"/vaddr":6442659856,"@id":"ObjectDeleteAuditAlarmWStub"}
 {"/rva":20556,"/size":620,"/vaddr":6442471500,"@id":"PerflibciLocalEnumerateCounterSetInstances"}
 {"/rva":99152,"/size":16,"/vaddr":6442550096,"@id":"ProcessTraceStub"}
-{"/rva":288248,"/size":88,"/vaddr":6442739192,"@id":"StringCchLengthW"}
-{"/rva":411320,"/size":0,"/vaddr":6442862264,"@id":"__imp_RegQueryValueExW"}
-{"/rva":413128,"/size":0,"/vaddr":6442864072,"@id":"__imp__wcstoui64"}
+{"/rva":288280,"/size":88,"/vaddr":6442739224,"@id":"StringCchLengthW"}
+{"/rva":411328,"/size":0,"/vaddr":6442862272,"@id":"__imp_RegQueryValueExW"}
+{"/rva":413136,"/size":0,"/vaddr":6442864080,"@id":"__imp__wcstoui64"}

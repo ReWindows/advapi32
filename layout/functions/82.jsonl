@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":317264,"/size":128,"@id":"GetNextNoneWhiteSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222108,"/size":28,"@id":"LsaEnumerateTrustedDomainsEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220176,"/size":518,"@id":"LsaSetInformationTrustedDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223392,"/size":542,"@id":"LsaSetTrustedDomainInfoByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317296,"/size":128,"@id":"GetNextNoneWhiteSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222124,"/size":28,"@id":"LsaEnumerateTrustedDomainsEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220192,"/size":518,"@id":"LsaSetInformationTrustedDomain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223408,"/size":542,"@id":"LsaSetTrustedDomainInfoByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137456,"/size":28,"@id":"QueryExtensibleData$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302960,"/size":294,"@id":"QueryServiceLockStatusA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302992,"/size":294,"@id":"QueryServiceLockStatusA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209568,"/size":16,"@id":"RegUnLoadKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134160,"/size":32,"@id":"__imp_load_CredWriteA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131168,"/size":32,"@id":"__imp_load_CryptGetProvParam"}

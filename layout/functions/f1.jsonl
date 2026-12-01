@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":206048,"/size":16,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206064,"/size":16,"@id":"AuditQuerySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124616,"/size":1796,"@id":"EtwpLogVideoAdaptersInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262944,"/size":16,"@id":"GetTrusteeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262976,"/size":16,"@id":"GetTrusteeNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63872,"/size":932,"@id":"InitializeSidLookupTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215616,"/size":28,"@id":"LsaEnumerateAccounts$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215632,"/size":28,"@id":"LsaEnumerateAccounts$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58476,"/size":292,"@id":"LsaQueryInformationPolicy#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106672,"/size":604,"@id":"PerfRegCloseKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292624,"/size":144,"@id":"RegCreateKeyTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292656,"/size":144,"@id":"RegCreateKeyTransactedA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25260,"/size":68,"@id":"StringCbCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350128,"/size":156,"@id":"WPP_SF_Sq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350160,"/size":156,"@id":"WPP_SF_Sq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133104,"/size":32,"@id":"__imp_load_CertVerifyCertificateChainPolicy"}

@@ -2,12 +2,12 @@
 {"/rva":520580,"/size":0,"/vaddr":6442971524,"@id":"??_C@_15EKKGGDNK@?$AAK?$AAR?$AA?$AA@"}
 {"/rva":534604,"/size":0,"/vaddr":6442985548,"@id":"??_C@_15OIDPIEAL@?$AAT?$AAB?$AA?$AA@"}
 {"/rva":528592,"/size":0,"/vaddr":6442979536,"@id":"??_C@_1M@DDEDBBPN@?$AAP?$AAa?$AAt?$AAh?$AAs?$AA?$AA@"}
-{"/rva":255960,"/size":256,"/vaddr":6442706904,"@id":"CodeAuthzPol_SetInfoRegistry_MachineDword"}
-{"/rva":206992,"/size":0,"/vaddr":6442657936,"@id":"CredIsProtectedW"}
+{"/rva":255976,"/size":256,"/vaddr":6442706920,"@id":"CodeAuthzPol_SetInfoRegistry_MachineDword"}
+{"/rva":207008,"/size":0,"/vaddr":6442657952,"@id":"CredIsProtectedW"}
 {"/rva":106656,"/size":0,"/vaddr":6442557600,"@id":"DestroyPrivateObjectSecurity"}
 {"/rva":65136,"/size":320,"/vaddr":6442516080,"@id":"FContainCallBackAce"}
-{"/rva":216528,"/size":85,"/vaddr":6442667472,"@id":"LsaGetQuotasForAccount"}
+{"/rva":216544,"/size":85,"/vaddr":6442667488,"@id":"LsaGetQuotasForAccount"}
 {"/rva":120128,"/size":0,"/vaddr":6442571072,"@id":"RegDeleteTreeW"}
 {"/rva":667760,"/size":0,"/vaddr":6443118704,"@id":"__imp_CryptSetProviderExA"}
-{"/rva":411152,"/size":0,"/vaddr":6442862096,"@id":"__imp_RegLoadKeyA"}
-{"/rva":411224,"/size":0,"/vaddr":6442862168,"@id":"__imp_RegQueryInfoKeyA"}
+{"/rva":411160,"/size":0,"/vaddr":6442862104,"@id":"__imp_RegLoadKeyA"}
+{"/rva":411232,"/size":0,"/vaddr":6442862176,"@id":"__imp_RegQueryInfoKeyA"}

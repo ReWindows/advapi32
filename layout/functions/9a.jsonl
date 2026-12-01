@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204992,"/size":176,"@id":"AccessCheckByTypeAndAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307104,"/size":272,"@id":"ConvertStringSDToSDDomainA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280264,"/size":168,"@id":"EtwpGetCurrentMediaProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316796,"/size":84,"@id":"GetBinaryOperandLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262960,"/size":20,"@id":"GetTrusteeTypeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221761,"/size":28,"@id":"LsaCreateTrustedDomainEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205008,"/size":176,"@id":"AccessCheckByTypeAndAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307136,"/size":272,"@id":"ConvertStringSDToSDDomainA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280296,"/size":168,"@id":"EtwpGetCurrentMediaProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316828,"/size":84,"@id":"GetBinaryOperandLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262992,"/size":20,"@id":"GetTrusteeTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221777,"/size":28,"@id":"LsaCreateTrustedDomainEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90960,"/size":16,"@id":"RegQueryValueExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227244,"/size":132,"@id":"ReportInstallStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227260,"/size":132,"@id":"ReportInstallStatus"}

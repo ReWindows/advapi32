@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":382204,"/size":1316,"@id":"?WctGetThreadWaitChain@@YAKPEAU_WCT_ENTRY@@KKPEAKPEAU_WAITCHAIN_NODE_INFO@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383932,"/size":200,"@id":"?WctInitClient@@YAKKKPEAU_WCT_CLIENT_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290480,"/size":64,"@id":"BaseRegSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382252,"/size":1316,"@id":"?WctGetThreadWaitChain@@YAKPEAU_WCT_ENTRY@@KKPEAKPEAU_WAITCHAIN_NODE_INFO@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383980,"/size":200,"@id":"?WctInitClient@@YAKKKPEAU_WCT_CLIENT_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290512,"/size":64,"@id":"BaseRegSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96784,"/size":16,"@id":"CryptDestroyKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343588,"/size":528,"@id":"PerfpFindError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373068,"/size":116,"@id":"WmipRunEventPump"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343620,"/size":528,"@id":"PerfpFindError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373116,"/size":116,"@id":"WmipRunEventPump"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133520,"/size":32,"@id":"__imp_load_BCryptCreateHash"}

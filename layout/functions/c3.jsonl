@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":260000,"/size":128,"@id":"GetAuditedPermissionsFromAclA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223194,"/size":28,"@id":"LsaSetDomainInformationPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223934,"/size":28,"@id":"LsaSetTrustedDomainInfoByName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260016,"/size":128,"@id":"GetAuditedPermissionsFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223210,"/size":28,"@id":"LsaSetDomainInformationPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223950,"/size":28,"@id":"LsaSetTrustedDomainInfoByName$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138161,"/size":28,"@id":"NotifyBootConfigStatus$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209392,"/size":16,"@id":"RegLoadAppKeyA"}

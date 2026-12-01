@@ -4,9 +4,9 @@
 {"/rva":83924,"/size":332,"/vaddr":6442534868,"@id":"CodeAuthzpImmediateReloadCacheTables"}
 {"/rva":94944,"/size":16,"/vaddr":6442545888,"@id":"CryptDestroyHashStub"}
 {"/rva":207920,"/size":0,"/vaddr":6442658864,"@id":"GetServiceDisplayNameW"}
-{"/rva":304572,"/size":1140,"/vaddr":6442755516,"@id":"SddlpGetRootDomainSid"}
-{"/rva":603336,"/size":0,"/vaddr":6443054280,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
-{"/rva":411272,"/size":0,"/vaddr":6442862216,"@id":"__imp_RegCreateKeyExA"}
+{"/rva":304604,"/size":1140,"/vaddr":6442755548,"@id":"SddlpGetRootDomainSid"}
+{"/rva":603352,"/size":0,"/vaddr":6443054296,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
+{"/rva":411280,"/size":0,"/vaddr":6442862224,"@id":"__imp_RegCreateKeyExA"}
 {"/rva":130784,"/size":32,"/vaddr":6442581728,"@id":"__imp_load_CryptDuplicateHash"}
 {"/rva":131904,"/size":32,"/vaddr":6442582848,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}
 {"/rva":642680,"/size":0,"/vaddr":6443093624,"@id":"fWaitSddlLookup"}
