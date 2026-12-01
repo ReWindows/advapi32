@@ -1,1 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12492,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260812,"/size":224,"@id":"?ConvertStringWToStringA@@YAKPEAGPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215364,"/size":44,"@id":"?DebugLevelOn@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366608,"/size":616,"@id":"?WctGetCOMInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_SYSTEM_PROCESS_INFORMATION@@KPEAU_WAITCHAIN_NODE_INFO@@PEAK3PEAU_WCT_LOCK_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378728,"/size":516,"@id":"BaseRegSaveKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330304,"/size":216,"@id":"GetPerfDllFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189392,"/size":16,"@id":"ImpersonateNamedPipeClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122208,"/size":48,"@id":"LsaLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126698,"/size":22,"@id":"OpenTraceW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101600,"/size":16,"@id":"RegDeleteValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346640,"/size":592,"@id":"WmiFileHandleToInstanceNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131472,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128240,"/size":32,"@id":"__imp_load_BCryptEncrypt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125312,"/size":32,"@id":"__imp_load_CryptReleaseContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127632,"/size":32,"@id":"__imp_load_GetUserNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126912,"/size":32,"@id":"__imp_load_WTHelperProvDataFromStateData"}

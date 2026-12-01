@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":265536,"/size":48,"@id":"BaseRegGetVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101648,"/size":16,"@id":"CreateWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198132,"/size":28,"@id":"LsaInvokeTrustScanner$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275792,"/size":64,"@id":"RegDeleteKeyTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191024,"/size":16,"@id":"SetAclInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186080,"/size":160,"@id":"UsePinForEncryptedFilesW"}
