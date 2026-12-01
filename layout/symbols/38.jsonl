@@ -1,14 +1,2 @@
-{"/rva":481080,"/size":0,"/vaddr":6442932024,"@id":"??_C@_0BH@NLHAJFDG@MsiConfigureProductExW?$AA@"}
-{"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"??_C@_1BC@PNGPGJJC@?$AAs?$AAe?$AAc?$AAl?$AAo?$AAg?$AAo?$AAn?$AA?$AA@"}
-{"/rva":636444,"/size":0,"/vaddr":6443087388,"@id":"?g_WFSO_Id@@3KA"}
-{"/rva":279680,"/size":400,"/vaddr":6442730624,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
-{"/rva":100016,"/size":0,"/vaddr":6442550960,"@id":"AdjustTokenPrivileges"}
-{"/rva":377576,"/size":140,"/vaddr":6442828520,"@id":"BaseRegCloseKeyInternal"}
-{"/rva":189312,"/size":0,"/vaddr":6442640256,"@id":"I_ScSetServiceBitsA"}
-{"/rva":204560,"/size":123,"/vaddr":6442655504,"@id":"LsaQueryTrustedDomainInfoByName"}
-{"/rva":190272,"/size":16,"/vaddr":6442641216,"@id":"ObjectDeleteAuditAlarmWStub"}
-{"/rva":85840,"/size":960,"/vaddr":6442536784,"@id":"PerflibciLocalEnumerateCounterSetInstances"}
-{"/rva":101632,"/size":16,"/vaddr":6442552576,"@id":"ProcessTraceStub"}
-{"/procedure_size":43,"/rva":13664,"/size":43,"/vaddr":6442464608,"@id":"StringCchLengthW"}
-{"/rva":473424,"/size":0,"/vaddr":6442924368,"@id":"__imp_RegQueryValueExW"}
-{"/rva":475160,"/size":0,"/vaddr":6442926104,"@id":"__imp__wcstoui64"}
+{"/rva":29188,"/size":0,"/vaddr":6442480132,"@id":"AdjustTokenPrivileges"}
+{"/rva":45855,"/size":0,"/vaddr":6442496799,"@id":"I_ScSetServiceBitsA"}

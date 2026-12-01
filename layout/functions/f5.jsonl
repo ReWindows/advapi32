@@ -1,13 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111780,"/size":72,"@id":"ElfRevertThreadPrivilege"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304236,"/size":56,"@id":"GetDigitFromChar2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284496,"/size":192,"@id":"LookupPrivilegeValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189584,"/size":16,"@id":"LsaEnumerateAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391576,"/size":164,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190432,"/size":16,"@id":"OpenServiceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394272,"/size":64,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29440,"/size":384,"@id":"PerflibciInsertRedBlackNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273264,"/size":432,"@id":"RegSaveKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231648,"/size":416,"@id":"SaferpSetSingleIdentificationZone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121028,"/size":220,"@id":"SddlpAnsiStringToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191040,"/size":16,"@id":"SetSecurityAccessMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193424,"/size":80,"@id":"SystemFunction017"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9488,"/size":16,"@id":"OpenEncryptedFileRawW#1"}

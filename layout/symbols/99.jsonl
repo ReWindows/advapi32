@@ -1,13 +1,3 @@
-{"/rva":643112,"/size":0,"/vaddr":6443094056,"@id":"?pfnLoadStringW@@3P6AHPEAUHINSTANCE__@@IPEAGH@ZEA"}
-{"/rva":641872,"/size":0,"/vaddr":6443092816,"@id":"?pfnPeekMessageW@@3P6AHPEAUtagMSG@@PEAUHWND__@@III@ZEA"}
-{"/rva":114240,"/size":16,"/vaddr":6442565184,"@id":"AddAceStub"}
-{"/rva":187328,"/size":0,"/vaddr":6442638272,"@id":"AuditEnumeratePerUserPolicy"}
-{"/rva":483840,"/size":0,"/vaddr":6442934784,"@id":"DisablePerformanceCounters"}
-{"/rva":189088,"/size":0,"/vaddr":6442640032,"@id":"EnumDependentServicesW"}
-{"/rva":189280,"/size":16,"/vaddr":6442640224,"@id":"GetServiceKeyNameWStub"}
-{"/rva":393884,"/size":64,"/vaddr":6442844828,"@id":"LsarCreateTrustedDomainEx3"}
-{"/rva":115248,"/size":112,"/vaddr":6442566192,"@id":"MakeAbsoluteSDStub"}
-{"/procedure_size":43,"/rva":132424,"/size":43,"/vaddr":6442583368,"@id":"OpenExtObjectLibrary$filt$0"}
-{"/rva":472568,"/size":0,"/vaddr":6442923512,"@id":"__imp_RegDeleteKeyExInternalW"}
-{"/rva":475928,"/size":0,"/vaddr":6442926872,"@id":"__imp_RtlInitAnsiStringEx"}
-{"/rva":472400,"/size":0,"/vaddr":6442923344,"@id":"__imp_SetErrorMode"}
+{"/rva":29766,"/size":0,"/vaddr":6442480710,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":5760,"/size":80,"/vaddr":6442456704,"@id":"BackupEventLogA_Forwarder"}
+{"/rva":40891,"/size":0,"/vaddr":6442491835,"@id":"EnumDependentServicesW"}
