@@ -2,7 +2,7 @@
 {"/rva":564152,"/size":0,"/vaddr":6443015096,"@id":"??_C@_0L@CFAHGMDF@SamConnect@"}
 {"/rva":567448,"/size":0,"/vaddr":6443018392,"@id":"??_C@_1BC@FEHIIEEO@?$AAI?$AAt?$AAe?$AAm?$AAS?$AAi?$AAz?$AAe@"}
 {"/rva":575048,"/size":0,"/vaddr":6443025992,"@id":"??_C@_1BG@GLFHKKME@?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@"}
-{"/rva":517272,"/size":0,"/vaddr":6442968216,"@id":"??_C@_1BK@LDJKOBFI@?$AAW?$AAL?$AAD?$AAP?$AAC?$AAO?$AAN?$AAF?$AAI?$AAG?$AAC?$AAI@"}
+{"/rva":517304,"/size":0,"/vaddr":6442968248,"@id":"??_C@_1BK@LDJKOBFI@?$AAW?$AAL?$AAD?$AAP?$AAC?$AAO?$AAN?$AAF?$AAI?$AAG?$AAC?$AAI@"}
 {"/rva":573920,"/size":0,"/vaddr":6443024864,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":510528,"/size":0,"/vaddr":6442961472,"@id":"??_C@_1O@NKAIMMPD@?$AA_?$AAT?$AAo?$AAt?$AAa?$AAl@"}
 {"/rva":193504,"/size":0,"/vaddr":6442644448,"@id":"AuditEnumerateCategories"}
@@ -11,8 +11,8 @@
 {"/rva":302436,"/size":1020,"/vaddr":6442753380,"@id":"LookupAccountSidInternal"}
 {"/rva":203808,"/size":222,"/vaddr":6442654752,"@id":"LsaCreateAccount"}
 {"/rva":631150,"/size":0,"/vaddr":6443082094,"@id":"PerfStartProviderEx"}
-{"/rva":15132,"/size":300,"/vaddr":6442466076,"@id":"PerflibciLocalEnumerateCounterSet"}
-{"/procedure_size":215,"/rva":14160,"/size":215,"/vaddr":6442465104,"@id":"PerfpAllocateAndEnumerateKernelInstances"}
+{"/rva":15420,"/size":308,"/vaddr":6442466364,"@id":"PerflibciLocalEnumerateCounterSet"}
+{"/procedure_size":215,"/rva":14448,"/size":215,"/vaddr":6442465392,"@id":"PerfpAllocateAndEnumerateKernelInstances"}
 {"/procedure_size":34,"/rva":297679,"/size":34,"/vaddr":6442748623,"@id":"QueryServiceLockStatusW$filt$1"}
 {"/rva":198448,"/size":32,"/vaddr":6442649392,"@id":"RegSaveKeyExWStub"}
 {"/rva":675376,"/size":0,"/vaddr":6443126320,"@id":"__hmod__api_ms_win_security_provider_l1_1_0_dll"}

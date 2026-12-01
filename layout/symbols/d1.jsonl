@@ -9,7 +9,7 @@
 {"/rva":115264,"/size":804,"/vaddr":6442566208,"@id":"GetCurrentHwProfileW"}
 {"/rva":62720,"/size":1104,"/vaddr":6442513664,"@id":"LocalConvertStringSDToSD_Rev1"}
 {"/procedure_size":34,"/rva":127120,"/size":34,"/vaddr":6442578064,"@id":"LsaClose$filt$0"}
-{"/rva":14592,"/size":248,"/vaddr":6442465536,"@id":"PerfQueryCounterSetRegistrationInfo"}
+{"/rva":14880,"/size":248,"/vaddr":6442465824,"@id":"PerfQueryCounterSetRegistrationInfo"}
 {"/rva":44192,"/size":32,"/vaddr":6442495136,"@id":"RegGetValueWStub"}
 {"/rva":235712,"/size":216,"/vaddr":6442686656,"@id":"__CodeAuthzpOpenIdentifierKey"}
 {"/rva":502040,"/size":0,"/vaddr":6442952984,"@id":"__imp_AuditFree"}

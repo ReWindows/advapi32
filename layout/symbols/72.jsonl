@@ -2,7 +2,7 @@
 {"/rva":79504,"/size":0,"/vaddr":6442530448,"@id":"IdentifyCodeAuthzLevelW"}
 {"/rva":43904,"/size":0,"/vaddr":6442494848,"@id":"MIDL_user_allocate"}
 {"/rva":200064,"/size":608,"/vaddr":6442651008,"@id":"MSChapSrvInitializeChangePasswordFunctions"}
-{"/rva":14384,"/size":208,"/vaddr":6442465328,"@id":"PerfEnumerateCounterSet"}
+{"/rva":14672,"/size":208,"/vaddr":6442465616,"@id":"PerfEnumerateCounterSet"}
 {"/procedure_size":15,"/rva":365520,"/size":15,"/vaddr":6442816464,"@id":"PerflibFreeMemory"}
 {"/rva":428444,"/size":56,"/vaddr":6442879388,"@id":"Wow64pNtCreateKeyInternal"}
 {"/rva":502328,"/size":0,"/vaddr":6442953272,"@id":"__imp_AddAce"}
