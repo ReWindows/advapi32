@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":345484,"/size":380,"@id":"?ConvertTrusteeWToTrusteeA@@YAKPEAU_TRUSTEE_W@@PEAPEAU_TRUSTEE_A@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271680,"/size":112,"@id":"AddUsersToEncryptedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139552,"/size":304,"@id":"CodeAuthzpSidInSidAndAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457836,"/size":12,"@id":"Feature_2276433208__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236768,"/size":112,"@id":"LsaIsUserArsoAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139856,"/size":53,"@id":"PerflibCompareResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171976,"/size":96,"@id":"PerflibiIsEqualCounter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97680,"/size":603,"@id":"SaferpQueryFilenameFromHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8112,"/size":96,"@id":"AddUsersToEncryptedFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7710,"/size":18,"@id":"__imp_load_SaferiIsExecutableFileType"}

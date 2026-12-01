@@ -1,13 +1,1 @@
-{"@id":"?AppmgmtGetUserSid@@YAPEAXPEAX@Z","symbol_ids":["?AppmgmtGetUserSid@@YAPEAXPEAX@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"AuditLookupCategoryIdFromCategoryGuid","symbol_ids":["AuditLookupCategoryIdFromCategoryGuid"]}
-{"@id":"CommandLineFromMsiDescriptor","symbol_ids":["CommandLineFromMsiDescriptor"]}
-{"@id":"CryptEnumProvidersA","symbol_ids":["CryptEnumProvidersA","CryptEnumProvidersAStub"]}
-{"@id":"EnumStateDestroy","symbol_ids":["EnumStateDestroy"]}
-{"@id":"GetDigitFromChar","symbol_ids":["GetDigitFromChar"]}
-{"@id":"GetOverlappedAccessResults","symbol_ids":["GetOverlappedAccessResults"]}
-{"@id":"LsaLookupPrivilegeValue","symbol_ids":["LsaLookupPrivilegeValue"]}
-{"@id":"ProcessTrace","symbol_ids":["ProcessTrace","ProcessTraceStub"]}
-{"@id":"SaferpCompareKeyStamp","symbol_ids":["SaferpCompareKeyStamp"]}
-{"@id":"SetServiceBits","symbol_ids":["SetServiceBits"]}
-{"@id":"wil_details_RecordCachedUsage","symbol_ids":["wil_details_RecordCachedUsage"]}
+{"@id":"CommandLineFromMsiDescriptor","symbol_ids":["CommandLineFromMsiDescriptor","CommandLineFromMsiDescriptor_Forwarder"]}

@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":304436,"/size":384,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1052660027@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373864,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375508,"/size":148,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89072,"/size":200,"@id":"CodeAuthzCloseLevelHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172432,"/size":44,"@id":"CodeAuthzInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129576,"/size":264,"@id":"LocalGetStringForSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290736,"/size":176,"@id":"LsaSetLocalSystemAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291572,"/size":96,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252672,"/size":20,"@id":"QueryServiceConfig2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378144,"/size":96,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6439,"/size":18,"@id":"__imp_load_OpenEventLogW"}

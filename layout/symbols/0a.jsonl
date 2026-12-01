@@ -1,13 +1,4 @@
-{"/rva":570248,"/size":0,"/vaddr":6443021192,"@id":"??_C@_0CD@GMHHCECA@MsiProvideComponentFromDescripto@"}
-{"/rva":569728,"/size":0,"/vaddr":6443020672,"@id":"??_C@_1CK@GKLPGIJI@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf@"}
-{"/rva":303844,"/size":76,"/vaddr":6442754788,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
-{"/rva":664033,"/size":0,"/vaddr":6443114977,"@id":"CreateTraceInstanceId"}
-{"/rva":277200,"/size":32,"/vaddr":6442728144,"@id":"CredProtectWStub"}
-{"/rva":236464,"/size":0,"/vaddr":6442687408,"@id":"GetKernelObjectSecurity"}
-{"/rva":356560,"/size":160,"/vaddr":6442807504,"@id":"GetServiceDisplayNameA"}
-{"/procedure_size":84,"/rva":466409,"/size":84,"/vaddr":6442917353,"@id":"ItCliUnregisterIdleTask$filt$0"}
-{"/rva":546960,"/size":0,"/vaddr":6442997904,"@id":"__imp_AddAccessAllowedObjectAce"}
-{"/rva":745792,"/size":0,"/vaddr":6443196736,"@id":"__imp_CryptSetProviderExW"}
-{"/rva":545312,"/size":0,"/vaddr":6442996256,"@id":"__imp_GetStagedPackagePathByFullName"}
-{"/rva":549456,"/size":0,"/vaddr":6443000400,"@id":"__imp_RtlDestroyQueryDebugBuffer"}
-{"/rva":547608,"/size":0,"/vaddr":6442998552,"@id":"__imp_SetServiceObjectSecurity"}
+{"/rva":22888,"/size":0,"/vaddr":6442473832,"@id":"??_C@_1DO@NHCCDHAM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa?$AAp@"}
+{"/rva":51998,"/size":0,"/vaddr":6442502942,"@id":"GetKernelObjectSecurity"}
+{"/rva":53113,"/size":0,"/vaddr":6442504057,"@id":"GetServiceDisplayNameA"}
+{"/procedure_size":18,"/rva":12700,"/size":18,"/vaddr":6442463644,"@id":"__DllMainCRTStartup$filt$0"}

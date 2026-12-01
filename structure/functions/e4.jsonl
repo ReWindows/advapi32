@@ -1,12 +1,2 @@
-{"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
-{"@id":"?WctInitPackage@@YAHXZ","symbol_ids":["?WctInitPackage@@YAHXZ"]}
-{"@id":"CredpConvertCredential","symbol_ids":["CredpConvertCredential","CredpConvertCredentialStub"]}
-{"@id":"CredpDecodeCredential","symbol_ids":["CredpDecodeCredential","CredpDecodeCredentialStub"]}
-{"@id":"DecryptFileW","symbol_ids":["DecryptFileW"]}
-{"@id":"LocalConvertStringSidToSid","symbol_ids":["LocalConvertStringSidToSid"]}
-{"@id":"LsaGetAppliedCAPIDs","symbol_ids":["LsaGetAppliedCAPIDs"]}
-{"@id":"LsaQueryForestTrustInformation","symbol_ids":["LsaQueryForestTrustInformation"]}
-{"@id":"McTemplateU0zq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0zq_EtwEventWriteTransfer"]}
-{"@id":"OpenEventLogW_Client","symbol_ids":["OpenEventLogW_Client"]}
-{"@id":"RtlStringCbCatW","symbol_ids":["RtlStringCbCatW"]}
-{"@id":"wil_details_GetNtDllProcedureAddress","symbol_ids":["wil_details_GetNtDllProcedureAddress"]}
+{"@id":"DecryptFileW","symbol_ids":["DecryptFileW","DecryptFileW_Forwarder"]}
+{"@id":"__imp_load_BackupEventLogW","symbol_ids":["__imp_load_BackupEventLogW"]}
