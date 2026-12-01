@@ -9,5 +9,6 @@
 {"@id":"IsBaseRegGetVersionPresent","symbol_ids":["IsBaseRegGetVersionPresent","IsPerfRegCloseKeyPresent"]}
 {"@id":"LsaOpenPolicySce","symbol_ids":["LsaOpenPolicySce"]}
 {"@id":"LsaRemovePrivilegesFromAccount$filt$0","symbol_ids":["LsaRemovePrivilegesFromAccount$filt$0"]}
+{"@id":"LsaStorePrivateData#1","symbol_ids":["LsaStorePrivateData"]}
 {"@id":"OperationStart","symbol_ids":["OperationStart"]}
 {"@id":"PerflibCreateSD$filt$0","symbol_ids":["PerflibCreateSD$filt$0"]}

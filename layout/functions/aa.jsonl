@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104928,"/size":16,"@id":"CryptDecrypt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27592,"/size":252,"@id":"GetCurrentUserSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118736,"/size":16,"@id":"GetSecurityDescriptorSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198912,"/size":16,"@id":"IsValidAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":125,"@id":"LsaQueryForestTrustInformation2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130656,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198944,"/size":16,"@id":"IsValidAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214240,"/size":125,"@id":"LsaQueryForestTrustInformation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130744,"/size":12,"@id":"memcpy"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291856,"/size":64,"@id":"BaseRegOpenKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197968,"/size":16,"@id":"CredReadByTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335478,"/size":28,"@id":"ElfOpenBackupEventLogA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131072,"/size":28,"@id":"LsaOpenPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210065,"/size":28,"@id":"LsaOpenTrustedDomain$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200000,"/size":16,"@id":"QuerySecurityAccessMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291792,"/size":64,"@id":"BaseRegOpenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198000,"/size":16,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335414,"/size":28,"@id":"ElfOpenBackupEventLogA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131152,"/size":28,"@id":"LsaOpenPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210001,"/size":28,"@id":"LsaOpenTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199936,"/size":16,"@id":"QuerySecurityAccessMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105392,"/size":16,"@id":"RegisterServiceCtrlHandlerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370340,"/size":196,"@id":"WmipGetLanguageList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128864,"/size":128,"@id":"__tailMerge_api_ms_win_security_credentials_l2_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370276,"/size":196,"@id":"WmipGetLanguageList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128928,"/size":128,"@id":"__tailMerge_api_ms_win_security_credentials_l2_1_0_dll"}
