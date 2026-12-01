@@ -1,5 +1,10 @@
-{"/rva":66927,"/size":0,"/vaddr":6442517871,"@id":"LsaQuerySecret"}
-{"/rva":68350,"/size":0,"/vaddr":6442519294,"@id":"MIDL_user_free_Ext"}
-{"/rva":81240,"/size":0,"/vaddr":6442532184,"@id":"SetKernelObjectSecurity"}
-{"/rva":98624,"/size":0,"/vaddr":6442549568,"@id":"__imp_SaferiSearchMatchingHashRules"}
-{"/rva":17843,"/size":141,"/vaddr":6442468787,"@id":"__imp_load_GetOldestEventLogRecord"}
+{"/rva":523016,"/size":0,"/vaddr":6442973960,"@id":"??_C@_1BK@BLJAOBC@?$AAp?$AAe?$AAr?$AAf?$AAh?$AA0?$AA1?$AA6?$AA?4?$AAd?$AAa?$AAt@"}
+{"/rva":178640,"/size":16,"/vaddr":6442629584,"@id":"I_ScSetServiceBitsAStub"}
+{"/rva":178944,"/size":0,"/vaddr":6442629888,"@id":"LsaICLookupNames#1"}
+{"/rva":381076,"/size":156,"/vaddr":6442832020,"@id":"LsaQuerySecret"}
+{"/rva":578868,"/size":0,"/vaddr":6443029812,"@id":"MD5Update"}
+{"/rva":87040,"/size":0,"/vaddr":6442537984,"@id":"MIDL_user_free_Ext"}
+{"/rva":180256,"/size":16,"/vaddr":6442631200,"@id":"RegQueryMultipleValuesAStub"}
+{"/rva":109616,"/size":0,"/vaddr":6442560560,"@id":"SetKernelObjectSecurity"}
+{"/rva":652264,"/size":0,"/vaddr":6443103208,"@id":"__imp_GetSecurityInfo"}
+{"/rva":459416,"/size":0,"/vaddr":6442910360,"@id":"__imp_RtlImageNtHeader"}

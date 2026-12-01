@@ -1,3 +1,13 @@
-{"/rva":19248,"/size":0,"/vaddr":6442470192,"@id":"IsSaferGetPolicyInformationPresent"}
-{"/rva":21152,"/size":0,"/vaddr":6442472096,"@id":"__imp_SetLastError"}
-{"/rva":18605,"/size":139,"/vaddr":6442469549,"@id":"__imp_load_RegisterIdleTask"}
+{"/rva":513284,"/size":0,"/vaddr":6442964228,"@id":"??_C@_13PNBDBPLL@?$AAA@"}
+{"/rva":366612,"/size":64,"/vaddr":6442817556,"@id":"?WctIsWow64@@YAHPEAX@Z"}
+{"/rva":225820,"/size":1052,"/vaddr":6442676764,"@id":"CodeAuthzPol_SetInfoDual_HonorUserIdentities"}
+{"/rva":74976,"/size":0,"/vaddr":6442525920,"@id":"ComputeAccessTokenFromCodeAuthzLevel"}
+{"/rva":85968,"/size":16,"/vaddr":6442536912,"@id":"CryptExportKeyStub"}
+{"/rva":234864,"/size":32,"/vaddr":6442685808,"@id":"GetTrusteeFormW"}
+{"/rva":354040,"/size":176,"/vaddr":6442804984,"@id":"GuidToWString"}
+{"/rva":522544,"/size":0,"/vaddr":6442973488,"@id":"PERFLIB_INCORRECT_INSTANCE_LENGTH"}
+{"/rva":98116,"/size":316,"/vaddr":6442549060,"@id":"WmipOpenWmiDevice"}
+{"/rva":588744,"/size":0,"/vaddr":6443039688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-perfcounters-l1-1-0"}
+{"/rva":651600,"/size":0,"/vaddr":6443102544,"@id":"__imp_CryptGetProvParam"}
+{"/rva":458664,"/size":0,"/vaddr":6442909608,"@id":"__imp_QueryLocalUserServiceName"}
+{"/rva":456176,"/size":0,"/vaddr":6442907120,"@id":"__imp_SetLastError"}
