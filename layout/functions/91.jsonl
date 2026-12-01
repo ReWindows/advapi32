@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":368288,"/size":128,"@id":"Advapi32WilDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443168,"/size":224,"@id":"CloseThreadWaitChainSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318656,"/size":672,"@id":"LookupSecurityDescriptorPartsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266833,"/size":19,"@id":"__imp_load_BCryptDecrypt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265694,"/size":18,"@id":"__imp_load_CredpConvertOneCredentialSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266235,"/size":18,"@id":"__imp_load_GetExplicitEntriesFromAclW"}
