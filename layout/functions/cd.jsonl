@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":418740,"/size":312,"@id":"?WctGetComServerActivationInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@PEAU_WAITCHAIN_NODE_INFO@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363408,"/size":704,"@id":"AddConditionalAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198192,"/size":480,"@id":"EnumerateTraceGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370416,"/size":80,"@id":"IsValueSizeFixed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361120,"/size":220,"@id":"LogonSecondaryUserIntoSessionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455471,"/size":34,"@id":"LsaClearAuditLog$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445748,"/size":44,"@id":"LsapCloseCapRpcBindingHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65632,"/size":323,"@id":"PerflibciBuildPerfCounterBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412612,"/size":360,"@id":"WmipGetDevInstInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265178,"/size":18,"@id":"__imp_load_CredEncryptAndMarshalBinaryBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264445,"/size":18,"@id":"__imp_load_CredMarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7746,"/size":18,"@id":"__imp_load_SaferCreateLevel"}

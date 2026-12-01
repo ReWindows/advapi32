@@ -1,11 +1,1 @@
-{"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z","symbol_ids":["??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"]}
-{"@id":"AddAccessDeniedAceEx","symbol_ids":["AddAccessDeniedAceEx","AddAccessDeniedAceExStub"]}
-{"@id":"BaseRegTranslateToUserClassKey","symbol_ids":["BaseRegTranslateToUserClassKey"]}
-{"@id":"CloseEventLog_Client","symbol_ids":["CloseEventLog_Client"]}
-{"@id":"CodeAuthzpOpenPolicyRootKey","symbol_ids":["CodeAuthzpOpenPolicyRootKey"]}
-{"@id":"ControlTraceW","symbol_ids":["ControlTraceW","ControlTraceWStub"]}
-{"@id":"GetCurrentHwProfileA","symbol_ids":["GetCurrentHwProfileA"]}
-{"@id":"ITRPC_HANDLE_bind","symbol_ids":["ITRPC_HANDLE_bind"]}
-{"@id":"LsaIsUserArsoEnabled$filt$0","symbol_ids":["LsaIsUserArsoEnabled$filt$0"]}
-{"@id":"WPP_SF_SD","symbol_ids":["WPP_SF_SD","WPP_SF_Sd"]}
-{"@id":"WmiFreeBuffer","symbol_ids":["WmiFreeBuffer"]}
+{"@id":"GetCurrentHwProfileA","symbol_ids":["GetCurrentHwProfileA","GetCurrentHwProfileA_Forwarder"]}

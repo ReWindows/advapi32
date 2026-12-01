@@ -1,9 +1,1 @@
-{"@id":"??4?$unique_ptr@U_SYSTEM_PROCESS_INFORMATION@@U?$generic_delete@U_SYSTEM_PROCESS_INFORMATION@@Uoperator_delete_deallocate@tlx@@@tlx@@@utl@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_ptr@U_SYSTEM_PROCESS_INFORMATION@@U?$generic_delete@U_SYSTEM_PROCESS_INFORMATION@@Uoperator_delete_deallocate@tlx@@@tlx@@@utl@@QEAAAEAV01@$$QEAV01@@Z"]}
-{"@id":"AuditLookupSubCategoryNameW","symbol_ids":["AuditLookupSubCategoryNameW","AuditLookupSubCategoryNameWStub"]}
-{"@id":"CodeAuthzPol_GetInfoCached_LevelListRaw","symbol_ids":["CodeAuthzPol_GetInfoCached_LevelListRaw"]}
-{"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA","symbol_ids":["ConvertSecurityDescriptorToStringSecurityDescriptorA"]}
-{"@id":"ConvertSidToStringSidA","symbol_ids":["ConvertSidToStringSidA"]}
-{"@id":"EnumerateTraceGuidsEx","symbol_ids":["EnumerateTraceGuidsEx","EnumerateTraceGuidsExStub"]}
-{"@id":"LsaOpenTrustedDomain","symbol_ids":["LsaOpenTrustedDomain"]}
-{"@id":"OpenClassesRootInternal","symbol_ids":["OpenClassesRootInternal"]}
-{"@id":"WmiDevInstToInstanceNameW","symbol_ids":["WmiDevInstToInstanceNameW"]}
+{"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA","symbol_ids":["ConvertSecurityDescriptorToStringSecurityDescriptorA","ConvertStringSecurityDescriptorToSecurityDescriptorA"]}
