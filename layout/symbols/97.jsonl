@@ -1,8 +1,8 @@
 {"/rva":532416,"/size":0,"/vaddr":6442983360,"@id":"??_C@_0BN@PLKAPGAL@SetupDiDestroyDeviceInfoList?$AA@"}
-{"/rva":262976,"/size":16,"/vaddr":6442713920,"@id":"GetTrusteeNameW"}
-{"/procedure_size":28,"/rva":399705,"/size":28,"/vaddr":6442850649,"@id":"LsaAddAccountRights$filt$0"}
+{"/rva":262848,"/size":16,"/vaddr":6442713792,"@id":"GetTrusteeNameW"}
+{"/procedure_size":28,"/rva":399577,"/size":28,"/vaddr":6442850521,"@id":"LsaAddAccountRights$filt$0"}
 {"/rva":7396,"/size":44,"/vaddr":6442458340,"@id":"PerflibciWildcardInstance"}
-{"/rva":98960,"/size":0,"/vaddr":6442549904,"@id":"RegOpenCurrentUser"}
+{"/rva":99296,"/size":0,"/vaddr":6442550240,"@id":"RegOpenCurrentUser"}
 {"/rva":414096,"/size":0,"/vaddr":6442865040,"@id":"__imp_EtwTraceMessage"}
 {"/rva":412296,"/size":0,"/vaddr":6442863240,"@id":"__imp_IsValidAcl"}
 {"/rva":414168,"/size":0,"/vaddr":6442865112,"@id":"__imp_NtQuerySecurityObject"}

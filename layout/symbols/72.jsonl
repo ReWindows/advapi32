@@ -1,10 +1,10 @@
 {"/rva":531696,"/size":0,"/vaddr":6442982640,"@id":"??_C@_0BK@JCGILDPM@AccProvRevokeAccessRights?$AA@"}
-{"/rva":213392,"/size":144,"/vaddr":6442664336,"@id":"AuditLookupSubCategoryNameA"}
-{"/rva":44144,"/size":0,"/vaddr":6442495088,"@id":"IdentifyCodeAuthzLevelW"}
-{"/rva":94688,"/size":0,"/vaddr":6442545632,"@id":"MIDL_user_allocate"}
-{"/rva":210752,"/size":512,"/vaddr":6442661696,"@id":"MSChapSrvInitializeChangePasswordFunctions"}
+{"/rva":213280,"/size":144,"/vaddr":6442664224,"@id":"AuditLookupSubCategoryNameA"}
+{"/rva":44480,"/size":0,"/vaddr":6442495424,"@id":"IdentifyCodeAuthzLevelW"}
+{"/rva":95024,"/size":0,"/vaddr":6442545968,"@id":"MIDL_user_allocate"}
+{"/rva":210640,"/size":512,"/vaddr":6442661584,"@id":"MSChapSrvInitializeChangePasswordFunctions"}
 {"/rva":17920,"/size":208,"/vaddr":6442468864,"@id":"PerfEnumerateCounterSet"}
-{"/rva":354864,"/size":16,"/vaddr":6442805808,"@id":"PerflibFreeMemory"}
+{"/rva":354736,"/size":16,"/vaddr":6442805680,"@id":"PerflibFreeMemory"}
 {"/rva":412224,"/size":0,"/vaddr":6442863168,"@id":"__imp_AddAce"}
 {"/rva":411640,"/size":0,"/vaddr":6442862584,"@id":"__imp_AuditComputeEffectivePolicyBySid"}
 {"/rva":409904,"/size":0,"/vaddr":6442860848,"@id":"__imp_EncodePointer"}
