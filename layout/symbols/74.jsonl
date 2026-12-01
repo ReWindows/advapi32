@@ -1,13 +1,13 @@
 {"/rva":534736,"/size":0,"/vaddr":6442985680,"@id":"??_C@_0P@PMHCCKNO@SamCloseHandle?$AA@"}
 {"/rva":481452,"/size":0,"/vaddr":6442932396,"@id":"??_C@_15MAIAEKJF@?$AAZ?$AAA?$AA?$AA@"}
-{"/rva":214660,"/size":60,"/vaddr":6442665604,"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z"}
+{"/rva":214772,"/size":60,"/vaddr":6442665716,"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z"}
 {"/rva":594532,"/size":0,"/vaddr":6443045476,"@id":"EventWriteEndScenario"}
-{"/rva":213120,"/size":112,"/vaddr":6442664064,"@id":"GetManagedApplicationCategories"}
+{"/rva":213232,"/size":112,"/vaddr":6442664176,"@id":"GetManagedApplicationCategories"}
 {"/rva":66924,"/size":36,"/vaddr":6442517868,"@id":"McGenEventRegister"}
-{"/rva":343460,"/size":164,"/vaddr":6442794404,"@id":"McTemplateU0zq"}
+{"/rva":343572,"/size":164,"/vaddr":6442794516,"@id":"McTemplateU0zq"}
 {"/rva":541728,"/size":0,"/vaddr":6442992672,"@id":"PERFLIB_CLOSE_PROC_NOT_FOUND"}
 {"/rva":80624,"/size":560,"/vaddr":6442531568,"@id":"SaferComputeTokenFromLevel"}
 {"/rva":89760,"/size":0,"/vaddr":6442540704,"@id":"SetSecurityDescriptorOwner"}
-{"/rva":193200,"/size":0,"/vaddr":6442644144,"@id":"SetServiceObjectSecurity"}
+{"/rva":193312,"/size":0,"/vaddr":6442644256,"@id":"SetServiceObjectSecurity"}
 {"/rva":606368,"/size":0,"/vaddr":6443057312,"@id":"SystemFunction003"}
 {"/rva":671968,"/size":0,"/vaddr":6443122912,"@id":"__imp_CryptSetProviderA"}

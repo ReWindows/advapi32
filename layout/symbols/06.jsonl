@@ -3,12 +3,12 @@
 {"/rva":648224,"/size":0,"/vaddr":6443099168,"@id":"?g_getsockopt@@3P6AH_KHHPEADPEAH@ZEA"}
 {"/rva":189232,"/size":16,"/vaddr":6442640176,"@id":"AuditEnumeratePerUserPolicyStub"}
 {"/rva":191456,"/size":16,"/vaddr":6442642400,"@id":"IsTokenRestrictedStub"}
-{"/procedure_size":28,"/rva":202450,"/size":28,"/vaddr":6442653394,"@id":"LsaQueryCAPs$filt$0"}
-{"/rva":284032,"/size":144,"/vaddr":6442734976,"@id":"ObjectCloseAuditAlarmA"}
+{"/procedure_size":28,"/rva":202562,"/size":28,"/vaddr":6442653506,"@id":"LsaQueryCAPs$filt$0"}
+{"/rva":284144,"/size":144,"/vaddr":6442735088,"@id":"ObjectCloseAuditAlarmA"}
 {"/rva":83456,"/size":224,"/vaddr":6442534400,"@id":"PLSAPR_SERVER_NAME_bind"}
 {"/rva":85792,"/size":80,"/vaddr":6442536736,"@id":"RegEnumValueWStub"}
 {"/rva":607290,"/size":0,"/vaddr":6443058234,"@id":"SystemFunction025"}
-{"/rva":352688,"/size":496,"/vaddr":6442803632,"@id":"WmiFileHandleToInstanceNameW"}
+{"/rva":352800,"/size":496,"/vaddr":6442803744,"@id":"WmiFileHandleToInstanceNameW"}
 {"/rva":672432,"/size":0,"/vaddr":6443123376,"@id":"__imp_CredEnumerateA"}
 {"/rva":475256,"/size":0,"/vaddr":6442926200,"@id":"__imp_OpenServiceA"}
 {"/rva":476712,"/size":0,"/vaddr":6442927656,"@id":"__imp_RtlReleaseSRWLockExclusive"}

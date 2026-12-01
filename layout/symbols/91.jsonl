@@ -1,11 +1,11 @@
 {"/rva":484752,"/size":0,"/vaddr":6442935696,"@id":"??_C@_0BG@IDDLHEOM@MsiQueryProductStateW?$AA@"}
 {"/rva":539888,"/size":0,"/vaddr":6442990832,"@id":"??_C@_0L@NBCCOCDA@ldap_initA?$AA@"}
 {"/rva":532244,"/size":0,"/vaddr":6442983188,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT?$AA?$AA@"}
-{"/rva":380928,"/size":128,"/vaddr":6442831872,"@id":"CloseThreadWaitChainSession"}
+{"/rva":381040,"/size":128,"/vaddr":6442831984,"@id":"CloseThreadWaitChainSession"}
 {"/rva":190496,"/size":16,"/vaddr":6442641440,"@id":"CredUnmarshalCredentialWStub"}
 {"/rva":87264,"/size":16,"/vaddr":6442538208,"@id":"CryptHashDataStub"}
-{"/rva":246352,"/size":560,"/vaddr":6442697296,"@id":"LookupSecurityDescriptorPartsW"}
-{"/rva":192992,"/size":16,"/vaddr":6442643936,"@id":"RegRestoreKeyWStub"}
+{"/rva":246464,"/size":560,"/vaddr":6442697408,"@id":"LookupSecurityDescriptorPartsW"}
+{"/rva":193104,"/size":16,"/vaddr":6442644048,"@id":"RegRestoreKeyWStub"}
 {"/rva":472216,"/size":0,"/vaddr":6442923160,"@id":"__imp_CompareStringOrdinal"}
 {"/rva":476288,"/size":0,"/vaddr":6442927232,"@id":"__imp_RtlGetAce"}
 {"/rva":121004,"/size":20,"/vaddr":6442571948,"@id":"__imp_load_BCryptDecrypt"}

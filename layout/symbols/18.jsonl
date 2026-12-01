@@ -2,9 +2,9 @@
 {"/rva":535424,"/size":0,"/vaddr":6442986368,"@id":"??_C@_1FE@IHEFIKGA@?$AAR?$AAu?$AAn?$AAD?$AAi?$AAa?$AAg?$AAn?$AAo?$AAs?$AAt?$AAi?$AAc?$AAL?$AAo?$AAg?$AAg?$AAi?$AAn?$AAg?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAM@"}
 {"/rva":115696,"/size":0,"/vaddr":6442566640,"@id":"AuditQueryPerUserPolicy"}
 {"/rva":190960,"/size":0,"/vaddr":6442641904,"@id":"CryptSetKeyParam"}
-{"/rva":299768,"/size":440,"/vaddr":6442750712,"@id":"DecodeAttributeName"}
+{"/rva":299880,"/size":440,"/vaddr":6442750824,"@id":"DecodeAttributeName"}
 {"/rva":110368,"/size":0,"/vaddr":6442561312,"@id":"LsaOpenPolicy#1"}
-{"/rva":391512,"/size":148,"/vaddr":6442842456,"@id":"LsapCreateNullTerminatedServerName"}
+{"/rva":391624,"/size":148,"/vaddr":6442842568,"@id":"LsapCreateNullTerminatedServerName"}
 {"/rva":602179,"/size":0,"/vaddr":6443053123,"@id":"PerfStopProvider"}
 {"/procedure_size":66,"/rva":89560,"/size":66,"/vaddr":6442540504,"@id":"PerflibciValidateCode"}
 {"/rva":645936,"/size":0,"/vaddr":6443096880,"@id":"RootDomInited"}

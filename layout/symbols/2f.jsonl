@@ -1,12 +1,12 @@
 {"/rva":518832,"/size":0,"/vaddr":6442969776,"@id":"??_C@_1JI@JGOADMNK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc@"}
 {"/rva":9908,"/size":0,"/vaddr":6442460852,"@id":"?PerflibciNotifyQuery@@YAXPEAU_PERF_QUERY@@@Z"}
-{"/rva":386516,"/size":148,"/vaddr":6442837460,"@id":"BaseBindToMachineShutdownInterface"}
+{"/rva":386628,"/size":148,"/vaddr":6442837572,"@id":"BaseBindToMachineShutdownInterface"}
 {"/rva":89776,"/size":212,"/vaddr":6442540720,"@id":"BaseRegOpenClassKey"}
-{"/rva":264976,"/size":272,"/vaddr":6442715920,"@id":"InitiateSystemShutdownA"}
+{"/rva":265088,"/size":272,"/vaddr":6442716032,"@id":"InitiateSystemShutdownA"}
 {"/rva":541424,"/size":0,"/vaddr":6442992368,"@id":"PERFLIB_INVALID_SIZE_RETURNED"}
-{"/rva":398816,"/size":52,"/vaddr":6442849760,"@id":"PSECURITY_SOURCE_NAME_bind"}
+{"/rva":398672,"/size":52,"/vaddr":6442849616,"@id":"PSECURITY_SOURCE_NAME_bind"}
 {"/rva":85056,"/size":0,"/vaddr":6442536000,"@id":"PSECURITY_SOURCE_NAME_unbind"}
-{"/rva":193104,"/size":16,"/vaddr":6442644048,"@id":"RegisterServiceCtrlHandlerExAStub"}
+{"/rva":193216,"/size":16,"/vaddr":6442644160,"@id":"RegisterServiceCtrlHandlerExAStub"}
 {"/rva":100352,"/size":0,"/vaddr":6442551296,"@id":"SetSecurityDescriptorSacl"}
 {"/rva":91084,"/size":164,"/vaddr":6442542028,"@id":"TraceLoggingRegisterEx"}
 {"/rva":78816,"/size":1312,"/vaddr":6442529760,"@id":"__CodeAuthzpCompareCodeAuthzLevelWithToken"}

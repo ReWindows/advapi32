@@ -3,13 +3,13 @@
 {"/rva":13756,"/size":0,"/vaddr":6442464700,"@id":"?CreateProcessWithLogonCommonW@@YAHPEAXPEBG11K1PEAGK01PEAU_STARTUPINFOW@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":17320,"/size":0,"/vaddr":6442468264,"@id":"?c_SeclCreateProcessWithLogonW@@YAKPEAU_SECL_SLI@@PEAU_SECL_SLRI@@@Z"}
 {"/rva":519104,"/size":0,"/vaddr":6442970048,"@id":"?svcctl__MIDL_TypeFormatString@@3U_svcctl_MIDL_TYPE_FORMAT_STRING@@B"}
-{"/rva":370540,"/size":100,"/vaddr":6442821484,"@id":"AnsiSizeForUnicodeString"}
+{"/rva":370652,"/size":100,"/vaddr":6442821596,"@id":"AnsiSizeForUnicodeString"}
 {"/rva":118368,"/size":16,"/vaddr":6442569312,"@id":"CreateServiceEx"}
-{"/rva":197552,"/size":0,"/vaddr":6442648496,"@id":"CredRenameA"}
+{"/rva":197664,"/size":0,"/vaddr":6442648608,"@id":"CredRenameA"}
 {"/rva":190720,"/size":16,"/vaddr":6442641664,"@id":"CryptDecryptStub"}
 {"/rva":191424,"/size":16,"/vaddr":6442642368,"@id":"ImpersonateAnonymousTokenStub"}
-{"/rva":193296,"/size":688,"/vaddr":6442644240,"@id":"MSChapSrvChangePassword"}
-{"/rva":192576,"/size":0,"/vaddr":6442643520,"@id":"QueryServiceObjectSecurity"}
+{"/rva":193408,"/size":688,"/vaddr":6442644352,"@id":"MSChapSrvChangePassword"}
+{"/rva":192688,"/size":0,"/vaddr":6442643632,"@id":"QueryServiceObjectSecurity"}
 {"/rva":474784,"/size":0,"/vaddr":6442925728,"@id":"__imp_AddAuditAccessAce"}
 {"/rva":472392,"/size":0,"/vaddr":6442923336,"@id":"__imp_GetFileTime"}
 {"/rva":672176,"/size":0,"/vaddr":6443123120,"@id":"__imp_GetWindowThreadProcessId"}

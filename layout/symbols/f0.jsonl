@@ -4,8 +4,8 @@
 {"/rva":82960,"/size":224,"/vaddr":6442533904,"@id":"McGenControlCallbackV2"}
 {"/rva":541456,"/size":0,"/vaddr":6442992400,"@id":"PERFLIB_BUFFER_OVERFLOW"}
 {"/rva":541488,"/size":0,"/vaddr":6442992432,"@id":"PERFLIB_LIBRARY_TEMP_DISABLED"}
-{"/rva":192672,"/size":0,"/vaddr":6442643616,"@id":"RegDeleteKeyValueW"}
-{"/rva":325416,"/size":40,"/vaddr":6442776360,"@id":"TraceLoggingUnregister"}
-{"/rva":328204,"/size":96,"/vaddr":6442779148,"@id":"WPP_SF_S"}
+{"/rva":192784,"/size":0,"/vaddr":6442643728,"@id":"RegDeleteKeyValueW"}
+{"/rva":325528,"/size":40,"/vaddr":6442776472,"@id":"TraceLoggingUnregister"}
+{"/rva":328316,"/size":96,"/vaddr":6442779260,"@id":"WPP_SF_S"}
 {"/rva":609668,"/size":0,"/vaddr":6443060612,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-1"}
 {"/rva":472064,"/size":0,"/vaddr":6442923008,"@id":"__imp_OutputDebugStringW"}

@@ -6,10 +6,10 @@
 {"/rva":189056,"/size":0,"/vaddr":6442640000,"@id":"AddAccessDeniedAce"}
 {"/rva":189392,"/size":0,"/vaddr":6442640336,"@id":"ChangeServiceConfig2A"}
 {"/rva":113040,"/size":128,"/vaddr":6442563984,"@id":"ElfAssertThreadPrivilege"}
-{"/rva":321104,"/size":189,"/vaddr":6442772048,"@id":"ElfOldestRecord"}
+{"/rva":321216,"/size":189,"/vaddr":6442772160,"@id":"ElfOldestRecord"}
 {"/rva":594717,"/size":0,"/vaddr":6443045661,"@id":"EventWriteTransfer"}
-{"/procedure_size":28,"/rva":197669,"/size":28,"/vaddr":6442648613,"@id":"LsaAddPrivilegesToAccount$filt$0"}
-{"/procedure_size":28,"/rva":208488,"/size":28,"/vaddr":6442659432,"@id":"LsaSetTrustedDomainInformation$filt$0"}
+{"/procedure_size":28,"/rva":197781,"/size":28,"/vaddr":6442648725,"@id":"LsaAddPrivilegesToAccount$filt$0"}
+{"/procedure_size":28,"/rva":208600,"/size":28,"/vaddr":6442659544,"@id":"LsaSetTrustedDomainInformation$filt$0"}
 {"/rva":643744,"/size":0,"/vaddr":6443094688,"@id":"MSChapChangePassword"}
 {"/rva":94932,"/size":92,"/vaddr":6442545876,"@id":"McGenEventWrite"}
 {"/rva":672496,"/size":0,"/vaddr":6443123440,"@id":"__imp_CredUnmarshalCredentialW"}

@@ -4,11 +4,11 @@
 {"/rva":85872,"/size":0,"/vaddr":6442536816,"@id":"CryptCreateHash"}
 {"/rva":190800,"/size":0,"/vaddr":6442641744,"@id":"CryptEnumProviderTypesA"}
 {"/rva":100368,"/size":16,"/vaddr":6442551312,"@id":"DestroyPrivateObjectSecurityStub"}
-{"/rva":324288,"/size":1011,"/vaddr":6442775232,"@id":"ElfReportEventA"}
+{"/rva":324400,"/size":1011,"/vaddr":6442775344,"@id":"ElfReportEventA"}
 {"/rva":76064,"/size":0,"/vaddr":6442527008,"@id":"GetInformationCodeAuthzPolicyW"}
 {"/rva":120388,"/size":84,"/vaddr":6442571332,"@id":"IsTermsrvOpenUserClassesPresent"}
 {"/rva":24568,"/size":200,"/vaddr":6442475512,"@id":"LookupAceFlagsInTable"}
-{"/rva":195456,"/size":47,"/vaddr":6442646400,"@id":"ProcessIdleTasks"}
+{"/rva":195568,"/size":47,"/vaddr":6442646512,"@id":"ProcessIdleTasks"}
 {"/rva":609568,"/size":0,"/vaddr":6443060512,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":472672,"/size":0,"/vaddr":6442923616,"@id":"__imp_GetSystemDefaultUILanguage"}
 {"/rva":475976,"/size":0,"/vaddr":6442926920,"@id":"__imp_RtlIntegerToUnicodeString"}

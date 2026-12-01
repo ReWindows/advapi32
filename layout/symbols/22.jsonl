@@ -1,8 +1,8 @@
 {"/rva":492072,"/size":0,"/vaddr":6442943016,"@id":"??_C@_1BO@CONIDEHM@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AAe?$AAv?$AAe?$AAn?$AAt?$AAl?$AAo?$AAg?$AA?$AA@"}
-{"/rva":260308,"/size":336,"/vaddr":6442711252,"@id":"?ConvertAListToNamedBasedW@@YAKPEAU_ACTRL_ALISTW@@AEAVCSList@@@Z"}
+{"/rva":260420,"/size":336,"/vaddr":6442711364,"@id":"?ConvertAListToNamedBasedW@@YAKPEAU_ACTRL_ALISTW@@AEAVCSList@@@Z"}
 {"/rva":648160,"/size":0,"/vaddr":6443099104,"@id":"?g_COM_IN_Offset@@3KA"}
 {"/rva":89988,"/size":28,"/vaddr":6442540932,"@id":"BaseRegReleaseKeySemantics"}
-{"/rva":266464,"/size":48,"/vaddr":6442717408,"@id":"BaseRegUnLoadKey"}
+{"/rva":266576,"/size":48,"/vaddr":6442717520,"@id":"BaseRegUnLoadKey"}
 {"/rva":190544,"/size":0,"/vaddr":6442641488,"@id":"CredWriteA"}
 {"/rva":541056,"/size":0,"/vaddr":6442992000,"@id":"LegalAttributeCharEnd"}
 {"/rva":534414,"/size":0,"/vaddr":6442985358,"@id":"_TraceLoggingMetadataEnd"}
@@ -10,4 +10,4 @@
 {"/rva":472048,"/size":0,"/vaddr":6442922992,"@id":"__imp_FormatMessageW"}
 {"/rva":472688,"/size":0,"/vaddr":6442923632,"@id":"__imp_GetUserDefaultUILanguage"}
 {"/rva":120629,"/size":18,"/vaddr":6442571573,"@id":"__imp_load_GetNamedSecurityInfoW"}
-{"/rva":579096,"/size":0,"/vaddr":6443030040,"@id":"api-ms-win-devices-config-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":579088,"/size":0,"/vaddr":6443030032,"@id":"api-ms-win-devices-config-l1-1-1_NULL_THUNK_DATA_DLB"}

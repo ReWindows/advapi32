@@ -8,9 +8,9 @@
 {"/rva":190384,"/size":16,"/vaddr":6442641328,"@id":"CredReadAStub"}
 {"/rva":37280,"/size":224,"/vaddr":6442488224,"@id":"LocalGetAceCount"}
 {"/rva":541120,"/size":0,"/vaddr":6442992064,"@id":"NotEncodedAttributeChar"}
-{"/rva":192464,"/size":16,"/vaddr":6442643408,"@id":"PrivilegeCheckStub"}
-{"/rva":225176,"/size":408,"/vaddr":6442676120,"@id":"SaferpIsDllAllowed"}
-{"/rva":358416,"/size":544,"/vaddr":6442809360,"@id":"WmiMofEnumerateResourcesA"}
+{"/rva":192576,"/size":16,"/vaddr":6442643520,"@id":"PrivilegeCheckStub"}
+{"/rva":225288,"/size":408,"/vaddr":6442676232,"@id":"SaferpIsDllAllowed"}
+{"/rva":358528,"/size":544,"/vaddr":6442809472,"@id":"WmiMofEnumerateResourcesA"}
 {"/rva":474904,"/size":0,"/vaddr":6442925848,"@id":"__imp_CreateServiceW"}
 {"/rva":475920,"/size":0,"/vaddr":6442926864,"@id":"__imp_NtDeleteKey"}
 {"/rva":475240,"/size":0,"/vaddr":6442926184,"@id":"__imp_OpenSCManagerA"}

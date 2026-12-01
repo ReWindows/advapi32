@@ -4,10 +4,10 @@
 {"/rva":190784,"/size":16,"/vaddr":6442641728,"@id":"CryptEncryptStub"}
 {"/rva":190800,"/size":16,"/vaddr":6442641744,"@id":"CryptEnumProviderTypesAStub"}
 {"/rva":92848,"/size":48,"/vaddr":6442543792,"@id":"DeregisterEventSource"}
-{"/procedure_size":28,"/rva":324249,"/size":28,"/vaddr":6442775193,"@id":"ElfRegisterEventSourceA$filt$0"}
-{"/rva":392916,"/size":306,"/vaddr":6442843860,"@id":"LsaCreateSecret"}
-{"/rva":203024,"/size":220,"/vaddr":6442653968,"@id":"LsaSetCAPs"}
-{"/procedure_size":28,"/rva":395536,"/size":28,"/vaddr":6442846480,"@id":"LsaSetSecret_Old$filt$1"}
+{"/procedure_size":28,"/rva":324361,"/size":28,"/vaddr":6442775305,"@id":"ElfRegisterEventSourceA$filt$0"}
+{"/rva":393028,"/size":337,"/vaddr":6442843972,"@id":"LsaCreateSecret"}
+{"/rva":203136,"/size":220,"/vaddr":6442654080,"@id":"LsaSetCAPs"}
+{"/procedure_size":28,"/rva":395540,"/size":28,"/vaddr":6442846484,"@id":"LsaSetSecret_Old$filt$1"}
 {"/rva":117618,"/size":12,"/vaddr":6442568562,"@id":"OpenTraceW"}
 {"/rva":87936,"/size":0,"/vaddr":6442538880,"@id":"RegOpenKeyExA"}
 {"/rva":672584,"/size":0,"/vaddr":6443123528,"@id":"__imp_CredpConvertTargetInfo"}

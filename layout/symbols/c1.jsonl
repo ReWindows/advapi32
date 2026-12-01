@@ -1,13 +1,13 @@
 {"/rva":484584,"/size":0,"/vaddr":6442935528,"@id":"??_C@_1BC@HDPGMCHB@?$AAS?$AAE?$AAC?$AAL?$AAO?$AAG?$AAO?$AAN?$AA?$AA@"}
 {"/rva":481832,"/size":0,"/vaddr":6442932776,"@id":"??_C@_1BK@DNAEGFKI@?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AAB?$AAl?$AAo?$AAc?$AAk?$AA?$AA@"}
-{"/rva":371864,"/size":72,"/vaddr":6442822808,"@id":"?WctCompareNode@@YAHPEAU_WAITCHAIN_NODE_INFO@@0@Z"}
+{"/rva":371976,"/size":72,"/vaddr":6442822920,"@id":"?WctCompareNode@@YAHPEAU_WAITCHAIN_NODE_INFO@@0@Z"}
 {"/rva":113756,"/size":524,"/vaddr":6442564700,"@id":"AccProvpInitProviders"}
 {"/rva":189168,"/size":0,"/vaddr":6442640112,"@id":"AreAllAccessesGranted"}
 {"/rva":190576,"/size":16,"/vaddr":6442641520,"@id":"CredWriteDomainCredentialsWStub"}
 {"/rva":190992,"/size":16,"/vaddr":6442641936,"@id":"CryptSetProviderAStub"}
-{"/procedure_size":40,"/rva":202478,"/size":40,"/vaddr":6442653422,"@id":"LsaQueryCAPs$fin$1"}
-{"/rva":269232,"/size":128,"/vaddr":6442720176,"@id":"RegRenameKey"}
-{"/rva":193136,"/size":16,"/vaddr":6442644080,"@id":"SetPrivateObjectSecurityExStub"}
+{"/procedure_size":40,"/rva":202590,"/size":40,"/vaddr":6442653534,"@id":"LsaQueryCAPs$fin$1"}
+{"/rva":269344,"/size":128,"/vaddr":6442720288,"@id":"RegRenameKey"}
+{"/rva":193248,"/size":16,"/vaddr":6442644192,"@id":"SetPrivateObjectSecurityExStub"}
 {"/rva":672656,"/size":0,"/vaddr":6443123600,"@id":"__imp_CredProfileUnloaded"}
 {"/rva":472288,"/size":0,"/vaddr":6442923232,"@id":"__imp_SleepEx"}
 {"/rva":117180,"/size":18,"/vaddr":6442568124,"@id":"__imp_load_CryptDeriveKey"}

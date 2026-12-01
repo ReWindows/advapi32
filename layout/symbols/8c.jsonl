@@ -4,11 +4,11 @@
 {"/rva":639192,"/size":0,"/vaddr":6443090136,"@id":"?dwExtCtrOpenProcWaitMs@@3KA"}
 {"/rva":190048,"/size":16,"/vaddr":6442640992,"@id":"CredDeleteAStub"}
 {"/rva":190512,"/size":0,"/vaddr":6442641456,"@id":"CredUnprotectA"}
-{"/rva":275952,"/size":534,"/vaddr":6442726896,"@id":"EnumServicesStatusA"}
-{"/rva":287696,"/size":96,"/vaddr":6442738640,"@id":"LogonUserExA"}
-{"/rva":192288,"/size":0,"/vaddr":6442643232,"@id":"ObjectDeleteAuditAlarmW"}
+{"/rva":276064,"/size":534,"/vaddr":6442727008,"@id":"EnumServicesStatusA"}
+{"/rva":287808,"/size":96,"/vaddr":6442738752,"@id":"LogonUserExA"}
+{"/rva":192400,"/size":0,"/vaddr":6442643344,"@id":"ObjectDeleteAuditAlarmW"}
 {"/rva":91856,"/size":16,"/vaddr":6442542800,"@id":"OpenTraceWStub"}
-{"/procedure_size":772,"/rva":344256,"/size":772,"/vaddr":6442795200,"@id":"PerflibciBuildDefinitionBlock"}
+{"/procedure_size":772,"/rva":344368,"/size":772,"/vaddr":6442795312,"@id":"PerflibciBuildDefinitionBlock"}
 {"/rva":6704,"/size":1592,"/vaddr":6442457648,"@id":"PerflibciLocalQueryCounterData"}
 {"/rva":110816,"/size":0,"/vaddr":6442561760,"@id":"SetSecurityDescriptorControl"}
 {"/rva":607646,"/size":0,"/vaddr":6443058590,"@id":"SystemFunction033"}

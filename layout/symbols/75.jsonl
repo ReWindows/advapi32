@@ -5,7 +5,7 @@
 {"/rva":191120,"/size":0,"/vaddr":6442642064,"@id":"EnableTraceEx2#1"}
 {"/rva":191136,"/size":16,"/vaddr":6442642080,"@id":"EnumDependentServicesWStub"}
 {"/rva":191312,"/size":16,"/vaddr":6442642256,"@id":"GetPrivateObjectSecurityStub"}
-{"/rva":199568,"/size":313,"/vaddr":6442650512,"@id":"LsaGetRemoteUserName"}
+{"/rva":199680,"/size":313,"/vaddr":6442650624,"@id":"LsaGetRemoteUserName"}
 {"/rva":191792,"/size":128,"/vaddr":6442642736,"@id":"LsaICLookupNamesWithCredsStub"}
 {"/rva":600787,"/size":0,"/vaddr":6443051731,"@id":"PerfCreateInstance"}
 {"/rva":187552,"/size":96,"/vaddr":6442638496,"@id":"SetUserFileEncryptionKey"}

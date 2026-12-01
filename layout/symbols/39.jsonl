@@ -5,10 +5,10 @@
 {"/rva":485872,"/size":0,"/vaddr":6442936816,"@id":"?svcctl__MIDL_ProcFormatString@@3U_svcctl_MIDL_PROC_FORMAT_STRING@@B"}
 {"/rva":534816,"/size":0,"/vaddr":6442985760,"@id":"Audit_System"}
 {"/rva":109700,"/size":140,"/vaddr":6442560644,"@id":"LocalOpenPredefHandle"}
-{"/rva":383808,"/size":52,"/vaddr":6442834752,"@id":"LsapDsSizeAuthInfo"}
+{"/rva":383920,"/size":52,"/vaddr":6442834864,"@id":"LsapDsSizeAuthInfo"}
 {"/rva":602032,"/size":0,"/vaddr":6443052976,"@id":"PerfStartProvider"}
 {"/rva":604446,"/size":0,"/vaddr":6443055390,"@id":"RegisterTraceGuidsA"}
-{"/rva":193152,"/size":0,"/vaddr":6442644096,"@id":"SetPrivateObjectSecurity"}
+{"/rva":193264,"/size":0,"/vaddr":6442644208,"@id":"SetPrivateObjectSecurity"}
 {"/rva":472176,"/size":0,"/vaddr":6442923120,"@id":"__imp_LoadResource"}
 {"/rva":475656,"/size":0,"/vaddr":6442926600,"@id":"__imp_NtOpenProcessToken"}
 {"/rva":474672,"/size":0,"/vaddr":6442925616,"@id":"__imp_ObjectDeleteAuditAlarmW"}

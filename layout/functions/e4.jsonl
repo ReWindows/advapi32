@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":379592,"/size":264,"@id":"?WctInitPackage@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379704,"/size":264,"@id":"?WctInitPackage@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190608,"/size":16,"@id":"CredpConvertCredential"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190656,"/size":16,"@id":"CredpDecodeCredential"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185312,"/size":128,"@id":"DecryptFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296336,"/size":60,"@id":"LocalConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199104,"/size":262,"@id":"LsaGetAppliedCAPIDs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206432,"/size":114,"@id":"LsaQueryForestTrustInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403712,"/size":140,"@id":"RtlStringCbCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296448,"/size":60,"@id":"LocalConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199216,"/size":262,"@id":"LsaGetAppliedCAPIDs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206544,"/size":114,"@id":"LsaQueryForestTrustInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403568,"/size":140,"@id":"RtlStringCbCatW"}

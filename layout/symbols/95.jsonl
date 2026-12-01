@@ -6,9 +6,9 @@
 {"/rva":630784,"/size":0,"/vaddr":6443081728,"@id":"AdvapiCriticalSections"}
 {"/rva":190592,"/size":0,"/vaddr":6442641536,"@id":"CredWriteW"}
 {"/rva":190864,"/size":16,"/vaddr":6442641808,"@id":"CryptGenKeyStub"}
-{"/rva":308972,"/size":3440,"/vaddr":6442759916,"@id":"LocalGetRelativeAttributeForString"}
-{"/rva":287792,"/size":96,"/vaddr":6442738736,"@id":"LogonUserExW"}
+{"/rva":309084,"/size":3440,"/vaddr":6442760028,"@id":"LocalGetRelativeAttributeForString"}
+{"/rva":287904,"/size":96,"/vaddr":6442738848,"@id":"LogonUserExW"}
 {"/rva":91888,"/size":16,"/vaddr":6442542832,"@id":"StartServiceCtrlDispatcherWStub"}
-{"/rva":328588,"/size":84,"/vaddr":6442779532,"@id":"WppCleanupUm"}
+{"/rva":328700,"/size":84,"/vaddr":6442779644,"@id":"WppCleanupUm"}
 {"/rva":474408,"/size":0,"/vaddr":6442925352,"@id":"__imp_CopySid"}
 {"/rva":474792,"/size":0,"/vaddr":6442925736,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

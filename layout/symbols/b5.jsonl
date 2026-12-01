@@ -1,12 +1,12 @@
 {"/rva":481428,"/size":0,"/vaddr":6442932372,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD?$AA?$AA@"}
 {"/rva":481520,"/size":0,"/vaddr":6442932464,"@id":"??_C@_1CI@JLLFEFFG@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAt?$AAy?$AA?$AA@"}
-{"/rva":338640,"/size":240,"/vaddr":6442789584,"@id":"?PerfpExceptionFilter@@YAKKPEBU_EXCEPTION_POINTERS@@PEAU_EXT_OBJECT@@K@Z"}
+{"/rva":338752,"/size":240,"/vaddr":6442789696,"@id":"?PerfpExceptionFilter@@YAKKPEBU_EXCEPTION_POINTERS@@PEAU_EXT_OBJECT@@K@Z"}
 {"/rva":189888,"/size":0,"/vaddr":6442640832,"@id":"CreateServiceW"}
 {"/rva":541168,"/size":0,"/vaddr":6442992112,"@id":"LegalAttributeChar"}
-{"/rva":392760,"/size":119,"/vaddr":6442843704,"@id":"LsaRemoveAccountRights"}
+{"/rva":392872,"/size":119,"/vaddr":6442843816,"@id":"LsaRemoveAccountRights"}
 {"/rva":644176,"/size":0,"/vaddr":6443095120,"@id":"PMCritSectInitialized"}
-{"/rva":223976,"/size":408,"/vaddr":6442674920,"@id":"SaferIdentifyLevel2"}
-{"/rva":233008,"/size":1504,"/vaddr":6442683952,"@id":"SaferiPopulateDefaultsInRegistry"}
+{"/rva":224088,"/size":408,"/vaddr":6442675032,"@id":"SaferIdentifyLevel2"}
+{"/rva":233120,"/size":1504,"/vaddr":6442684064,"@id":"SaferiPopulateDefaultsInRegistry"}
 {"/rva":606460,"/size":0,"/vaddr":6443057404,"@id":"SystemFunction005"}
 {"/rva":607378,"/size":0,"/vaddr":6443058322,"@id":"SystemFunction027"}
 {"/rva":672672,"/size":0,"/vaddr":6443123616,"@id":"__imp_LookupAccountSidLocalA"}

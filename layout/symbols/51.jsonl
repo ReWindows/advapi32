@@ -1,8 +1,8 @@
 {"/rva":481476,"/size":0,"/vaddr":6442932420,"@id":"??_C@_15CMNDMIPI@?$AAR?$AAA?$AA?$AA@"}
-{"/procedure_size":28,"/rva":392724,"/size":28,"/vaddr":6442843668,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
-{"/rva":205488,"/size":172,"/vaddr":6442656432,"@id":"LsaEnumerateTrustedDomainsEx"}
-{"/procedure_size":40,"/rva":199394,"/size":40,"/vaddr":6442650338,"@id":"LsaGetAppliedCAPIDs$fin$1"}
-{"/rva":192928,"/size":0,"/vaddr":6442643872,"@id":"RegOpenUserClassesRoot"}
+{"/procedure_size":28,"/rva":392836,"/size":28,"/vaddr":6442843780,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
+{"/rva":205600,"/size":172,"/vaddr":6442656544,"@id":"LsaEnumerateTrustedDomainsEx"}
+{"/procedure_size":40,"/rva":199506,"/size":40,"/vaddr":6442650450,"@id":"LsaGetAppliedCAPIDs$fin$1"}
+{"/rva":193040,"/size":0,"/vaddr":6442643984,"@id":"RegOpenUserClassesRoot"}
 {"/rva":607875,"/size":0,"/vaddr":6443058819,"@id":"SystemFunction041"}
 {"/rva":477168,"/size":0,"/vaddr":6442928112,"@id":"__guard_check_icall_fptr"}
 {"/rva":473784,"/size":0,"/vaddr":6442924728,"@id":"__imp_CloseTrace"}

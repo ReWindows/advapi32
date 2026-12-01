@@ -5,7 +5,7 @@
 {"/rva":189232,"/size":0,"/vaddr":6442640176,"@id":"AuditEnumeratePerUserPolicy"}
 {"/rva":191136,"/size":0,"/vaddr":6442642080,"@id":"EnumDependentServicesW"}
 {"/rva":191360,"/size":16,"/vaddr":6442642304,"@id":"GetServiceKeyNameWStub"}
-{"/rva":128080,"/size":64,"/vaddr":6442579024,"@id":"LsarCreateTrustedDomainEx3"}
+{"/rva":127652,"/size":64,"/vaddr":6442578596,"@id":"LsarCreateTrustedDomainEx3"}
 {"/rva":115312,"/size":112,"/vaddr":6442566256,"@id":"MakeAbsoluteSDStub"}
 {"/rva":472696,"/size":0,"/vaddr":6442923640,"@id":"__imp_RegDeleteKeyExInternalW"}
 {"/rva":476168,"/size":0,"/vaddr":6442927112,"@id":"__imp_RtlInitAnsiStringEx"}

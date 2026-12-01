@@ -4,12 +4,12 @@
 {"/rva":189424,"/size":112,"/vaddr":6442640368,"@id":"ChangeServiceConfigAStub"}
 {"/rva":89152,"/size":0,"/vaddr":6442540096,"@id":"CryptReleaseContext"}
 {"/rva":191088,"/size":16,"/vaddr":6442642032,"@id":"CryptVerifySignatureAStub"}
-{"/rva":294596,"/size":1740,"/vaddr":6442745540,"@id":"LocalConvertSDToStringSD_Rev1"}
-{"/rva":284864,"/size":208,"/vaddr":6442735808,"@id":"PrivilegedServiceAuditAlarmA"}
+{"/rva":294708,"/size":1740,"/vaddr":6442745652,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/rva":284976,"/size":208,"/vaddr":6442735920,"@id":"PrivilegedServiceAuditAlarmA"}
 {"/rva":88032,"/size":16,"/vaddr":6442538976,"@id":"RegQueryValueExAStub"}
-{"/rva":193232,"/size":0,"/vaddr":6442644176,"@id":"StartServiceA"}
-{"/rva":277872,"/size":87,"/vaddr":6442728816,"@id":"UnlockServiceDatabase"}
-{"/rva":328012,"/size":36,"/vaddr":6442778956,"@id":"WPP_SF_"}
+{"/rva":193344,"/size":0,"/vaddr":6442644288,"@id":"StartServiceA"}
+{"/rva":277984,"/size":87,"/vaddr":6442728928,"@id":"UnlockServiceDatabase"}
+{"/rva":328124,"/size":36,"/vaddr":6442779068,"@id":"WPP_SF_"}
 {"/rva":473872,"/size":0,"/vaddr":6442924816,"@id":"__imp_EventAccessRemove"}
 {"/rva":472592,"/size":0,"/vaddr":6442923536,"@id":"__imp_FindFirstFileExW"}
 {"/rva":474176,"/size":0,"/vaddr":6442925120,"@id":"__imp_GetFileSecurityW"}

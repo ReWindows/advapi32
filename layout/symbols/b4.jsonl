@@ -2,11 +2,11 @@
 {"/rva":539464,"/size":0,"/vaddr":6442990408,"@id":"??_C@_1BK@HNEMJPAC@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2?$AAw?$AAi?$AAn?$AAr?$AAe?$AAg?$AA?$AA@"}
 {"/rva":482336,"/size":0,"/vaddr":6442933280,"@id":"?CollectTimeout@@3QBGB"}
 {"/rva":644208,"/size":0,"/vaddr":6443095152,"@id":"?ComputerNameLength@@3KA"}
-{"/rva":261688,"/size":324,"/vaddr":6442712632,"@id":"?ConvertTrusteeWToTrusteeA@@YAKPEAU_TRUSTEE_W@@PEAPEAU_TRUSTEE_A@@@Z"}
+{"/rva":261800,"/size":324,"/vaddr":6442712744,"@id":"?ConvertTrusteeWToTrusteeA@@YAKPEAU_TRUSTEE_W@@PEAPEAU_TRUSTEE_A@@@Z"}
 {"/rva":184848,"/size":112,"/vaddr":6442635792,"@id":"AddUsersToEncryptedFile"}
-{"/rva":219180,"/size":260,"/vaddr":6442670124,"@id":"CodeAuthzpSidInSidAndAttributes"}
+{"/rva":219292,"/size":260,"/vaddr":6442670236,"@id":"CodeAuthzpSidInSidAndAttributes"}
 {"/rva":88016,"/size":16,"/vaddr":6442538960,"@id":"CryptAcquireContextAStub"}
-{"/rva":320704,"/size":72,"/vaddr":6442771648,"@id":"ElfFlushEventLog"}
+{"/rva":320816,"/size":72,"/vaddr":6442771760,"@id":"ElfFlushEventLog"}
 {"/rva":92080,"/size":392,"/vaddr":6442543024,"@id":"ElfRegisterEventSourceW"}
 {"/procedure_size":84,"/rva":6352,"/size":84,"/vaddr":6442457296,"@id":"PerflibiIsEqualCounter"}
 {"/procedure_size":503,"/rva":62096,"/size":503,"/vaddr":6442513040,"@id":"SaferpQueryFilenameFromHandle"}

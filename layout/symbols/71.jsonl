@@ -8,10 +8,10 @@
 {"/rva":190208,"/size":0,"/vaddr":6442641152,"@id":"CredGetTargetInfoW"}
 {"/rva":190688,"/size":0,"/vaddr":6442641632,"@id":"CredpEncodeSecret"}
 {"/rva":645776,"/size":0,"/vaddr":6443096720,"@id":"FnSamiChangePasswordUser2"}
-{"/rva":248064,"/size":32,"/vaddr":6442699008,"@id":"GetMultipleTrusteeW"}
-{"/rva":318192,"/size":112,"/vaddr":6442769136,"@id":"OpenEventLogA"}
-{"/rva":192864,"/size":16,"/vaddr":6442643808,"@id":"RegLoadKeyAStub"}
+{"/rva":248176,"/size":32,"/vaddr":6442699120,"@id":"GetMultipleTrusteeW"}
+{"/rva":318304,"/size":112,"/vaddr":6442769248,"@id":"OpenEventLogA"}
+{"/rva":192976,"/size":16,"/vaddr":6442643920,"@id":"RegLoadKeyAStub"}
 {"/rva":90832,"/size":64,"/vaddr":6442541776,"@id":"RegOpenKeyTransactedW"}
-{"/rva":298884,"/size":452,"/vaddr":6442749828,"@id":"SddlFilterSacl"}
-{"/rva":365244,"/size":500,"/vaddr":6442816188,"@id":"WmipNotificationRegistration"}
+{"/rva":298996,"/size":452,"/vaddr":6442749940,"@id":"SddlFilterSacl"}
+{"/rva":365356,"/size":500,"/vaddr":6442816300,"@id":"WmipNotificationRegistration"}
 {"/rva":473224,"/size":0,"/vaddr":6442924168,"@id":"__imp_GetProcessId"}

@@ -10,7 +10,7 @@
 {"/rva":94752,"/size":64,"/vaddr":6442545696,"@id":"ElfDestroyReconnectionInfo"}
 {"/rva":596491,"/size":0,"/vaddr":6443047435,"@id":"GetTraceEnableLevel"}
 {"/rva":118384,"/size":16,"/vaddr":6442569328,"@id":"I_ScReparseServiceDatabase"}
-{"/rva":195232,"/size":0,"/vaddr":6442646176,"@id":"MIDL_user_free"}
+{"/rva":195344,"/size":0,"/vaddr":6442646288,"@id":"MIDL_user_free"}
 {"/rva":606550,"/size":0,"/vaddr":6443057494,"@id":"SystemFunction007"}
 {"/rva":672216,"/size":0,"/vaddr":6443123160,"@id":"__imp_CryptCATAdminEnumCatalogFromHash"}
 {"/rva":473208,"/size":0,"/vaddr":6442924152,"@id":"__imp_GetPriorityClass"}
@@ -20,4 +20,4 @@
 {"/rva":672736,"/size":0,"/vaddr":6443123680,"@id":"__imp_SetSecurityInfo"}
 {"/rva":116296,"/size":256,"/vaddr":6442567240,"@id":"__report_rangecheckfailure"}
 {"/rva":645832,"/size":0,"/vaddr":6443096776,"@id":"hSamlib"}
-{"/rva":574336,"/size":0,"/vaddr":6443025280,"@id":"USER32_NULL_THUNK_DATA_DLN"}
+{"/rva":574328,"/size":0,"/vaddr":6443025272,"@id":"USER32_NULL_THUNK_DATA_DLN"}

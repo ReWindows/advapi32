@@ -2,9 +2,9 @@
 {"/rva":532392,"/size":0,"/vaddr":6442983336,"@id":"??_C@_15JDJLNJLN@?$AAO?$AAA?$AA?$AA@"}
 {"/rva":481216,"/size":0,"/vaddr":6442932160,"@id":"??_C@_1BK@CDNLPEJE@?$AA_?$AAV?$AA2?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr?$AAs?$AA?$AA@"}
 {"/rva":542528,"/size":0,"/vaddr":6442993472,"@id":"??_C@_1BK@DHFJHPDK@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AA?$AA@"}
-{"/rva":348736,"/size":200,"/vaddr":6442799680,"@id":"?PerfpAllocateCounterSetMultiInsts@@YAKPEAPEAU_PERFLIBCI_MULTI_INSTS@@_K@Z"}
-{"/rva":227736,"/size":664,"/vaddr":6442678680,"@id":"CodeAuthzpSetAuthzLevelInfo"}
-{"/rva":218272,"/size":0,"/vaddr":6442669216,"@id":"CreateCodeAuthzLevel"}
+{"/rva":348848,"/size":200,"/vaddr":6442799792,"@id":"?PerfpAllocateCounterSetMultiInsts@@YAKPEAPEAU_PERFLIBCI_MULTI_INSTS@@_K@Z"}
+{"/rva":227848,"/size":664,"/vaddr":6442678792,"@id":"CodeAuthzpSetAuthzLevelInfo"}
+{"/rva":218384,"/size":0,"/vaddr":6442669328,"@id":"CreateCodeAuthzLevel"}
 {"/rva":190464,"/size":16,"/vaddr":6442641408,"@id":"CredRestoreCredentialsStub"}
 {"/rva":109600,"/size":100,"/vaddr":6442560544,"@id":"RegConnectRegistryExW"}
 {"/rva":604495,"/size":0,"/vaddr":6443055439,"@id":"RegisterTraceGuidsW"}
@@ -13,3 +13,4 @@
 {"/rva":473160,"/size":0,"/vaddr":6442924104,"@id":"__imp_OpenProcessToken"}
 {"/rva":473120,"/size":0,"/vaddr":6442924064,"@id":"__imp_PcwSetQueryItemUserData"}
 {"/rva":120088,"/size":18,"/vaddr":6442571032,"@id":"__imp_load_CredProfileLoaded"}
+{"/rva":645592,"/size":0,"/vaddr":6443096536,"@id":"g_Feature_Servicing_ADSD_SecretsMemoryLeak_48896623_cachedstate"}

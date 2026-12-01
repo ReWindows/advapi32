@@ -6,12 +6,12 @@
 {"/rva":189536,"/size":16,"/vaddr":6442640480,"@id":"ControlServiceExAStub"}
 {"/rva":112416,"/size":552,"/vaddr":6442563360,"@id":"ElfOpenEventLogW"}
 {"/rva":88080,"/size":0,"/vaddr":6442539024,"@id":"GetSidSubAuthority"}
-{"/rva":387508,"/size":103,"/vaddr":6442838452,"@id":"LsaDelete"}
-{"/rva":396536,"/size":304,"/vaddr":6442847480,"@id":"LsapDuplicateSecretName"}
+{"/rva":387620,"/size":103,"/vaddr":6442838564,"@id":"LsaDelete"}
+{"/rva":396504,"/size":304,"/vaddr":6442847448,"@id":"LsapDuplicateSecretName"}
 {"/rva":121496,"/size":696,"/vaddr":6442572440,"@id":"LsapEncryptAuthInfoAes"}
 {"/rva":601859,"/size":0,"/vaddr":6443052803,"@id":"PerfSetULongCounterValue"}
-{"/rva":193104,"/size":0,"/vaddr":6442644048,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/rva":229416,"/size":108,"/vaddr":6442680360,"@id":"SaferpSetExistingSingleIdentification"}
+{"/rva":193216,"/size":0,"/vaddr":6442644160,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/rva":229528,"/size":108,"/vaddr":6442680472,"@id":"SaferpSetExistingSingleIdentification"}
 {"/rva":607602,"/size":0,"/vaddr":6443058546,"@id":"SystemFunction032"}
 {"/rva":648112,"/size":0,"/vaddr":6443099056,"@id":"WmipEventPumpOverlapped"}
 {"/rva":476960,"/size":0,"/vaddr":6442927904,"@id":"__imp_NtQueryInformationToken"}

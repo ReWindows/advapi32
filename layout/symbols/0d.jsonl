@@ -8,10 +8,10 @@
 {"/rva":191024,"/size":16,"/vaddr":6442641968,"@id":"CryptSetProviderExWStub"}
 {"/rva":86784,"/size":16,"/vaddr":6442537728,"@id":"GetLengthSidStub"}
 {"/rva":191632,"/size":16,"/vaddr":6442642576,"@id":"LsaCreateSecretStub"}
-{"/procedure_size":28,"/rva":393561,"/size":28,"/vaddr":6442844505,"@id":"LsaOpenSecret$filt$0"}
+{"/procedure_size":28,"/rva":393736,"/size":28,"/vaddr":6442844680,"@id":"LsaOpenSecret$filt$0"}
 {"/rva":91760,"/size":0,"/vaddr":6442542704,"@id":"QueryServiceConfigW"}
-{"/rva":316300,"/size":128,"/vaddr":6442767244,"@id":"RtlStringCchPrintfW"}
-{"/rva":193168,"/size":16,"/vaddr":6442644112,"@id":"SetSecurityAccessMaskStub"}
+{"/rva":316412,"/size":128,"/vaddr":6442767356,"@id":"RtlStringCchPrintfW"}
+{"/rva":193280,"/size":16,"/vaddr":6442644224,"@id":"SetSecurityAccessMaskStub"}
 {"/rva":476152,"/size":0,"/vaddr":6442927096,"@id":"__imp_NtTraceControl"}
 {"/rva":475016,"/size":0,"/vaddr":6442925960,"@id":"__imp_QueryServiceObjectSecurity"}
 {"/rva":473512,"/size":0,"/vaddr":6442924456,"@id":"__imp_RegOpenKeyExA"}

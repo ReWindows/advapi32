@@ -1,10 +1,10 @@
 {"/rva":482632,"/size":0,"/vaddr":6442933576,"@id":"??_C@_1BA@BJEHFCHC@?$AAW?$AAL?$AAD?$AAP?$AAM?$AAS?$AAI?$AA?$AA@"}
-{"/rva":278368,"/size":400,"/vaddr":6442729312,"@id":"AccessCheckByTypeAndAuditAlarmA"}
+{"/rva":278480,"/size":400,"/vaddr":6442729424,"@id":"AccessCheckByTypeAndAuditAlarmA"}
 {"/rva":189120,"/size":0,"/vaddr":6442640064,"@id":"AddAuditAccessObjectAce"}
 {"/rva":189424,"/size":0,"/vaddr":6442640368,"@id":"ChangeServiceConfigA"}
 {"/rva":190960,"/size":16,"/vaddr":6442641904,"@id":"CryptSetKeyParamStub"}
 {"/rva":191280,"/size":16,"/vaddr":6442642224,"@id":"GetExplicitEntriesFromAclWStub"}
-{"/procedure_size":28,"/rva":389800,"/size":28,"/vaddr":6442840744,"@id":"LsaICLookupNames$filt$2"}
+{"/procedure_size":28,"/rva":389912,"/size":28,"/vaddr":6442840856,"@id":"LsaICLookupNames$filt$2"}
 {"/rva":66480,"/size":60,"/vaddr":6442517424,"@id":"PerfRegQueryValue"}
 {"/rva":474768,"/size":0,"/vaddr":6442925712,"@id":"__imp_CheckTokenMembership"}
 {"/rva":473824,"/size":0,"/vaddr":6442924768,"@id":"__imp_EnumerateTraceGuidsEx"}

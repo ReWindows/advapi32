@@ -5,8 +5,8 @@
 {"/rva":186896,"/size":176,"/vaddr":6442637840,"@id":"OpenEncryptedFileRawA"}
 {"/rva":632432,"/size":0,"/vaddr":6443083376,"@id":"S_Perflib_Context"}
 {"/rva":49168,"/size":2320,"/vaddr":6442500112,"@id":"SaferIdentifyLevel"}
-{"/rva":257600,"/size":800,"/vaddr":6442708544,"@id":"SetSecurityInfoExW"}
-{"/rva":193216,"/size":0,"/vaddr":6442644160,"@id":"SetTokenInformation"}
+{"/rva":257712,"/size":800,"/vaddr":6442708656,"@id":"SetSecurityInfoExW"}
+{"/rva":193328,"/size":0,"/vaddr":6442644272,"@id":"SetTokenInformation"}
 {"/rva":607008,"/size":0,"/vaddr":6443057952,"@id":"SystemFunction018"}
 {"/rva":609588,"/size":0,"/vaddr":6443060532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":473032,"/size":0,"/vaddr":6442923976,"@id":"__imp_ApiSetQueryApiSetPresence"}

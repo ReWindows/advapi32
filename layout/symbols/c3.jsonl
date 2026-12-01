@@ -1,11 +1,11 @@
 {"/rva":542136,"/size":0,"/vaddr":6442993080,"@id":"??_C@_1BI@DLEDEKKD@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?4?$AAt?$AAm?$AAp?$AA?$AA@"}
 {"/rva":535552,"/size":0,"/vaddr":6442986496,"@id":"??_C@_1CE@JDDGOBLK@?$AAA?$AAp?$AAp?$AAM?$AAg?$AAm?$AAt?$AAD?$AAe?$AAb?$AAu?$AAg?$AAB?$AAr?$AAe?$AAa?$AAk?$AA?$AA@"}
-{"/rva":244800,"/size":128,"/vaddr":6442695744,"@id":"GetAuditedPermissionsFromAclA"}
-{"/procedure_size":28,"/rva":207082,"/size":28,"/vaddr":6442658026,"@id":"LsaSetDomainInformationPolicy$filt$0"}
-{"/procedure_size":28,"/rva":208195,"/size":28,"/vaddr":6442659139,"@id":"LsaSetTrustedDomainInfoByName$filt$0"}
+{"/rva":244912,"/size":128,"/vaddr":6442695856,"@id":"GetAuditedPermissionsFromAclA"}
+{"/procedure_size":28,"/rva":207194,"/size":28,"/vaddr":6442658138,"@id":"LsaSetDomainInformationPolicy$filt$0"}
+{"/procedure_size":28,"/rva":208307,"/size":28,"/vaddr":6442659251,"@id":"LsaSetTrustedDomainInfoByName$filt$0"}
 {"/procedure_size":28,"/rva":134154,"/size":28,"/vaddr":6442585098,"@id":"NotifyBootConfigStatus$filt$0"}
 {"/rva":601516,"/size":0,"/vaddr":6443052460,"@id":"PerfQueryInstance"}
-{"/rva":192832,"/size":0,"/vaddr":6442643776,"@id":"RegLoadAppKeyA"}
+{"/rva":192944,"/size":0,"/vaddr":6442643888,"@id":"RegLoadAppKeyA"}
 {"/rva":89680,"/size":16,"/vaddr":6442540624,"@id":"RegSetValueExWStub"}
 {"/rva":606682,"/size":0,"/vaddr":6443057626,"@id":"SystemFunction010"}
 {"/rva":541928,"/size":0,"/vaddr":6442992872,"@id":"WPP_685eceeac0e43666e40e36eb5dc162e8_Traceguids"}

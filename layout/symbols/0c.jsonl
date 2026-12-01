@@ -3,7 +3,7 @@
 {"/rva":645440,"/size":0,"/vaddr":6443096384,"@id":"?lValidateFlag@?1??PerflibciValidateCode@@YAKXZ@4KA"}
 {"/rva":190176,"/size":0,"/vaddr":6442641120,"@id":"CredGetSessionTypes"}
 {"/rva":190848,"/size":0,"/vaddr":6442641792,"@id":"CryptEnumProvidersW"}
-{"/rva":395004,"/size":140,"/vaddr":6442845948,"@id":"LsaSetSecret"}
+{"/rva":192176,"/size":0,"/vaddr":6442643120,"@id":"LsaSetSecret"}
 {"/rva":123900,"/size":228,"/vaddr":6442574844,"@id":"LsapWriteAuthInfoDataToHMAC"}
 {"/rva":124408,"/size":88,"/vaddr":6442575352,"@id":"OpenLocalMachineInternal"}
 {"/rva":85104,"/size":0,"/vaddr":6442536048,"@id":"RegQueryInfoKeyW"}

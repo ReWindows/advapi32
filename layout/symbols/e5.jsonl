@@ -6,7 +6,7 @@
 {"/rva":87248,"/size":16,"/vaddr":6442538192,"@id":"CryptDestroyHashStub"}
 {"/rva":191344,"/size":0,"/vaddr":6442642288,"@id":"GetServiceDisplayNameW"}
 {"/rva":122192,"/size":704,"/vaddr":6442573136,"@id":"LsapEncryptAuthInfoAesWorker"}
-{"/rva":288892,"/size":1060,"/vaddr":6442739836,"@id":"SddlpGetRootDomainSid"}
+{"/rva":289004,"/size":1060,"/vaddr":6442739948,"@id":"SddlpGetRootDomainSid"}
 {"/rva":609748,"/size":0,"/vaddr":6443060692,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
 {"/rva":473360,"/size":0,"/vaddr":6442924304,"@id":"__imp_RegCreateKeyExA"}
 {"/rva":117540,"/size":18,"/vaddr":6442568484,"@id":"__imp_load_CryptDuplicateHash"}

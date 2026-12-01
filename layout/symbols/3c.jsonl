@@ -4,10 +4,10 @@
 {"/rva":643968,"/size":0,"/vaddr":6443094912,"@id":"?pfnDispatchMessageW@@3P6A_JPEBUtagMSG@@@ZEA"}
 {"/rva":83996,"/size":180,"/vaddr":6442534940,"@id":"CreateGlobalSids"}
 {"/rva":189616,"/size":112,"/vaddr":6442640560,"@id":"CreateProcessAsUserAStub"}
-{"/rva":323284,"/size":571,"/vaddr":6442774228,"@id":"ElfReconnect"}
-{"/rva":358096,"/size":320,"/vaddr":6442809040,"@id":"EnumUILanguageCallback"}
+{"/rva":323396,"/size":571,"/vaddr":6442774340,"@id":"ElfReconnect"}
+{"/rva":358208,"/size":320,"/vaddr":6442809152,"@id":"EnumUILanguageCallback"}
 {"/rva":90032,"/size":16,"/vaddr":6442540976,"@id":"ImpersonateLoggedOnUserStub"}
 {"/rva":110880,"/size":16,"/vaddr":6442561824,"@id":"IsWellKnownSidStub"}
-{"/rva":197712,"/size":80,"/vaddr":6442648656,"@id":"LsaClearAuditLog"}
-{"/rva":192512,"/size":16,"/vaddr":6442643456,"@id":"QuerySecurityAccessMaskStub"}
+{"/rva":197824,"/size":80,"/vaddr":6442648768,"@id":"LsaClearAuditLog"}
+{"/rva":192624,"/size":16,"/vaddr":6442643568,"@id":"QuerySecurityAccessMaskStub"}
 {"/rva":671872,"/size":0,"/vaddr":6443122816,"@id":"__imp_CryptDeriveKey"}
