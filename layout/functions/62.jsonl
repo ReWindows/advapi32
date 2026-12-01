@@ -1,1 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7656,"/size":18,"@id":"__imp_load_SaferComputeTokenFromLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350824,"/size":68,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357264,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362648,"/size":84,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232864,"/size":128,"@id":"ChangeServiceConfigW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226128,"/size":32,"@id":"IsWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281792,"/size":112,"@id":"LsaInvokeTrustScanner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162724,"/size":240,"@id":"LsapCreatePrivateHandleFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155600,"/size":292,"@id":"RegDeleteKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340944,"/size":368,"@id":"RemoteRegEnumKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228688,"/size":32,"@id":"SetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237824,"/size":32,"@id":"StartServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167872,"/size":96,"@id":"StateObjectListFind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423508,"/size":72,"@id":"WmipConvertEventToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262638,"/size":18,"@id":"__imp_load_CryptGetDefaultProviderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263106,"/size":18,"@id":"__imp_load_CryptGetUserKey"}
