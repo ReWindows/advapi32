@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6144,"/size":139,"@id":"__imp_load_OpenEncryptedFileRawW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273168,"/size":32,"@id":"CredUnprotectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152272,"/size":560,"@id":"EnumServicesStatusA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352016,"/size":96,"@id":"LogonUserExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274880,"/size":32,"@id":"ObjectDeleteAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193204,"/size":847,"@id":"PerflibciBuildDefinitionBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40400,"/size":5632,"@id":"PerflibciLocalQueryCounterData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241328,"/size":32,"@id":"SetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264981,"/size":18,"@id":"__imp_load_BCryptGetProperty"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":408548,"/size":1604,"@id":"?WctGetLockInfo@@YAKPEAUWCT_ENTRY@@KPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@KPEAU_SYSTEM_PROCESS_INFORMATION@@P6APEAUHWND__@@K@ZPEAU_WAITCHAIN_NODE_INFO@@PEAK6@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338704,"/size":64,"@id":"BaseRegSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313204,"/size":428,"@id":"CodeAuthzPol_SetInfoDual_DefaultLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202320,"/size":320,"@id":"CodeAuthzpCreateLevelHandleFromRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272624,"/size":32,"@id":"CredGetTargetInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442175,"/size":34,"@id":"EnumServiceGroupW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199264,"/size":20,"@id":"EqualSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222848,"/size":16,"@id":"LsaOpenPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197360,"/size":62,"@id":"PerflibAllocateMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198896,"/size":128,"@id":"RegQueryInfoKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387648,"/size":432,"@id":"WmiQuerySingleInstanceMultipleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400568,"/size":180,"@id":"WmipCountedToSzAndTrim"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265925,"/size":18,"@id":"__imp_load_CredFindBestCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265475,"/size":18,"@id":"__imp_load_CredProtectW"}

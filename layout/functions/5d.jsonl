@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24592,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316960,"/size":160,"@id":"GetAuditedPermissionsFromAclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294240,"/size":816,"@id":"GetLocalManagedApplications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297920,"/size":60,"@id":"InstallUnmanageApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224808,"/size":296,"@id":"LspReadPrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336192,"/size":32,"@id":"QueryTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356924,"/size":40,"@id":"SddlpUuidFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378072,"/size":104,"@id":"WPP_SF_dqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446480,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
