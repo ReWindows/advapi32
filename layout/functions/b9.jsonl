@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43872,"/size":64,"@id":"AppmgmtInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290336,"/size":48,"@id":"BaseRegFlushKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422101,"/size":34,"@id":"LsaICLookupSids$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417568,"/size":84,"@id":"MapSAToRpcSA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303055,"/size":34,"@id":"QueryServiceLockStatusA$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294816,"/size":288,"@id":"RemoteRegQueryInfoKeyWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344828,"/size":132,"@id":"RtlStringCbLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290624,"/size":48,"@id":"BaseRegFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422389,"/size":34,"@id":"LsaICLookupSids$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417856,"/size":84,"@id":"MapSAToRpcSA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303343,"/size":34,"@id":"QueryServiceLockStatusA$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295104,"/size":288,"@id":"RemoteRegQueryInfoKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345116,"/size":132,"@id":"RtlStringCbLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21136,"/size":384,"@id":"SaferiCompareTokenLevels"}

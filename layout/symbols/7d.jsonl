@@ -2,11 +2,11 @@
 {"/rva":520504,"/size":0,"/vaddr":6442971448,"@id":"?EventLogLevel@@3QBGB"}
 {"/rva":688096,"/size":0,"/vaddr":6443139040,"@id":"?pfnMsgWaitForMultipleObjects@@3P6AKKPEBQEAXHKK@ZEA"}
 {"/rva":688368,"/size":0,"/vaddr":6443139312,"@id":"?szPerflibSectionName@@3PAGA"}
-{"/rva":208048,"/size":184,"/vaddr":6442658992,"@id":"AuditSetGlobalSaclA"}
-{"/rva":224456,"/size":624,"/vaddr":6442675400,"@id":"LsapEncryptDataWithAES"}
-{"/rva":298192,"/size":384,"/vaddr":6442749136,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
+{"/rva":208336,"/size":184,"/vaddr":6442659280,"@id":"AuditSetGlobalSaclA"}
+{"/rva":224744,"/size":624,"/vaddr":6442675688,"@id":"LsapEncryptDataWithAES"}
+{"/rva":298480,"/size":384,"/vaddr":6442749424,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
 {"/rva":689640,"/size":0,"/vaddr":6443140584,"@id":"WmipEventPumpBuffer"}
-{"/rva":435532,"/size":120,"/vaddr":6442886476,"@id":"Wow64DetectMachineTypeInternal"}
-{"/rva":435652,"/size":420,"/vaddr":6442886596,"@id":"Wow64DetermineEnvironment"}
+{"/rva":435820,"/size":120,"/vaddr":6442886764,"@id":"Wow64DetectMachineTypeInternal"}
+{"/rva":435940,"/size":420,"/vaddr":6442886884,"@id":"Wow64DetermineEnvironment"}
 {"/rva":688248,"/size":0,"/vaddr":6443139192,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUhvxfirgbUzxxxgioCUhixUlyquivUznwGEUzxokxsOlyq@accsrc"}
 {"/rva":529728,"/size":0,"/vaddr":6442980672,"@id":"__sz_api_ms_win_devices_config_l1_1_1_dll"}

@@ -4,17 +4,17 @@
 {"/rva":571876,"/size":0,"/vaddr":6443022820,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT@"}
 {"/rva":527408,"/size":0,"/vaddr":6442978352,"@id":"?OpenValue@@3QBGB"}
 {"/rva":689704,"/size":0,"/vaddr":6443140648,"@id":"CachedMachine"}
-{"/rva":137024,"/size":32,"/vaddr":6442587968,"@id":"CryptDeriveKeyStub"}
-{"/rva":48608,"/size":32,"/vaddr":6442499552,"@id":"GetKernelObjectSecurityStub"}
-{"/rva":140384,"/size":80,"/vaddr":6442591328,"@id":"GetNumberOfEventLogRecords"}
-{"/rva":202432,"/size":0,"/vaddr":6442653376,"@id":"GetPrivateObjectSecurity"}
-{"/rva":203024,"/size":0,"/vaddr":6442653968,"@id":"LsaICLookupSids#1"}
-{"/rva":432748,"/size":68,"/vaddr":6442883692,"@id":"LsarOpenSecret"}
+{"/rva":137312,"/size":32,"/vaddr":6442588256,"@id":"CryptDeriveKeyStub"}
+{"/rva":48592,"/size":32,"/vaddr":6442499536,"@id":"GetKernelObjectSecurityStub"}
+{"/rva":140672,"/size":80,"/vaddr":6442591616,"@id":"GetNumberOfEventLogRecords"}
+{"/rva":202720,"/size":0,"/vaddr":6442653664,"@id":"GetPrivateObjectSecurity"}
+{"/rva":203312,"/size":0,"/vaddr":6442654256,"@id":"LsaICLookupSids#1"}
+{"/rva":433040,"/size":64,"/vaddr":6442883984,"@id":"LsarOpenSecret"}
 {"/rva":40384,"/size":0,"/vaddr":6442491328,"@id":"RegQueryValueExA"}
-{"/rva":298576,"/size":368,"/vaddr":6442749520,"@id":"RemoteRegQueryMultipleValuesWrapper"}
-{"/rva":295744,"/size":160,"/vaddr":6442746688,"@id":"RemoteRegQueryValueWrapper"}
-{"/rva":646278,"/size":0,"/vaddr":6443097222,"@id":"SystemFunction008"}
+{"/rva":298864,"/size":368,"/vaddr":6442749808,"@id":"RemoteRegQueryMultipleValuesWrapper"}
+{"/rva":296032,"/size":160,"/vaddr":6442746976,"@id":"RemoteRegQueryValueWrapper"}
+{"/rva":646326,"/size":0,"/vaddr":6443097270,"@id":"SystemFunction008"}
 {"/rva":510392,"/size":0,"/vaddr":6442961336,"@id":"__imp_RegKrnGetTermsrvRegistryExtensionFlags"}
 {"/rva":513608,"/size":0,"/vaddr":6442964552,"@id":"__imp_RtlStringFromGUID"}
 {"/rva":688296,"/size":0,"/vaddr":6443139240,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
-{"/procedure_size":213,"/rva":54280,"/size":213,"/vaddr":6442505224,"@id":"utl::vector<EXT_OBJ_LIST,utl::allocator<EXT_OBJ_LIST> >::_SetCapacity"}
+{"/procedure_size":213,"/rva":54264,"/size":213,"/vaddr":6442505208,"@id":"utl::vector<EXT_OBJ_LIST,utl::allocator<EXT_OBJ_LIST> >::_SetCapacity"}

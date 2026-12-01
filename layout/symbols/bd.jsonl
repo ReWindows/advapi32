@@ -1,11 +1,11 @@
 {"/rva":579056,"/size":0,"/vaddr":6443030000,"@id":"??_C@_1EK@IPHFIJB@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAR?$AAe@"}
 {"/rva":528128,"/size":0,"/vaddr":6442979072,"@id":"?METADATA_GLOBAL_STRING@@3QBGB"}
-{"/rva":201984,"/size":0,"/vaddr":6442652928,"@id":"CryptSetProviderExA"}
-{"/rva":330212,"/size":1648,"/vaddr":6442781156,"@id":"GetOperandValue"}
-{"/procedure_size":34,"/rva":426904,"/size":34,"/vaddr":6442877848,"@id":"LsaQuerySecret_Old$filt$0"}
-{"/procedure_size":162,"/rva":49868,"/size":162,"/vaddr":6442500812,"@id":"PerflibciOpenKey"}
+{"/rva":202272,"/size":0,"/vaddr":6442653216,"@id":"CryptSetProviderExA"}
+{"/rva":330500,"/size":1648,"/vaddr":6442781444,"@id":"GetOperandValue"}
+{"/procedure_size":34,"/rva":427192,"/size":34,"/vaddr":6442878136,"@id":"LsaQuerySecret_Old$filt$0"}
+{"/procedure_size":162,"/rva":49852,"/size":162,"/vaddr":6442500796,"@id":"PerflibciOpenKey"}
 {"/procedure_size":37,"/rva":43248,"/size":37,"/vaddr":6442494192,"@id":"SVCCTL_HANDLEA_unbind_XFG"}
 {"/rva":514472,"/size":0,"/vaddr":6442965416,"@id":"__imp_NtQueryMutant"}
 {"/rva":514192,"/size":0,"/vaddr":6442965136,"@id":"__imp_RtlDeleteBoundaryDescriptor"}
-{"/rva":117950,"/size":0,"/vaddr":6442568894,"@id":"__tailMerge_cryptsp_dll"}
-{"/rva":118809,"/size":0,"/vaddr":6442569753,"@id":"__tailMerge_wintrust_dll"}
+{"/rva":117934,"/size":0,"/vaddr":6442568878,"@id":"__tailMerge_cryptsp_dll"}
+{"/rva":118793,"/size":0,"/vaddr":6442569737,"@id":"__tailMerge_wintrust_dll"}

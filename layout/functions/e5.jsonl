@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9460,"/size":425,"@id":"?PerflibciReindexQuery@@YAXPEAU_PERF_QUERY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25080,"/size":344,"@id":"CodeAuthzpImmediateReloadCacheTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47072,"/size":32,"@id":"EVENTLOG_HANDLE_A_unbind_XFG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137504,"/size":32,"@id":"GetServiceDisplayNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218048,"/size":85,"@id":"LsaValidateProcUniqueLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223720,"/size":736,"@id":"LsapEncryptAuthInfoAesWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322004,"/size":1340,"@id":"SddlpGetRootDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118707,"/size":18,"@id":"__imp_load_CryptDuplicateHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118936,"/size":18,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137792,"/size":32,"@id":"GetServiceDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218336,"/size":85,"@id":"LsaValidateProcUniqueLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224008,"/size":736,"@id":"LsapEncryptAuthInfoAesWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322292,"/size":1340,"@id":"SddlpGetRootDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118691,"/size":18,"@id":"__imp_load_CryptDuplicateHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118920,"/size":18,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}

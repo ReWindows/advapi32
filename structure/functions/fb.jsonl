@@ -2,6 +2,7 @@
 {"@id":"BuildTrusteeWithNameW","symbol_ids":["BuildTrusteeWithNameW"]}
 {"@id":"BuildTrusteeWithObjectsAndSidA","symbol_ids":["BuildTrusteeWithObjectsAndSidA"]}
 {"@id":"CredProtectA","symbol_ids":["CredProtectA","CredProtectAStub"]}
+{"@id":"Feature_2330382653__private_IsEnabled","symbol_ids":["Feature_2330382653__private_IsEnabled"]}
 {"@id":"GetSecurityDescriptorLength","symbol_ids":["GetSecurityDescriptorLength","GetSecurityDescriptorLengthStub"]}
 {"@id":"LsapLookupSids","symbol_ids":["LsapLookupSids"]}
 {"@id":"PerfpSendStateLessNotification","symbol_ids":["PerfpSendStateLessNotification"]}

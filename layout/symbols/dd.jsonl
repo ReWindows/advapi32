@@ -1,7 +1,8 @@
-{"/rva":123672,"/size":805,"/vaddr":6442574616,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAV?$unique_any@Ufile_handle_traits@tlx@@@tlx@@PEAW4_WCT_OBJECT_TYPE@@@Z"}
-{"/rva":199648,"/size":32,"/vaddr":6442650592,"@id":"AuditSetPerUserPolicyStub"}
-{"/rva":203840,"/size":0,"/vaddr":6442654784,"@id":"RegDeleteTreeA"}
-{"/rva":645735,"/size":0,"/vaddr":6443096679,"@id":"SetTraceCallback"}
-{"/rva":646190,"/size":0,"/vaddr":6443097134,"@id":"SystemFunction006"}
-{"/rva":391296,"/size":216,"/vaddr":6442842240,"@id":"WmipRemoveFromGNList"}
+{"/rva":123656,"/size":805,"/vaddr":6442574600,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAV?$unique_any@Ufile_handle_traits@tlx@@@tlx@@PEAW4_WCT_OBJECT_TYPE@@@Z"}
+{"/rva":199936,"/size":32,"/vaddr":6442650880,"@id":"AuditSetPerUserPolicyStub"}
+{"/rva":127704,"/size":128,"/vaddr":6442578648,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabled"}
+{"/rva":204128,"/size":0,"/vaddr":6442655072,"@id":"RegDeleteTreeA"}
+{"/rva":645783,"/size":0,"/vaddr":6443096727,"@id":"SetTraceCallback"}
+{"/rva":646238,"/size":0,"/vaddr":6443097182,"@id":"SystemFunction006"}
+{"/rva":391584,"/size":216,"/vaddr":6442842528,"@id":"WmipRemoveFromGNList"}
 {"/rva":511680,"/size":0,"/vaddr":6442962624,"@id":"api-ms-win-security-audit-l1-1-1_NULL_THUNK_DATA"}

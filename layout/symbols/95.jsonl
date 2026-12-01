@@ -1,11 +1,11 @@
 {"/rva":571884,"/size":0,"/vaddr":6443022828,"@id":"??_C@_15KGPFOBLH@?$AAC?$AAR@"}
 {"/rva":577000,"/size":0,"/vaddr":6443027944,"@id":"??_C@_1BC@FNLOFEIN@?$AA?5?$AA?$CI?$AAP?$AAI?$AAD?$AA?5?$AA?$DN?$AA?5@"}
 {"/rva":671744,"/size":0,"/vaddr":6443122688,"@id":"AdvapiCriticalSections"}
-{"/rva":136928,"/size":0,"/vaddr":6442587872,"@id":"CredWriteW"}
-{"/rva":201824,"/size":32,"/vaddr":6442652768,"@id":"CryptGenKeyStub"}
-{"/rva":337276,"/size":3636,"/vaddr":6442788220,"@id":"LocalGetRelativeAttributeForString"}
-{"/rva":320512,"/size":112,"/vaddr":6442771456,"@id":"LogonUserExW"}
-{"/rva":48944,"/size":32,"/vaddr":6442499888,"@id":"StartServiceCtrlDispatcherWStub"}
-{"/rva":353292,"/size":100,"/vaddr":6442804236,"@id":"WppCleanupUm"}
+{"/rva":137216,"/size":0,"/vaddr":6442588160,"@id":"CredWriteW"}
+{"/rva":202112,"/size":32,"/vaddr":6442653056,"@id":"CryptGenKeyStub"}
+{"/rva":337564,"/size":3636,"/vaddr":6442788508,"@id":"LocalGetRelativeAttributeForString"}
+{"/rva":320800,"/size":112,"/vaddr":6442771744,"@id":"LogonUserExW"}
+{"/rva":48928,"/size":32,"/vaddr":6442499872,"@id":"StartServiceCtrlDispatcherWStub"}
+{"/rva":353580,"/size":100,"/vaddr":6442804524,"@id":"WppCleanupUm"}
 {"/rva":512216,"/size":0,"/vaddr":6442963160,"@id":"__imp_CopySid"}
 {"/rva":512440,"/size":0,"/vaddr":6442963384,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

@@ -1,9 +1,9 @@
-{"/rva":53360,"/size":0,"/vaddr":6442504304,"@id":"??3@YAXPEAX@Z"}
+{"/rva":53344,"/size":0,"/vaddr":6442504288,"@id":"??3@YAXPEAX@Z"}
 {"/rva":530300,"/size":0,"/vaddr":6442981244,"@id":"??_C@_00CNPNBAHC@@"}
 {"/rva":687928,"/size":0,"/vaddr":6443138872,"@id":"?g_getpeername@@3P6AH_KPEAUsockaddr@@PEAH@ZEA"}
 {"/rva":44496,"/size":0,"/vaddr":6442495440,"@id":"GetLengthSid"}
-{"/procedure_size":84,"/rva":132985,"/size":84,"/vaddr":6442583929,"@id":"ItCliRegisterIdleTask$filt$0"}
-{"/rva":69936,"/size":232,"/vaddr":6442520880,"@id":"LsaGetUserName"}
+{"/procedure_size":84,"/rva":133273,"/size":84,"/vaddr":6442584217,"@id":"ItCliRegisterIdleTask$filt$0"}
+{"/rva":69920,"/size":232,"/vaddr":6442520864,"@id":"LsaGetUserName"}
 {"/procedure_size":37,"/rva":43248,"/size":37,"/vaddr":6442494192,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind_XFG"}
 {"/rva":509688,"/size":0,"/vaddr":6442960632,"@id":"__imp_DeleteFileW"}
 {"/rva":509528,"/size":0,"/vaddr":6442960472,"@id":"__imp_GetProcAddress"}
@@ -14,4 +14,4 @@
 {"/rva":512136,"/size":0,"/vaddr":6442963080,"@id":"__imp_PrivilegeCheck"}
 {"/rva":514744,"/size":0,"/vaddr":6442965688,"@id":"__imp_RtlInitAnsiString"}
 {"/rva":512328,"/size":0,"/vaddr":6442963272,"@id":"__imp_SetFileSecurityW"}
-{"/rva":118311,"/size":18,"/vaddr":6442569255,"@id":"__imp_load_CryptSetHashParam"}
+{"/rva":118295,"/size":18,"/vaddr":6442569239,"@id":"__imp_load_CryptSetHashParam"}

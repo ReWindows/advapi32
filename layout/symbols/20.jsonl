@@ -1,13 +1,13 @@
-{"/rva":363020,"/size":148,"/vaddr":6442813964,"@id":"?PerfpWaitForExtObjList@@YAJXZ"}
-{"/rva":199776,"/size":128,"/vaddr":6442650720,"@id":"ChangeServiceConfigAStub"}
+{"/rva":363308,"/size":148,"/vaddr":6442814252,"@id":"?PerfpWaitForExtObjList@@YAJXZ"}
+{"/rva":200064,"/size":128,"/vaddr":6442651008,"@id":"ChangeServiceConfigAStub"}
 {"/rva":47248,"/size":0,"/vaddr":6442498192,"@id":"CryptReleaseContext"}
-{"/rva":137312,"/size":32,"/vaddr":6442588256,"@id":"CryptVerifySignatureAStub"}
-{"/rva":114076,"/size":1052,"/vaddr":6442565020,"@id":"LocalConvertSDToStringSD_Rev1"}
-{"/rva":312016,"/size":272,"/vaddr":6442762960,"@id":"PrivilegedServiceAuditAlarmA"}
+{"/rva":137600,"/size":32,"/vaddr":6442588544,"@id":"CryptVerifySignatureAStub"}
+{"/rva":114060,"/size":1052,"/vaddr":6442565004,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/rva":312304,"/size":272,"/vaddr":6442763248,"@id":"PrivilegedServiceAuditAlarmA"}
 {"/rva":40384,"/size":32,"/vaddr":6442491328,"@id":"RegQueryValueExAStub"}
-{"/rva":204608,"/size":0,"/vaddr":6442655552,"@id":"StartServiceA"}
-{"/rva":303584,"/size":100,"/vaddr":6442754528,"@id":"UnlockServiceDatabase"}
-{"/rva":352612,"/size":44,"/vaddr":6442803556,"@id":"WPP_SF_"}
+{"/rva":204896,"/size":0,"/vaddr":6442655840,"@id":"StartServiceA"}
+{"/rva":303872,"/size":100,"/vaddr":6442754816,"@id":"UnlockServiceDatabase"}
+{"/rva":352900,"/size":44,"/vaddr":6442803844,"@id":"WPP_SF_"}
 {"/rva":511456,"/size":0,"/vaddr":6442962400,"@id":"__imp_EventAccessRemove"}
 {"/rva":510008,"/size":0,"/vaddr":6442960952,"@id":"__imp_FindFirstFileExW"}
 {"/rva":511920,"/size":0,"/vaddr":6442962864,"@id":"__imp_GetFileSecurityW"}
@@ -15,4 +15,4 @@
 {"/rva":512368,"/size":0,"/vaddr":6442963312,"@id":"__imp_QuerySecurityAccessMask"}
 {"/rva":511176,"/size":0,"/vaddr":6442962120,"@id":"__imp_RegDeleteValueA"}
 {"/rva":513960,"/size":0,"/vaddr":6442964904,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}
-{"/rva":120649,"/size":18,"/vaddr":6442571593,"@id":"__imp_load_CredUnprotectA"}
+{"/rva":120633,"/size":18,"/vaddr":6442571577,"@id":"__imp_load_CredUnprotectA"}
