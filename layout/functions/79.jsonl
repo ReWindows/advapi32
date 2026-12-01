@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235516,"/size":284,"@id":"CodeAuthzReloadCacheTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121952,"/size":16,"@id":"ControlTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189088,"/size":32,"@id":"CredWriteDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290848,"/size":432,"@id":"LookupPrivilegeNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201898,"/size":120,"@id":"LsaGetRemoteUserName$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398464,"/size":288,"@id":"OpenThreadWaitChainSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336768,"/size":1216,"@id":"PerfRegSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93264,"/size":32,"@id":"RegCreateKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235884,"/size":284,"@id":"CodeAuthzReloadCacheTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122160,"/size":16,"@id":"ControlTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189504,"/size":32,"@id":"CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291184,"/size":432,"@id":"LookupPrivilegeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202266,"/size":120,"@id":"LsaGetRemoteUserName$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397920,"/size":288,"@id":"OpenThreadWaitChainSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337456,"/size":1216,"@id":"PerfRegSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93536,"/size":32,"@id":"RegCreateKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21336,"/size":65,"@id":"StringLengthWorkerW"}

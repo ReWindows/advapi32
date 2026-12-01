@@ -1,12 +1,12 @@
-{"/rva":187296,"/size":128,"/vaddr":6442638240,"@id":"ChangeServiceConfigAStub"}
-{"/rva":95360,"/size":0,"/vaddr":6442546304,"@id":"CryptReleaseContext"}
-{"/rva":190144,"/size":32,"/vaddr":6442641088,"@id":"CryptVerifySignatureAStub"}
-{"/rva":303548,"/size":1904,"/vaddr":6442754492,"@id":"LocalConvertSDToStringSD_Rev1"}
-{"/rva":292672,"/size":256,"/vaddr":6442743616,"@id":"PrivilegedServiceAuditAlarmA"}
-{"/rva":93952,"/size":32,"/vaddr":6442544896,"@id":"RegQueryValueExAStub"}
-{"/rva":193584,"/size":0,"/vaddr":6442644528,"@id":"StartServiceA"}
-{"/rva":284496,"/size":100,"/vaddr":6442735440,"@id":"UnlockServiceDatabase"}
-{"/rva":337984,"/size":44,"/vaddr":6442788928,"@id":"WPP_SF_"}
+{"/rva":187712,"/size":128,"/vaddr":6442638656,"@id":"ChangeServiceConfigAStub"}
+{"/rva":95680,"/size":0,"/vaddr":6442546624,"@id":"CryptReleaseContext"}
+{"/rva":190560,"/size":32,"/vaddr":6442641504,"@id":"CryptVerifySignatureAStub"}
+{"/rva":303884,"/size":1904,"/vaddr":6442754828,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/rva":293008,"/size":256,"/vaddr":6442743952,"@id":"PrivilegedServiceAuditAlarmA"}
+{"/rva":94224,"/size":32,"/vaddr":6442545168,"@id":"RegQueryValueExAStub"}
+{"/rva":194000,"/size":0,"/vaddr":6442644944,"@id":"StartServiceA"}
+{"/rva":284832,"/size":100,"/vaddr":6442735776,"@id":"UnlockServiceDatabase"}
+{"/rva":338672,"/size":44,"/vaddr":6442789616,"@id":"WPP_SF_"}
 {"/rva":490200,"/size":0,"/vaddr":6442941144,"@id":"__imp_EventAccessRemove"}
 {"/rva":488768,"/size":0,"/vaddr":6442939712,"@id":"__imp_FindFirstFileExW"}
 {"/rva":490664,"/size":0,"/vaddr":6442941608,"@id":"__imp_GetFileSecurityW"}
@@ -14,4 +14,4 @@
 {"/rva":491168,"/size":0,"/vaddr":6442942112,"@id":"__imp_QuerySecurityAccessMask"}
 {"/rva":489904,"/size":0,"/vaddr":6442940848,"@id":"__imp_RegDeleteValueA"}
 {"/rva":492704,"/size":0,"/vaddr":6442943648,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}
-{"/rva":123463,"/size":18,"/vaddr":6442574407,"@id":"__imp_load_CredUnprotectA"}
+{"/rva":123671,"/size":18,"/vaddr":6442574615,"@id":"__imp_load_CredUnprotectA"}

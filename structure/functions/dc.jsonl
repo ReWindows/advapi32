@@ -8,5 +8,6 @@
 {"@id":"GetSidIdentifierAuthority","symbol_ids":["GetSidIdentifierAuthority","GetSidIdentifierAuthorityStub"]}
 {"@id":"RegDeleteValueA","symbol_ids":["RegDeleteValueA","RegDeleteValueAStub"]}
 {"@id":"SaferpLevelObjpCleanupEntry","symbol_ids":["SaferpLevelObjpCleanupEntry"]}
+{"@id":"TraceLoggingUnregister_EtwEventUnregister","symbol_ids":["TraceLoggingUnregister_EtwEventUnregister"]}
 {"@id":"WmipSendEventPumpRequest","symbol_ids":["WmipSendEventPumpRequest"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}

@@ -1,19 +1,19 @@
-{"/rva":555048,"/size":0,"/vaddr":6443005992,"@id":"??_C@_05LJFBFGIE@?$DMSID?$DN@"}
-{"/rva":554920,"/size":0,"/vaddr":6443005864,"@id":"??_C@_0BB@BLMAOMEM@ldap_first_entry@"}
-{"/rva":547248,"/size":0,"/vaddr":6442998192,"@id":"??_C@_15BCCPBLBP@?$AAT?$AAP@"}
-{"/rva":546996,"/size":0,"/vaddr":6442997940,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT@"}
+{"/rva":555384,"/size":0,"/vaddr":6443006328,"@id":"??_C@_05LJFBFGIE@?$DMSID?$DN@"}
+{"/rva":555256,"/size":0,"/vaddr":6443006200,"@id":"??_C@_0BB@BLMAOMEM@ldap_first_entry@"}
+{"/rva":547472,"/size":0,"/vaddr":6442998416,"@id":"??_C@_15BCCPBLBP@?$AAT?$AAP@"}
+{"/rva":547220,"/size":0,"/vaddr":6442998164,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT@"}
 {"/rva":501488,"/size":0,"/vaddr":6442952432,"@id":"?OpenValue@@3QBGB"}
-{"/rva":664736,"/size":0,"/vaddr":6443115680,"@id":"CachedMachine"}
-{"/rva":189440,"/size":32,"/vaddr":6442640384,"@id":"CryptDeriveKeyStub"}
-{"/rva":335584,"/size":112,"/vaddr":6442786528,"@id":"EVENTLOG_HANDLE_A_bind"}
-{"/rva":111168,"/size":32,"/vaddr":6442562112,"@id":"GetKernelObjectSecurityStub"}
-{"/rva":327376,"/size":80,"/vaddr":6442778320,"@id":"GetNumberOfEventLogRecords"}
-{"/rva":190640,"/size":0,"/vaddr":6442641584,"@id":"GetPrivateObjectSecurity"}
-{"/rva":191456,"/size":0,"/vaddr":6442642400,"@id":"LsaICLookupSids#1"}
-{"/rva":93952,"/size":0,"/vaddr":6442544896,"@id":"RegQueryValueExA"}
-{"/rva":279728,"/size":368,"/vaddr":6442730672,"@id":"RemoteRegQueryMultipleValuesWrapper"}
-{"/rva":276912,"/size":160,"/vaddr":6442727856,"@id":"RemoteRegQueryValueWrapper"}
-{"/rva":619360,"/size":0,"/vaddr":6443070304,"@id":"SystemFunction008"}
+{"/rva":664800,"/size":0,"/vaddr":6443115744,"@id":"CachedMachine"}
+{"/rva":189856,"/size":32,"/vaddr":6442640800,"@id":"CryptDeriveKeyStub"}
+{"/rva":336272,"/size":112,"/vaddr":6442787216,"@id":"EVENTLOG_HANDLE_A_bind"}
+{"/rva":111328,"/size":32,"/vaddr":6442562272,"@id":"GetKernelObjectSecurityStub"}
+{"/rva":327712,"/size":80,"/vaddr":6442778656,"@id":"GetNumberOfEventLogRecords"}
+{"/rva":191056,"/size":0,"/vaddr":6442642000,"@id":"GetPrivateObjectSecurity"}
+{"/rva":191872,"/size":0,"/vaddr":6442642816,"@id":"LsaICLookupSids#1"}
+{"/rva":94224,"/size":0,"/vaddr":6442545168,"@id":"RegQueryValueExA"}
+{"/rva":280096,"/size":368,"/vaddr":6442731040,"@id":"RemoteRegQueryMultipleValuesWrapper"}
+{"/rva":277280,"/size":160,"/vaddr":6442728224,"@id":"RemoteRegQueryValueWrapper"}
+{"/rva":619632,"/size":0,"/vaddr":6443070576,"@id":"SystemFunction008"}
 {"/rva":489032,"/size":0,"/vaddr":6442939976,"@id":"__imp_RegKrnGetTermsrvRegistryExtensionFlags"}
 {"/rva":492352,"/size":0,"/vaddr":6442943296,"@id":"__imp_RtlStringFromGUID"}
-{"/procedure_size":174,"/rva":108620,"/size":174,"/vaddr":6442559564,"@id":"utl::vector<EXT_OBJ_LIST,utl::allocator<EXT_OBJ_LIST> >::_SetCapacity"}
+{"/procedure_size":174,"/rva":108780,"/size":174,"/vaddr":6442559724,"@id":"utl::vector<EXT_OBJ_LIST,utl::allocator<EXT_OBJ_LIST> >::_SetCapacity"}

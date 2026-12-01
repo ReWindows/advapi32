@@ -4,4 +4,4 @@
 {"@id":"PerflibciRotateLeft","symbol_ids":["PerflibciRotateLeft"]}
 {"@id":"RegisterIdleTask","symbol_ids":["RegisterIdleTask"]}
 {"@id":"SVCCTL_HANDLEA_bind","symbol_ids":["SVCCTL_HANDLEA_bind"]}
-{"@id":"_tlgDefineProvider_annotation__Tlgg_ShutinitTraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_ShutinitTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hPerfLibProviderProv"]}
+{"@id":"_tlgDefineProvider_annotation__Tlgg_ShutinitTraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_ShutinitTraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hEventLogEventCountsProviderProv","_tlgDefineProvider_annotation__Tlgg_hPerfLibProviderProv"]}
