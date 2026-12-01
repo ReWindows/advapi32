@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":401624,"/size":152,"@id":"?WctGetComServerActivationInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@PEAU_WAITCHAIN_NODE_INFO@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322832,"/size":736,"@id":"AddConditionalAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405816,"/size":152,"@id":"?WctGetComServerActivationInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@PEAU_WAITCHAIN_NODE_INFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327024,"/size":736,"@id":"AddConditionalAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37056,"/size":432,"@id":"EnumerateTraceGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337064,"/size":80,"@id":"IsValueSizeFixed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211037,"/size":34,"@id":"LsaClearAuditLog$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145118,"/size":279,"@id":"PerflibciBuildPerfCounterBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395200,"/size":364,"@id":"WmipGetDevInstInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121978,"/size":18,"@id":"__imp_load_CredEncryptAndMarshalBinaryBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121245,"/size":18,"@id":"__imp_load_CredMarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341256,"/size":80,"@id":"IsValueSizeFixed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214573,"/size":34,"@id":"LsaClearAuditLog$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148542,"/size":279,"@id":"PerflibciBuildPerfCounterBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399392,"/size":364,"@id":"WmipGetDevInstInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121882,"/size":18,"@id":"__imp_load_CredEncryptAndMarshalBinaryBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121149,"/size":18,"@id":"__imp_load_CredMarshalCredentialW"}

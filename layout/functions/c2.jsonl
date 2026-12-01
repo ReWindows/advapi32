@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272576,"/size":196,"@id":"?ConvertSDToAccessW@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTW@@2PEAPEAG3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200432,"/size":128,"@id":"AccessCheckByType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200560,"/size":32,"@id":"AddAccessAllowedObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223699,"/size":34,"@id":"LsaSetTrustedDomainInfoByName$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117588,"/size":60,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276768,"/size":196,"@id":"?ConvertSDToAccessW@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTW@@2PEAPEAG3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203968,"/size":128,"@id":"AccessCheckByType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204096,"/size":32,"@id":"AddAccessAllowedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227235,"/size":34,"@id":"LsaSetTrustedDomainInfoByName$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117492,"/size":60,"@id":"__raise_securityfailure"}

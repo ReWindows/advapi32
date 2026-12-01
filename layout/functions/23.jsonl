@@ -1,8 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272056,"/size":520,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288292,"/size":784,"@id":"AccProvpLoadDllEntryPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350179,"/size":34,"@id":"ElfOpenEventLogA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222304,"/size":119,"@id":"LsaSetDomainInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124160,"/size":32,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276248,"/size":520,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126668,"/size":32,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292484,"/size":784,"@id":"AccProvpLoadDllEntryPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354371,"/size":34,"@id":"ElfOpenEventLogA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225840,"/size":119,"@id":"LsaSetDomainInformationPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36764,"/size":120,"@id":"McTemplateU0uzr0_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5648,"/size":224,"@id":"PerfQueryCounterData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120347,"/size":18,"@id":"__imp_load_GetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135508,"/size":50,"@id":"`QueryV1Provider'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120251,"/size":18,"@id":"__imp_load_GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138932,"/size":50,"@id":"`QueryV1Provider'::`1'::filt$0"}
