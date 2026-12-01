@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427868,"/size":340,"@id":"?WctLoadUser32@@YAKPEAV?$unique_any@U?$handle_traits@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@Z$0A@@tlx@@@tlx@@PEAP6APEAUHWND__@@K@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214384,"/size":32,"@id":"AddAccessAllowedAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454822,"/size":34,"@id":"BackupEventLogW_Client$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199760,"/size":32,"@id":"CryptCreateHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273072,"/size":32,"@id":"CryptEnumProviderTypesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213968,"/size":60,"@id":"GetInformationCodeAuthzPolicyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379888,"/size":404,"@id":"OpenEventLogA_Client"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277056,"/size":80,"@id":"ProcessIdleTasks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264611,"/size":18,"@id":"__imp_load_BCryptSetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10672,"/size":64,"@id":"ProcessIdleTasks"}
