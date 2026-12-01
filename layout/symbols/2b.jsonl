@@ -1,3 +1,14 @@
-{"/rva":27872,"/size":0,"/vaddr":6442478816,"@id":"??_C@_1EK@LPIEHDPG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
-{"/rva":58456,"/size":0,"/vaddr":6442509400,"@id":"CryptSetProvParam"}
-{"/rva":39072,"/size":0,"/vaddr":6442490016,"@id":"ext-ms-win-advapi32-idletask-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":570568,"/size":0,"/vaddr":6443021512,"@id":"??_C@_1BG@PNKCIOIN@?$AAN?$AAo?$AAt?$AA_?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
+{"/rva":573816,"/size":0,"/vaddr":6443024760,"@id":"??_C@_1BK@DNMDBNPI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAi?$AAp?$AAx@"}
+{"/rva":197744,"/size":176,"/vaddr":6442648688,"@id":"AccessCheckByTypeResultListAndAuditAlarmWStub"}
+{"/rva":254560,"/size":508,"/vaddr":6442705504,"@id":"CodeAuthzpConvertWildcardStringSidToSidW"}
+{"/rva":200672,"/size":32,"/vaddr":6442651616,"@id":"CredUnprotectAStub"}
+{"/rva":201600,"/size":0,"/vaddr":6442652544,"@id":"CryptSetProvParam"}
+{"/rva":329144,"/size":1944,"/vaddr":6442780088,"@id":"LocalGetConditionForString"}
+{"/rva":202880,"/size":0,"/vaddr":6442653824,"@id":"LsaEnumerateAccountRights#1"}
+{"/procedure_size":34,"/rva":220943,"/size":34,"/vaddr":6442671887,"@id":"LsaQueryForestTrustInformation$filt$0"}
+{"/rva":500936,"/size":0,"/vaddr":6442951880,"@id":"__imp_GetModuleFileNameW"}
+{"/rva":503576,"/size":0,"/vaddr":6442954520,"@id":"__imp_GetServiceKeyNameW"}
+{"/rva":504056,"/size":0,"/vaddr":6442955000,"@id":"__imp_iswctype"}
+{"/rva":121917,"/size":18,"/vaddr":6442572861,"@id":"__imp_load_CryptGenRandom"}
+{"/rva":125223,"/size":18,"/vaddr":6442576167,"@id":"__imp_load_SetNamedSecurityInfoW"}
