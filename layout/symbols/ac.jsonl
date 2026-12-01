@@ -1,11 +1,11 @@
-{"/rva":399436,"/size":68,"/vaddr":6442850380,"@id":"??R?$default_delete@UWCT_ENTRY@@@utl@@QEBAXPEAUWCT_ENTRY@@@Z"}
-{"/rva":581360,"/size":0,"/vaddr":6443032304,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
-{"/rva":262388,"/size":288,"/vaddr":6442713332,"@id":"CodeAuthzPol_SetInfoRegistry_MachineDword"}
-{"/rva":201808,"/size":0,"/vaddr":6442652752,"@id":"CredIsProtectedW"}
-{"/rva":138576,"/size":0,"/vaddr":6442589520,"@id":"DestroyPrivateObjectSecurity"}
+{"/rva":399132,"/size":68,"/vaddr":6442850076,"@id":"??R?$default_delete@UWCT_ENTRY@@@utl@@QEBAXPEAUWCT_ENTRY@@@Z"}
+{"/rva":581344,"/size":0,"/vaddr":6443032288,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
+{"/rva":262084,"/size":288,"/vaddr":6442713028,"@id":"CodeAuthzPol_SetInfoRegistry_MachineDword"}
+{"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"CredIsProtectedW"}
+{"/rva":138272,"/size":0,"/vaddr":6442589216,"@id":"DestroyPrivateObjectSecurity"}
 {"/rva":70048,"/size":384,"/vaddr":6442520992,"@id":"FContainCallBackAce"}
 {"/rva":685456,"/size":0,"/vaddr":6443136400,"@id":"Feature_1970613562__private_featureState"}
-{"/rva":212656,"/size":98,"/vaddr":6442663600,"@id":"LsaGetQuotasForAccount"}
+{"/rva":212352,"/size":98,"/vaddr":6442663296,"@id":"LsaGetQuotasForAccount"}
 {"/procedure_size":2034,"/rva":99556,"/size":2034,"/vaddr":6442550500,"@id":"QueryV1Provider"}
 {"/rva":49648,"/size":0,"/vaddr":6442500592,"@id":"RegDeleteTreeW"}
 {"/rva":712768,"/size":0,"/vaddr":6443163712,"@id":"__imp_CryptSetProviderExA"}

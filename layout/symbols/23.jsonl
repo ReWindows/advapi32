@@ -1,10 +1,10 @@
-{"/rva":584160,"/size":0,"/vaddr":6443035104,"@id":"??_C@_0M@ODFENJLC@getsockname@"}
-{"/rva":577456,"/size":0,"/vaddr":6443028400,"@id":"??_C@_1IM@IJHBDCNC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":271480,"/size":520,"/vaddr":6442722424,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
-{"/rva":287716,"/size":784,"/vaddr":6442738660,"@id":"AccProvpLoadDllEntryPoints"}
-{"/procedure_size":34,"/rva":351251,"/size":34,"/vaddr":6442802195,"@id":"ElfOpenEventLogA$filt$0"}
-{"/rva":688064,"/size":0,"/vaddr":6443139008,"@id":"FnSamOpenDomain"}
-{"/rva":221728,"/size":119,"/vaddr":6442672672,"@id":"LsaSetDomainInformationPolicy"}
+{"/rva":584144,"/size":0,"/vaddr":6443035088,"@id":"??_C@_0M@ODFENJLC@getsockname@"}
+{"/rva":577440,"/size":0,"/vaddr":6443028384,"@id":"??_C@_1IM@IJHBDCNC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":271176,"/size":520,"/vaddr":6442722120,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
+{"/rva":287412,"/size":784,"/vaddr":6442738356,"@id":"AccProvpLoadDllEntryPoints"}
+{"/procedure_size":34,"/rva":350947,"/size":34,"/vaddr":6442801891,"@id":"ElfOpenEventLogA$filt$0"}
+{"/rva":688048,"/size":0,"/vaddr":6443138992,"@id":"FnSamOpenDomain"}
+{"/rva":221424,"/size":119,"/vaddr":6442672368,"@id":"LsaSetDomainInformationPolicy"}
 {"/rva":36764,"/size":120,"/vaddr":6442487708,"@id":"McTemplateU0uzr0_EtwEventWriteTransfer"}
 {"/rva":5648,"/size":224,"/vaddr":6442456592,"@id":"PerfQueryCounterData"}
 {"/rva":512176,"/size":0,"/vaddr":6442963120,"@id":"__imp_ObjectPrivilegeAuditAlarmW"}
@@ -14,4 +14,4 @@
 {"/rva":513064,"/size":0,"/vaddr":6442964008,"@id":"__imp__stricmp"}
 {"/rva":120331,"/size":18,"/vaddr":6442571275,"@id":"__imp_load_GetWindowThreadProcessId"}
 {"/rva":512920,"/size":0,"/vaddr":6442963864,"@id":"__imp_wcscpy_s"}
-{"/procedure_size":50,"/rva":134932,"/size":50,"/vaddr":6442585876,"@id":"`QueryV1Provider'::`1'::filt$0"}
+{"/procedure_size":50,"/rva":134628,"/size":50,"/vaddr":6442585572,"@id":"`QueryV1Provider'::`1'::filt$0"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":246000,"/size":88,"@id":"#ordinal1000"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200336,"/size":32,"@id":"AuditEnumerateCategories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311028,"/size":1020,"@id":"LookupAccountSidInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210640,"/size":222,"@id":"LsaCreateAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245696,"/size":88,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200032,"/size":32,"@id":"AuditEnumerateCategories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310724,"/size":1020,"@id":"LookupAccountSidInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210336,"/size":222,"@id":"LsaCreateAccount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15628,"/size":308,"@id":"PerflibciLocalEnumerateCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306271,"/size":34,"@id":"QueryServiceLockStatusW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305967,"/size":34,"@id":"QueryServiceLockStatusW$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119570,"/size":18,"@id":"__imp_load_CryptCATAdminAcquireContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135027,"/size":43,"@id":"`OpenExtObjectLibrary'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134723,"/size":43,"@id":"`OpenExtObjectLibrary'::`1'::filt$0"}

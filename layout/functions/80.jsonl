@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":236472,"/size":452,"@id":"?GetBindingHandle@@YAKPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320440,"/size":260,"@id":"?To_SECL_BLOB_W@@YAKPEAXPEAU_SECL_BLOB@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236168,"/size":452,"@id":"?GetBindingHandle@@YAKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320136,"/size":260,"@id":"?To_SECL_BLOB_W@@YAKPEAXPEAU_SECL_BLOB@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45424,"/size":32,"@id":"CryptGetHashParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71344,"/size":304,"@id":"LookupPrivilegeValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366204,"/size":1200,"@id":"ValidateSafeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365900,"/size":1200,"@id":"ValidateSafeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83264,"/size":256,"@id":"WevtInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396892,"/size":144,"@id":"WmipInternalProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396588,"/size":144,"@id":"WmipInternalProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121553,"/size":18,"@id":"__imp_load_CredGetTargetInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404654,"/size":12,"@id":"`WctGetLockInfo'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404350,"/size":12,"@id":"`WctGetLockInfo'::`1'::dtor$0"}

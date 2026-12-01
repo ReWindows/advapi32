@@ -1,7 +1,7 @@
 {"/rva":49248,"/size":0,"/vaddr":6442500192,"@id":"ControlTraceW#1"}
-{"/rva":637261,"/size":0,"/vaddr":6443088205,"@id":"I_ScValidatePnPService"}
-{"/rva":211440,"/size":179,"/vaddr":6442662384,"@id":"LsaEnumerateAccounts"}
-{"/procedure_size":34,"/rva":428248,"/size":34,"/vaddr":6442879192,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/rva":637181,"/size":0,"/vaddr":6443088125,"@id":"I_ScValidatePnPService"}
+{"/rva":211136,"/size":179,"/vaddr":6442662080,"@id":"LsaEnumerateAccounts"}
+{"/procedure_size":34,"/rva":427944,"/size":34,"/vaddr":6442878888,"@id":"LsaRemoveAccountRights$filt$0"}
 {"/rva":48624,"/size":32,"/vaddr":6442499568,"@id":"OpenSCManagerWStub"}
 {"/procedure_size":1010,"/rva":98432,"/size":1010,"/vaddr":6442549376,"@id":"QueryExtensibleData"}
 {"/rva":120144,"/size":12,"/vaddr":6442571088,"@id":"QueryUserServiceNameForContext"}
