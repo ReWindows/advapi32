@@ -1,12 +1,5 @@
-{"/rva":543280,"/size":0,"/vaddr":6442994224,"@id":"??_C@_1BK@GKBHLFGI@?$AA?2?$AAW?$AAO?$AAW?$AA6?$AA4?$AA3?$AA2?$AAN?$AAo?$AAd?$AAe?$AA?$AA@"}
-{"/rva":370780,"/size":164,"/vaddr":6442821724,"@id":"?WctGetWaitThreadOrProcInfo@@YAKPEAXW4_WCT_OBJECT_TYPE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"}
-{"/rva":187664,"/size":0,"/vaddr":6442638608,"@id":"ControlService"}
-{"/rva":394056,"/size":56,"/vaddr":6442845000,"@id":"LsarOpenSecret2"}
-{"/rva":185568,"/size":32,"/vaddr":6442636512,"@id":"ReadEncryptedFileRaw"}
-{"/rva":190816,"/size":0,"/vaddr":6442641760,"@id":"RegLoadMUIStringW"}
-{"/rva":253056,"/size":80,"/vaddr":6442704000,"@id":"SetEntriesInAccessListW"}
-{"/rva":100304,"/size":0,"/vaddr":6442551248,"@id":"SetSecurityDescriptorDacl"}
-{"/rva":357140,"/size":64,"/vaddr":6442808084,"@id":"WmipCloseNotifyee"}
-{"/rva":473152,"/size":0,"/vaddr":6442924096,"@id":"__imp_RegLoadAppKeyW"}
-{"/rva":473304,"/size":0,"/vaddr":6442924248,"@id":"__imp_RegLoadMUIStringW"}
-{"/rva":571720,"/size":0,"/vaddr":6443022664,"@id":"api-ms-win-security-credentials-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":32805,"/size":0,"/vaddr":6442483749,"@id":"ControlService"}
+{"/rva":9536,"/size":16,"/vaddr":6442460480,"@id":"ReadEncryptedFileRaw"}
+{"/rva":58710,"/size":0,"/vaddr":6442509654,"@id":"RegLoadMUIStringW"}
+{"/rva":63612,"/size":0,"/vaddr":6442514556,"@id":"SetSecurityDescriptorDacl"}
+{"/rva":16792,"/size":0,"/vaddr":6442467736,"@id":"__imp__initterm"}
