@@ -5,5 +5,6 @@
 {"@id":"InitiateSystemShutdownA","symbol_ids":["InitiateSystemShutdownA"]}
 {"@id":"PSECURITY_SOURCE_NAME_bind","symbol_ids":["PSECURITY_SOURCE_NAME_bind"]}
 {"@id":"SetSecurityDescriptorSacl","symbol_ids":["SetSecurityDescriptorSacl","SetSecurityDescriptorSaclStub"]}
+{"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}
 {"@id":"__CodeAuthzpCompareCodeAuthzLevelWithToken","symbol_ids":["__CodeAuthzpCompareCodeAuthzLevelWithToken"]}
 {"@id":"__imp_load_CryptEncrypt","symbol_ids":["__imp_load_CryptEncrypt"]}
