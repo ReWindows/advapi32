@@ -1,0 +1,9 @@
+{"/rva":40247,"/size":0,"/vaddr":6442491191,"@id":"ChangeServiceConfigW"}
+{"/rva":55845,"/size":0,"/vaddr":6442506789,"@id":"IsWellKnownSid"}
+{"/rva":70179,"/size":0,"/vaddr":6442521123,"@id":"RegDeleteKeyW"}
+{"/rva":74747,"/size":0,"/vaddr":6442525691,"@id":"RemoteRegEnumKeyWrapper"}
+{"/rva":76996,"/size":0,"/vaddr":6442527940,"@id":"SetSecurityDescriptorGroup"}
+{"/rva":78000,"/size":0,"/vaddr":6442528944,"@id":"StartServiceW"}
+{"/rva":80593,"/size":0,"/vaddr":6442531537,"@id":"UnregisterTraceGuids"}
+{"/rva":81020,"/size":0,"/vaddr":6442531964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":7656,"/size":18,"/vaddr":6442458600,"@id":"__imp_load_SaferComputeTokenFromLevel"}

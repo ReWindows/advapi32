@@ -1,0 +1,1 @@
+{"@id":"CryptImportKey","confidence":"certain","coverage":"auto","exported":true,"forwarder":"DLLName { export: \"CryptImportKey\", lib: \"api-ms-win-security-cryptoapi-l1-1-0\" }","id":"CryptImportKey","is_code":false,"kind":"c-func","library":false,"mangled":"CryptImportKey","ordinal":169,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

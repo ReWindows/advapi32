@@ -1,0 +1,11 @@
+{"/rva":9184,"/size":96,"/vaddr":6442460128,"@id":"ClearEventLogA_Forwarder"}
+{"/rva":8208,"/size":80,"/vaddr":6442459152,"@id":"CloseEncryptedFileRaw_Forwarder"}
+{"/rva":12640,"/size":16,"/vaddr":6442463584,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA"}
+{"/rva":50231,"/size":0,"/vaddr":6442501175,"@id":"EventProviderEnabled"}
+{"/rva":9984,"/size":0,"/vaddr":6442460928,"@id":"GetOldestEventLogRecord"}
+{"/rva":66159,"/size":0,"/vaddr":6442517103,"@id":"PerfRegEnumKey"}
+{"/rva":73602,"/size":0,"/vaddr":6442524546,"@id":"RegSetValueA"}
+{"/rva":80960,"/size":0,"/vaddr":6442531904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
+{"/rva":94336,"/size":0,"/vaddr":6442545280,"@id":"__imp_OpenEventLogA"}
+{"/rva":7848,"/size":0,"/vaddr":6442458792,"@id":"__tailMerge_ext_ms_win_advapi32_shutdown_l1_1_0_dll"}
+{"/rva":27440,"/size":0,"/vaddr":6442478384,"@id":"ext-ms-win-advapi32-eventlog-ansi-l1-1-0_NULL_THUNK_DATA_DLB"}
