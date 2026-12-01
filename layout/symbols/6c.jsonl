@@ -1,1 +1,16 @@
-{"/rva":53635,"/size":0,"/vaddr":6442504579,"@id":"CreateProcessWithLogonW"}
+{"/rva":566096,"/size":0,"/vaddr":6443017040,"@id":"??_C@_1GG@HENFDGCJ@?$AA?$HL?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx@"}
+{"/rva":299008,"/size":128,"/vaddr":6442749952,"@id":"CreateProcessWithLogonW"}
+{"/rva":192688,"/size":32,"/vaddr":6442643632,"@id":"CredMarshalCredentialWStub"}
+{"/rva":257472,"/size":0,"/vaddr":6442708416,"@id":"GetMultipleTrusteeOperationA"}
+{"/rva":405216,"/size":556,"/vaddr":6442856160,"@id":"InitSecurityAcls"}
+{"/procedure_size":398,"/rva":10516,"/size":398,"/vaddr":6442461460,"@id":"PerflibciReindexQuery"}
+{"/rva":197088,"/size":32,"/vaddr":6442648032,"@id":"RegLoadMUIStringAStub"}
+{"/rva":197216,"/size":32,"/vaddr":6442648160,"@id":"RegQueryMultipleValuesWStub"}
+{"/rva":667608,"/size":0,"/vaddr":6443118552,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUwhUhvxfirgbUdrmhzuviUlyquivUznwGEUkxsOlyq@winsafer"}
+{"/rva":631356,"/size":0,"/vaddr":6443082300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-pcw-l1-1-0"}
+{"/rva":495808,"/size":0,"/vaddr":6442946752,"@id":"__imp_RpcStringBindingComposeW"}
+{"/rva":498840,"/size":0,"/vaddr":6442949784,"@id":"__imp_RtlInsertElementGenericTable"}
+{"/rva":499072,"/size":0,"/vaddr":6442950016,"@id":"__imp_RtlSetLastWin32Error"}
+{"/rva":123987,"/size":18,"/vaddr":6442574931,"@id":"__imp_load_CredUnmarshalCredentialW"}
+{"/rva":122551,"/size":18,"/vaddr":6442573495,"@id":"__imp_load_SystemFunction028"}
+{"/rva":496144,"/size":0,"/vaddr":6442947088,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

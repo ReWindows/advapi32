@@ -1,1 +1,16 @@
-{"/rva":37800,"/size":0,"/vaddr":6442488744,"@id":"ext-ms-win-advapi32-shutdown-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":564240,"/size":0,"/vaddr":6443015184,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":97792,"/size":32,"/vaddr":6442548736,"@id":"EqualSidStub"}
+{"/procedure_size":34,"/rva":415876,"/size":34,"/vaddr":6442866820,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/procedure_size":723,"/rva":35260,"/size":723,"/vaddr":6442486204,"@id":"PerflibciEnsureCounterSetList"}
+{"/procedure_size":264,"/rva":7052,"/size":264,"/vaddr":6442457996,"@id":"PerfpAddCounter"}
+{"/rva":111600,"/size":32,"/vaddr":6442562544,"@id":"SetSecurityDescriptorGroupStub"}
+{"/rva":189104,"/size":124,"/vaddr":6442640048,"@id":"SetUserFileEncryptionKeyEx"}
+{"/rva":373872,"/size":128,"/vaddr":6442824816,"@id":"WmiReceiveNotificationsW"}
+{"/rva":697048,"/size":0,"/vaddr":6443147992,"@id":"__imp_CredMarshalCredentialW"}
+{"/rva":697000,"/size":0,"/vaddr":6443147944,"@id":"__imp_CredProtectW"}
+{"/rva":497016,"/size":0,"/vaddr":6442947960,"@id":"__imp_GetSidSubAuthorityCount"}
+{"/rva":496672,"/size":0,"/vaddr":6442947616,"@id":"__imp_ProcessTrace"}
+{"/rva":498640,"/size":0,"/vaddr":6442949584,"@id":"__imp_RtlAllocateAndInitializeSid"}
+{"/rva":495880,"/size":0,"/vaddr":6442946824,"@id":"RPCRT4_NULL_THUNK_DATA"}
+{"/rva":600144,"/size":0,"/vaddr":6443051088,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":596528,"/size":0,"/vaddr":6443047472,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}
