@@ -1,0 +1,15 @@
+{"/rva":532556,"/size":0,"/vaddr":6442983500,"@id":"??_C@_15PJFMCJHO@?$AAD?$AAA?$AA?$AA@"}
+{"/rva":101968,"/size":112,"/vaddr":6442552912,"@id":"CreateProcessAsUserWStub"}
+{"/rva":110736,"/size":0,"/vaddr":6442561680,"@id":"DuplicateToken"}
+{"/rva":105212,"/size":368,"/vaddr":6442556156,"@id":"ElfCreateReconnInfo"}
+{"/rva":271052,"/size":528,"/vaddr":6442721996,"@id":"EtwpGetDeviceManufacturerName"}
+{"/rva":251328,"/size":640,"/vaddr":6442702272,"@id":"LookupSecurityDescriptorPartsA"}
+{"/procedure_size":28,"/rva":206305,"/size":28,"/vaddr":6442657249,"@id":"LsaCreateAccount$filt$0"}
+{"/rva":399640,"/size":156,"/vaddr":6442850584,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/procedure_size":28,"/rva":211253,"/size":28,"/vaddr":6442662197,"@id":"LsaSetCAPs$filt$0"}
+{"/rva":200384,"/size":0,"/vaddr":6442651328,"@id":"RegDeleteKeyValueA"}
+{"/rva":664512,"/size":0,"/vaddr":6443115456,"@id":"__imp_LookupAccountNameLocalA"}
+{"/rva":414632,"/size":0,"/vaddr":6442865576,"@id":"__imp_RtlAllocateHeap"}
+{"/rva":413672,"/size":0,"/vaddr":6442864616,"@id":"__imp_RtlQueryRegistryValuesEx"}
+{"/rva":570840,"/size":0,"/vaddr":6443021784,"@id":"CRYPT32_NULL_THUNK_DATA_DLB"}
+{"/rva":410344,"/size":0,"/vaddr":6442861288,"@id":"KERNEL32_NULL_THUNK_DATA"}

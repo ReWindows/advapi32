@@ -1,0 +1,16 @@
+{"/rva":519040,"/size":0,"/vaddr":6442969984,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
+{"/rva":580733,"/size":0,"/vaddr":6443031677,"@id":"AddMandatoryAce"}
+{"/rva":197920,"/size":16,"/vaddr":6442648864,"@id":"CredEncryptAndMarshalBinaryBlobStub"}
+{"/procedure_size":28,"/rva":130573,"/size":28,"/vaddr":6442581517,"@id":"ElfDeregisterEventSource$filt$0"}
+{"/procedure_size":28,"/rva":330808,"/size":28,"/vaddr":6442781752,"@id":"ElfFlushEventLog$filt$0"}
+{"/rva":227040,"/size":0,"/vaddr":6442677984,"@id":"GetInformationCodeAuthzLevelW"}
+{"/rva":120784,"/size":0,"/vaddr":6442571728,"@id":"GetSecurityDescriptorControl"}
+{"/rva":199152,"/size":16,"/vaddr":6442650096,"@id":"ImpersonateNamedPipeClientStub"}
+{"/rva":199792,"/size":0,"/vaddr":6442650736,"@id":"LsaLookupSids2"}
+{"/rva":215940,"/size":32,"/vaddr":6442666884,"@id":"RtlULongAdd"}
+{"/rva":259904,"/size":64,"/vaddr":6442710848,"@id":"SetEntriesInAuditListW"}
+{"/rva":348712,"/size":120,"/vaddr":6442799656,"@id":"WPP_SF_sd"}
+{"/rva":411880,"/size":0,"/vaddr":6442862824,"@id":"__imp_CreatePrivateObjectSecurityWithMultipleInheritance"}
+{"/rva":409600,"/size":0,"/vaddr":6442860544,"@id":"__imp_GetFileAttributesExW"}
+{"/rva":412928,"/size":0,"/vaddr":6442863872,"@id":"__imp_memset"}
+{"/rva":411368,"/size":0,"/vaddr":6442862312,"@id":"api-ms-win-core-registry-l1-1-1_NULL_THUNK_DATA"}
