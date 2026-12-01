@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":379772,"/size":164,"@id":"?WctGetWaitThreadOrProcInfo@@YAKPEAXW4_WCT_OBJECT_TYPE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21776,"/size":16,"@id":"ControlService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128920,"/size":56,"@id":"LsarOpenSecret2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187744,"/size":32,"@id":"ReadEncryptedFileRaw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193360,"/size":16,"@id":"RegLoadMUIStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255008,"/size":80,"@id":"SetEntriesInAccessListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89040,"/size":16,"@id":"SetSecurityDescriptorDacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364292,"/size":64,"@id":"WmipCloseNotifyee"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4640,"/size":240,"@id":"ReadEncryptedFileRaw"}

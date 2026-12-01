@@ -1,10 +1,3 @@
-{"/rva":533504,"/size":0,"/vaddr":6442984448,"@id":"??_C@_15BCCPBLBP@?$AAT?$AAP?$AA?$AA@"}
-{"/rva":546352,"/size":0,"/vaddr":6442997296,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2?$AA?$AA@"}
-{"/rva":382516,"/size":60,"/vaddr":6442833460,"@id":"?WctCleanupWinsock@@YAXXZ"}
-{"/rva":90064,"/size":16,"/vaddr":6442541008,"@id":"CryptVerifySignatureWStub"}
-{"/rva":122144,"/size":149,"/vaddr":6442573088,"@id":"LsaSetForestTrustInformation2"}
-{"/rva":601156,"/size":0,"/vaddr":6443052100,"@id":"MD5Init"}
-{"/rva":111936,"/size":96,"/vaddr":6442562880,"@id":"OpenEventLogW"}
-{"/rva":538240,"/size":0,"/vaddr":6442989184,"@id":"SrpEvt_AccessAuditByPolicy"}
-{"/rva":676264,"/size":0,"/vaddr":6443127208,"@id":"__imp_GetUserObjectInformationW"}
-{"/rva":477352,"/size":0,"/vaddr":6442928296,"@id":"__imp_RtlDosPathNameToRelativeNtPathName_U"}
+{"/rva":17548,"/size":0,"/vaddr":6442468492,"@id":"IsClearEventLogAPresent"}
+{"/rva":8400,"/size":0,"/vaddr":6442459344,"@id":"OpenEventLogW"}
+{"/rva":102776,"/size":0,"/vaddr":6442553720,"@id":"__imp_SaferSetLevelInformation"}

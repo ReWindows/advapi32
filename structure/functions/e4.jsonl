@@ -1,8 +1,1 @@
-{"@id":"?WctInitPackage@@YAHXZ","symbol_ids":["?WctInitPackage@@YAHXZ"]}
-{"@id":"CredpConvertCredential","symbol_ids":["CredpConvertCredential","CredpConvertCredentialStub"]}
-{"@id":"CredpDecodeCredential","symbol_ids":["CredpDecodeCredential","CredpDecodeCredentialStub"]}
-{"@id":"DecryptFileW","symbol_ids":["DecryptFileW"]}
-{"@id":"LocalConvertStringSidToSid","symbol_ids":["LocalConvertStringSidToSid"]}
-{"@id":"LsaGetAppliedCAPIDs","symbol_ids":["LsaGetAppliedCAPIDs"]}
-{"@id":"LsaQueryForestTrustInformation","symbol_ids":["LsaQueryForestTrustInformation"]}
-{"@id":"RtlStringCbCatW","symbol_ids":["RtlStringCbCatW"]}
+{"@id":"DecryptFileW","symbol_ids":["DecryptFileW","DecryptFileW_Forwarder"]}
