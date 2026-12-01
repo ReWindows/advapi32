@@ -1,10 +1,1 @@
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z","symbol_ids":["?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"]}
-{"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
-{"@id":"AppmgmtInitialize","symbol_ids":["AppmgmtInitialize"]}
-{"@id":"BaseRegFlushKey","symbol_ids":["BaseRegFlushKey"]}
-{"@id":"LsaICLookupSids$filt$0","symbol_ids":["LsaICLookupSids$filt$0"]}
-{"@id":"MapSAToRpcSA","symbol_ids":["MapSAToRpcSA"]}
-{"@id":"RemoteRegQueryInfoKeyWrapper","symbol_ids":["RemoteRegQueryInfoKeyWrapper"]}
-{"@id":"RtlStringCbLengthW","symbol_ids":["RtlStringCbLengthW"]}
-{"@id":"SaferiCompareTokenLevels","symbol_ids":["SaferiCompareTokenLevels"]}
+{"@id":"SaferiCompareTokenLevels","symbol_ids":["SaferiCompareTokenLevels","SaferiCompareTokenLevels_Forwarder"]}

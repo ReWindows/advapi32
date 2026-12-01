@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174352,"/size":592,"@id":"?GetQueryType@@YAKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335100,"/size":192,"@id":"AccProvpGetProviderForHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235376,"/size":128,"@id":"EncryptedFileKeyInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197776,"/size":32,"@id":"LsaNtStatusToWinError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290280,"/size":708,"@id":"LsapEncryptAuthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397196,"/size":136,"@id":"McTemplateU0z_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50984,"/size":179,"@id":"PerflibciExpandPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276624,"/size":16,"@id":"RegQueryReflectionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468144,"/size":708,"@id":"Wow64NtCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12930,"/size":18,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5871,"/size":18,"@id":"__imp_load_ClearEventLogA"}

@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39768,"/size":412,"@id":"?PerfpAddCounter@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23776,"/size":160,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319312,"/size":32,"@id":"BuildImpersonateTrusteeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92240,"/size":48,"@id":"CloseCodeAuthzLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230624,"/size":32,"@id":"DeleteAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281328,"/size":128,"@id":"LsaGetSystemAccessAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276720,"/size":16,"@id":"ProcessIdleTasksW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218080,"/size":36,"@id":"SaferpGenericTableAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174996,"/size":124,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136816,"/size":484,"@id":"_DllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176880,"/size":128,"@id":"_tlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7818,"/size":18,"@id":"__imp_load_SaferCloseLevel"}
