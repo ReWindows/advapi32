@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4976,"/size":143,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334572,"/size":108,"@id":"?Insert@CSList@@QEAAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233264,"/size":32,"@id":"ImpersonateAnonymousToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152880,"/size":672,"@id":"LookupAccountNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455940,"/size":34,"@id":"LsaSetInformationTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214720,"/size":32,"@id":"RegConnectRegistryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178256,"/size":48,"@id":"SaferiChangeRegistryScope"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452788,"/size":146,"@id":"__GSHandlerCheck_SEH"}

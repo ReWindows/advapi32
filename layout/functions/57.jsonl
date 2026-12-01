@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9984,"/size":96,"@id":"GetOldestEventLogRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334784,"/size":32,"@id":"?NextData@CSList@@QEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360640,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377956,"/size":168,"@id":"ClearEventLogW_Client"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107632,"/size":212,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375440,"/size":80,"@id":"GetOldestEventLogRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453967,"/size":34,"@id":"LsaICLookupSids$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391764,"/size":240,"@id":"McTemplateU0zzqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386144,"/size":96,"@id":"PerfRegEnumKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138064,"/size":177,"@id":"PerfpInitializeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342800,"/size":384,"@id":"RegSetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400672,"/size":208,"@id":"WmiSetSingleInstanceA"}

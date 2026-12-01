@@ -1,2 +1,12 @@
-{"/rva":39427,"/size":0,"/vaddr":6442490371,"@id":"BuildSecurityDescriptorW"}
-{"/rva":63242,"/size":0,"/vaddr":6442514186,"@id":"NotifyServiceStatusChangeW"}
+{"/rva":390768,"/size":240,"/vaddr":6442841712,"@id":"?PerfpExceptionFilter@@YAKKPEBU_EXCEPTION_POINTERS@@PEAUEXT_OBJECT@@K@Z"}
+{"/rva":190976,"/size":988,"/vaddr":6442641920,"@id":"BuildSecurityDescriptorW"}
+{"/rva":122420,"/size":376,"/vaddr":6442573364,"@id":"CacheDomainAndDnsDomainSids"}
+{"/rva":223040,"/size":32,"/vaddr":6442673984,"@id":"CreateRestrictedTokenStub"}
+{"/rva":155952,"/size":0,"/vaddr":6442606896,"@id":"LsaLookupNames2#1"}
+{"/procedure_size":34,"/rva":455431,"/size":34,"/vaddr":6442906375,"@id":"LsaProfileDeleted$filt$0"}
+{"/rva":263280,"/size":16,"/vaddr":6442714224,"@id":"NotifyServiceStatusChangeW"}
+{"/rva":387988,"/size":84,"/vaddr":6442838932,"@id":"WPP_SF_dD"}
+{"/rva":534208,"/size":0,"/vaddr":6442985152,"@id":"__imp_SetPrivateObjectSecurity"}
+{"/rva":534088,"/size":0,"/vaddr":6442985032,"@id":"__imp_SetSecurityDescriptorOwner"}
+{"/rva":264023,"/size":139,"/vaddr":6442714967,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
+{"/rva":264679,"/size":18,"/vaddr":6442715623,"@id":"__imp_load_CredUnmarshalCredentialA"}
