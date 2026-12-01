@@ -1,2 +1,10 @@
-{"@id":"__imp_load_LsaEnumeratePrivileges","symbol_ids":["__imp_load_LsaEnumeratePrivileges"]}
-{"@id":"__imp_load_PerfRegQueryValue","symbol_ids":["__imp_load_PerfRegQueryValue"]}
+{"@id":"CodeAuthzFullyQualifyFilename","symbol_ids":["CodeAuthzFullyQualifyFilename"]}
+{"@id":"DeregisterEventSource","symbol_ids":["DeregisterEventSource"]}
+{"@id":"ElfRegisterEventSourceA$filt$0","symbol_ids":["ElfRegisterEventSourceA$filt$0"]}
+{"@id":"LsaCreateSecret","symbol_ids":["LsaCreateSecret","LsaCreateSecretStub"]}
+{"@id":"LsaSetCAPs","symbol_ids":["LsaSetCAPs"]}
+{"@id":"LsaSetSecret_Old$filt$1","symbol_ids":["LsaSetSecret_Old$filt$1"]}
+{"@id":"OpenTraceW","symbol_ids":["OpenTraceW","OpenTraceWStub"]}
+{"@id":"RegOpenKeyExA","symbol_ids":["RegOpenKeyExA","RegOpenKeyExAStub"]}
+{"@id":"__imp_load_BCryptDestroyKey","symbol_ids":["__imp_load_BCryptDestroyKey"]}
+{"@id":"__imp_load_CredpConvertCredential","symbol_ids":["__imp_load_CredpConvertCredential"]}

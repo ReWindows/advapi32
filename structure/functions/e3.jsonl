@@ -1,2 +1,5 @@
-{"@id":"LsaCreateTrustedDomainEx","symbol_ids":["LsaCreateTrustedDomainEx","LsaCreateTrustedDomainEx_Forwarder"]}
-{"@id":"__imp_load_LsaSetTrustedDomainInformation","symbol_ids":["__imp_load_LsaSetTrustedDomainInformation"]}
+{"@id":"AddAccessDeniedObjectAce","symbol_ids":["AddAccessDeniedObjectAce","AddAccessDeniedObjectAceStub"]}
+{"@id":"ElfBackupEventLogFileW","symbol_ids":["ElfBackupEventLogFileW"]}
+{"@id":"LsaCreateTrustedDomainEx","symbol_ids":["LsaCreateTrustedDomainEx"]}
+{"@id":"LsapNeutralizeNt4Emulation","symbol_ids":["LsapNeutralizeNt4Emulation"]}
+{"@id":"__imp_load_CredProtectA","symbol_ids":["__imp_load_CredProtectA"]}

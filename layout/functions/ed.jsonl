@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28144,"/size":16,"@id":"AbortSystemShutdownA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15056,"/size":256,"@id":"LsaSetTrustedDomainInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30706,"/size":12,"@id":"__imp_load_LsaCreateTrustedDomainEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251728,"/size":128,"@id":"AbortSystemShutdownA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249944,"/size":176,"@id":"AccProvpGetProviderForPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88192,"/size":256,"@id":"CodeAuthzInitializeGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178256,"/size":16,"@id":"CredEncryptAndMarshalBinaryBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95408,"/size":16,"@id":"InitializeSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194768,"/size":207,"@id":"LsaSetTrustedDomainInformation"}

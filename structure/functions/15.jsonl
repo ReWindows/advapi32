@@ -1,2 +1,8 @@
-{"@id":"IsBaseRegCloseKeyPresent","symbol_ids":["IsBaseRegCloseKeyPresent","IsBaseRegCreateKeyPresent","IsBaseRegDeleteKeyExPresent","IsBaseRegDeleteValuePresent","IsBaseRegFlushKeyPresent","IsBaseRegGetVersionPresent","IsBaseRegLoadKeyPresent","IsBaseRegOpenKeyPresent","IsBaseRegRestoreKeyPresent","IsBaseRegSaveKeyExPresent","IsBaseRegSetKeySecurityPresent","IsBaseRegSetValuePresent","IsBaseRegUnLoadKeyPresent","IsMIDL_user_free_ExtPresent","IsPerfRegCloseKeyPresent","IsPerfRegEnumKeyPresent","IsPerfRegEnumValuePresent","IsPerfRegQueryInfoKeyPresent","IsPerfRegQueryValuePresent","IsPerfRegSetValuePresent","IsRemoteRegEnumKeyWrapperPresent","IsRemoteRegEnumValueWrapperPresent","IsRemoteRegQueryInfoKeyWrapperPresent","IsRemoteRegQueryValueWrapperPresent","IsSafeBaseRegGetKeySecurityPresent"]}
-{"@id":"IsRemoteRegQueryMultipleValues2WrapperPresent","symbol_ids":["IsRemoteRegQueryMultipleValues2WrapperPresent","IsRemoteRegQueryMultipleValuesWrapperPresent"]}
+{"@id":"?CleanupV2Resources@@YAEE@Z","symbol_ids":["?CleanupV2Resources@@YAEE@Z"]}
+{"@id":"ChangeServiceConfig2W","symbol_ids":["ChangeServiceConfig2W","ChangeServiceConfig2WStub"]}
+{"@id":"CredDeleteW","symbol_ids":["CredDeleteW","CredDeleteWStub"]}
+{"@id":"RegCreateKeyExA","symbol_ids":["RegCreateKeyExA","RegCreateKeyExAStub"]}
+{"@id":"RegEnumKeyW","symbol_ids":["RegEnumKeyW"]}
+{"@id":"RegLoadKeyW","symbol_ids":["RegLoadKeyW","RegLoadKeyWStub"]}
+{"@id":"WmipGetDevInstProperty","symbol_ids":["WmipGetDevInstProperty"]}
+{"@id":"__imp_load_CredFindBestCredentialA","symbol_ids":["__imp_load_CredFindBestCredentialA"]}

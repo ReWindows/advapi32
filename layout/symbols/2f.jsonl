@@ -1,3 +1,14 @@
-{"/rva":80497,"/size":0,"/vaddr":6442531441,"@id":"InitiateSystemShutdownA"}
-{"/rva":32088,"/size":0,"/vaddr":6442483032,"@id":"IsBaseRegUnLoadKeyPresent"}
-{"/rva":97564,"/size":0,"/vaddr":6442548508,"@id":"SetSecurityDescriptorSacl"}
+{"/rva":490688,"/size":0,"/vaddr":6442941632,"@id":"??_C@_1JI@JGOADMNK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc@"}
+{"/rva":9384,"/size":0,"/vaddr":6442460328,"@id":"?PerflibciNotifyQuery@@YAXPEAU_PERF_QUERY@@@Z"}
+{"/rva":368976,"/size":140,"/vaddr":6442819920,"@id":"BaseBindToMachineShutdownInterface"}
+{"/rva":14612,"/size":204,"/vaddr":6442465556,"@id":"BaseRegOpenClassKey"}
+{"/rva":252240,"/size":272,"/vaddr":6442703184,"@id":"InitiateSystemShutdownA"}
+{"/rva":451840,"/size":0,"/vaddr":6442902784,"@id":"NlsMbCodePageTag"}
+{"/rva":379488,"/size":44,"/vaddr":6442830432,"@id":"PSECURITY_SOURCE_NAME_bind"}
+{"/rva":91376,"/size":0,"/vaddr":6442542320,"@id":"PSECURITY_SOURCE_NAME_unbind"}
+{"/rva":181104,"/size":16,"/vaddr":6442632048,"@id":"RegisterServiceCtrlHandlerExAStub"}
+{"/rva":104640,"/size":0,"/vaddr":6442555584,"@id":"SetSecurityDescriptorSacl"}
+{"/rva":95688,"/size":152,"/vaddr":6442546632,"@id":"TraceLoggingRegisterEx"}
+{"/rva":25968,"/size":1968,"/vaddr":6442476912,"@id":"__CodeAuthzpCompareCodeAuthzLevelWithToken"}
+{"/rva":451408,"/size":0,"/vaddr":6442902352,"@id":"__imp_RtlRunOnceBeginInitialize"}
+{"/rva":116589,"/size":12,"/vaddr":6442567533,"@id":"__imp_load_CryptEncrypt"}

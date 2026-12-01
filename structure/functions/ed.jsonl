@@ -1,3 +1,6 @@
-{"@id":"AbortSystemShutdownA","symbol_ids":["AbortSystemShutdownA","CloseEventLog","ConvertSecurityDescriptorToStringSecurityDescriptorA","ConvertStringSecurityDescriptorToSecurityDescriptorA","GetNumberOfEventLogRecords","GetOldestEventLogRecord","InitiateSystemShutdownExA","InitiateSystemShutdownW","OpenEventLogW","ReadEventLogW"]}
-{"@id":"LsaSetTrustedDomainInformation","symbol_ids":["LsaSetTrustedDomainInformation","LsaSetTrustedDomainInformation_Forwarder"]}
-{"@id":"__imp_load_LsaCreateTrustedDomainEx","symbol_ids":["__imp_load_LsaCreateTrustedDomainEx"]}
+{"@id":"AbortSystemShutdownA","symbol_ids":["AbortSystemShutdownA"]}
+{"@id":"AccProvpGetProviderForPath","symbol_ids":["AccProvpGetProviderForPath"]}
+{"@id":"CodeAuthzInitializeGlobals","symbol_ids":["CodeAuthzInitializeGlobals"]}
+{"@id":"CredEncryptAndMarshalBinaryBlob","symbol_ids":["CredEncryptAndMarshalBinaryBlob","CredEncryptAndMarshalBinaryBlobStub"]}
+{"@id":"InitializeSecurityDescriptor","symbol_ids":["InitializeSecurityDescriptor","InitializeSecurityDescriptorStub"]}
+{"@id":"LsaSetTrustedDomainInformation","symbol_ids":["LsaSetTrustedDomainInformation"]}

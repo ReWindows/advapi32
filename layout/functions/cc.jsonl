@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30730,"/size":133,"@id":"__imp_load_LsaCreateAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177040,"/size":112,"@id":"AccessCheckByTypeResultList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177680,"/size":16,"@id":"AuditSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52556,"/size":180,"@id":"CodeAuthzGuidIdentsLoadTableAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44864,"/size":224,"@id":"LocalGetAceCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211784,"/size":396,"@id":"SaferpIsDllAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340736,"/size":544,"@id":"WmiMofEnumerateResourcesA"}

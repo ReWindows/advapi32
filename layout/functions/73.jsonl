@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":240,"@id":"LsaSetSecurityObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30887,"/size":12,"@id":"__imp_load_LsaLookupPrivilegeDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177872,"/size":16,"@id":"ControlServiceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191792,"/size":265,"@id":"LsaSetSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208388,"/size":280,"@id":"__CodeAuthzpQueryIdentityRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117949,"/size":12,"@id":"__imp_load_BCryptGenRandom"}
