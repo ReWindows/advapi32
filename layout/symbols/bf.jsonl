@@ -1,3 +1,10 @@
-{"/rva":19412,"/size":0,"/vaddr":6442470356,"@id":"IsCommandLineFromMsiDescriptorPresent"}
-{"/rva":85762,"/size":0,"/vaddr":6442536706,"@id":"SetPrivateObjectSecurityEx"}
-{"/rva":39128,"/size":0,"/vaddr":6442490072,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":569320,"/size":0,"/vaddr":6443020264,"@id":"??_C@_0BH@NEPENAND@AccProvCancelOperation@"}
+{"/rva":673736,"/size":0,"/vaddr":6443124680,"@id":"?PerfpCritSect@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":14276,"/size":0,"/vaddr":6442465220,"@id":"?PerfpEnumerateKernelInstances@@YAKPEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_INSTANCE_HEADER@@KPEAK@Z"}
+{"/rva":309776,"/size":84,"/vaddr":6442760720,"@id":"GetStringConditionFromBinary"}
+{"/rva":265104,"/size":20,"/vaddr":6442716048,"@id":"GetTrusteeTypeW"}
+{"/procedure_size":34,"/rva":126182,"/size":34,"/vaddr":6442577126,"@id":"LsaSetForestTrustInformation2$filt$0"}
+{"/rva":205088,"/size":0,"/vaddr":6442656032,"@id":"SetPrivateObjectSecurityEx"}
+{"/rva":500488,"/size":0,"/vaddr":6442951432,"@id":"Wowx86NodeString"}
+{"/rva":505552,"/size":0,"/vaddr":6442956496,"@id":"__imp_NtReplaceKey"}
+{"/rva":130372,"/size":12,"/vaddr":6442581316,"@id":"_tlgDefineProvider_annotation__Tlgg_hPerfLibProviderProv"}
