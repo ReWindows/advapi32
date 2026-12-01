@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1535661276U || rva >= image_size) return nullptr;
+if (live_timestamp != 1556944254U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "c88eb32e0e06d9daab48a123212fe341b303613b4d9ab2f330b96357c722bd58"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "05f47403f3bd93fb11f39a5cb4d6e4dd08b35ff4fa3d4969d8e5396d38fb484b"; }
 
 // RVA 0x2058; ?LoadUser32Funcs@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_LoadUser32Funcs() {
