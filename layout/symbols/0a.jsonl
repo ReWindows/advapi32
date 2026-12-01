@@ -1,9 +1,9 @@
-{"/rva":124104,"/size":16,"/vaddr":6442575048,"@id":"??$?8UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@utl@@YA_N$$TAEBV?$unique_ptr@UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@0@@Z"}
-{"/rva":631851,"/size":0,"/vaddr":6443082795,"@id":"CreateTraceInstanceId"}
-{"/rva":202032,"/size":32,"/vaddr":6442652976,"@id":"CredProtectWStub"}
+{"/rva":124072,"/size":16,"/vaddr":6442575016,"@id":"??$?8UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@utl@@YA_N$$TAEBV?$unique_ptr@UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@0@@Z"}
+{"/rva":631771,"/size":0,"/vaddr":6443082715,"@id":"CreateTraceInstanceId"}
+{"/rva":201728,"/size":32,"/vaddr":6442652672,"@id":"CredProtectWStub"}
 {"/rva":49152,"/size":0,"/vaddr":6442500096,"@id":"GetKernelObjectSecurity"}
-{"/rva":305008,"/size":134,"/vaddr":6442755952,"@id":"GetServiceDisplayNameA"}
-{"/procedure_size":84,"/rva":207651,"/size":84,"/vaddr":6442658595,"@id":"ItCliUnregisterIdleTask$filt$0"}
+{"/rva":304704,"/size":134,"/vaddr":6442755648,"@id":"GetServiceDisplayNameA"}
+{"/procedure_size":84,"/rva":207347,"/size":84,"/vaddr":6442658291,"@id":"ItCliUnregisterIdleTask$filt$0"}
 {"/procedure_size":141,"/rva":94976,"/size":141,"/vaddr":6442545920,"@id":"StringCbCopyExA"}
 {"/rva":511960,"/size":0,"/vaddr":6442962904,"@id":"__imp_AddAccessAllowedObjectAce"}
 {"/rva":713024,"/size":0,"/vaddr":6443163968,"@id":"__imp_CryptSetProviderExW"}

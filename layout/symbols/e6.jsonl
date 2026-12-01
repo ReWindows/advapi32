@@ -1,9 +1,9 @@
-{"/rva":581892,"/size":0,"/vaddr":6443032836,"@id":"??_C@_13EFKPHINO@?$AA?$EA@"}
+{"/rva":581876,"/size":0,"/vaddr":6443032820,"@id":"??_C@_13EFKPHINO@?$AA?$EA@"}
 {"/rva":572248,"/size":0,"/vaddr":6443023192,"@id":"??_C@_15CBONDBCJ@?$AAC?$AAI@"}
-{"/rva":356948,"/size":464,"/vaddr":6442807892,"@id":"?PerflibciFindOutputInstance@@YAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAUPERFLIBCI_MULTI_INSTS@@PEAU_PERF_INSTANCE_HEADER@@PEAU_PERF_COUNTER_DATA@@KH@Z"}
-{"/rva":125828,"/size":235,"/vaddr":6442576772,"@id":"?WctRemoveEntry@@YA?AV?$unique_ptr@UWCT_ENTRY@@U?$default_delete@UWCT_ENTRY@@@utl@@@utl@@PEAX@Z"}
+{"/rva":356644,"/size":464,"/vaddr":6442807588,"@id":"?PerflibciFindOutputInstance@@YAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAUPERFLIBCI_MULTI_INSTS@@PEAU_PERF_INSTANCE_HEADER@@PEAU_PERF_COUNTER_DATA@@KH@Z"}
+{"/rva":125796,"/size":235,"/vaddr":6442576740,"@id":"?WctRemoveEntry@@YA?AV?$unique_ptr@UWCT_ENTRY@@U?$default_delete@UWCT_ENTRY@@@utl@@@utl@@PEAX@Z"}
 {"/rva":32928,"/size":44,"/vaddr":6442483872,"@id":"CloseEventLog"}
-{"/rva":202704,"/size":32,"/vaddr":6442653648,"@id":"CryptEnumProvidersAStub"}
+{"/rva":202400,"/size":32,"/vaddr":6442653344,"@id":"CryptEnumProvidersAStub"}
 {"/procedure_size":55,"/rva":50580,"/size":55,"/vaddr":6442501524,"@id":"PerflibciCloseKey"}
 {"/rva":49616,"/size":32,"/vaddr":6442500560,"@id":"QueryAllTracesWStub"}
 {"/rva":117328,"/size":32,"/vaddr":6442568272,"@id":"RegisterServiceCtrlHandlerExWStub"}

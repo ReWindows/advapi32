@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":306992,"/size":480,"@id":"AccessCheckByTypeAndAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200144,"/size":32,"@id":"AddAuditAccessObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200720,"/size":128,"@id":"ChangeServiceConfigA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423098,"/size":34,"@id":"LsaICLookupNames$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306688,"/size":480,"@id":"AccessCheckByTypeAndAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199840,"/size":32,"@id":"AddAuditAccessObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200416,"/size":128,"@id":"ChangeServiceConfigA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422794,"/size":34,"@id":"LsaICLookupNames$filt$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98352,"/size":80,"@id":"PerfRegQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119287,"/size":18,"@id":"__imp_load_CryptDestroyKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125609,"/size":12,"@id":"`WctGetObjectInfo'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125577,"/size":12,"@id":"`WctGetObjectInfo'::`1'::dtor$1"}

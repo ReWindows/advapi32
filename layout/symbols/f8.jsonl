@@ -1,9 +1,9 @@
-{"/rva":579408,"/size":0,"/vaddr":6443030352,"@id":"??_C@_19CKLLCGPO@?$AAP?$AAr?$AAi?$AAv@"}
-{"/rva":138032,"/size":0,"/vaddr":6442588976,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
+{"/rva":579392,"/size":0,"/vaddr":6443030336,"@id":"??_C@_19CKLLCGPO@?$AAP?$AAr?$AAi?$AAv@"}
+{"/rva":137728,"/size":0,"/vaddr":6442588672,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
 {"/rva":671888,"/size":0,"/vaddr":6443122832,"@id":"EVENTLOG_Context"}
-{"/procedure_size":34,"/rva":220034,"/size":34,"/vaddr":6442670978,"@id":"LsaDeleteTrustedDomain$filt$0"}
-{"/procedure_size":34,"/rva":423615,"/size":34,"/vaddr":6442874559,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/rva":292048,"/size":16,"/vaddr":6442742992,"@id":"PerfDeleteCounters"}
+{"/procedure_size":34,"/rva":219730,"/size":34,"/vaddr":6442670674,"@id":"LsaDeleteTrustedDomain$filt$0"}
+{"/procedure_size":34,"/rva":423311,"/size":34,"/vaddr":6442874255,"@id":"LsaICLookupNamesWithCreds$filt$0"}
+{"/rva":291744,"/size":16,"/vaddr":6442742688,"@id":"PerfDeleteCounters"}
 {"/rva":34000,"/size":124,"/vaddr":6442484944,"@id":"RegisterEventSourceW"}
 {"/rva":35056,"/size":496,"/vaddr":6442486000,"@id":"ReportEventW"}
 {"/rva":512672,"/size":0,"/vaddr":6442963616,"@id":"__imp_I_ScSetServiceBitsW"}

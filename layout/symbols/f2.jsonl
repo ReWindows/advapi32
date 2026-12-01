@@ -1,10 +1,10 @@
-{"/rva":200432,"/size":0,"/vaddr":6442651376,"@id":"AuditLookupCategoryNameW"}
-{"/procedure_size":34,"/rva":212562,"/size":34,"/vaddr":6442663506,"@id":"LsaGetAppliedCAPIDs$filt$0"}
-{"/procedure_size":34,"/rva":215628,"/size":34,"/vaddr":6442666572,"@id":"LsaOpenPolicySce$filt$0"}
+{"/rva":200128,"/size":0,"/vaddr":6442651072,"@id":"AuditLookupCategoryNameW"}
+{"/procedure_size":34,"/rva":212258,"/size":34,"/vaddr":6442663202,"@id":"LsaGetAppliedCAPIDs$filt$0"}
+{"/procedure_size":34,"/rva":215324,"/size":34,"/vaddr":6442666268,"@id":"LsaOpenPolicySce$filt$0"}
 {"/rva":82064,"/size":528,"/vaddr":6442533008,"@id":"SaferpIsV2PolicyPresent"}
-{"/procedure_size":208,"/rva":264608,"/size":208,"/vaddr":6442715552,"@id":"SaferpQueryCanonicalizedDriveLetterFromNtPathname"}
-{"/rva":379440,"/size":640,"/vaddr":6442830384,"@id":"WmiQueryAllDataW"}
-{"/rva":649552,"/size":0,"/vaddr":6443100496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-2"}
+{"/procedure_size":208,"/rva":264304,"/size":208,"/vaddr":6442715248,"@id":"SaferpQueryCanonicalizedDriveLetterFromNtPathname"}
+{"/rva":379136,"/size":640,"/vaddr":6442830080,"@id":"WmiQueryAllDataW"}
+{"/rva":649472,"/size":0,"/vaddr":6443100416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-2"}
 {"/rva":712808,"/size":0,"/vaddr":6443163752,"@id":"__imp_CryptContextAddRef"}
 {"/rva":712888,"/size":0,"/vaddr":6443163832,"@id":"__imp_CryptGetDefaultProviderW"}
 {"/rva":514816,"/size":0,"/vaddr":6442965760,"@id":"ntdll_NULL_THUNK_DATA"}

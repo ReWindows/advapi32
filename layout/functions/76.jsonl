@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54788,"/size":36,"@id":"?_Uninit@?$vector@EV?$allocator@E@utl@@@utl@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29924,"/size":140,"@id":"CodeAuthzpRecomputeEffectiveDefaultLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49056,"/size":32,"@id":"CryptGenRandom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304963,"/size":34,"@id":"EnumServicesStatusA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296144,"/size":128,"@id":"RegCopyTreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304659,"/size":34,"@id":"EnumServicesStatusA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295840,"/size":128,"@id":"RegCopyTreeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38976,"/size":32,"@id":"RegEnumKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297920,"/size":640,"@id":"RegQueryValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370348,"/size":196,"@id":"WPP_SF_SSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297616,"/size":640,"@id":"RegQueryValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370044,"/size":196,"@id":"WPP_SF_SSD"}
