@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":283264,"/size":160,"@id":"AbortSystemShutdownA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281256,"/size":188,"@id":"AccProvpGetProviderForPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89264,"/size":276,"@id":"CodeAuthzInitializeGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200624,"/size":32,"@id":"CredEncryptAndMarshalBinaryBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95600,"/size":32,"@id":"InitializeSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223600,"/size":229,"@id":"LsaSetTrustedDomainInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274896,"/size":160,"@id":"AbortSystemShutdownA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272888,"/size":188,"@id":"AccProvpGetProviderForPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88976,"/size":276,"@id":"CodeAuthzInitializeGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192272,"/size":32,"@id":"CredEncryptAndMarshalBinaryBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95824,"/size":32,"@id":"InitializeSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215232,"/size":229,"@id":"LsaSetTrustedDomainInformation"}

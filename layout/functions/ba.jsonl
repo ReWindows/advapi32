@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17664,"/size":32,"@id":"CreateRestrictedToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17376,"/size":32,"@id":"CreateRestrictedToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96640,"/size":20,"@id":"DuplicateTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94624,"/size":32,"@id":"InitializeAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203824,"/size":128,"@id":"LsaICLookupNamesWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360828,"/size":96,"@id":"WPP_SF_dq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94848,"/size":32,"@id":"InitializeAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195472,"/size":128,"@id":"LsaICLookupNamesWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352396,"/size":96,"@id":"WPP_SF_dq"}

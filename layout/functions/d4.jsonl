@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235424,"/size":736,"@id":"IsTokenUntrusted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73612,"/size":244,"@id":"LocalGetSDControlForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413204,"/size":288,"@id":"LsapDsMarshalAuthInfoHalf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122928,"/size":16,"@id":"NotifyServiceStatusChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90080,"/size":112,"@id":"RegBaseInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17696,"/size":32,"@id":"RegSetKeyValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352316,"/size":84,"@id":"WPP_SF_qd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378608,"/size":112,"@id":"WmiQueryAllDataA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227056,"/size":736,"@id":"IsTokenUntrusted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73324,"/size":244,"@id":"LocalGetSDControlForString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404772,"/size":288,"@id":"LsapDsMarshalAuthInfoHalf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122768,"/size":16,"@id":"NotifyServiceStatusChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89792,"/size":112,"@id":"RegBaseInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17408,"/size":32,"@id":"RegSetKeyValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343884,"/size":84,"@id":"WPP_SF_qd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370176,"/size":112,"@id":"WmiQueryAllDataA"}

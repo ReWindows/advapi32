@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":80588,"/size":260,"@id":"CodeAuthzpGetTokenInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201328,"/size":32,"@id":"CredReadDomainCredentialsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94656,"/size":32,"@id":"CryptAcquireContextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201968,"/size":32,"@id":"CryptDuplicateHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116424,"/size":72,"@id":"ElfDestroyReconnectionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122960,"/size":16,"@id":"I_ScReparseServiceDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126394,"/size":34,"@id":"LsaQueryLocalSystemAccessAll$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120872,"/size":256,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80300,"/size":260,"@id":"CodeAuthzpGetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192976,"/size":32,"@id":"CredReadDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94880,"/size":32,"@id":"CryptAcquireContextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193616,"/size":32,"@id":"CryptDuplicateHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116264,"/size":72,"@id":"ElfDestroyReconnectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122800,"/size":16,"@id":"I_ScReparseServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120712,"/size":256,"@id":"__report_rangecheckfailure"}
