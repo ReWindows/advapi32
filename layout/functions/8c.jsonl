@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":198144,"/size":16,"@id":"CredUnprotectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304112,"/size":528,"@id":"EnumServicesStatusA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192016,"/size":96,"@id":"LogonUserExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199840,"/size":16,"@id":"ObjectDeleteAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353760,"/size":760,"@id":"PerflibciBuildDefinitionBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198080,"/size":16,"@id":"CredUnprotectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304048,"/size":528,"@id":"EnumServicesStatusA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191952,"/size":96,"@id":"LogonUserExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199792,"/size":16,"@id":"ObjectDeleteAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354144,"/size":760,"@id":"PerflibciBuildDefinitionBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74288,"/size":1752,"@id":"PerflibciLocalQueryCounterData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122480,"/size":16,"@id":"SetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127104,"/size":32,"@id":"__imp_load_BCryptGetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122864,"/size":16,"@id":"SetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127488,"/size":32,"@id":"__imp_load_BCryptGetProperty"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272896,"/size":368,"@id":"AccProvpProbeProviderForObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248296,"/size":328,"@id":"CodeLoadHashInfoFromKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273428,"/size":532,"@id":"EtwpSetupPfns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272832,"/size":368,"@id":"AccProvpProbeProviderForObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248248,"/size":328,"@id":"CodeLoadHashInfoFromKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273364,"/size":532,"@id":"EtwpSetupPfns"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88960,"/size":164,"@id":"PerfOpenQueryHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89368,"/size":1244,"@id":"PerflibciLocalValidateCounters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200368,"/size":16,"@id":"RegLoadMUIStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127968,"/size":32,"@id":"__imp_load_CredUnprotectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128416,"/size":32,"@id":"__imp_load_CredWriteDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89368,"/size":1632,"@id":"PerflibciLocalValidateCounters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200320,"/size":16,"@id":"RegLoadMUIStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128352,"/size":32,"@id":"__imp_load_CredUnprotectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128800,"/size":32,"@id":"__imp_load_CredWriteDomainCredentialsW"}
