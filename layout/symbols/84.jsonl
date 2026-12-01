@@ -1,2 +1,14 @@
-{"/rva":52354,"/size":0,"/vaddr":6442503298,"@id":"PerfAddCounters"}
-{"/rva":16936,"/size":0,"/vaddr":6442467880,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":215648,"/size":320,"/vaddr":6442666592,"@id":"?Bind@@YAKXZ"}
+{"/rva":115536,"/size":176,"/vaddr":6442566480,"@id":"AccProvpGetProviderCapabilities"}
+{"/rva":92352,"/size":16,"/vaddr":6442543296,"@id":"EtwDllInitialize"}
+{"/procedure_size":28,"/rva":131949,"/size":28,"/vaddr":6442582893,"@id":"LsaQueryInformationPolicy$filt$0"}
+{"/rva":380272,"/size":112,"/vaddr":6442831216,"@id":"NewAbortShutdownCallback"}
+{"/rva":91408,"/size":16,"/vaddr":6442542352,"@id":"PerfAddCounters"}
+{"/rva":381072,"/size":32,"/vaddr":6442832016,"@id":"RegConn_nb_ipx"}
+{"/rva":604241,"/size":0,"/vaddr":6443055185,"@id":"SystemFunction026"}
+{"/procedure_size":28,"/rva":278599,"/size":28,"/vaddr":6442729543,"@id":"UnlockServiceDatabase$filt$0"}
+{"/rva":108320,"/size":96,"/vaddr":6442559264,"@id":"WmiCloseBlock"}
+{"/rva":474584,"/size":0,"/vaddr":6442925528,"@id":"__imp_MakeAbsoluteSD2"}
+{"/rva":476144,"/size":0,"/vaddr":6442927088,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
+{"/rva":125728,"/size":32,"/vaddr":6442576672,"@id":"__imp_load_CryptContextAddRef"}
+{"/rva":473088,"/size":0,"/vaddr":6442924032,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

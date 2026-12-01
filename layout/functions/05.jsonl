@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4268,"/size":500,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51536,"/size":7728,"@id":"AllocateAndInitializeExtObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321969,"/size":28,"@id":"ElfReadEventLogW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299252,"/size":388,"@id":"LocalGetAceCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195520,"/size":85,"@id":"LsaAddPrivilegesToAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380512,"/size":148,"@id":"NewShutdownCallbackEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114352,"/size":544,"@id":"PerfRegQueryInfoKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381104,"/size":32,"@id":"RegConn_nb_nb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125920,"/size":32,"@id":"__imp_load_CryptHashSessionKey"}

@@ -1,4 +1,13 @@
-{"/rva":59317,"/size":0,"/vaddr":6442510261,"@id":"RegOpenUserClassesRoot"}
-{"/rva":65164,"/size":0,"/vaddr":6442516108,"@id":"SystemFunction041"}
-{"/rva":17128,"/size":0,"/vaddr":6442468072,"@id":"__guard_check_icall_fptr"}
-{"/rva":11952,"/size":128,"/vaddr":6442462896,"@id":"__tailMerge_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":483336,"/size":0,"/vaddr":6442934280,"@id":"??_C@_15CMNDMIPI@?$AAR?$AAA?$AA?$AA@"}
+{"/procedure_size":28,"/rva":387272,"/size":28,"/vaddr":6442838216,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
+{"/rva":203456,"/size":172,"/vaddr":6442654400,"@id":"LsaEnumerateTrustedDomainsEx"}
+{"/procedure_size":26,"/rva":197317,"/size":26,"/vaddr":6442648261,"@id":"LsaGetAppliedCAPIDs$fin$1"}
+{"/rva":331872,"/size":400,"/vaddr":6442782816,"@id":"PerfpThrottleError"}
+{"/rva":190880,"/size":0,"/vaddr":6442641824,"@id":"RegOpenUserClassesRoot"}
+{"/rva":604782,"/size":0,"/vaddr":6443055726,"@id":"SystemFunction041"}
+{"/rva":476888,"/size":0,"/vaddr":6442927832,"@id":"__guard_check_icall_fptr"}
+{"/rva":473584,"/size":0,"/vaddr":6442924528,"@id":"__imp_CloseTrace"}
+{"/rva":668168,"/size":0,"/vaddr":6443119112,"@id":"__imp_CryptCATAdminReleaseCatalogContext"}
+{"/rva":472744,"/size":0,"/vaddr":6442923688,"@id":"__imp_RpcBindingSetAuthInfoW"}
+{"/rva":471888,"/size":0,"/vaddr":6442922832,"@id":"__imp_SetFilePointer"}
+{"/rva":127632,"/size":32,"/vaddr":6442578576,"@id":"__imp_load_GetProcessWindowStation"}

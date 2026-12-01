@@ -1,4 +1,12 @@
-{"/rva":31059,"/size":0,"/vaddr":6442482003,"@id":"BaseRegFlushKey"}
-{"/rva":61970,"/size":0,"/vaddr":6442512914,"@id":"RemoteRegQueryInfoKeyWrapper"}
-{"/rva":12320,"/size":16,"/vaddr":6442463264,"@id":"SaferiCompareTokenLevels"}
-{"/rva":17104,"/size":0,"/vaddr":6442468048,"@id":"api-ms-win-service-core-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":92288,"/size":64,"/vaddr":6442543232,"@id":"AppmgmtInitialize"}
+{"/rva":264832,"/size":32,"/vaddr":6442715776,"@id":"BaseRegFlushKey"}
+{"/rva":188768,"/size":16,"/vaddr":6442639712,"@id":"CredpDecodeCredentialStub"}
+{"/rva":97120,"/size":16,"/vaddr":6442548064,"@id":"CryptImportKeyStub"}
+{"/procedure_size":28,"/rva":133272,"/size":28,"/vaddr":6442584216,"@id":"LsaICLookupSids$filt$0"}
+{"/rva":381404,"/size":88,"/vaddr":6442832348,"@id":"MapSAToRpcSA"}
+{"/procedure_size":28,"/rva":278082,"/size":28,"/vaddr":6442729026,"@id":"QueryServiceLockStatusA$filt$1"}
+{"/rva":268480,"/size":288,"/vaddr":6442719424,"@id":"RemoteRegQueryInfoKeyWrapper"}
+{"/rva":317872,"/size":104,"/vaddr":6442768816,"@id":"RtlStringCbLengthW"}
+{"/rva":14832,"/size":352,"/vaddr":6442465776,"@id":"SaferiCompareTokenLevels"}
+{"/rva":668200,"/size":0,"/vaddr":6443119144,"@id":"__imp_WinVerifyTrust"}
+{"/rva":474648,"/size":0,"/vaddr":6442925592,"@id":"api-ms-win-service-core-l1-1-1_NULL_THUNK_DATA"}

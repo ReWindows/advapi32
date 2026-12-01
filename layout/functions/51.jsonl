@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11952,"/size":128,"@id":"__tailMerge_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387272,"/size":28,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203456,"/size":172,"@id":"LsaEnumerateTrustedDomainsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197317,"/size":26,"@id":"LsaGetAppliedCAPIDs$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331872,"/size":400,"@id":"PerfpThrottleError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190880,"/size":16,"@id":"RegOpenUserClassesRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127632,"/size":32,"@id":"__imp_load_GetProcessWindowStation"}

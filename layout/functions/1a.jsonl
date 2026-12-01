@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8570,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265072,"/size":64,"@id":"BaseRegSaveKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68800,"/size":176,"@id":"ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189088,"/size":16,"@id":"DeleteService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108464,"/size":184,"@id":"InitiateShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391664,"/size":136,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396568,"/size":212,"@id":"LsapCrPrepareDataForHMACSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333552,"/size":84,"@id":"WPP_SF_id"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346768,"/size":128,"@id":"WmiNotificationRegistrationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128656,"/size":128,"@id":"__tailMerge_api_ms_win_security_lsalookup_l1_1_1_dll"}

@@ -1,1 +1,12 @@
-{"/rva":36866,"/size":0,"/vaddr":6442487810,"@id":"CredWriteDomainCredentialsW"}
+{"/rva":259660,"/size":40,"/vaddr":6442710604,"@id":"?ConvertAccessRightToAccessMask@@YAXKPEAK@Z"}
+{"/rva":188688,"/size":0,"/vaddr":6442639632,"@id":"CredWriteDomainCredentialsW"}
+{"/rva":183376,"/size":176,"/vaddr":6442634320,"@id":"DecryptFileA"}
+{"/rva":101600,"/size":16,"/vaddr":6442552544,"@id":"RegDeleteValueWStub"}
+{"/rva":224832,"/size":368,"/vaddr":6442675776,"@id":"SaferiIsDllAllowed"}
+{"/rva":540776,"/size":0,"/vaddr":6442991720,"@id":"WmipInternalGuidList"}
+{"/rva":471680,"/size":0,"/vaddr":6442922624,"@id":"WowArmNodeString"}
+{"/rva":471840,"/size":0,"/vaddr":6442922784,"@id":"__imp_CloseHandle"}
+{"/rva":474352,"/size":0,"/vaddr":6442925296,"@id":"__imp_GetSidSubAuthority"}
+{"/rva":474768,"/size":0,"/vaddr":6442925712,"@id":"__imp_QueryServiceConfig2W"}
+{"/rva":126048,"/size":32,"/vaddr":6442576992,"@id":"__imp_load_CryptGetDefaultProviderW"}
+{"/rva":125600,"/size":32,"/vaddr":6442576544,"@id":"__imp_load_CryptSetKeyParam"}
