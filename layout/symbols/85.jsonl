@@ -1,0 +1,11 @@
+{"/rva":34998,"/size":0,"/vaddr":6442485942,"@id":"AccessCheckAndAuditAlarmW"}
+{"/rva":42715,"/size":0,"/vaddr":6442493659,"@id":"CreateProcessAsUserW"}
+{"/rva":43025,"/size":0,"/vaddr":6442493969,"@id":"CreateServiceA"}
+{"/rva":6132,"/size":0,"/vaddr":6442457076,"@id":"IsOpenEventLogWPresent"}
+{"/rva":60205,"/size":0,"/vaddr":6442511149,"@id":"LsaOpenSecret"}
+{"/rva":61196,"/size":0,"/vaddr":6442512140,"@id":"LsaQuerySecurityObject"}
+{"/rva":62914,"/size":0,"/vaddr":6442513858,"@id":"MakeSelfRelativeSD"}
+{"/rva":73231,"/size":0,"/vaddr":6442524175,"@id":"RegSaveKeyExA"}
+{"/rva":11328,"/size":128,"/vaddr":6442462272,"@id":"SaferCreateLevel_Forwarder"}
+{"/rva":21176,"/size":0,"/vaddr":6442472120,"@id":"__imp___C_specific_handler"}
+{"/rva":21360,"/size":0,"/vaddr":6442472304,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
