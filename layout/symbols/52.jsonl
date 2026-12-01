@@ -1,3 +1,12 @@
-{"/rva":17112,"/size":0,"/vaddr":6442468056,"@id":"IsAddUsersToEncryptedFilePresent"}
-{"/rva":78589,"/size":0,"/vaddr":6442529533,"@id":"RegEnumKeyA"}
-{"/rva":88932,"/size":0,"/vaddr":6442539876,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":23492,"/size":32,"/vaddr":6442474436,"@id":"?PerflibciLocalWaitForMutex@@YAKPEAX@Z"}
+{"/rva":85248,"/size":16,"/vaddr":6442536192,"@id":"AllocateAndInitializeSidStub"}
+{"/rva":250736,"/size":0,"/vaddr":6442701680,"@id":"ConvertSecurityDescriptorToAccessA"}
+{"/rva":190944,"/size":16,"/vaddr":6442641888,"@id":"CredpConvertCredentialStub"}
+{"/rva":186592,"/size":96,"/vaddr":6442637536,"@id":"FileEncryptionStatusW"}
+{"/rva":75396,"/size":44,"/vaddr":6442526340,"@id":"McGenEventUnregister"}
+{"/rva":110800,"/size":80,"/vaddr":6442561744,"@id":"RegEnumKeyA"}
+{"/rva":115680,"/size":16,"/vaddr":6442566624,"@id":"StartTraceWStub"}
+{"/rva":636672,"/size":0,"/vaddr":6443087616,"@id":"WmipGNHead"}
+{"/rva":676552,"/size":0,"/vaddr":6443127496,"@id":"__imp_CredUnprotectA"}
+{"/rva":476464,"/size":0,"/vaddr":6442927408,"@id":"__imp_NtDeviceIoControlFile"}
+{"/rva":472984,"/size":0,"/vaddr":6442923928,"@id":"__imp_SetEvent"}

@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":168,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19458,"/size":18,"@id":"__imp_load_SaferGetPolicyInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16544,"/size":390,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349984,"/size":148,"@id":"?PerfpConvertToSingleCounter@@YAKPEAU_PCW_QUERYITEM_BUFFER@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250112,"/size":112,"@id":"CancelOverlappedAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287892,"/size":348,"@id":"LogonUserCommonA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395543,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391796,"/size":260,"@id":"LsapCreateBindingHandleForLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387568,"/size":32,"@id":"RegConn_np"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339012,"/size":172,"@id":"WPP_SF_dZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326000,"/size":160,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120739,"/size":18,"@id":"__imp_load_SetSecurityInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116048,"/size":376,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387624,"/size":100,"@id":"wRegConn_Netbios"}
