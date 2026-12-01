@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18871,"/size":18,"@id":"__imp_load_CloseEventLog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110608,"/size":32,"@id":"AddAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110672,"/size":32,"@id":"GetSidLengthRequired"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201168,"/size":32,"@id":"GetWindowsAccountDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417828,"/size":475,"@id":"LsaICLookupNamesWithCreds#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217106,"/size":34,"@id":"LsaSetQuotasForAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256196,"/size":192,"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376032,"/size":144,"@id":"WmiNotificationRegistrationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250232,"/size":1160,"@id":"__CodeAuthzIsExecutableFileTypeHelper"}
