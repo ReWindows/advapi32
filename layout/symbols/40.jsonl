@@ -1,9 +1,9 @@
-{"/rva":372140,"/size":1556,"/vaddr":6442823084,"@id":"?PerflibciQueryV2Provider@@YAKKPEBGPEAUEXT_OBJ_LIST@@KPEAPEAEPEAK3@Z"}
-{"/rva":566896,"/size":0,"/vaddr":6443017840,"@id":"?serverint__MIDL_ProcFormatString@@3U_serverint_MIDL_PROC_FORMAT_STRING@@B"}
+{"/rva":372380,"/size":1556,"/vaddr":6442823324,"@id":"?PerflibciQueryV2Provider@@YAKKPEBGPEAUEXT_OBJ_LIST@@KPEAPEAEPEAK3@Z"}
+{"/rva":567056,"/size":0,"/vaddr":6443018000,"@id":"?serverint__MIDL_ProcFormatString@@3U_serverint_MIDL_PROC_FORMAT_STRING@@B"}
 {"/rva":33360,"/size":324,"/vaddr":6442484304,"@id":"AccProvpGetStringFromRegistry"}
 {"/rva":109840,"/size":32,"/vaddr":6442560784,"@id":"AuditQueryPerUserPolicyStub"}
-{"/rva":341728,"/size":160,"/vaddr":6442792672,"@id":"BackupEventLogA"}
-{"/rva":265184,"/size":32,"/vaddr":6442716128,"@id":"GetTrusteeFormA"}
-{"/rva":299200,"/size":104,"/vaddr":6442750144,"@id":"LockServiceDatabase"}
-{"/rva":429064,"/size":180,"/vaddr":6442880008,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
+{"/rva":341968,"/size":160,"/vaddr":6442792912,"@id":"BackupEventLogA"}
+{"/rva":265248,"/size":32,"/vaddr":6442716192,"@id":"GetTrusteeFormA"}
+{"/rva":299440,"/size":104,"/vaddr":6442750384,"@id":"LockServiceDatabase"}
+{"/rva":429304,"/size":180,"/vaddr":6442880248,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
 {"/rva":709200,"/size":0,"/vaddr":6443160144,"@id":"__imp_CredReadDomainCredentialsA"}
