@@ -1,12 +1,5 @@
-{"/rva":466080,"/size":0,"/vaddr":6442917024,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD?$AA?$AA@"}
-{"/rva":465040,"/size":0,"/vaddr":6442915984,"@id":"??_C@_1CI@JLLFEFFG@?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAt?$AAy?$AA?$AA@"}
-{"/rva":188320,"/size":0,"/vaddr":6442639264,"@id":"CreateServiceW"}
-{"/rva":518272,"/size":0,"/vaddr":6442969216,"@id":"LegalAttributeChar"}
-{"/rva":383452,"/size":119,"/vaddr":6442834396,"@id":"LsaRemoveAccountRights"}
-{"/rva":621297,"/size":0,"/vaddr":6443072241,"@id":"PMCritSectInitialized"}
-{"/rva":220568,"/size":408,"/vaddr":6442671512,"@id":"SaferIdentifyLevel2"}
-{"/rva":229456,"/size":1492,"/vaddr":6442680400,"@id":"SaferiPopulateDefaultsInRegistry"}
-{"/rva":582181,"/size":0,"/vaddr":6443033125,"@id":"SystemFunction005"}
-{"/rva":583099,"/size":0,"/vaddr":6443034043,"@id":"SystemFunction027"}
-{"/rva":648136,"/size":0,"/vaddr":6443099080,"@id":"__imp_LookupAccountSidLocalA"}
-{"/rva":459608,"/size":0,"/vaddr":6442910552,"@id":"__imp_RtlUnicodeStringToAnsiString"}
+{"/rva":34673,"/size":0,"/vaddr":6442485617,"@id":"CreateServiceW"}
+{"/rva":50304,"/size":0,"/vaddr":6442501248,"@id":"LsaRemoveAccountRights"}
+{"/rva":6000,"/size":0,"/vaddr":6442456944,"@id":"OpenEventLogA#1"}
+{"/rva":66040,"/size":0,"/vaddr":6442516984,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":10752,"/size":128,"/vaddr":6442461696,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_1_dll"}

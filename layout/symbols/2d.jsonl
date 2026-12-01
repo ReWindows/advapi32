@@ -1,11 +1,2 @@
-{"/rva":511012,"/size":0,"/vaddr":6442961956,"@id":"??_C@_15IGNKAAHD@?$AAR?$AAC?$AA?$AA@"}
-{"/rva":518520,"/size":0,"/vaddr":6442969464,"@id":"??_C@_1BM@FJMGANEC@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
-{"/rva":473008,"/size":0,"/vaddr":6442923952,"@id":"??_C@_1EI@ELGCODIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?9?$AAl?$AA1?$AA?9@"}
-{"/rva":364120,"/size":660,"/vaddr":6442815064,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAPEAXPEAW4_WCT_OBJECT_TYPE@@@Z"}
-{"/rva":189088,"/size":16,"/vaddr":6442640032,"@id":"CredpEncodeCredentialStub"}
-{"/rva":325032,"/size":248,"/vaddr":6442775976,"@id":"KillPerflibFunctionTimer"}
-{"/rva":190336,"/size":16,"/vaddr":6442641280,"@id":"LsaLookupSids2Stub"}
-{"/rva":9632,"/size":80,"/vaddr":6442460576,"@id":"RegEnumKeyExAStub"}
-{"/rva":455288,"/size":0,"/vaddr":6442906232,"@id":"__imp_RegKrnGetHKEY_ClassesRootAddress"}
-{"/rva":459184,"/size":0,"/vaddr":6442910128,"@id":"__imp_RtlWaitOnAddress"}
-{"/rva":457784,"/size":0,"/vaddr":6442908728,"@id":"__imp_StartServiceCtrlDispatcherA"}
+{"/rva":9280,"/size":32,"/vaddr":6442460224,"@id":"__imp_load_DecryptFileW"}
+{"/rva":9840,"/size":32,"/vaddr":6442460784,"@id":"__imp_load_FreeEncryptionCertificateHashList"}

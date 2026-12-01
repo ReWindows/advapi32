@@ -1,11 +1,2 @@
-{"/rva":518336,"/size":0,"/vaddr":6442969280,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN?$AA?$AA@"}
-{"/rva":94472,"/size":312,"/vaddr":6442545416,"@id":"ConstructKernelKeyPath"}
-{"/rva":209312,"/size":16,"/vaddr":6442660256,"@id":"GetManagedApplications"}
-{"/procedure_size":28,"/rva":200829,"/size":28,"/vaddr":6442651773,"@id":"LsaQuerySecurityObject$filt$0"}
-{"/rva":577079,"/size":0,"/vaddr":6443028023,"@id":"PerfIncrementULongCounterValue"}
-{"/rva":85220,"/size":140,"/vaddr":6442536164,"@id":"PerflibciInitialize"}
-{"/rva":190896,"/size":16,"/vaddr":6442641840,"@id":"RegDeleteKeyExAStub"}
-{"/rva":457808,"/size":0,"/vaddr":6442908752,"@id":"__imp_ControlServiceExA"}
-{"/rva":455664,"/size":0,"/vaddr":6442906608,"@id":"__imp_ControlTraceA"}
-{"/rva":455856,"/size":0,"/vaddr":6442906800,"@id":"__imp_GetCurrentThread"}
-{"/rva":466944,"/size":0,"/vaddr":6442917888,"@id":"cszPerflibFlags"}
+{"/rva":53097,"/size":0,"/vaddr":6442504041,"@id":"PerfIncrementULongCounterValue"}
+{"/rva":66000,"/size":0,"/vaddr":6442516944,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
