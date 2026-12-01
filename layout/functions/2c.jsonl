@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":112460,"/size":84,"@id":"ElfGetTheRpcHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304908,"/size":400,"@id":"GetOperatorIndexByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193760,"/size":16,"@id":"QueryServiceDynamicInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100256,"/size":80,"@id":"RegOpenKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92720,"/size":40,"@id":"ElfGetTheRpcHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290056,"/size":400,"@id":"GetOperatorIndexByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40352,"/size":1291,"@id":"PerflibciBuildCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179888,"/size":16,"@id":"QueryServiceDynamicInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98832,"/size":80,"@id":"RegOpenKeyA"}

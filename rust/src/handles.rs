@@ -13,3 +13,9 @@ pub struct CLoadMsi { _opaque: [u8; 0] }
 #[repr(C)]
 pub struct CSList { _opaque: [u8; 0] }
 
+#[repr(C)]
+pub struct utl_vector_struct_EXT_OBJ_LIST__class_utl__allocator_struct_EXT_OBJ_LIST { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_vector_unsigned_char__class_utl__allocator_unsigned_char { _opaque: [u8; 0] }
+

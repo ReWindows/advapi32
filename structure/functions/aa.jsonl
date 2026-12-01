@@ -3,5 +3,4 @@
 {"@id":"GetCurrentUserSid","symbol_ids":["GetCurrentUserSid"]}
 {"@id":"GetSecurityDescriptorSacl","symbol_ids":["GetSecurityDescriptorSacl","GetSecurityDescriptorSaclStub"]}
 {"@id":"IsValidAcl","symbol_ids":["IsValidAcl","IsValidAclStub"]}
-{"@id":"LsaQueryForestTrustInformation2","symbol_ids":["LsaQueryForestTrustInformation2"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}

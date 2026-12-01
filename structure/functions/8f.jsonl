@@ -1,4 +1,3 @@
-{"@id":"?PerfpFindError@@YAPEAU_ERROR_LOG@@KPEAU1@@Z","symbol_ids":["?PerfpFindError@@YAPEAU_ERROR_LOG@@KPEAU1@@Z"]}
 {"@id":"BaseRegSetKeySecurity","symbol_ids":["BaseRegSetKeySecurity"]}
 {"@id":"CodeAuthzPol_SetInfoDual_DefaultLevel","symbol_ids":["CodeAuthzPol_SetInfoDual_DefaultLevel"]}
 {"@id":"CodeAuthzpCreateLevelHandleFromRecord","symbol_ids":["CodeAuthzpCreateLevelHandleFromRecord"]}
@@ -6,6 +5,7 @@
 {"@id":"EnumServiceGroupW$filt$0","symbol_ids":["EnumServiceGroupW$filt$0"]}
 {"@id":"EqualSid","symbol_ids":["EqualSid","EqualSidStub"]}
 {"@id":"LsaOpenPolicy","symbol_ids":["LsaOpenPolicy","LsaOpenPolicyStub"]}
+{"@id":"PerflibAllocateMemory","symbol_ids":["PerflibAllocateMemory"]}
 {"@id":"RegQueryInfoKeyA","symbol_ids":["RegQueryInfoKeyA","RegQueryInfoKeyAStub"]}
 {"@id":"WmiQuerySingleInstanceMultipleA","symbol_ids":["WmiQuerySingleInstanceMultipleA"]}
 {"@id":"WmipCountedToSzAndTrim","symbol_ids":["WmipCountedToSzAndTrim"]}
