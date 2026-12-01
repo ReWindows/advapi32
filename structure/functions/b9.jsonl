@@ -1,7 +1,1 @@
-{"@id":"AppmgmtInitialize","symbol_ids":["AppmgmtInitialize"]}
-{"@id":"BaseRegFlushKey","symbol_ids":["BaseRegFlushKey"]}
-{"@id":"LsaICLookupSids$filt$0","symbol_ids":["LsaICLookupSids$filt$0"]}
-{"@id":"MapSAToRpcSA","symbol_ids":["MapSAToRpcSA"]}
-{"@id":"RemoteRegQueryInfoKeyWrapper","symbol_ids":["RemoteRegQueryInfoKeyWrapper"]}
-{"@id":"RtlStringCbLengthW","symbol_ids":["RtlStringCbLengthW"]}
-{"@id":"SaferiCompareTokenLevels","symbol_ids":["SaferiCompareTokenLevels"]}
+{"@id":"SaferiCompareTokenLevels","symbol_ids":["SaferiCompareTokenLevels","SaferiCompareTokenLevels_Forwarder"]}
