@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":339584,"/size":96,"@id":"EVENTLOG_HANDLE_A_bind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181792,"/size":48,"@id":"GetNumberOfEventLogRecords"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198784,"/size":16,"@id":"GetPrivateObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103156,"/size":576,"@id":"LsaICLookupSids#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411044,"/size":56,"@id":"LsarOpenSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99648,"/size":16,"@id":"RegQueryValueExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298796,"/size":324,"@id":"RemoteRegQueryMultipleValuesWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299680,"/size":144,"@id":"RemoteRegQueryValueWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339616,"/size":96,"@id":"EVENTLOG_HANDLE_A_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181696,"/size":48,"@id":"GetNumberOfEventLogRecords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198672,"/size":16,"@id":"GetPrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103060,"/size":576,"@id":"LsaICLookupSids#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410872,"/size":56,"@id":"LsarOpenSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99552,"/size":16,"@id":"RegQueryValueExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298812,"/size":324,"@id":"RemoteRegQueryMultipleValuesWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299696,"/size":144,"@id":"RemoteRegQueryValueWrapper"}
