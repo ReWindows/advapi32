@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316676,"/size":252,"@id":"?KillPerflibFunctionTimer@@YAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179920,"/size":16,"@id":"LsaICLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180880,"/size":16,"@id":"RegLoadKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340172,"/size":244,"@id":"WmipCountedUnicodeToCountedAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119344,"/size":144,"@id":"__imp_load_CM_Locate_DevNodeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117623,"/size":12,"@id":"__imp_load_CloseDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118659,"/size":12,"@id":"__imp_load_CredReadDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116763,"/size":133,"@id":"__imp_load_WinVerifyTrust"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305408,"/size":256,"@id":"?KillPerflibFunctionTimer@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152624,"/size":16,"@id":"LsaICLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153680,"/size":16,"@id":"RegLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333452,"/size":244,"@id":"WmipCountedUnicodeToCountedAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98704,"/size":144,"@id":"__imp_load_CM_Locate_DevNodeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98011,"/size":12,"@id":"__imp_load_CredReadDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96128,"/size":133,"@id":"__imp_load_WinVerifyTrust"}

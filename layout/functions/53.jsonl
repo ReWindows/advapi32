@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":247784,"/size":428,"@id":"?ConvertAListWToAlistAInplace@@YAKPEAU_ACTRL_ALISTW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95060,"/size":128,"@id":"?PerflibciInitialize@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360944,"/size":212,"@id":"?WctGetThreadWaitChainWorker@@YAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178512,"/size":16,"@id":"CredProfileUnloaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178816,"/size":16,"@id":"CredpConvertTargetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288580,"/size":196,"@id":"EncloseSubCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292912,"/size":1888,"@id":"GetPrintableOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380884,"/size":656,"@id":"PathReplaceGreedy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221580,"/size":428,"@id":"?ConvertAListWToAlistAInplace@@YAKPEAU_ACTRL_ALISTW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79076,"/size":128,"@id":"?PerflibciInitialize@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355536,"/size":212,"@id":"?WctGetThreadWaitChainWorker@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151120,"/size":16,"@id":"CredProfileUnloaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151424,"/size":16,"@id":"CredpConvertTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267376,"/size":196,"@id":"EncloseSubCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271696,"/size":1924,"@id":"GetPrintableOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378744,"/size":660,"@id":"PathReplaceGreedy"}

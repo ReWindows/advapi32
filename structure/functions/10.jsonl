@@ -7,5 +7,6 @@
 {"@id":"GetTokenInformation","symbol_ids":["GetTokenInformation","GetTokenInformationStub"]}
 {"@id":"LsaOpenPolicySce","symbol_ids":["LsaOpenPolicySce"]}
 {"@id":"LsaRemovePrivilegesFromAccount$filt$0","symbol_ids":["LsaRemovePrivilegesFromAccount$filt$0"]}
+{"@id":"LsaStorePrivateData#1","symbol_ids":["LsaStorePrivateData"]}
 {"@id":"OperationStart","symbol_ids":["OperationStart"]}
 {"@id":"QueryLocalUserServiceName","symbol_ids":["QueryLocalUserServiceName"]}

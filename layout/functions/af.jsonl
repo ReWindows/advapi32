@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":120895,"/size":28,"@id":"ElfCloseEventLog$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232976,"/size":160,"@id":"GetEffectiveRightsFromAclW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90160,"/size":256,"@id":"LookupAccountNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180288,"/size":16,"@id":"MakeAbsoluteSD2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213028,"/size":216,"@id":"__CodeAuthzpEnsureMapped"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116361,"/size":12,"@id":"__imp_load_CryptImportKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100396,"/size":28,"@id":"ElfCloseEventLog$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206400,"/size":160,"@id":"GetEffectiveRightsFromAclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76896,"/size":112,"@id":"LookupAccountNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153056,"/size":16,"@id":"MakeAbsoluteSD2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186472,"/size":208,"@id":"__CodeAuthzpEnsureMapped"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95726,"/size":12,"@id":"__imp_load_CryptImportKey"}
