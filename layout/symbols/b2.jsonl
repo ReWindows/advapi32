@@ -1,9 +1,9 @@
-{"/rva":415220,"/size":176,"/vaddr":6442866164,"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"}
-{"/rva":202784,"/size":32,"/vaddr":6442653728,"@id":"AuditEnumerateCategoriesStub"}
-{"/rva":114032,"/size":16,"/vaddr":6442564976,"@id":"LsaCloseStub"}
-{"/rva":220640,"/size":179,"/vaddr":6442671584,"@id":"LsaQueryInfoTrustedDomain"}
-{"/rva":425304,"/size":164,"/vaddr":6442876248,"@id":"LsapCreateNullTerminatedString"}
+{"/rva":416116,"/size":176,"/vaddr":6442867060,"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"}
+{"/rva":203632,"/size":32,"/vaddr":6442654576,"@id":"AuditEnumerateCategoriesStub"}
+{"/rva":114192,"/size":16,"/vaddr":6442565136,"@id":"LsaCloseStub"}
+{"/rva":221472,"/size":179,"/vaddr":6442672416,"@id":"LsaQueryInfoTrustedDomain"}
+{"/rva":426200,"/size":164,"/vaddr":6442877144,"@id":"LsapCreateNullTerminatedString"}
 {"/rva":5368,"/size":116,"/vaddr":6442456312,"@id":"PerflibciCloseLocalQueryHandle"}
 {"/rva":103776,"/size":0,"/vaddr":6442554720,"@id":"RegDisableReflectionKey"}
 {"/rva":111568,"/size":0,"/vaddr":6442562512,"@id":"RegFlushKey"}
-{"/rva":578472,"/size":0,"/vaddr":6443029416,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":583712,"/size":0,"/vaddr":6443034656,"@id":"__DefaultResolveDelayLoadedAPIFlags"}

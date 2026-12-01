@@ -7,6 +7,7 @@
 {"@id":"GetInheritanceSourceA","symbol_ids":["GetInheritanceSourceA","TreeResetNamedSecurityInfoA","TreeSetNamedSecurityInfoA"]}
 {"@id":"LsaICLookupSidsWithCreds#1","symbol_ids":["LsaICLookupSidsWithCreds"]}
 {"@id":"LsaLookupPrivilegeName$filt$0","symbol_ids":["LsaLookupPrivilegeName$filt$0"]}
+{"@id":"LsaPurgeLocalSystemAccessTable$filt$0","symbol_ids":["LsaPurgeLocalSystemAccessTable$filt$0"]}
 {"@id":"RegRestoreKeyW","symbol_ids":["RegRestoreKeyW","RegRestoreKeyWStub"]}
 {"@id":"WPP_SF_qq","symbol_ids":["WPP_SF_qq"]}
 {"@id":"__imp_load_BCryptOpenAlgorithmProvider","symbol_ids":["__imp_load_BCryptOpenAlgorithmProvider"]}

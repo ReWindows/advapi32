@@ -1,10 +1,9 @@
 {"/rva":10608,"/size":124,"/vaddr":6442461552,"@id":"?PerfpBoostPriority@@YAEJPEAJ@Z"}
-{"/rva":214952,"/size":152,"/vaddr":6442665896,"@id":"AuditpUnicodeToAnsi"}
-{"/rva":269104,"/size":128,"/vaddr":6442720048,"@id":"BuildTrusteeWithObjectsAndSidW"}
-{"/rva":678632,"/size":0,"/vaddr":6443129576,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_reporting"}
-{"/rva":630335,"/size":0,"/vaddr":6443081279,"@id":"I_ScSendTSMessage"}
+{"/rva":215784,"/size":152,"/vaddr":6442666728,"@id":"AuditpUnicodeToAnsi"}
+{"/rva":269936,"/size":128,"/vaddr":6442720880,"@id":"BuildTrusteeWithObjectsAndSidW"}
+{"/rva":635703,"/size":0,"/vaddr":6443086647,"@id":"I_ScSendTSMessage"}
 {"/rva":93488,"/size":0,"/vaddr":6442544432,"@id":"IsValidSid"}
-{"/rva":396836,"/size":144,"/vaddr":6442847780,"@id":"WmipProcessEventBuffer"}
-{"/rva":504824,"/size":0,"/vaddr":6442955768,"@id":"__imp_CreateFileW"}
-{"/rva":607344,"/size":0,"/vaddr":6443058288,"@id":"CRYPTSP_NULL_THUNK_DATA_DLN"}
-{"/rva":507688,"/size":0,"/vaddr":6442958632,"@id":"api-ms-win-service-core-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":397732,"/size":144,"/vaddr":6442848676,"@id":"WmipProcessEventBuffer"}
+{"/rva":509528,"/size":0,"/vaddr":6442960472,"@id":"__imp_CreateFileW"}
+{"/rva":612672,"/size":0,"/vaddr":6443063616,"@id":"CRYPTSP_NULL_THUNK_DATA_DLN"}
+{"/rva":512392,"/size":0,"/vaddr":6442963336,"@id":"api-ms-win-service-core-l1-1-2_NULL_THUNK_DATA"}
