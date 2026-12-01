@@ -1,6 +1,6 @@
-{"/rva":568960,"/size":0,"/vaddr":6443019904,"@id":"??_C@_0L@DEFCDCGF@getsockopt@"}
-{"/rva":566696,"/size":0,"/vaddr":6443017640,"@id":"??_C@_1M@NOBIFNHC@?$AA?5?$AA?$CI?$AA?$CJ?$AA?$HL?$AA?$HN@"}
-{"/rva":516568,"/size":0,"/vaddr":6442967512,"@id":"??_C@_1O@GONJGFOA@?$AAS?$AAH?$AAA?$AAR?$AAE?$AAD@"}
+{"/rva":569216,"/size":0,"/vaddr":6443020160,"@id":"??_C@_0L@DEFCDCGF@getsockopt@"}
+{"/rva":566952,"/size":0,"/vaddr":6443017896,"@id":"??_C@_1M@NOBIFNHC@?$AA?5?$AA?$CI?$AA?$CJ?$AA?$HL?$AA?$HN@"}
+{"/rva":516792,"/size":0,"/vaddr":6442967736,"@id":"??_C@_1O@GONJGFOA@?$AAS?$AAH?$AAA?$AAR?$AAE?$AAD@"}
 {"/rva":283584,"/size":64,"/vaddr":6442734528,"@id":"BaseRegDeleteKeyEx"}
 {"/rva":194320,"/size":32,"/vaddr":6442645264,"@id":"CredProtectAStub"}
 {"/rva":194896,"/size":32,"/vaddr":6442645840,"@id":"CredpEncodeSecretStub"}
@@ -8,10 +8,10 @@
 {"/rva":300092,"/size":772,"/vaddr":6442751036,"@id":"LookupAccountNameInternal"}
 {"/rva":206064,"/size":400,"/vaddr":6442657008,"@id":"LsaLookupNames"}
 {"/rva":197856,"/size":32,"/vaddr":6442648800,"@id":"SetPrivateObjectSecurityStub"}
-{"/rva":631370,"/size":0,"/vaddr":6443082314,"@id":"SystemFunction022"}
+{"/rva":631626,"/size":0,"/vaddr":6443082570,"@id":"SystemFunction022"}
 {"/rva":45040,"/size":80,"/vaddr":6442495984,"@id":"__delayLoadHelper2"}
 {"/rva":697392,"/size":0,"/vaddr":6443148336,"@id":"__imp_BCryptFinishHash"}
-{"/rva":498440,"/size":0,"/vaddr":6442949384,"@id":"__imp_ObjectOpenAuditAlarmW"}
-{"/rva":499376,"/size":0,"/vaddr":6442950320,"@id":"__imp_RtlLengthSid"}
+{"/rva":498664,"/size":0,"/vaddr":6442949608,"@id":"__imp_ObjectOpenAuditAlarmW"}
+{"/rva":499600,"/size":0,"/vaddr":6442950544,"@id":"__imp_RtlLengthSid"}
 {"/rva":696808,"/size":0,"/vaddr":6443147752,"@id":"__imp_WTHelperGetProvSignerFromChain"}
 {"/rva":668360,"/size":0,"/vaddr":6443119304,"@id":"g_hKeyCustomRoot"}

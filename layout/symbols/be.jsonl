@@ -1,8 +1,8 @@
-{"/rva":567900,"/size":0,"/vaddr":6443018844,"@id":"??_C@_04HIBGFPH@NULL@"}
-{"/rva":512792,"/size":0,"/vaddr":6442963736,"@id":"??_C@_1BA@BJEHFCHC@?$AAW?$AAL?$AAD?$AAP?$AAM?$AAS?$AAI@"}
-{"/rva":512632,"/size":0,"/vaddr":6442963576,"@id":"??_C@_1CC@MPDAOGML@?$AAC?$AAo?$AAd?$AAe?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAe?$AAr?$AAs@"}
+{"/rva":568156,"/size":0,"/vaddr":6443019100,"@id":"??_C@_04HIBGFPH@NULL@"}
+{"/rva":513016,"/size":0,"/vaddr":6442963960,"@id":"??_C@_1BA@BJEHFCHC@?$AAW?$AAL?$AAD?$AAP?$AAM?$AAS?$AAI@"}
+{"/rva":512856,"/size":0,"/vaddr":6442963800,"@id":"??_C@_1CC@MPDAOGML@?$AAC?$AAo?$AAd?$AAe?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAe?$AAr?$AAs@"}
 {"/rva":17092,"/size":0,"/vaddr":6442468036,"@id":"?CloseExtObjectLibrary@@YAKPEAUEXT_OBJECT@@H@Z"}
-{"/rva":514416,"/size":0,"/vaddr":6442965360,"@id":"?HKLMPerflibKey@@3QBGB"}
+{"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"?HKLMPerflibKey@@3QBGB"}
 {"/rva":16724,"/size":0,"/vaddr":6442467668,"@id":"?PerfGetLangId@@YAXKEPEAGK@Z"}
 {"/rva":297104,"/size":448,"/vaddr":6442748048,"@id":"AccessCheckAndAuditAlarmA"}
 {"/procedure_size":34,"/rva":125742,"/size":34,"/vaddr":6442576686,"@id":"ElfGetLogInformation$filt$0"}
@@ -13,5 +13,5 @@
 {"/rva":43728,"/size":32,"/vaddr":6442494672,"@id":"OpenProcessTokenStub"}
 {"/rva":43552,"/size":112,"/vaddr":6442494496,"@id":"RegOpenKeyW"}
 {"/rva":376712,"/size":288,"/vaddr":6442827656,"@id":"WmipBuildMUIPath"}
-{"/rva":498320,"/size":0,"/vaddr":6442949264,"@id":"__imp_CreatePrivateObjectSecurity"}
-{"/rva":499656,"/size":0,"/vaddr":6442950600,"@id":"__imp_RtlDestroyHandleTable"}
+{"/rva":498544,"/size":0,"/vaddr":6442949488,"@id":"__imp_CreatePrivateObjectSecurity"}
+{"/rva":499880,"/size":0,"/vaddr":6442950824,"@id":"__imp_RtlDestroyHandleTable"}

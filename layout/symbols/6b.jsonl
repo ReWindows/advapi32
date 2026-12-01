@@ -1,6 +1,6 @@
 {"/rva":389932,"/size":0,"/vaddr":6442840876,"@id":"??1?$unique_ptr@U_ALPC_SERVER_INFORMATION@@U?$generic_delete@U_ALPC_SERVER_INFORMATION@@Uoperator_delete_deallocate@tlx@@@tlx@@@utl@@QEAA@XZ"}
-{"/rva":564584,"/size":0,"/vaddr":6443015528,"@id":"??_C@_0CA@DNOBIDMA@AccProvHandleIsObjectAccessible@"}
-{"/rva":512444,"/size":0,"/vaddr":6442963388,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
+{"/rva":564840,"/size":0,"/vaddr":6443015784,"@id":"??_C@_0CA@DNOBIDMA@AccProvHandleIsObjectAccessible@"}
+{"/rva":512668,"/size":0,"/vaddr":6442963612,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
 {"/rva":12040,"/size":0,"/vaddr":6442462984,"@id":"?PerfpAddCounter@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@@Z"}
 {"/rva":58992,"/size":0,"/vaddr":6442509936,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":671440,"/size":0,"/vaddr":6443122384,"@id":"?hPerflibSectionFile@@3PEAXEA"}
@@ -14,10 +14,10 @@
 {"/rva":47184,"/size":48,"/vaddr":6442498128,"@id":"SaferpGenericTableAllocate"}
 {"/rva":190852,"/size":124,"/vaddr":6442641796,"@id":"StringCchCopyW"}
 {"/rva":18240,"/size":328,"/vaddr":6442469184,"@id":"_DllInitialize"}
-{"/rva":633860,"/size":0,"/vaddr":6443084804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":498344,"/size":0,"/vaddr":6442949288,"@id":"__imp_AreAllAccessesGranted"}
-{"/rva":498224,"/size":0,"/vaddr":6442949168,"@id":"__imp_ConvertToAutoInheritPrivateObjectSecurity"}
-{"/rva":497360,"/size":0,"/vaddr":6442948304,"@id":"__imp_GetLocalTime"}
-{"/rva":497864,"/size":0,"/vaddr":6442948808,"@id":"__imp_GetSecurityDescriptorOwner"}
+{"/rva":634116,"/size":0,"/vaddr":6443085060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":498568,"/size":0,"/vaddr":6442949512,"@id":"__imp_AreAllAccessesGranted"}
+{"/rva":498448,"/size":0,"/vaddr":6442949392,"@id":"__imp_ConvertToAutoInheritPrivateObjectSecurity"}
+{"/rva":497584,"/size":0,"/vaddr":6442948528,"@id":"__imp_GetLocalTime"}
+{"/rva":498088,"/size":0,"/vaddr":6442949032,"@id":"__imp_GetSecurityDescriptorOwner"}
 {"/rva":38400,"/size":112,"/vaddr":6442489344,"@id":"_tlgEnableCallback"}
-{"/rva":598504,"/size":0,"/vaddr":6443049448,"@id":"CRYPT32_NULL_THUNK_DATA_DLN"}
+{"/rva":598760,"/size":0,"/vaddr":6443049704,"@id":"CRYPT32_NULL_THUNK_DATA_DLN"}

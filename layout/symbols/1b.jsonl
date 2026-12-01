@@ -1,6 +1,6 @@
 {"/rva":671784,"/size":0,"/vaddr":6443122728,"@id":"?gDebugBreak@@3KA"}
 {"/rva":46304,"/size":0,"/vaddr":6442497248,"@id":"AddAce"}
-{"/rva":618306,"/size":0,"/vaddr":6443069250,"@id":"EventEnabled"}
+{"/rva":618562,"/size":0,"/vaddr":6443069506,"@id":"EventEnabled"}
 {"/rva":130624,"/size":0,"/vaddr":6442581568,"@id":"GetSidLengthRequired"}
 {"/rva":130656,"/size":0,"/vaddr":6442581600,"@id":"GetWindowsAccountDomainSid"}
 {"/rva":196160,"/size":0,"/vaddr":6442647104,"@id":"LsaICLookupNamesWithCreds#1"}
@@ -9,6 +9,6 @@
 {"/rva":254996,"/size":192,"/vaddr":6442705940,"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities"}
 {"/rva":368768,"/size":144,"/vaddr":6442819712,"@id":"WmiNotificationRegistrationW"}
 {"/rva":248952,"/size":1224,"/vaddr":6442699896,"@id":"__CodeAuthzIsExecutableFileTypeHelper"}
-{"/rva":633580,"/size":0,"/vaddr":6443084524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-1"}
+{"/rva":633836,"/size":0,"/vaddr":6443084780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-core-l1-1-1"}
 {"/rva":667848,"/size":0,"/vaddr":6443118792,"@id":"g_DefaultCodeLevelUserFlags"}
 {"/rva":657208,"/size":0,"/vaddr":6443108152,"@id":"g_ExtensionCallbacks"}

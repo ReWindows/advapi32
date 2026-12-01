@@ -1,9 +1,9 @@
-{"/rva":564864,"/size":0,"/vaddr":6443015808,"@id":"??_C@_0CA@DHIBLJBO@AccProvHandleRevokeAccessRights@"}
-{"/rva":514896,"/size":0,"/vaddr":6442965840,"@id":"??_C@_1BA@DOOOBNCO@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AA0?$AA4?$AAu@"}
-{"/rva":516416,"/size":0,"/vaddr":6442967360,"@id":"??_C@_1BA@NMDNJJOO@?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs@"}
-{"/rva":512144,"/size":0,"/vaddr":6442963088,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs@"}
-{"/rva":565424,"/size":0,"/vaddr":6443016368,"@id":"??_C@_1BG@DGJKGDAI@?$AAu?$AAs?$AAo?$AAs?$AAv?$AAc?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":515968,"/size":0,"/vaddr":6442966912,"@id":"??_C@_1EI@GIJEHBGM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA3?$AA2?$AA?9?$AAs?$AAu@"}
+{"/rva":565120,"/size":0,"/vaddr":6443016064,"@id":"??_C@_0CA@DHIBLJBO@AccProvHandleRevokeAccessRights@"}
+{"/rva":515120,"/size":0,"/vaddr":6442966064,"@id":"??_C@_1BA@DOOOBNCO@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AA0?$AA4?$AAu@"}
+{"/rva":516640,"/size":0,"/vaddr":6442967584,"@id":"??_C@_1BA@NMDNJJOO@?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs@"}
+{"/rva":512368,"/size":0,"/vaddr":6442963312,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs@"}
+{"/rva":565680,"/size":0,"/vaddr":6443016624,"@id":"??_C@_1BG@DGJKGDAI@?$AAu?$AAs?$AAo?$AAs?$AAv?$AAc?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":516192,"/size":0,"/vaddr":6442967136,"@id":"??_C@_1EI@GIJEHBGM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA3?$AA2?$AA?9?$AAs?$AAu@"}
 {"/rva":191472,"/size":192,"/vaddr":6442642416,"@id":"AccessCheckByTypeAndAuditAlarmWStub"}
 {"/rva":47488,"/size":0,"/vaddr":6442498432,"@id":"CryptVerifySignatureW"}
 {"/rva":408544,"/size":408,"/vaddr":6442859488,"@id":"ExtractClassKey"}
@@ -14,5 +14,5 @@
 {"/rva":48480,"/size":32,"/vaddr":6442499424,"@id":"RegisterServiceCtrlHandlerWStub"}
 {"/rva":46160,"/size":32,"/vaddr":6442497104,"@id":"RevertToSelfStub"}
 {"/rva":284304,"/size":64,"/vaddr":6442735248,"@id":"SafeBaseRegGetKeySecurity"}
-{"/rva":499136,"/size":0,"/vaddr":6442950080,"@id":"__imp__i64tow_s"}
-{"/rva":515424,"/size":0,"/vaddr":6442966368,"@id":"__sz_api_ms_win_security_credentials_l2_1_0_dll"}
+{"/rva":499360,"/size":0,"/vaddr":6442950304,"@id":"__imp__i64tow_s"}
+{"/rva":515648,"/size":0,"/vaddr":6442966592,"@id":"__sz_api_ms_win_security_credentials_l2_1_0_dll"}

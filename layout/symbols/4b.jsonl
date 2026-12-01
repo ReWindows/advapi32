@@ -5,8 +5,8 @@
 {"/rva":43280,"/size":32,"/vaddr":6442494224,"@id":"RegOpenKeyExAStub"}
 {"/rva":372112,"/size":656,"/vaddr":6442823056,"@id":"WmiQuerySingleInstanceW"}
 {"/rva":121489,"/size":12,"/vaddr":6442572433,"@id":"__CxxFrameHandler3"}
-{"/rva":496336,"/size":0,"/vaddr":6442947280,"@id":"__imp_CreateProcessAsUserA"}
-{"/rva":498576,"/size":0,"/vaddr":6442949520,"@id":"__imp_EnumDependentServicesW"}
-{"/rva":499584,"/size":0,"/vaddr":6442950528,"@id":"__imp_EtwEventWrite"}
-{"/rva":497328,"/size":0,"/vaddr":6442948272,"@id":"__imp_GetComputerNameExA"}
-{"/rva":499880,"/size":0,"/vaddr":6442950824,"@id":"__imp_RtlInitUnicodeStringEx"}
+{"/rva":496560,"/size":0,"/vaddr":6442947504,"@id":"__imp_CreateProcessAsUserA"}
+{"/rva":498800,"/size":0,"/vaddr":6442949744,"@id":"__imp_EnumDependentServicesW"}
+{"/rva":499808,"/size":0,"/vaddr":6442950752,"@id":"__imp_EtwEventWrite"}
+{"/rva":497552,"/size":0,"/vaddr":6442948496,"@id":"__imp_GetComputerNameExA"}
+{"/rva":500104,"/size":0,"/vaddr":6442951048,"@id":"__imp_RtlInitUnicodeStringEx"}

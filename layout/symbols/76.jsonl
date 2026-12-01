@@ -1,7 +1,7 @@
-{"/rva":565928,"/size":0,"/vaddr":6443016872,"@id":"??_C@_0BD@GMPFPPBN@ldap_search_ext_sA@"}
-{"/rva":566736,"/size":0,"/vaddr":6443017680,"@id":"??_C@_1BG@ILPAMDME@?$AA?$EA?$AAR?$AAE?$AAS?$AAO?$AAU?$AAR?$AAC?$AAE?$AA?4@"}
-{"/rva":568120,"/size":0,"/vaddr":6443019064,"@id":"??_C@_1BI@DLEDEKKD@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?4?$AAt?$AAm?$AAp@"}
-{"/rva":515632,"/size":0,"/vaddr":6442966576,"@id":"??_C@_1EI@ELGCODIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
+{"/rva":566184,"/size":0,"/vaddr":6443017128,"@id":"??_C@_0BD@GMPFPPBN@ldap_search_ext_sA@"}
+{"/rva":566992,"/size":0,"/vaddr":6443017936,"@id":"??_C@_1BG@ILPAMDME@?$AA?$EA?$AAR?$AAE?$AAS?$AAO?$AAU?$AAR?$AAC?$AAE?$AA?4@"}
+{"/rva":568376,"/size":0,"/vaddr":6443019320,"@id":"??_C@_1BI@DLEDEKKD@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?4?$AAt?$AAm?$AAp@"}
+{"/rva":515856,"/size":0,"/vaddr":6442966800,"@id":"??_C@_1EI@ELGCODIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
 {"/rva":53684,"/size":0,"/vaddr":6442504628,"@id":"?_Uninit@?$vector@EV?$allocator@E@utl@@@utl@@AEAAXXZ"}
 {"/rva":29716,"/size":140,"/vaddr":6442480660,"@id":"CodeAuthzpRecomputeEffectiveDefaultLevel"}
 {"/rva":47952,"/size":0,"/vaddr":6442498896,"@id":"CryptGenRandom"}
@@ -11,8 +11,8 @@
 {"/rva":38768,"/size":0,"/vaddr":6442489712,"@id":"RegEnumKeyExW"}
 {"/rva":288480,"/size":640,"/vaddr":6442739424,"@id":"RegQueryValueA"}
 {"/rva":360908,"/size":196,"/vaddr":6442811852,"@id":"WPP_SF_SSD"}
-{"/rva":497688,"/size":0,"/vaddr":6442948632,"@id":"__imp_AuditEnumerateSubCategories"}
-{"/rva":496176,"/size":0,"/vaddr":6442947120,"@id":"__imp_CloseThreadpoolIo"}
-{"/rva":496080,"/size":0,"/vaddr":6442947024,"@id":"__imp_FindClose"}
-{"/rva":499160,"/size":0,"/vaddr":6442950104,"@id":"__imp__resetstkoflw"}
-{"/rva":499168,"/size":0,"/vaddr":6442950112,"@id":"__imp_iswalpha"}
+{"/rva":497912,"/size":0,"/vaddr":6442948856,"@id":"__imp_AuditEnumerateSubCategories"}
+{"/rva":496400,"/size":0,"/vaddr":6442947344,"@id":"__imp_CloseThreadpoolIo"}
+{"/rva":496304,"/size":0,"/vaddr":6442947248,"@id":"__imp_FindClose"}
+{"/rva":499384,"/size":0,"/vaddr":6442950328,"@id":"__imp__resetstkoflw"}
+{"/rva":499392,"/size":0,"/vaddr":6442950336,"@id":"__imp_iswalpha"}

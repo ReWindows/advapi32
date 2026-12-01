@@ -1,4 +1,4 @@
-{"/rva":570680,"/size":0,"/vaddr":6443021624,"@id":"??_C@_1CK@GDGDGMEP@?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA3@"}
+{"/rva":570936,"/size":0,"/vaddr":6443021880,"@id":"??_C@_1CK@GDGDGMEP@?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA3@"}
 {"/rva":226520,"/size":216,"/vaddr":6442677464,"@id":"?ReadStringValue@@YAKPEAUHKEY__@@PEBGPEAPEAG@Z"}
 {"/rva":42476,"/size":240,"/vaddr":6442493420,"@id":"AccProvpLoadProviderDef"}
 {"/rva":200704,"/size":64,"/vaddr":6442651648,"@id":"AuditLookupCategoryGuidFromCategoryId"}
@@ -8,13 +8,13 @@
 {"/procedure_size":370,"/rva":101328,"/size":370,"/vaddr":6442552272,"@id":"GetPerflibKeyValue"}
 {"/rva":202832,"/size":80,"/vaddr":6442653776,"@id":"LsaConfigureAutoLogonCredentials"}
 {"/procedure_size":34,"/rva":420090,"/size":34,"/vaddr":6442871034,"@id":"LsaQuerySecret_Old$filt$1"}
-{"/rva":624139,"/size":0,"/vaddr":6443075083,"@id":"MD5Final"}
+{"/rva":624395,"/size":0,"/vaddr":6443075339,"@id":"MD5Final"}
 {"/rva":409824,"/size":144,"/vaddr":6442860768,"@id":"NewShutdownCallback"}
 {"/rva":380544,"/size":152,"/vaddr":6442831488,"@id":"UnicodeToAnsi"}
 {"/rva":377836,"/size":100,"/vaddr":6442828780,"@id":"WmipCopyCountedString"}
-{"/rva":496376,"/size":0,"/vaddr":6442947320,"@id":"__imp_CLOSE_LOCAL_HANDLE_INTERNAL"}
-{"/rva":498240,"/size":0,"/vaddr":6442949184,"@id":"__imp_PrivilegedServiceAuditAlarmW"}
-{"/rva":497080,"/size":0,"/vaddr":6442948024,"@id":"__imp_RegDeleteTreeW"}
-{"/rva":499888,"/size":0,"/vaddr":6442950832,"@id":"__imp_RtlCreateUnicodeStringFromAsciiz"}
-{"/rva":499032,"/size":0,"/vaddr":6442949976,"@id":"__imp__wcsnicmp"}
+{"/rva":496600,"/size":0,"/vaddr":6442947544,"@id":"__imp_CLOSE_LOCAL_HANDLE_INTERNAL"}
+{"/rva":498464,"/size":0,"/vaddr":6442949408,"@id":"__imp_PrivilegedServiceAuditAlarmW"}
+{"/rva":497304,"/size":0,"/vaddr":6442948248,"@id":"__imp_RegDeleteTreeW"}
+{"/rva":500112,"/size":0,"/vaddr":6442951056,"@id":"__imp_RtlCreateUnicodeStringFromAsciiz"}
+{"/rva":499256,"/size":0,"/vaddr":6442950200,"@id":"__imp__wcsnicmp"}
 {"/rva":120041,"/size":18,"/vaddr":6442570985,"@id":"__imp_load_CredIsProtectedA"}
