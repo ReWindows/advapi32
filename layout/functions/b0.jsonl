@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":188944,"/size":80,"@id":"AccessCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84176,"/size":140,"@id":"CodeAuthzDeinitializeGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323904,"/size":345,"@id":"ElfRegisterEventSourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110848,"/size":16,"@id":"GetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287280,"/size":68,"@id":"LogonUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192640,"/size":16,"@id":"RegDeleteKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192960,"/size":16,"@id":"RegQueryMultipleValuesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328300,"/size":120,"@id":"WPP_SF_Z"}

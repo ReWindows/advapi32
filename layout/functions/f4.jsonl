@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":349100,"/size":340,"@id":"?PerfpConvertToMultiCounters@@YAKPEAU_PCW_QUERYITEM_BUFFER@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100336,"/size":16,"@id":"CreatePrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190704,"/size":16,"@id":"CryptContextAddRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114720,"/size":224,"@id":"EnableTraceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245360,"/size":16,"@id":"GetInheritanceSourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390328,"/size":518,"@id":"LsaICLookupSidsWithCreds#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201365,"/size":28,"@id":"LsaLookupPrivilegeName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192992,"/size":16,"@id":"RegRestoreKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64892,"/size":75,"@id":"TestClientForAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337132,"/size":80,"@id":"WPP_SF_qq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118951,"/size":18,"@id":"__imp_load_BCryptOpenAlgorithmProvider"}
