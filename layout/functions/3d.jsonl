@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":404948,"/size":284,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131200,"/size":32,"@id":"FlushTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210026,"/size":34,"@id":"LsaSetInformationTrustedDomain$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84904,"/size":80,"@id":"PerflibciRotateLeft"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33472,"/size":12,"@id":"RegisterIdleTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289184,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_ShutinitTraceLoggingProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126136,"/size":112,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409876,"/size":284,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136640,"/size":32,"@id":"FlushTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214954,"/size":34,"@id":"LsaSetInformationTrustedDomain$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85304,"/size":80,"@id":"PerflibciRotateLeft"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33872,"/size":12,"@id":"RegisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294112,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_ShutinitTraceLoggingProviderProv"}
