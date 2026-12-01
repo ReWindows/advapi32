@@ -5,6 +5,7 @@
 {"@id":"CredWriteDomainCredentialsA","symbol_ids":["CredWriteDomainCredentialsA","CredWriteDomainCredentialsAStub"]}
 {"@id":"LookupPrivilegeNameA","symbol_ids":["LookupPrivilegeNameA"]}
 {"@id":"LsaGetRemoteUserName$fin$1","symbol_ids":["LsaGetRemoteUserName$fin$1"]}
+{"@id":"LsaRetrievePrivateDataAes","symbol_ids":["LsaRetrievePrivateDataAes"]}
 {"@id":"OpenThreadWaitChainSession","symbol_ids":["OpenThreadWaitChainSession"]}
 {"@id":"PerfRegSetValue","symbol_ids":["PerfRegSetValue"]}
 {"@id":"RegCreateKeyExW","symbol_ids":["RegCreateKeyExW","RegCreateKeyExWStub"]}

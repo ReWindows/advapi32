@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17344,"/size":20,"@id":"InitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131821,"/size":91,"@id":"LsaGetUserName$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116208,"/size":128,"@id":"MakeAbsoluteSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131048,"/size":24,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138397,"/size":91,"@id":"LsaGetUserName$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136972,"/size":96,"@id":"LsapFreeAesCipherValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116560,"/size":128,"@id":"MakeAbsoluteSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137612,"/size":36,"@id":"memset"}

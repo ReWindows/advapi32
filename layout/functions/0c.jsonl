@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126236,"/size":96,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198928,"/size":32,"@id":"CredGetSessionTypes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200016,"/size":32,"@id":"CryptEnumProvidersW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207872,"/size":34,"@id":"LsaConfigureAutoLogonCredentials$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201488,"/size":128,"@id":"LsaSetSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224008,"/size":232,"@id":"LsapWriteAuthInfoDataToHMAC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126604,"/size":96,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205872,"/size":32,"@id":"CredGetSessionTypes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206960,"/size":32,"@id":"CryptEnumProvidersW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214704,"/size":34,"@id":"LsaConfigureAutoLogonCredentials$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208432,"/size":16,"@id":"LsaSetSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230840,"/size":232,"@id":"LsapWriteAuthInfoDataToHMAC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":144,"@id":"RegQueryInfoKeyW"}

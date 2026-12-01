@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":405552,"/size":112,"@id":"CloseThreadWaitChainSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265904,"/size":688,"@id":"LookupSecurityDescriptorPartsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121022,"/size":18,"@id":"__imp_load_CredpConvertOneCredentialSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121563,"/size":21,"@id":"__imp_load_GetExplicitEntriesFromAclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412384,"/size":112,"@id":"CloseThreadWaitChainSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272736,"/size":688,"@id":"LookupSecurityDescriptorPartsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122353,"/size":31,"@id":"__imp_load_BCryptDecrypt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121374,"/size":18,"@id":"__imp_load_CredpConvertOneCredentialSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121915,"/size":21,"@id":"__imp_load_GetExplicitEntriesFromAclW"}
