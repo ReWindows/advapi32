@@ -1,0 +1,15 @@
+{"/rva":493536,"/size":0,"/vaddr":6442944480,"@id":"??_C@_1BA@IMLGMNLL@?$AAW?$AAi?$AAn?$AAS?$AAt?$AAa?$AA0@"}
+{"/rva":495296,"/size":0,"/vaddr":6442946240,"@id":"?GLOBAL_STRING@@3QBGB"}
+{"/rva":21308,"/size":0,"/vaddr":6442472252,"@id":"?SetupLocalRPCSecurity@@YAKPEAX@Z"}
+{"/rva":386248,"/size":204,"/vaddr":6442837192,"@id":"?WctCheckChain@@YAHPEAU_SYSTEM_PROCESS_INFORMATION@@PEAKPEAU_WAITCHAIN_NODE_INFO@@@Z"}
+{"/procedure_size":350,"/rva":340020,"/size":350,"/vaddr":6442790964,"@id":"CleanupV2Resources"}
+{"/rva":186192,"/size":0,"/vaddr":6442637136,"@id":"CreateProcessAsUserA"}
+{"/rva":186640,"/size":0,"/vaddr":6442637584,"@id":"CredDeleteA"}
+{"/rva":182400,"/size":0,"/vaddr":6442633344,"@id":"GetEncryptedFileMetadata"}
+{"/rva":256416,"/size":624,"/vaddr":6442707360,"@id":"GetSecurityInfoExA"}
+{"/rva":189728,"/size":0,"/vaddr":6442640672,"@id":"LsaAddAccountRights#1"}
+{"/rva":405040,"/size":2214,"/vaddr":6442855984,"@id":"LsaICLookupNames"}
+{"/procedure_size":34,"/rva":125292,"/size":34,"/vaddr":6442576236,"@id":"LsaLookupPrivilegeValue$filt$0"}
+{"/rva":650540,"/size":0,"/vaddr":6443101484,"@id":"Microsoft_Windows_EventlogEnableBits"}
+{"/rva":89940,"/size":184,"/vaddr":6442540884,"@id":"Wow64NtOpenKey"}
+{"/rva":122121,"/size":18,"/vaddr":6442573065,"@id":"__imp_load_GetThreadDesktop"}

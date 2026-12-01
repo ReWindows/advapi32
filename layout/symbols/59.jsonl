@@ -1,0 +1,14 @@
+{"/rva":189040,"/size":0,"/vaddr":6442639984,"@id":"FindFirstFreeAce"}
+{"/rva":182720,"/size":192,"/vaddr":6442633664,"@id":"OpenEncryptedFileRawA"}
+{"/rva":640432,"/size":0,"/vaddr":6443091376,"@id":"S_Perflib_Context"}
+{"/rva":46592,"/size":2480,"/vaddr":6442497536,"@id":"SaferIdentifyLevel"}
+{"/rva":261152,"/size":784,"/vaddr":6442712096,"@id":"SetSecurityInfoExW"}
+{"/rva":192128,"/size":0,"/vaddr":6442643072,"@id":"SetTokenInformation"}
+{"/rva":614142,"/size":0,"/vaddr":6443065086,"@id":"SystemFunction018"}
+{"/rva":616724,"/size":0,"/vaddr":6443067668,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":485264,"/size":0,"/vaddr":6442936208,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":680112,"/size":0,"/vaddr":6443131056,"@id":"__imp_CryptSignHashA"}
+{"/rva":485536,"/size":0,"/vaddr":6442936480,"@id":"__imp_RegEnumValueW"}
+{"/rva":121324,"/size":18,"/vaddr":6442572268,"@id":"__imp_load_WTHelperGetProvSignerFromChain"}
+{"/rva":122627,"/size":0,"/vaddr":6442573571,"@id":"__tailMerge_api_ms_win_security_lsalookup_l1_1_0_dll"}
+{"/rva":680896,"/size":0,"/vaddr":6443131840,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLA"}

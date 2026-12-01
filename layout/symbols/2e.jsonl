@@ -1,0 +1,15 @@
+{"/rva":527512,"/size":0,"/vaddr":6442978456,"@id":"??_C@_1BE@BFHKPIB@?$AAR?$AAu?$AAl?$AAe?$AAC?$AAo?$AAu?$AAn?$AAt@"}
+{"/rva":291616,"/size":372,"/vaddr":6442742560,"@id":"?StartSeclogonService@@YAKXZ"}
+{"/rva":212296,"/size":152,"/vaddr":6442663240,"@id":"?StringDuplicate@@YAPEAGPEBG@Z"}
+{"/rva":95600,"/size":32,"/vaddr":6442546544,"@id":"AddAccessAllowedAceExStub"}
+{"/rva":195776,"/size":352,"/vaddr":6442646720,"@id":"AuditComputeEffectivePolicyByToken"}
+{"/rva":118912,"/size":32,"/vaddr":6442569856,"@id":"AuditQuerySystemPolicyStub"}
+{"/procedure_size":121,"/rva":21736,"/size":121,"/vaddr":6442472680,"@id":"To_SECL_BLOB_W"}
+{"/procedure_size":96,"/rva":108036,"/size":96,"/vaddr":6442558980,"@id":"ValidateObjectTypeCount"}
+{"/rva":580868,"/size":0,"/vaddr":6443031812,"@id":"__DELAY_IMPORT_DESCRIPTOR_SspiCli_dll"}
+{"/rva":580804,"/size":0,"/vaddr":6443031748,"@id":"__DELAY_IMPORT_DESCRIPTOR_WINTRUST_dll"}
+{"/rva":486888,"/size":0,"/vaddr":6442937832,"@id":"__imp_AccessCheckByTypeResultListAndAuditAlarmW"}
+{"/rva":488120,"/size":0,"/vaddr":6442939064,"@id":"__imp_NtQuerySystemInformation"}
+{"/rva":488152,"/size":0,"/vaddr":6442939096,"@id":"__imp_NtSetValueKey"}
+{"/rva":487536,"/size":0,"/vaddr":6442938480,"@id":"__imp_wcschr"}
+{"/rva":124860,"/size":12,"/vaddr":6442575804,"@id":"memcmp"}
