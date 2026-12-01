@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":379952,"/size":404,"@id":"?WctGetMutantInfo@@YAKPEAXPEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299072,"/size":379,"@id":"EnumDependentServicesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287088,"/size":272,"@id":"InitiateSystemShutdownExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397542,"/size":28,"@id":"LsaICLookupSidsWithCreds$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199776,"/size":16,"@id":"LsaLookupNames2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397913,"/size":28,"@id":"LsaSetInformationPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343852,"/size":132,"@id":"WPP_SF_diii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384760,"/size":214,"@id":"WctWaitUntilThreadIsBlocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379984,"/size":404,"@id":"?WctGetMutantInfo@@YAKPEAXPEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299120,"/size":379,"@id":"EnumDependentServicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287152,"/size":272,"@id":"InitiateSystemShutdownExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397574,"/size":28,"@id":"LsaICLookupSidsWithCreds$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199808,"/size":16,"@id":"LsaLookupNames2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397945,"/size":28,"@id":"LsaSetInformationPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343900,"/size":132,"@id":"WPP_SF_diii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384792,"/size":214,"@id":"WctWaitUntilThreadIsBlocked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125536,"/size":128,"@id":"__tailMerge_CRYPT32_dll"}

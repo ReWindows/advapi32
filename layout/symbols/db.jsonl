@@ -1,8 +1,8 @@
 {"/rva":536808,"/size":0,"/vaddr":6442987752,"@id":"??_C@_1BM@MLFHKLND@?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAe?$AAv?$AAe?$AAn?$AAt?$AA?$AA@"}
-{"/rva":198672,"/size":16,"/vaddr":6442649616,"@id":"CryptGetDefaultProviderAStub"}
+{"/rva":198720,"/size":16,"/vaddr":6442649664,"@id":"CryptGetDefaultProviderAStub"}
 {"/rva":129376,"/size":0,"/vaddr":6442580320,"@id":"RegEnableReflectionKey"}
 {"/rva":97696,"/size":48,"/vaddr":6442548640,"@id":"SVCCTL_HANDLEW_unbind"}
-{"/rva":299056,"/size":16,"/vaddr":6442750000,"@id":"SetEncryptedFileMetadata"}
-{"/rva":360432,"/size":560,"/vaddr":6442811376,"@id":"WmiQuerySingleInstanceMultipleW"}
+{"/rva":195360,"/size":16,"/vaddr":6442646304,"@id":"SetEncryptedFileMetadata"}
+{"/rva":360464,"/size":560,"/vaddr":6442811408,"@id":"WmiQuerySingleInstanceMultipleW"}
 {"/rva":109624,"/size":328,"/vaddr":6442560568,"@id":"WmipSendWmiKMRequest"}
 {"/rva":122800,"/size":128,"/vaddr":6442573744,"@id":"__tailMerge_CRYPTSP_dll"}

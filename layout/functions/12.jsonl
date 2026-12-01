@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":247084,"/size":460,"@id":"CodeAuthzpCompareUnicodeImagePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247132,"/size":460,"@id":"CodeAuthzpCompareUnicodeImagePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119824,"/size":48,"@id":"EnterWaitSddlSidLookup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128072,"/size":88,"@id":"IsTermsrvDeleteKeyPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389688,"/size":628,"@id":"LocalBaseRegReplaceKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389720,"/size":628,"@id":"LocalBaseRegReplaceKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61840,"/size":2576,"@id":"LocalGetAclForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206561,"/size":28,"@id":"LsaCreateTrustedDomain$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296000,"/size":560,"@id":"RegReplaceKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252544,"/size":144,"@id":"SetNamedSecurityInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206609,"/size":28,"@id":"LsaCreateTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296064,"/size":560,"@id":"RegReplaceKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252608,"/size":144,"@id":"SetNamedSecurityInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123856,"/size":32,"@id":"__imp_load_CryptGenKey"}

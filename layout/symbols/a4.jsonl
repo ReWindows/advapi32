@@ -1,9 +1,9 @@
 {"/rva":523848,"/size":0,"/vaddr":6442974792,"@id":"??_C@_1CE@BGEMHEPM@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?$AA@"}
 {"/rva":421680,"/size":0,"/vaddr":6442872624,"@id":"COUNTER_STRING"}
-{"/procedure_size":34,"/rva":334718,"/size":34,"/vaddr":6442785662,"@id":"ElfReportEventA$filt$0"}
+{"/procedure_size":34,"/rva":334766,"/size":34,"/vaddr":6442785710,"@id":"ElfReportEventA$filt$0"}
 {"/rva":96336,"/size":0,"/vaddr":6442547280,"@id":"RegSetValueExW"}
 {"/rva":630624,"/size":0,"/vaddr":6443081568,"@id":"SidLookupDomOrRootDomRelative"}
-{"/rva":343676,"/size":176,"/vaddr":6442794620,"@id":"WPP_SF_dS"}
-{"/rva":412264,"/size":0,"/vaddr":6442863208,"@id":"__imp_AddAccessDeniedAceEx"}
-{"/rva":412432,"/size":0,"/vaddr":6442863376,"@id":"__imp_GetSecurityDescriptorDacl"}
-{"/rva":413224,"/size":0,"/vaddr":6442864168,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
+{"/rva":343724,"/size":176,"/vaddr":6442794668,"@id":"WPP_SF_dS"}
+{"/rva":412272,"/size":0,"/vaddr":6442863216,"@id":"__imp_AddAccessDeniedAceEx"}
+{"/rva":412440,"/size":0,"/vaddr":6442863384,"@id":"__imp_GetSecurityDescriptorDacl"}
+{"/rva":413232,"/size":0,"/vaddr":6442864176,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
