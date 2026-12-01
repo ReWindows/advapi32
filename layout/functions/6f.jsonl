@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36704,"/size":268,"@id":"?PerflibciInsertRedBlackNode@@YAXPEAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370848,"/size":68,"@id":"?PerfpExceptionHandler@@YAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293040,"/size":64,"@id":"BaseRegGetVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97312,"/size":32,"@id":"CreateWellKnownSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125697,"/size":34,"@id":"LsaInvokeTrustScanner$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301696,"/size":64,"@id":"RegDeleteKeyTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213744,"/size":32,"@id":"SetAclInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205728,"/size":160,"@id":"UsePinForEncryptedFilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36624,"/size":268,"@id":"?PerflibciInsertRedBlackNode@@YAXPEAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366272,"/size":68,"@id":"?PerfpExceptionHandler@@YAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288464,"/size":64,"@id":"BaseRegGetVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97232,"/size":32,"@id":"CreateWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125617,"/size":34,"@id":"LsaInvokeTrustScanner$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297120,"/size":64,"@id":"RegDeleteKeyTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209168,"/size":32,"@id":"SetAclInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201152,"/size":160,"@id":"UsePinForEncryptedFilesW"}

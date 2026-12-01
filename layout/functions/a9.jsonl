@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204176,"/size":16,"@id":"?I_ScGetCurrentGroupStateW@@YAKPEAUSC_HANDLE__@@PEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93264,"/size":32,"@id":"CopySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332364,"/size":140,"@id":"GetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210912,"/size":80,"@id":"GetNamedSecurityInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424768,"/size":32,"@id":"RegConn_nb_tcp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400624,"/size":128,"@id":"WmipMakeEventCallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123784,"/size":18,"@id":"__imp_load_LookupAccountSidLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140248,"/size":132,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199600,"/size":16,"@id":"?I_ScGetCurrentGroupStateW@@YAKPEAUSC_HANDLE__@@PEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93184,"/size":32,"@id":"CopySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327788,"/size":140,"@id":"GetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206336,"/size":80,"@id":"GetNamedSecurityInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420192,"/size":32,"@id":"RegConn_nb_tcp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396048,"/size":128,"@id":"WmipMakeEventCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123704,"/size":18,"@id":"__imp_load_LookupAccountSidLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135212,"/size":144,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
