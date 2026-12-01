@@ -1,11 +1,6 @@
-{"/rva":554360,"/size":0,"/vaddr":6443005304,"@id":"??_C@_1BE@JDLPANCI@?$AAl?$AAo?$AAc?$AAa?$AAl?$AAh?$AAo?$AAs?$AAt@"}
-{"/rva":555808,"/size":0,"/vaddr":6443006752,"@id":"??_C@_1BK@GKBHLFGI@?$AA?2?$AAW?$AAO?$AAW?$AA6?$AA4?$AA3?$AA2?$AAN?$AAo?$AAd?$AAe@"}
-{"/rva":215668,"/size":64,"/vaddr":6442666612,"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z"}
-{"/rva":602774,"/size":0,"/vaddr":6443053718,"@id":"EventWriteEndScenario"}
-{"/rva":213888,"/size":112,"/vaddr":6442664832,"@id":"GetManagedApplicationCategories"}
-{"/rva":552200,"/size":0,"/vaddr":6443003144,"@id":"PERFLIB_CLOSE_PROC_NOT_FOUND"}
-{"/rva":79920,"/size":608,"/vaddr":6442530864,"@id":"SaferComputeTokenFromLevel"}
-{"/rva":95744,"/size":0,"/vaddr":6442546688,"@id":"SetSecurityDescriptorOwner"}
-{"/rva":192096,"/size":0,"/vaddr":6442643040,"@id":"SetServiceObjectSecurity"}
-{"/rva":614526,"/size":0,"/vaddr":6443065470,"@id":"SystemFunction003"}
-{"/rva":680160,"/size":0,"/vaddr":6443131104,"@id":"__imp_CryptSetProviderA"}
+{"/rva":12240,"/size":0,"/vaddr":6442463184,"@id":"SaferComputeTokenFromLevel"}
+{"/rva":86184,"/size":0,"/vaddr":6442537128,"@id":"SetSecurityDescriptorOwner"}
+{"/rva":86514,"/size":0,"/vaddr":6442537458,"@id":"SetServiceObjectSecurity"}
+{"/rva":87499,"/size":0,"/vaddr":6442538443,"@id":"SystemFunction003"}
+{"/procedure_size":34,"/rva":20556,"/size":34,"/vaddr":6442471500,"@id":"__DllMainCRTStartup$filt$2"}
+{"/rva":102624,"/size":0,"/vaddr":6442553568,"@id":"__imp_GetCurrentHwProfileA"}

@@ -1,11 +1,6 @@
-{"/rva":528912,"/size":0,"/vaddr":6442979856,"@id":"??_C@_1BI@PDFAFEGC@?$AAL?$AAo?$AAg?$AAF?$AAi?$AAl?$AAe?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":186896,"/size":0,"/vaddr":6442637840,"@id":"CredGetSessionTypes"}
-{"/rva":188240,"/size":0,"/vaddr":6442639184,"@id":"CryptEnumProvidersW"}
-{"/rva":190288,"/size":0,"/vaddr":6442641232,"@id":"LsaSetSecret"}
-{"/rva":90560,"/size":0,"/vaddr":6442541504,"@id":"RegQueryInfoKeyW"}
-{"/rva":616238,"/size":0,"/vaddr":6443067182,"@id":"TraceQueryInformation"}
-{"/rva":680768,"/size":0,"/vaddr":6443131712,"@id":"__imp_CredEncryptAndMarshalBinaryBlob"}
-{"/rva":486704,"/size":0,"/vaddr":6442937648,"@id":"__imp_ImpersonateAnonymousToken"}
-{"/rva":486712,"/size":0,"/vaddr":6442937656,"@id":"__imp_ImpersonateSelf"}
-{"/rva":486600,"/size":0,"/vaddr":6442937544,"@id":"__imp_SetSecurityDescriptorGroup"}
-{"/rva":653800,"/size":0,"/vaddr":6443104744,"@id":"svcctl_handle"}
+{"/rva":54562,"/size":0,"/vaddr":6442505506,"@id":"CredGetSessionTypes"}
+{"/rva":57296,"/size":0,"/vaddr":6442508240,"@id":"CryptEnumProvidersW"}
+{"/rva":72056,"/size":0,"/vaddr":6442523000,"@id":"LsaSetSecret"}
+{"/rva":81484,"/size":0,"/vaddr":6442532428,"@id":"RegQueryInfoKeyW"}
+{"/rva":89326,"/size":0,"/vaddr":6442540270,"@id":"TraceQueryInformation"}
+{"/rva":18726,"/size":0,"/vaddr":6442469670,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_l1_1_0_dll"}
