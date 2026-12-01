@@ -1,7 +1,4 @@
-{"/rva":512336,"/size":0,"/vaddr":6442963280,"@id":"??_C@_1BC@BELPDGGJ@?$AA?$EA?$AAD?$AAE?$AAV?$AAI?$AAC?$AAE?$AA?4?$AA?$AA@"}
-{"/rva":512128,"/size":0,"/vaddr":6442963072,"@id":"??_C@_1CE@IIEKAIJP@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
-{"/rva":152896,"/size":0,"/vaddr":6442603840,"@id":"LsaRetrievePrivateData#1"}
-{"/rva":153488,"/size":0,"/vaddr":6442604432,"@id":"RegDeleteKeyValueW"}
-{"/rva":291340,"/size":88,"/vaddr":6442742284,"@id":"WPP_SF_S"}
-{"/rva":579252,"/size":0,"/vaddr":6443030196,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-1"}
-{"/rva":447152,"/size":0,"/vaddr":6442898096,"@id":"__imp_OutputDebugStringW"}
+{"/rva":29792,"/size":0,"/vaddr":6442480736,"@id":"IsOpenEncryptedFileRawWPresent"}
+{"/rva":32088,"/size":80,"/vaddr":6442483032,"@id":"IsSafeBaseRegGetKeySecurityPresent"}
+{"/rva":91057,"/size":0,"/vaddr":6442542001,"@id":"RegDeleteKeyValueW"}
+{"/rva":114704,"/size":0,"/vaddr":6442565648,"@id":"__imp_ReadEncryptedFileRaw"}

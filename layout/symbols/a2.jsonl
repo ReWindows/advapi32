@@ -1,16 +1,1 @@
-{"/rva":511824,"/size":0,"/vaddr":6442962768,"@id":"??_C@_15BDDEIMMC@?$AA?$HM?$AA?$HM?$AA?$AA@"}
-{"/rva":504052,"/size":0,"/vaddr":6442954996,"@id":"??_C@_15FDFFOBPF@?$AAD?$AAC?$AA?$AA@"}
-{"/rva":253412,"/size":284,"/vaddr":6442704356,"@id":"?To_SECL_BLOB_A@@YAKPEAXPEAU_SECL_BLOB@@@Z"}
-{"/rva":149728,"/size":16,"/vaddr":6442600672,"@id":"AddAccessDeniedObjectAceStub"}
-{"/rva":150336,"/size":16,"/vaddr":6442601280,"@id":"ControlServiceStub"}
-{"/rva":150384,"/size":16,"/vaddr":6442601328,"@id":"CreatePrivateObjectSecurityExStub"}
-{"/rva":151088,"/size":0,"/vaddr":6442602032,"@id":"CredProfileLoadedEx"}
-{"/rva":564075,"/size":0,"/vaddr":6443015019,"@id":"EventSetInformation"}
-{"/rva":209072,"/size":0,"/vaddr":6442660016,"@id":"GetMultipleTrusteeA"}
-{"/rva":148064,"/size":0,"/vaddr":6442599008,"@id":"I_ScGetCurrentGroupStateW"}
-{"/procedure_size":28,"/rva":100632,"/size":28,"/vaddr":6442551576,"@id":"LsaManageSidNameMapping$filt$0"}
-{"/rva":153472,"/size":16,"/vaddr":6442604416,"@id":"RegDeleteKeyValueAStub"}
-{"/rva":309852,"/size":160,"/vaddr":6442760796,"@id":"WPP_SF_sS"}
-{"/rva":449592,"/size":0,"/vaddr":6442900536,"@id":"__imp_GetSecurityDescriptorRMControl"}
-{"/rva":449208,"/size":0,"/vaddr":6442900152,"@id":"__imp_GetSidLengthRequired"}
-{"/rva":448840,"/size":0,"/vaddr":6442899784,"@id":"__imp_OpenTraceW"}
+{"/rva":75802,"/size":0,"/vaddr":6442526746,"@id":"EventSetInformation"}

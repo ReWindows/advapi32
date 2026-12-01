@@ -1,14 +1,3 @@
-{"/rva":619736,"/size":0,"/vaddr":6443070680,"@id":"?g_getpeername@@3P6AH_KPEAUsockaddr@@PEAH@ZEA"}
-{"/rva":289264,"/size":8,"/vaddr":6442740208,"@id":"ElfReportEventAndSourceW"}
-{"/rva":76880,"/size":0,"/vaddr":6442527824,"@id":"GetLengthSid"}
-{"/procedure_size":81,"/rva":156705,"/size":81,"/vaddr":6442607649,"@id":"ItCliRegisterIdleTask$filt$0"}
-{"/rva":34656,"/size":224,"/vaddr":6442485600,"@id":"LsaGetUserName"}
-{"/rva":447160,"/size":0,"/vaddr":6442898104,"@id":"__imp_DeleteFileW"}
-{"/rva":447000,"/size":0,"/vaddr":6442897944,"@id":"__imp_GetProcAddress"}
-{"/rva":449440,"/size":0,"/vaddr":6442900384,"@id":"__imp_GetSidIdentifierAuthority"}
-{"/rva":452176,"/size":0,"/vaddr":6442903120,"@id":"__imp_NtOpenKeyEx"}
-{"/rva":451664,"/size":0,"/vaddr":6442902608,"@id":"__imp_NtOpenPrivateNamespace"}
-{"/rva":449632,"/size":0,"/vaddr":6442900576,"@id":"__imp_PrivilegeCheck"}
-{"/rva":452144,"/size":0,"/vaddr":6442903088,"@id":"__imp_RtlInitAnsiString"}
-{"/rva":449352,"/size":0,"/vaddr":6442900296,"@id":"__imp_SetFileSecurityW"}
-{"/rva":95810,"/size":12,"/vaddr":6442546754,"@id":"__imp_load_CryptSetHashParam"}
+{"/rva":77593,"/size":0,"/vaddr":6442528537,"@id":"GetLengthSid"}
+{"/rva":7536,"/size":0,"/vaddr":6442458480,"@id":"LsaGetUserName"}
+{"/rva":32595,"/size":12,"/vaddr":6442483539,"@id":"__imp_load_BaseRegDeleteKeyEx"}

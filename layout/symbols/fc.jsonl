@@ -1,14 +1,2 @@
-{"/rva":510560,"/size":0,"/vaddr":6442961504,"@id":"??_C@_0BE@BIKMNMLP@AccProvGetAllRights?$AA@"}
-{"/rva":456352,"/size":0,"/vaddr":6442907296,"@id":"??_C@_0BF@GIBHBAAP@MsiReinstallProductW?$AA@"}
-{"/rva":158372,"/size":204,"/vaddr":6442609316,"@id":"AuditpQueryGlobalSacl"}
-{"/rva":83248,"/size":592,"/vaddr":6442534192,"@id":"EnumServicesStatusExA"}
-{"/rva":77488,"/size":0,"/vaddr":6442528432,"@id":"GetSecurityInfo"}
-{"/rva":377124,"/size":112,"/vaddr":6442828068,"@id":"LsapCreateCapRpcBindingHandle"}
-{"/procedure_size":728,"/rva":49072,"/size":728,"/vaddr":6442500016,"@id":"PerflibciCreateOrFindCounterSet"}
-{"/rva":94400,"/size":16,"/vaddr":6442545344,"@id":"QueryServiceStatusExStub"}
-{"/rva":577538,"/size":0,"/vaddr":6443028482,"@id":"TraceEventInstance"}
-{"/rva":208240,"/size":0,"/vaddr":6442659184,"@id":"TreeResetNamedSecurityInfoA"}
-{"/rva":619620,"/size":0,"/vaddr":6443070564,"@id":"WmipEventPumpBufferSize"}
-{"/rva":449488,"/size":0,"/vaddr":6442900432,"@id":"__imp_GetSecurityDescriptorControl"}
-{"/rva":97723,"/size":12,"/vaddr":6442548667,"@id":"__imp_load_CredDeleteW"}
-{"/rva":97927,"/size":12,"/vaddr":6442548871,"@id":"__imp_load_CredReadDomainCredentialsW"}
+{"/rva":74791,"/size":0,"/vaddr":6442525735,"@id":"EnumServicesStatusExA"}
+{"/rva":16272,"/size":0,"/vaddr":6442467216,"@id":"GetSecurityInfo"}

@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358488,"/size":240,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225664,"/size":32,"@id":"FlushTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165215,"/size":28,"@id":"LsaSetInformationTrustedDomain$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157152,"/size":16,"@id":"RegisterIdleTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242224,"/size":16,"@id":"SVCCTL_HANDLEA_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31007,"/size":12,"@id":"__imp_load_LsaSetSystemAccessAccount"}

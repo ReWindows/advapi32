@@ -1,14 +1,2 @@
-{"/rva":175540,"/size":316,"/vaddr":6442626484,"@id":"?Bind@@YAKXZ"}
-{"/rva":619536,"/size":0,"/vaddr":6443070480,"@id":"?NativeLangId@@3PAGA"}
-{"/rva":59416,"/size":0,"/vaddr":6442510360,"@id":"?PerfRegQueryValueEx@@YAJPEAUHKEY__@@PEBU_UNICODE_STRING@@1PEAK2PEAE22@Z"}
-{"/rva":93076,"/size":156,"/vaddr":6442544020,"@id":"AccProvpGetProviderCapabilities"}
-{"/procedure_size":28,"/rva":99816,"/size":28,"/vaddr":6442550760,"@id":"LsaQueryInformationPolicy$filt$0"}
-{"/rva":363728,"/size":96,"/vaddr":6442814672,"@id":"NewAbortShutdownCallback"}
-{"/rva":228336,"/size":16,"/vaddr":6442679280,"@id":"PerfAddCounters"}
-{"/rva":364496,"/size":32,"/vaddr":6442815440,"@id":"RegConn_nb_ipx"}
-{"/rva":576916,"/size":0,"/vaddr":6443027860,"@id":"SystemFunction026"}
-{"/procedure_size":28,"/rva":242391,"/size":28,"/vaddr":6442693335,"@id":"UnlockServiceDatabase$filt$0"}
-{"/rva":324832,"/size":112,"/vaddr":6442775776,"@id":"WmiCloseBlock"}
-{"/rva":449872,"/size":0,"/vaddr":6442900816,"@id":"__imp_MakeAbsoluteSD2"}
-{"/rva":451472,"/size":0,"/vaddr":6442902416,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
-{"/rva":95798,"/size":12,"/vaddr":6442546742,"@id":"__imp_load_CryptContextAddRef"}
+{"/rva":86482,"/size":0,"/vaddr":6442537426,"@id":"PerfAddCounters"}
+{"/rva":99562,"/size":0,"/vaddr":6442550506,"@id":"SystemFunction026"}

@@ -1,11 +1,5 @@
-{"/rva":513232,"/size":0,"/vaddr":6442964176,"@id":"??_C@_1BK@BLJAOBC@?$AAp?$AAe?$AAr?$AAf?$AAh?$AA0?$AA1?$AA6?$AA?4?$AAd?$AAa?$AAt?$AA?$AA@"}
-{"/rva":149728,"/size":0,"/vaddr":6442600672,"@id":"AddAccessDeniedObjectAce"}
-{"/rva":283920,"/size":200,"/vaddr":6442734864,"@id":"ElfBackupEventLogFileW"}
-{"/rva":165872,"/size":273,"/vaddr":6442616816,"@id":"LsaCreateTrustedDomainEx"}
-{"/rva":371092,"/size":280,"/vaddr":6442822036,"@id":"LsapNeutralizeNt4Emulation"}
-{"/rva":643928,"/size":0,"/vaddr":6443094872,"@id":"__imp_CredRestoreCredentials"}
-{"/rva":643304,"/size":0,"/vaddr":6443094248,"@id":"__imp_CryptEnumProvidersW"}
-{"/rva":448336,"/size":0,"/vaddr":6442899280,"@id":"__imp_RegRestoreKeyW"}
-{"/rva":451320,"/size":0,"/vaddr":6442902264,"@id":"__imp_RtlAddAce"}
-{"/rva":451880,"/size":0,"/vaddr":6442902824,"@id":"__imp_RtlInitializeSRWLock"}
-{"/rva":97903,"/size":12,"/vaddr":6442548847,"@id":"__imp_load_CredProtectA"}
+{"/rva":44896,"/size":0,"/vaddr":6442495840,"@id":"??_C@_1FC@NKFEMAHM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
+{"/rva":62099,"/size":0,"/vaddr":6442513043,"@id":"AddAccessDeniedObjectAce"}
+{"/rva":9792,"/size":0,"/vaddr":6442460736,"@id":"LsaCreateTrustedDomainEx"}
+{"/rva":31031,"/size":12,"/vaddr":6442481975,"@id":"__imp_load_LsaSetTrustedDomainInformation"}
+{"/rva":29894,"/size":0,"/vaddr":6442480838,"@id":"__tailMerge_ext_ms_win_advapi32_encryptedfile_l1_1_1_dll"}

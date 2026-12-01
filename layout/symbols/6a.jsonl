@@ -1,11 +1,5 @@
-{"/rva":511792,"/size":0,"/vaddr":6442962736,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN?$AA?$AA@"}
-{"/rva":504472,"/size":0,"/vaddr":6442955416,"@id":"?__midl_frag17@@3U__midl_frag17_t@@B"}
-{"/rva":616680,"/size":0,"/vaddr":6443067624,"@id":"?lpPerflibSectionAddr@@3PEAXEA"}
-{"/rva":50792,"/size":312,"/vaddr":6442501736,"@id":"ConstructKernelKeyPath"}
-{"/rva":173264,"/size":16,"/vaddr":6442624208,"@id":"GetManagedApplications"}
-{"/procedure_size":28,"/rva":164237,"/size":28,"/vaddr":6442615181,"@id":"LsaQuerySecurityObject$filt$0"}
-{"/rva":570809,"/size":0,"/vaddr":6443021753,"@id":"PerfIncrementULongCounterValue"}
-{"/rva":153456,"/size":16,"/vaddr":6442604400,"@id":"RegDeleteKeyExAStub"}
-{"/rva":450248,"/size":0,"/vaddr":6442901192,"@id":"__imp_ControlServiceExA"}
-{"/rva":448072,"/size":0,"/vaddr":6442899016,"@id":"__imp_ControlTraceA"}
-{"/rva":448248,"/size":0,"/vaddr":6442899192,"@id":"__imp_GetCurrentThread"}
+{"/rva":87225,"/size":0,"/vaddr":6442538169,"@id":"PerfIncrementULongCounterValue"}
+{"/rva":100864,"/size":0,"/vaddr":6442551808,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":115080,"/size":0,"/vaddr":6442566024,"@id":"__imp_LsaEnumerateAccounts"}
+{"/rva":115120,"/size":0,"/vaddr":6442566064,"@id":"__imp_NpGetUserName"}
+{"/rva":114856,"/size":0,"/vaddr":6442565800,"@id":"ext-ms-win-advapi32-lsa-l1-1-0_NULL_THUNK_DATA_DLA"}

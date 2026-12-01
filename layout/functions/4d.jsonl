@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149008,"/size":192,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249456,"/size":356,"@id":"BackupEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151760,"/size":16,"@id":"CryptSetProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212160,"/size":304,"@id":"GetAccessPermissionsForObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213072,"/size":768,"@id":"GetNamedSecurityInfoExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367260,"/size":28,"@id":"LsaICLookupNames$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41488,"/size":496,"@id":"SaferpGuidIdentsLoadTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":133,"@id":"__imp_load_EncryptFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32655,"/size":12,"@id":"__imp_load_PerfRegSetValue"}
