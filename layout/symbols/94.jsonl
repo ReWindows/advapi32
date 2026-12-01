@@ -3,11 +3,11 @@
 {"/rva":516960,"/size":0,"/vaddr":6442967904,"@id":"??_C@_1BK@GMKIPMAG@?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr?$AAP?$AAa?$AAt?$AAh@"}
 {"/rva":522720,"/size":0,"/vaddr":6442973664,"@id":"??_C@_1CC@IGOKEFMC@?$AA?2?$AAC?$AAo?$AAd?$AAe?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAe?$AAr@"}
 {"/rva":524008,"/size":0,"/vaddr":6442974952,"@id":"?cszLibraryValidationData@@3QBGB"}
-{"/rva":207384,"/size":295,"/vaddr":6442658328,"@id":"AuditpSetGlobalSacl"}
+{"/rva":207288,"/size":295,"/vaddr":6442658232,"@id":"AuditpSetGlobalSacl"}
 {"/rva":682880,"/size":0,"/vaddr":6443133824,"@id":"FnSamFreeMemory"}
-{"/rva":302384,"/size":224,"/vaddr":6442753328,"@id":"GetFileSecurityA"}
-{"/rva":630849,"/size":0,"/vaddr":6443081793,"@id":"GetTraceLoggerHandle"}
+{"/rva":302288,"/size":224,"/vaddr":6442753232,"@id":"GetFileSecurityA"}
+{"/rva":630801,"/size":0,"/vaddr":6443081745,"@id":"GetTraceLoggerHandle"}
 {"/rva":680832,"/size":0,"/vaddr":6443131776,"@id":"HotPatchSpareGlobals"}
-{"/procedure_size":34,"/rva":300173,"/size":34,"/vaddr":6442751117,"@id":"QueryServiceLockStatusW$filt$0"}
+{"/procedure_size":34,"/rva":300077,"/size":34,"/vaddr":6442751021,"@id":"QueryServiceLockStatusW$filt$0"}
 {"/rva":579768,"/size":0,"/vaddr":6443030712,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":509984,"/size":0,"/vaddr":6442960928,"@id":"__imp_NtQueryPerformanceCounter"}

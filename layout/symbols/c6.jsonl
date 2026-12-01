@@ -3,10 +3,10 @@
 {"/rva":573400,"/size":0,"/vaddr":6443024344,"@id":"??_C@_1CA@JFMIED@?$AAC?$AAo?$AAd?$AAe?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAe?$AAr?$AAs@"}
 {"/rva":516696,"/size":0,"/vaddr":6442967640,"@id":"?LibraryUnloadTime@@3QBGB"}
 {"/rva":34400,"/size":0,"/vaddr":6442485344,"@id":"CryptGetDefaultProviderW"}
-{"/rva":345264,"/size":152,"/vaddr":6442796208,"@id":"ElfClearEventLogFileA"}
+{"/rva":345168,"/size":152,"/vaddr":6442796112,"@id":"ElfClearEventLogFileA"}
 {"/rva":574664,"/size":0,"/vaddr":6443025608,"@id":"GUID_MOF_RESOURCE_ADDED_NOTIFICATION"}
 {"/rva":38000,"/size":0,"/vaddr":6442488944,"@id":"GetFileSecurityW"}
-{"/rva":137872,"/size":0,"/vaddr":6442588816,"@id":"GetServiceKeyNameW"}
+{"/rva":137792,"/size":0,"/vaddr":6442588736,"@id":"GetServiceKeyNameW"}
 {"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"OpenServiceW"}
 {"/procedure_size":82,"/rva":91836,"/size":82,"/vaddr":6442542780,"@id":"PerflibciRotateRight"}
 {"/procedure_size":204,"/rva":12948,"/size":204,"/vaddr":6442463892,"@id":"PerfpEnumerateKernelInstances"}

@@ -4,10 +4,10 @@
 {"/rva":682920,"/size":0,"/vaddr":6443133864,"@id":"?pfnLoadStringW@@3P6AHPEAUHINSTANCE__@@IPEAGH@ZEA"}
 {"/rva":681008,"/size":0,"/vaddr":6443131952,"@id":"?pfnPeekMessageW@@3P6AHPEAUtagMSG@@PEAUHWND__@@III@ZEA"}
 {"/rva":36480,"/size":32,"/vaddr":6442487424,"@id":"AddAceStub"}
-{"/rva":196848,"/size":0,"/vaddr":6442647792,"@id":"AuditEnumeratePerUserPolicy"}
-{"/rva":200048,"/size":0,"/vaddr":6442650992,"@id":"EnumDependentServicesW"}
-{"/rva":137872,"/size":32,"/vaddr":6442588816,"@id":"GetServiceKeyNameWStub"}
-{"/rva":127832,"/size":72,"/vaddr":6442578776,"@id":"LsarCreateTrustedDomainEx3"}
+{"/rva":196768,"/size":0,"/vaddr":6442647712,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":199968,"/size":0,"/vaddr":6442650912,"@id":"EnumDependentServicesW"}
+{"/rva":137792,"/size":32,"/vaddr":6442588736,"@id":"GetServiceKeyNameWStub"}
+{"/rva":127728,"/size":72,"/vaddr":6442578672,"@id":"LsarCreateTrustedDomainEx3"}
 {"/rva":114656,"/size":128,"/vaddr":6442565600,"@id":"MakeAbsoluteSDStub"}
 {"/procedure_size":5,"/rva":99344,"/size":5,"/vaddr":6442550288,"@id":"PREGISTRY_SERVER_NAME_bind_XFG"}
 {"/rva":506112,"/size":0,"/vaddr":6442957056,"@id":"__imp_RegDeleteKeyExInternalW"}

@@ -1,13 +1,13 @@
 {"/rva":523680,"/size":0,"/vaddr":6442974624,"@id":"??_C@_1BM@IBDHKGGM@?$AAF?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr@"}
 {"/rva":525824,"/size":0,"/vaddr":6442976768,"@id":"??_C@_1EI@DGOMBOK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
-{"/procedure_size":344,"/rva":367232,"/size":344,"/vaddr":6442818176,"@id":"CreateRpcBinding"}
+{"/procedure_size":344,"/rva":367136,"/size":344,"/vaddr":6442818080,"@id":"CreateRpcBinding"}
 {"/rva":576816,"/size":0,"/vaddr":6443027760,"@id":"EVENT_REPORTEVENT_ANSI"}
 {"/rva":577016,"/size":0,"/vaddr":6443027960,"@id":"PERFLIB_CANNOT_LOAD_PERF_DLL"}
 {"/rva":27584,"/size":48,"/vaddr":6442478528,"@id":"SaferpLevelObjpTableCompare"}
 {"/rva":114912,"/size":32,"/vaddr":6442565856,"@id":"SetNamedSecurityInfoWStub"}
 {"/rva":114368,"/size":288,"/vaddr":6442565312,"@id":"TreeResetNamedSecurityInfoW"}
-{"/rva":226672,"/size":96,"/vaddr":6442677616,"@id":"UninstallApplication"}
-{"/rva":379328,"/size":144,"/vaddr":6442830272,"@id":"WmiQueryAllDataMultipleA"}
+{"/rva":226576,"/size":96,"/vaddr":6442677520,"@id":"UninstallApplication"}
+{"/rva":379232,"/size":144,"/vaddr":6442830176,"@id":"WmiQueryAllDataMultipleA"}
 {"/rva":507480,"/size":0,"/vaddr":6442958424,"@id":"__imp_AreAnyAccessesGranted"}
 {"/rva":508304,"/size":0,"/vaddr":6442959248,"@id":"__imp_EnumServicesStatusExW"}
 {"/rva":509480,"/size":0,"/vaddr":6442960424,"@id":"__imp_NtOpenSymbolicLinkObject"}

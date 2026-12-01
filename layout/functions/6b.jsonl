@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10812,"/size":264,"@id":"?PerfpAddCounter@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88496,"/size":127,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264512,"/size":32,"@id":"BuildImpersonateTrusteeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264416,"/size":32,"@id":"BuildImpersonateTrusteeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26976,"/size":192,"@id":"CloseCodeAuthzLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34624,"/size":20,"@id":"DeleteAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211392,"/size":98,"@id":"LsaGetSystemAccessAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205696,"/size":16,"@id":"ProcessIdleTasksW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211296,"/size":98,"@id":"LsaGetSystemAccessAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205600,"/size":16,"@id":"ProcessIdleTasksW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":48,"@id":"SaferpGenericTableAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194980,"/size":124,"@id":"StringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194900,"/size":124,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19968,"/size":328,"@id":"_DllInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27472,"/size":112,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297000,"/size":56,"@id":"wil_details_GetNtDllModuleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296904,"/size":56,"@id":"wil_details_GetNtDllModuleHandle"}
