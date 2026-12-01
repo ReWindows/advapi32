@@ -1,1 +1,9 @@
-{"@id":"__imp_load_SaferiSearchMatchingHashRules","symbol_ids":["__imp_load_SaferiSearchMatchingHashRules"]}
+{"@id":"EVENTLOG_HANDLE_W_unbind","symbol_ids":["EVENTLOG_HANDLE_W_unbind","ITRPC_HANDLE_unbind"]}
+{"@id":"EventAccessControl","symbol_ids":["EventAccessControl","EventAccessControlStub"]}
+{"@id":"FreeSid","symbol_ids":["FreeSid","FreeSidStub"]}
+{"@id":"LsaOpenAccount","symbol_ids":["LsaOpenAccount"]}
+{"@id":"RegisterWaitChainCOMCallback","symbol_ids":["RegisterWaitChainCOMCallback"]}
+{"@id":"SaferpSetSingleIdentificationHash","symbol_ids":["SaferpSetSingleIdentificationHash"]}
+{"@id":"WmiQuerySingleInstanceA","symbol_ids":["WmiQuerySingleInstanceA"]}
+{"@id":"WmipCopyMRString","symbol_ids":["WmipCopyMRString"]}
+{"@id":"__imp_load_WTHelperGetProvCertFromChain","symbol_ids":["__imp_load_WTHelperGetProvCertFromChain"]}

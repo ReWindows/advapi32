@@ -1,2 +1,8 @@
-{"@id":"IsGetCurrentHwProfileAPresent","symbol_ids":["IsGetCurrentHwProfileAPresent","IsGetCurrentHwProfileWPresent"]}
-{"@id":"__imp_load_GetNumberOfEventLogRecords","symbol_ids":["__imp_load_GetNumberOfEventLogRecords"]}
+{"@id":"?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z","symbol_ids":["?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z"]}
+{"@id":"CredEnumerateA","symbol_ids":["CredEnumerateA","CredEnumerateAStub"]}
+{"@id":"CredMarshalCredentialA","symbol_ids":["CredMarshalCredentialA","CredMarshalCredentialAStub"]}
+{"@id":"FlushEfsCache","symbol_ids":["FlushEfsCache"]}
+{"@id":"LsaICLookupSidsWithCreds","symbol_ids":["LsaICLookupSidsWithCreds","LsaICLookupSidsWithCredsStub"]}
+{"@id":"LsapCrDecryptDataWithAES","symbol_ids":["LsapCrDecryptDataWithAES"]}
+{"@id":"PerflibciReleaseMutex","symbol_ids":["PerflibciReleaseMutex"]}
+{"@id":"WsdpBindClient$fin$0","symbol_ids":["WsdpBindClient$fin$0"]}

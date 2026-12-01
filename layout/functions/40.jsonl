@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7072,"/size":256,"@id":"BackupEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97248,"/size":272,"@id":"AccProvpGetStringFromRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317072,"/size":128,"@id":"BackupEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248576,"/size":32,"@id":"GetTrusteeFormA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277472,"/size":91,"@id":"LockServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396760,"/size":176,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}

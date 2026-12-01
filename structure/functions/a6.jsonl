@@ -1,0 +1,5 @@
+{"@id":"CreateProcessWithTokenW","symbol_ids":["CreateProcessWithTokenW"]}
+{"@id":"CryptGetProvParam","symbol_ids":["CryptGetProvParam","CryptGetProvParamStub"]}
+{"@id":"RegCreateKeyA","symbol_ids":["RegCreateKeyA"]}
+{"@id":"SetSecurityDescriptorRMControl","symbol_ids":["SetSecurityDescriptorRMControl","SetSecurityDescriptorRMControlStub"]}
+{"@id":"__imp_load_CredWriteDomainCredentialsA","symbol_ids":["__imp_load_CredWriteDomainCredentialsA"]}
