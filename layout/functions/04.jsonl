@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":142304,"/size":10048,"@id":"?AllocateAndInitializeExtObject@@YAPEAUEXT_OBJECT@@PEAUHKEY__@@0PEAU_UNICODE_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415628,"/size":432,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194688,"/size":32,"@id":"AllocateAndInitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358464,"/size":224,"@id":"ConvertStringSDToSDRootDomainA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228348,"/size":196,"@id":"LsaEnumerateAccountsWithUserRight#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447588,"/size":26,"@id":"LsaSetCAPs$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434240,"/size":124,"@id":"LsaSetSecret#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79580,"/size":636,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262352,"/size":18,"@id":"__imp_load_CryptAcquireContextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12894,"/size":18,"@id":"__DllMainCRTStartup$filt$1"}

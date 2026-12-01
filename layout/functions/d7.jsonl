@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":92288,"/size":204,"@id":"CodeAuthzCloseLevelHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178608,"/size":44,"@id":"CodeAuthzInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130396,"/size":276,"@id":"LocalGetStringForSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288144,"/size":176,"@id":"LsaSetLocalSystemAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288980,"/size":108,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253600,"/size":20,"@id":"QueryServiceConfig2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6439,"/size":18,"@id":"__imp_load_OpenEventLogW"}
