@@ -1,10 +1,10 @@
-{"/rva":573920,"/size":0,"/vaddr":6443024864,"@id":"??_C@_1EK@CDBCGHNF@?$AA7?$AA6?$AA5?$AA2?$AA9?$AA4?$AAB?$AAA?$AA?9?$AA6?$AA0?$AAB?$AAC?$AA?9?$AA4@"}
-{"/rva":568824,"/size":0,"/vaddr":6443019768,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
-{"/rva":271632,"/size":160,"/vaddr":6442722576,"@id":"ConvertAccessToSecurityDescriptorW"}
-{"/procedure_size":34,"/rva":346624,"/size":34,"/vaddr":6442797568,"@id":"ElfChangeNotify$filt$0"}
-{"/procedure_size":34,"/rva":211538,"/size":34,"/vaddr":6442662482,"@id":"LsaGetSystemAccessAccount$filt$0"}
+{"/rva":573872,"/size":0,"/vaddr":6443024816,"@id":"??_C@_1EK@CDBCGHNF@?$AA7?$AA6?$AA5?$AA2?$AA9?$AA4?$AAB?$AAA?$AA?9?$AA6?$AA0?$AAB?$AAC?$AA?9?$AA4@"}
+{"/rva":568776,"/size":0,"/vaddr":6443019720,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
+{"/rva":270784,"/size":160,"/vaddr":6442721728,"@id":"ConvertAccessToSecurityDescriptorW"}
+{"/procedure_size":34,"/rva":345776,"/size":34,"/vaddr":6442796720,"@id":"ElfChangeNotify$filt$0"}
+{"/procedure_size":34,"/rva":210690,"/size":34,"/vaddr":6442661634,"@id":"LsaGetSystemAccessAccount$filt$0"}
 {"/rva":509480,"/size":0,"/vaddr":6442960424,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":709144,"/size":0,"/vaddr":6443160088,"@id":"__imp_CryptCATAdminAcquireContext"}
 {"/rva":504648,"/size":0,"/vaddr":6442955592,"@id":"__imp_LoadLibraryW"}
-{"/rva":509008,"/size":0,"/vaddr":6442959952,"@id":"__imp_RtlInitializeGenericTableAvl"}
-{"/rva":507608,"/size":0,"/vaddr":6442958552,"@id":"__imp__ultow"}
+{"/rva":509024,"/size":0,"/vaddr":6442959968,"@id":"__imp_RtlInitializeGenericTableAvl"}
+{"/rva":507624,"/size":0,"/vaddr":6442958568,"@id":"__imp__ultow"}

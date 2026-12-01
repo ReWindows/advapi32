@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":395740,"/size":40,"@id":"??1?$unique_ptr@$$BY0A@EU?$default_delete@$$BY0A@E@utl@@@utl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197856,"/size":128,"@id":"AccessCheckByTypeResultList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198752,"/size":32,"@id":"AuditSetSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72376,"/size":204,"@id":"CodeAuthzGuidIdentsLoadTableAll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69376,"/size":192,"@id":"LocalGetAceCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244580,"/size":440,"@id":"SaferpIsDllAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381008,"/size":576,"@id":"WmiMofEnumerateResourcesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404653,"/size":12,"@id":"`WctGetThreadWaitChainWorker'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394892,"/size":40,"@id":"??1?$unique_ptr@$$BY0A@EU?$default_delete@$$BY0A@E@utl@@@utl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197008,"/size":128,"@id":"AccessCheckByTypeResultList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197904,"/size":32,"@id":"AuditSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72008,"/size":204,"@id":"CodeAuthzGuidIdentsLoadTableAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69024,"/size":192,"@id":"LocalGetAceCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243732,"/size":440,"@id":"SaferpIsDllAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380160,"/size":576,"@id":"WmiMofEnumerateResourcesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403805,"/size":12,"@id":"`WctGetThreadWaitChainWorker'::`1'::dtor$1"}

@@ -2,8 +2,8 @@
 {"/rva":16496,"/size":0,"/vaddr":6442467440,"@id":"CreateRestrictedToken"}
 {"/rva":44032,"/size":0,"/vaddr":6442494976,"@id":"DuplicateTokenEx"}
 {"/rva":44432,"/size":0,"/vaddr":6442495376,"@id":"InitializeAcl"}
-{"/rva":419508,"/size":475,"/vaddr":6442870452,"@id":"LsaICLookupNamesWithCreds"}
-{"/rva":136992,"/size":32,"/vaddr":6442587936,"@id":"OpenServiceAStub"}
+{"/rva":418660,"/size":475,"/vaddr":6442869604,"@id":"LsaICLookupNamesWithCreds"}
+{"/rva":136512,"/size":32,"/vaddr":6442587456,"@id":"OpenServiceAStub"}
 {"/rva":45216,"/size":32,"/vaddr":6442496160,"@id":"SetSecurityInfoStub"}
-{"/rva":359512,"/size":92,"/vaddr":6442810456,"@id":"WPP_SF_dq"}
-{"/procedure_size":12,"/rva":130111,"/size":12,"/vaddr":6442581055,"@id":"`WctRemoveEntry'::`1'::dtor$0"}
+{"/rva":358664,"/size":92,"/vaddr":6442809608,"@id":"WPP_SF_dq"}
+{"/procedure_size":12,"/rva":129743,"/size":12,"/vaddr":6442580687,"@id":"`WctRemoveEntry'::`1'::dtor$0"}
