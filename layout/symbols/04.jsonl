@@ -1,15 +1,2 @@
-{"/rva":468040,"/size":0,"/vaddr":6442918984,"@id":"??_C@_0BH@NLHAJFDG@MsiConfigureProductExW@"}
-{"/rva":467808,"/size":0,"/vaddr":6442918752,"@id":"??_C@_1BO@MLIOGHOC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAU?$AAs?$AAe?$AAr@"}
-{"/rva":523720,"/size":0,"/vaddr":6442974664,"@id":"??_C@_1M@JJBFPLJB@?$AAE?$AAv?$AAe?$AAn?$AAt@"}
-{"/rva":50496,"/size":0,"/vaddr":6442501440,"@id":"?AllocateAndInitializeExtObject@@YAPEAUEXT_OBJECT@@PEAUHKEY__@@0PEAU_UNICODE_STRING@@@Z"}
-{"/rva":363744,"/size":304,"/vaddr":6442814688,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
-{"/rva":84832,"/size":0,"/vaddr":6442535776,"@id":"AllocateAndInitializeSid"}
-{"/rva":277888,"/size":176,"/vaddr":6442728832,"@id":"ConvertStringSDToSDRootDomainA"}
-{"/rva":178928,"/size":0,"/vaddr":6442629872,"@id":"LsaEnumerateAccountsWithUserRight#1"}
-{"/procedure_size":40,"/rva":190520,"/size":40,"/vaddr":6442641464,"@id":"LsaSetCAPs$fin$1"}
-{"/rva":522432,"/size":0,"/vaddr":6442973376,"@id":"PERFLIB_BUFFER_POINTER_MISMATCH"}
-{"/rva":109664,"/size":16,"/vaddr":6442560608,"@id":"QueryServiceStatusStub"}
-{"/rva":24420,"/size":644,"/vaddr":6442475364,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
-{"/rva":651872,"/size":0,"/vaddr":6443102816,"@id":"__imp_CredIsMarshaledCredentialW"}
-{"/rva":460304,"/size":0,"/vaddr":6442911248,"@id":"__imp_RtlReleaseSRWLockShared"}
-{"/rva":115945,"/size":18,"/vaddr":6442566889,"@id":"__imp_load_CryptAcquireContextW"}
+{"/rva":43213,"/size":0,"/vaddr":6442494157,"@id":"AllocateAndInitializeSid"}
+{"/procedure_size":34,"/rva":19978,"/size":34,"/vaddr":6442470922,"@id":"__DllMainCRTStartup$filt$1"}
