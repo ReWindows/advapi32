@@ -1,10 +1,10 @@
-{"/rva":212704,"/size":640,"/vaddr":6442663648,"@id":"?Report@CEventsBase@@QEAAXKHGZZ"}
+{"/rva":212688,"/size":640,"/vaddr":6442663632,"@id":"?Report@CEventsBase@@QEAAXKHGZZ"}
 {"/rva":99120,"/size":16,"/vaddr":6442550064,"@id":"CryptAcquireContextWStub"}
 {"/rva":98880,"/size":0,"/vaddr":6442549824,"@id":"CryptDestroyHash"}
-{"/rva":304736,"/size":284,"/vaddr":6442755680,"@id":"GetValueType"}
+{"/rva":304720,"/size":284,"/vaddr":6442755664,"@id":"GetValueType"}
 {"/rva":118512,"/size":304,"/vaddr":6442569456,"@id":"LookupPrivilegeNameW"}
 {"/rva":95920,"/size":0,"/vaddr":6442546864,"@id":"RevertToSelf"}
-{"/rva":227216,"/size":640,"/vaddr":6442678160,"@id":"SaferpSetSingleIdentificationPath"}
+{"/rva":227200,"/size":640,"/vaddr":6442678144,"@id":"SaferpSetSingleIdentificationPath"}
 {"/rva":582431,"/size":0,"/vaddr":6443033375,"@id":"SystemFunction011"}
 {"/rva":457080,"/size":0,"/vaddr":6442908024,"@id":"__imp_DeleteAce"}
 {"/rva":455184,"/size":0,"/vaddr":6442906128,"@id":"__imp_GetFileMUIPath"}

@@ -7,9 +7,9 @@
 {"/rva":431440,"/size":0,"/vaddr":6442882384,"@id":"?BindingRoutines@@3QBU_GENERIC_BINDING_ROUTINE_PAIR@@B"}
 {"/rva":621448,"/size":0,"/vaddr":6443072392,"@id":"?gNtMartaInfo@@3U_MARTA_NTMARTA_INFO@@A"}
 {"/rva":99312,"/size":0,"/vaddr":6442550256,"@id":"CryptAcquireContextA"}
-{"/rva":386800,"/size":404,"/vaddr":6442837744,"@id":"LsapRetrievePrivateData2"}
+{"/rva":386784,"/size":404,"/vaddr":6442837728,"@id":"LsapRetrievePrivateData2"}
 {"/rva":10080,"/size":0,"/vaddr":6442461024,"@id":"QueryAllTracesW"}
-{"/rva":190976,"/size":80,"/vaddr":6442641920,"@id":"RegEnumValueAStub"}
+{"/rva":190960,"/size":80,"/vaddr":6442641904,"@id":"RegEnumValueAStub"}
 {"/rva":622688,"/size":0,"/vaddr":6443073632,"@id":"WmipEventPumpModule"}
 {"/rva":109364,"/size":264,"/vaddr":6442560308,"@id":"WsdpCheckForHiberboot"}
 {"/rva":584952,"/size":0,"/vaddr":6443035896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-controller-l1-1-0"}

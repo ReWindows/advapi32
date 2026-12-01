@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":115600,"/size":16,"@id":"AuditFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213968,"/size":244,"@id":"CodeAuthzHandleToLevelStruct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213952,"/size":244,"@id":"CodeAuthzHandleToLevelStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121584,"/size":16,"@id":"CryptSignHashW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272096,"/size":647,"@id":"EnumServiceGroupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272080,"/size":647,"@id":"EnumServiceGroupW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113696,"/size":224,"@id":"LocalGetSidForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189872,"/size":16,"@id":"LsaAddAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377184,"/size":32,"@id":"RegConn_ip_tcp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234512,"/size":72,"@id":"SaferpGuidIdentsTableCompare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237648,"/size":64,"@id":"SaferpIsNetworkVolume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189856,"/size":16,"@id":"LsaAddAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377168,"/size":32,"@id":"RegConn_ip_tcp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234496,"/size":72,"@id":"SaferpGuidIdentsTableCompare"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237632,"/size":64,"@id":"SaferpIsNetworkVolume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129904,"/size":32,"@id":"__imp_load_CredpEncodeSecret"}

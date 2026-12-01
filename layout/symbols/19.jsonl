@@ -1,10 +1,10 @@
 {"/rva":464072,"/size":0,"/vaddr":6442915016,"@id":"??_C@_0BK@LPJAAOIP@MsgWaitForMultipleObjects?$AA@"}
 {"/rva":517152,"/size":0,"/vaddr":6442968096,"@id":"??_C@_0BL@BOFFFNDO@AccProvGetOperationResults?$AA@"}
 {"/rva":464904,"/size":0,"/vaddr":6442915848,"@id":"??_C@_1BK@KDOGOMCJ@?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
-{"/rva":189280,"/size":16,"/vaddr":6442640224,"@id":"CryptHashSessionKeyStub"}
-{"/rva":189712,"/size":0,"/vaddr":6442640656,"@id":"IsTokenRestricted"}
+{"/rva":189264,"/size":16,"/vaddr":6442640208,"@id":"CryptHashSessionKeyStub"}
+{"/rva":189696,"/size":0,"/vaddr":6442640640,"@id":"IsTokenRestricted"}
 {"/rva":620768,"/size":0,"/vaddr":6443071712,"@id":"SddlSidLookupCritical"}
-{"/rva":297920,"/size":32,"/vaddr":6442748864,"@id":"SddlpUuidToString"}
-{"/rva":329140,"/size":60,"/vaddr":6442780084,"@id":"WPP_SF_q"}
+{"/rva":297904,"/size":32,"/vaddr":6442748848,"@id":"SddlpUuidToString"}
+{"/rva":329124,"/size":60,"/vaddr":6442780068,"@id":"WPP_SF_q"}
 {"/rva":459408,"/size":0,"/vaddr":6442910352,"@id":"__imp_NtSaveKey"}
 {"/rva":130768,"/size":18,"/vaddr":6442581712,"@id":"__imp_load_SystemFunction005"}

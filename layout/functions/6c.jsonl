@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":285584,"/size":128,"@id":"CreateProcessWithLogonW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242896,"/size":32,"@id":"GetMultipleTrusteeOperationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372004,"/size":480,"@id":"InitSecurityAcls"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285568,"/size":128,"@id":"CreateProcessWithLogonW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242880,"/size":32,"@id":"GetMultipleTrusteeOperationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371988,"/size":480,"@id":"InitSecurityAcls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81484,"/size":372,"@id":"PerflibciReindexQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128752,"/size":32,"@id":"__imp_load_CredUnmarshalCredentialW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126800,"/size":32,"@id":"__imp_load_SystemFunction028"}

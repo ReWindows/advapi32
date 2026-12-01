@@ -5,10 +5,10 @@
 {"/rva":80188,"/size":152,"/vaddr":6442531132,"@id":"GetNextNumberFromList"}
 {"/rva":119588,"/size":576,"/vaddr":6442570532,"@id":"LsaICLookupSids"}
 {"/rva":622656,"/size":0,"/vaddr":6443073600,"@id":"NativeLangId"}
-{"/rva":330424,"/size":56,"/vaddr":6442781368,"@id":"PerfpExceptionHandler"}
+{"/rva":330408,"/size":56,"/vaddr":6442781352,"@id":"PerfpExceptionHandler"}
 {"/rva":93328,"/size":16,"/vaddr":6442544272,"@id":"RegEnumKeyExWStub"}
-{"/rva":191088,"/size":0,"/vaddr":6442642032,"@id":"RegLoadKeyA"}
-{"/rva":347948,"/size":260,"/vaddr":6442798892,"@id":"WmipCountedUnicodeToCountedAnsi"}
+{"/rva":191072,"/size":0,"/vaddr":6442642016,"@id":"RegLoadKeyA"}
+{"/rva":347932,"/size":260,"/vaddr":6442798876,"@id":"WmipCountedUnicodeToCountedAnsi"}
 {"/rva":647240,"/size":0,"/vaddr":6443098184,"@id":"__imp_CryptSetKeyParam"}
 {"/rva":458584,"/size":0,"/vaddr":6442909528,"@id":"__imp_RtlLookupElementGenericTable"}
 {"/rva":457432,"/size":0,"/vaddr":6442908376,"@id":"__imp_SetServiceStatus"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":98272,"/size":332,"@id":"AccProvpLoadMartaFunctions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100272,"/size":16,"@id":"CloseTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279200,"/size":416,"@id":"LookupPrivilegeDisplayNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383852,"/size":209,"@id":"LsaOpenSecret#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377636,"/size":160,"@id":"MapSDToRpcSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192896,"/size":224,"@id":"OperationEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279184,"/size":416,"@id":"LookupPrivilegeDisplayNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383836,"/size":209,"@id":"LsaOpenSecret#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377620,"/size":160,"@id":"MapSDToRpcSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192880,"/size":224,"@id":"OperationEnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115696,"/size":16,"@id":"QueryServiceStatusEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357320,"/size":324,"@id":"WmipEnumRegGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357304,"/size":324,"@id":"WmipEnumRegGuids"}

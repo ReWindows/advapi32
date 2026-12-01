@@ -5,13 +5,13 @@
 {"/rva":520784,"/size":0,"/vaddr":6442971728,"@id":"??_C@_1EG@HOBPNEJK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAC?$AAL?$AAA?$AAS?$AAS@"}
 {"/rva":514848,"/size":0,"/vaddr":6442965792,"@id":"??_C@_1IM@IJHBDCNC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":520376,"/size":0,"/vaddr":6442971320,"@id":"??_C@_1M@JJBFPLJB@?$AAE?$AAv?$AAe?$AAn?$AAt?$AA?$AA@"}
-{"/rva":244276,"/size":188,"/vaddr":6442695220,"@id":"?SetEntriesInAListW@@YAKKPEAU_ACTRL_ACCESS_ENTRYW@@W4_ACCESS_MODE@@KPEBGPEAU_ACTRL_ALISTW@@PEAPEAU3@@Z"}
+{"/rva":244260,"/size":188,"/vaddr":6442695204,"@id":"?SetEntriesInAListW@@YAKKPEAU_ACTRL_ACCESS_ENTRYW@@W4_ACCESS_MODE@@KPEBGPEAU_ACTRL_ALISTW@@PEAPEAU3@@Z"}
 {"/rva":100432,"/size":16,"/vaddr":6442551376,"@id":"ControlTraceWStub"}
 {"/rva":99136,"/size":16,"/vaddr":6442550080,"@id":"CryptGetDefaultProviderWStub"}
 {"/rva":101920,"/size":972,"/vaddr":6442552864,"@id":"ElfReportEventW"}
-{"/rva":189584,"/size":0,"/vaddr":6442640528,"@id":"GetSecurityDescriptorRMControl"}
-{"/rva":190736,"/size":0,"/vaddr":6442641680,"@id":"ObjectPrivilegeAuditAlarmW"}
-{"/rva":390844,"/size":76,"/vaddr":6442841788,"@id":"Wow64SelectWowNodePathInternal"}
+{"/rva":189568,"/size":0,"/vaddr":6442640512,"@id":"GetSecurityDescriptorRMControl"}
+{"/rva":190720,"/size":0,"/vaddr":6442641664,"@id":"ObjectPrivilegeAuditAlarmW"}
+{"/rva":390828,"/size":76,"/vaddr":6442841772,"@id":"Wow64SelectWowNodePathInternal"}
 {"/rva":549836,"/size":0,"/vaddr":6443000780,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_devices_config_l1_1_1_dll"}
 {"/rva":459696,"/size":0,"/vaddr":6442910640,"@id":"__guard_fids_table"}
 {"/rva":456936,"/size":0,"/vaddr":6442907880,"@id":"__imp_AddAccessAllowedAce"}

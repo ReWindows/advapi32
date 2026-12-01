@@ -1,10 +1,10 @@
 {"/rva":520696,"/size":0,"/vaddr":6442971640,"@id":"??_C@_1BM@MJPODMGG@?$AAN?$AAO?$AAT?$AA_?$AAC?$AAO?$AAN?$AAN?$AAE?$AAC?$AAT?$AAE?$AAD?$AA?$AA@"}
 {"/rva":27976,"/size":136,"/vaddr":6442478920,"@id":"CodeAuthzpRecomputeEffectiveDefaultLevel"}
 {"/rva":100336,"/size":0,"/vaddr":6442551280,"@id":"CryptGenRandom"}
-{"/procedure_size":28,"/rva":273318,"/size":28,"/vaddr":6442724262,"@id":"EnumServicesStatusA$filt$0"}
+{"/procedure_size":28,"/rva":273302,"/size":28,"/vaddr":6442724246,"@id":"EnumServicesStatusA$filt$0"}
 {"/rva":464656,"/size":0,"/vaddr":6442915600,"@id":"LastHelp"}
 {"/rva":116304,"/size":124,"/vaddr":6442567248,"@id":"LsaStorePrivateDataStub"}
-{"/rva":263232,"/size":128,"/vaddr":6442714176,"@id":"RegCopyTreeA"}
+{"/rva":263216,"/size":128,"/vaddr":6442714160,"@id":"RegCopyTreeA"}
 {"/rva":93328,"/size":0,"/vaddr":6442544272,"@id":"RegEnumKeyExW"}
 {"/rva":123104,"/size":560,"/vaddr":6442574048,"@id":"RegQueryValueA"}
 {"/rva":456568,"/size":0,"/vaddr":6442907512,"@id":"__imp_AuditEnumerateSubCategories"}

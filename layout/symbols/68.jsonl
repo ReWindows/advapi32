@@ -1,10 +1,10 @@
-{"/rva":253984,"/size":208,"/vaddr":6442704928,"@id":"?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z"}
-{"/rva":188528,"/size":0,"/vaddr":6442639472,"@id":"CredEnumerateA"}
-{"/rva":188704,"/size":0,"/vaddr":6442639648,"@id":"CredMarshalCredentialA"}
-{"/rva":189488,"/size":16,"/vaddr":6442640432,"@id":"EventAccessControlStub"}
-{"/rva":184896,"/size":144,"/vaddr":6442635840,"@id":"FlushEfsCache"}
-{"/rva":380648,"/size":514,"/vaddr":6442831592,"@id":"LsaICLookupSidsWithCreds"}
-{"/rva":190432,"/size":112,"/vaddr":6442641376,"@id":"LsaSetSecretStub"}
+{"/rva":253968,"/size":208,"/vaddr":6442704912,"@id":"?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z"}
+{"/rva":188512,"/size":0,"/vaddr":6442639456,"@id":"CredEnumerateA"}
+{"/rva":188688,"/size":0,"/vaddr":6442639632,"@id":"CredMarshalCredentialA"}
+{"/rva":189472,"/size":16,"/vaddr":6442640416,"@id":"EventAccessControlStub"}
+{"/rva":184880,"/size":144,"/vaddr":6442635824,"@id":"FlushEfsCache"}
+{"/rva":380632,"/size":514,"/vaddr":6442831576,"@id":"LsaICLookupSidsWithCreds"}
+{"/rva":190416,"/size":112,"/vaddr":6442641360,"@id":"LsaSetSecretStub"}
 {"/rva":93312,"/size":16,"/vaddr":6442544256,"@id":"RegOpenKeyExWStub"}
 {"/procedure_size":50,"/rva":132141,"/size":50,"/vaddr":6442583085,"@id":"WsdpBindClient$fin$0"}
 {"/rva":459184,"/size":0,"/vaddr":6442910128,"@id":"__imp_EtwEventWriteTransfer"}

@@ -1,11 +1,11 @@
 {"/rva":522088,"/size":0,"/vaddr":6442973032,"@id":"??_C@_1CC@FEPMIPGD@?$AA?2?$AAM?$AAe?$AAd?$AAi?$AAa?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":256524,"/size":112,"/vaddr":6442707468,"@id":"?ConvertTrusteeAToTrusteeW@@YAKPEAU_TRUSTEE_A@@PEAU_TRUSTEE_W@@H@Z"}
-{"/rva":187760,"/size":16,"/vaddr":6442638704,"@id":"AuditSetGlobalSaclWStub"}
-{"/rva":188816,"/size":0,"/vaddr":6442639760,"@id":"CredReadA"}
-{"/rva":189008,"/size":16,"/vaddr":6442639952,"@id":"CredWriteWStub"}
+{"/rva":256508,"/size":112,"/vaddr":6442707452,"@id":"?ConvertTrusteeAToTrusteeW@@YAKPEAU_TRUSTEE_A@@PEAU_TRUSTEE_W@@H@Z"}
+{"/rva":187744,"/size":16,"/vaddr":6442638688,"@id":"AuditSetGlobalSaclWStub"}
+{"/rva":188800,"/size":0,"/vaddr":6442639744,"@id":"CredReadA"}
+{"/rva":188992,"/size":16,"/vaddr":6442639936,"@id":"CredWriteWStub"}
 {"/rva":621184,"/size":0,"/vaddr":6443072128,"@id":"FeClientLoadCritical"}
-{"/rva":240656,"/size":0,"/vaddr":6442691600,"@id":"GetExplicitEntriesFromAclW"}
-{"/rva":285712,"/size":36,"/vaddr":6442736656,"@id":"GetUserNameA"}
+{"/rva":240640,"/size":0,"/vaddr":6442691584,"@id":"GetExplicitEntriesFromAclW"}
+{"/rva":285696,"/size":36,"/vaddr":6442736640,"@id":"GetUserNameA"}
 {"/rva":115792,"/size":0,"/vaddr":6442566736,"@id":"RegisterServiceCtrlHandlerExW"}
 {"/rva":99152,"/size":16,"/vaddr":6442550096,"@id":"SetSecurityDescriptorDaclStub"}
 {"/rva":106012,"/size":180,"/vaddr":6442556956,"@id":"WmipOpenKernelGuid"}

@@ -1,10 +1,10 @@
-{"/rva":300252,"/size":128,"/vaddr":6442751196,"@id":"GetNextNoneWhiteSpace"}
-{"/procedure_size":28,"/rva":203180,"/size":28,"/vaddr":6442654124,"@id":"LsaEnumerateTrustedDomainsEx$filt$0"}
-{"/rva":201264,"/size":506,"/vaddr":6442652208,"@id":"LsaSetInformationTrustedDomain"}
-{"/rva":204464,"/size":530,"/vaddr":6442655408,"@id":"LsaSetTrustedDomainInfoByName"}
+{"/rva":300236,"/size":128,"/vaddr":6442751180,"@id":"GetNextNoneWhiteSpace"}
+{"/procedure_size":28,"/rva":203164,"/size":28,"/vaddr":6442654108,"@id":"LsaEnumerateTrustedDomainsEx$filt$0"}
+{"/rva":201248,"/size":506,"/vaddr":6442652192,"@id":"LsaSetInformationTrustedDomain"}
+{"/rva":204448,"/size":530,"/vaddr":6442655392,"@id":"LsaSetTrustedDomainInfoByName"}
 {"/procedure_size":50,"/rva":131680,"/size":50,"/vaddr":6442582624,"@id":"QueryExtensibleData$filt$0"}
-{"/rva":273888,"/size":294,"/vaddr":6442724832,"@id":"QueryServiceLockStatusA"}
-{"/rva":191264,"/size":0,"/vaddr":6442642208,"@id":"RegUnLoadKeyA"}
+{"/rva":273872,"/size":294,"/vaddr":6442724816,"@id":"QueryServiceLockStatusA"}
+{"/rva":191248,"/size":0,"/vaddr":6442642192,"@id":"RegUnLoadKeyA"}
 {"/rva":648216,"/size":0,"/vaddr":6443099160,"@id":"__imp_BCryptCreateHash"}
 {"/rva":459632,"/size":0,"/vaddr":6442910576,"@id":"__imp_RtlGetCurrentTransaction"}
 {"/rva":128816,"/size":32,"/vaddr":6442579760,"@id":"__imp_load_CredWriteA"}

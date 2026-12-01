@@ -4,13 +4,13 @@
 {"/rva":465184,"/size":0,"/vaddr":6442916128,"@id":"??_C@_1BM@IBDHKGGM@?$AAF?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":467400,"/size":0,"/vaddr":6442918344,"@id":"??_C@_1DG@KCMEDP@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAU?$AAn?$AAi?$AAq?$AAu?$AAe?$AAA?$AAc?$AAc?$AAe?$AAs?$AAs?$AAi?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AA?$AA@"}
 {"/rva":21496,"/size":136,"/vaddr":6442472440,"@id":"CodeAuthzpGetTokenInformation"}
-{"/rva":188864,"/size":0,"/vaddr":6442639808,"@id":"CredReadDomainCredentialsW"}
+{"/rva":188848,"/size":0,"/vaddr":6442639792,"@id":"CredReadDomainCredentialsW"}
 {"/rva":99120,"/size":0,"/vaddr":6442550064,"@id":"CryptAcquireContextW"}
-{"/rva":189152,"/size":0,"/vaddr":6442640096,"@id":"CryptDuplicateHash"}
+{"/rva":189136,"/size":0,"/vaddr":6442640080,"@id":"CryptDuplicateHash"}
 {"/rva":111388,"/size":64,"/vaddr":6442562332,"@id":"ElfDestroyReconnectionInfo"}
 {"/rva":572411,"/size":0,"/vaddr":6443023355,"@id":"GetTraceEnableLevel"}
 {"/rva":127104,"/size":16,"/vaddr":6442578048,"@id":"I_ScReparseServiceDatabase"}
-{"/rva":339024,"/size":0,"/vaddr":6442789968,"@id":"MIDL_user_free"}
+{"/rva":339008,"/size":0,"/vaddr":6442789952,"@id":"MIDL_user_free"}
 {"/rva":582255,"/size":0,"/vaddr":6443033199,"@id":"SystemFunction007"}
 {"/rva":647672,"/size":0,"/vaddr":6443098616,"@id":"__imp_CryptCATAdminEnumCatalogFromHash"}
 {"/rva":455848,"/size":0,"/vaddr":6442906792,"@id":"__imp_GetPriorityClass"}

@@ -4,10 +4,10 @@
 {"/rva":465936,"/size":0,"/vaddr":6442916880,"@id":"CloseValue"}
 {"/rva":98976,"/size":16,"/vaddr":6442549920,"@id":"CryptDestroyKeyStub"}
 {"/rva":96016,"/size":0,"/vaddr":6442546960,"@id":"CryptExportKey"}
-{"/rva":317312,"/size":317,"/vaddr":6442768256,"@id":"ElfReadEventLogA"}
-{"/rva":189904,"/size":16,"/vaddr":6442640848,"@id":"LsaDeleteStub"}
+{"/rva":317296,"/size":317,"/vaddr":6442768240,"@id":"ElfReadEventLogA"}
+{"/rva":189888,"/size":16,"/vaddr":6442640832,"@id":"LsaDeleteStub"}
 {"/rva":131152,"/size":0,"/vaddr":6442582096,"@id":"PREGISTRY_SERVER_NAME_unbind"}
-{"/rva":329712,"/size":460,"/vaddr":6442780656,"@id":"PerflibRename004File"}
+{"/rva":329696,"/size":460,"/vaddr":6442780640,"@id":"PerflibRename004File"}
 {"/rva":512824,"/size":0,"/vaddr":6442963768,"@id":"WPP_ThisDir_CTLGUID_PerfLib"}
 {"/rva":549676,"/size":0,"/vaddr":6443000620,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcrypt_dll"}
 {"/rva":647784,"/size":0,"/vaddr":6443098728,"@id":"__imp_CredFindBestCredentialW"}
