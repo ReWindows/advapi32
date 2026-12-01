@@ -1,3 +1,12 @@
-{"/rva":65013,"/size":0,"/vaddr":6442515957,"@id":"CryptSignHashA"}
-{"/rva":71674,"/size":0,"/vaddr":6442522618,"@id":"ImpersonateSelf"}
-{"/rva":8197,"/size":18,"/vaddr":6442459141,"@id":"__imp_load_InstallApplication"}
+{"/rva":555936,"/size":0,"/vaddr":6443006880,"@id":"??_C@_0BJ@IBAGAPBE@AccProvRevokeAuditRights@"}
+{"/rva":563116,"/size":0,"/vaddr":6443014060,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO@"}
+{"/rva":535300,"/size":0,"/vaddr":6442986244,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD@"}
+{"/rva":275936,"/size":0,"/vaddr":6442726880,"@id":"CryptSignHashA"}
+{"/rva":225552,"/size":0,"/vaddr":6442676496,"@id":"ImpersonateSelf"}
+{"/rva":225552,"/size":32,"/vaddr":6442676496,"@id":"ImpersonateSelfStub"}
+{"/rva":163664,"/size":240,"/vaddr":6442614608,"@id":"LsapCreateBindingHandleForLocal"}
+{"/procedure_size":86,"/rva":194364,"/size":86,"/vaddr":6442645308,"@id":"PerflibciSetObjectsValidityState"}
+{"/rva":225864,"/size":40,"/vaddr":6442676808,"@id":"WsdpInitiateShutdown"}
+{"/rva":695992,"/size":0,"/vaddr":6443146936,"@id":"__hmod__WINTRUST_dll"}
+{"/rva":721448,"/size":0,"/vaddr":6443172392,"@id":"__imp_CM_Locate_DevNodeW"}
+{"/procedure_size":12,"/rva":446988,"/size":12,"/vaddr":6442897932,"@id":"`WctGetThreadWaitChain'::`1'::dtor$2"}

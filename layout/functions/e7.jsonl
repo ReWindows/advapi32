@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12080,"/size":272,"@id":"ClearEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366496,"/size":208,"@id":"ClearEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324432,"/size":64,"@id":"ConvertSecurityDescriptorToAccessNamedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197440,"/size":32,"@id":"CryptHashData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226160,"/size":640,"@id":"GetLocalManagedApplicationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198524,"/size":68,"@id":"LsarGetUserName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244496,"/size":32,"@id":"NotifyServiceStatusChangeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236624,"/size":236,"@id":"OpenTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222096,"/size":32,"@id":"RegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68672,"/size":452,"@id":"__CodeAuthzpCheckIdentityCertificateRules"}
