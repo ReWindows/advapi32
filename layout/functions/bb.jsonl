@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":379700,"/size":148,"@id":"?WctAddEntry@@YAXPEAU_WCT_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196944,"/size":16,"@id":"AuditSetPerUserPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98896,"/size":272,"@id":"EVENTLOG_HANDLE_W_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379284,"/size":148,"@id":"?WctAddEntry@@YAXPEAU_WCT_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196832,"/size":16,"@id":"AuditSetPerUserPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98800,"/size":272,"@id":"EVENTLOG_HANDLE_W_bind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81384,"/size":1116,"@id":"OpenExtObjectLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87436,"/size":608,"@id":"PerflibCreateSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104800,"/size":16,"@id":"SetServiceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104704,"/size":16,"@id":"SetServiceStatus"}

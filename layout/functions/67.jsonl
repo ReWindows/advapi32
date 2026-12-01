@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":104336,"/size":16,"@id":"CryptVerifySignatureW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395704,"/size":380,"@id":"ExtractClassKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94760,"/size":760,"@id":"L32pNotifyMpr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213920,"/size":114,"@id":"LsaQueryDomainInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219060,"/size":444,"@id":"LsapGenerateHMACWithSHA512"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104240,"/size":16,"@id":"CryptVerifySignatureW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395288,"/size":380,"@id":"ExtractClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94664,"/size":760,"@id":"L32pNotifyMpr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213936,"/size":114,"@id":"LsaQueryDomainInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219076,"/size":444,"@id":"LsapGenerateHMACWithSHA512"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27980,"/size":60,"@id":"PerflibciHeapReAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292128,"/size":64,"@id":"SafeBaseRegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292144,"/size":64,"@id":"SafeBaseRegGetKeySecurity"}
