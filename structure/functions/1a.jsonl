@@ -2,7 +2,9 @@
 {"@id":"BaseRegSaveKeyEx","symbol_ids":["BaseRegSaveKeyEx"]}
 {"@id":"ConvertStringSidToSidW","symbol_ids":["ConvertStringSidToSidW"]}
 {"@id":"DeleteService","symbol_ids":["DeleteService","DeleteServiceStub"]}
+{"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledDeviceUsage"]}
 {"@id":"InitiateShutdownW","symbol_ids":["InitiateShutdownW"]}
 {"@id":"LsapCopyPrivateDataValueToUnicodeString","symbol_ids":["LsapCopyPrivateDataValueToUnicodeString"]}
+{"@id":"LsapCrPrepareDataForHMACSignature","symbol_ids":["LsapCrPrepareDataForHMACSignature"]}
 {"@id":"WPP_SF_id","symbol_ids":["WPP_SF_id"]}
 {"@id":"WmiNotificationRegistrationA","symbol_ids":["WmiNotificationRegistrationA"]}
