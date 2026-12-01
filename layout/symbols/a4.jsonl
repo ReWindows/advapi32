@@ -1,14 +1,2 @@
-{"/rva":589448,"/size":0,"/vaddr":6443040392,"@id":"??_C@_0N@HLHJGJIG@ldap_bind_sA@"}
-{"/rva":561632,"/size":0,"/vaddr":6443012576,"@id":"??_C@_15DPMELJPG@?$AA?$DM?$AA?$DN@"}
-{"/rva":588480,"/size":0,"/vaddr":6443039424,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
-{"/rva":580720,"/size":0,"/vaddr":6443031664,"@id":"??_C@_1HG@FELAFNOA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
-{"/rva":562096,"/size":0,"/vaddr":6443013040,"@id":"EVENTLOG"}
-{"/procedure_size":34,"/rva":470619,"/size":34,"/vaddr":6442921563,"@id":"LsaValidateProcUniqueLuid$filt$0"}
-{"/rva":465328,"/size":1064,"/vaddr":6442916272,"@id":"LsapEncryptUnicodeStringAes"}
-{"/rva":197936,"/size":0,"/vaddr":6442648880,"@id":"RegSetValueExW"}
-{"/rva":714688,"/size":0,"/vaddr":6443165632,"@id":"SidLookupDomOrRootDomRelative"}
-{"/rva":397152,"/size":148,"/vaddr":6442848096,"@id":"WPP_SF_dS"}
-{"/rva":548472,"/size":0,"/vaddr":6442999416,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":550312,"/size":0,"/vaddr":6443001256,"@id":"__imp_AddAccessDeniedAceEx"}
-{"/rva":550976,"/size":0,"/vaddr":6443001920,"@id":"__imp_GetSecurityDescriptorDacl"}
-{"/rva":553240,"/size":0,"/vaddr":6443004184,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
+{"/rva":73724,"/size":0,"/vaddr":6442524668,"@id":"RegSetValueExW"}
+{"/rva":21824,"/size":0,"/vaddr":6442472768,"@id":"__sz_ext_ms_win_advapi32_encryptedfile_l1_1_0_dll"}

@@ -1,12 +1,3 @@
-{"/rva":560488,"/size":0,"/vaddr":6443011432,"@id":"??_C@_1BG@ICGFHEHF@?$AAS?$AAa?$AAf?$AAe?$AAr?$AAF?$AAl?$AAa?$AAg?$AAs@"}
-{"/rva":577544,"/size":0,"/vaddr":6443028488,"@id":"??_C@_1CA@JAGKEKPE@?$AAD?$AAe?$AAp?$AAl?$AAo?$AAy?$AAm?$AAe?$AAn?$AAt?$AA?5?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":580112,"/size":0,"/vaddr":6443031056,"@id":"??_C@_1JG@JIILINJE@?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAI?$AAd?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAs@"}
-{"/rva":39060,"/size":1276,"/vaddr":6442490004,"@id":"?PerflibciEnsureCounterSetList@@YAKXZ"}
-{"/rva":383296,"/size":192,"/vaddr":6442834240,"@id":"ClearEventLogW"}
-{"/rva":215104,"/size":20,"/vaddr":6442666048,"@id":"CreatePrivateObjectSecurityStub"}
-{"/rva":729864,"/size":0,"/vaddr":6443180808,"@id":"Feature_Servicing_WerWaitChainCritSecFix__private_lastUsedTickCount"}
-{"/rva":101072,"/size":1392,"/vaddr":6442552016,"@id":"LocalpConvertStringSidToSid"}
-{"/rva":341008,"/size":64,"/vaddr":6442791952,"@id":"RegDeleteKeyTransactedA"}
-{"/rva":344784,"/size":260,"/vaddr":6442795728,"@id":"WsdpAbortShutdown"}
-{"/rva":548840,"/size":0,"/vaddr":6442999784,"@id":"__imp_LocalAlloc"}
-{"/rva":551640,"/size":0,"/vaddr":6443002584,"@id":"__imp__wcstoi64"}
+{"/rva":9712,"/size":0,"/vaddr":6442460656,"@id":"ClearEventLogW"}
+{"/rva":10672,"/size":64,"/vaddr":6442461616,"@id":"ProcessIdleTasks_Forwarder"}
+{"/rva":69889,"/size":0,"/vaddr":6442520833,"@id":"RegDeleteKeyTransactedA"}
