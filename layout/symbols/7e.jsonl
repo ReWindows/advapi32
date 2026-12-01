@@ -1,13 +1,4 @@
-{"/rva":517184,"/size":0,"/vaddr":6442968128,"@id":"??_C@_1BA@GHOECOCL@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
-{"/rva":569432,"/size":0,"/vaddr":6443020376,"@id":"??_C@_1BG@DIBHDOCK@?$AAS?$AAu?$AAp?$AAp?$AAo?$AAr?$AAt?$AAU?$AAr?$AAl@"}
-{"/rva":412404,"/size":368,"/vaddr":6442863348,"@id":"?WctIsRpcssPid@@YAHK@Z"}
-{"/rva":439968,"/size":0,"/vaddr":6442890912,"@id":"ControlLookup"}
-{"/rva":14848,"/size":0,"/vaddr":6442465792,"@id":"EnumServicesStatusExW"}
-{"/rva":418108,"/size":136,"/vaddr":6442869052,"@id":"EnumTableRemoveKey"}
-{"/rva":630882,"/size":0,"/vaddr":6443081826,"@id":"IsValidRelativeSecurityDescriptor"}
-{"/procedure_size":34,"/rva":224911,"/size":34,"/vaddr":6442675855,"@id":"LsaQueryDomainInformationPolicy$filt$0"}
-{"/procedure_size":89,"/rva":108788,"/size":89,"/vaddr":6442559732,"@id":"PerfpLockExtObject"}
-{"/rva":209040,"/size":0,"/vaddr":6442659984,"@id":"RegSaveKeyExW"}
-{"/rva":704624,"/size":0,"/vaddr":6443155568,"@id":"__imp_CryptSetHashParam"}
-{"/rva":704560,"/size":0,"/vaddr":6443155504,"@id":"__imp_SystemFunction002"}
-{"/rva":121919,"/size":18,"/vaddr":6442572863,"@id":"__imp_load_CryptAcquireContextA"}
+{"/rva":60453,"/size":0,"/vaddr":6442511397,"@id":"EnumServicesStatusExW"}
+{"/rva":66501,"/size":0,"/vaddr":6442517445,"@id":"IsValidRelativeSecurityDescriptor"}
+{"/rva":82393,"/size":0,"/vaddr":6442533337,"@id":"RegSaveKeyExW"}
+{"/rva":102552,"/size":0,"/vaddr":6442553496,"@id":"__imp_ReadEventLogW"}
