@@ -1,10 +1,2 @@
-{"/rva":485736,"/size":0,"/vaddr":6442936680,"@id":"??_C@_1BG@OILDLIOJ@?$AAu?$AAs?$AAe?$AAr?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":546224,"/size":0,"/vaddr":6442997168,"@id":"??_C@_1BK@BOJDEMAO@?$AA?2?$AAW?$AAo?$AAw?$AAA?$AAA?$AA6?$AA4?$AAN?$AAo?$AAd?$AAe?$AA?$AA@"}
-{"/rva":18112,"/size":96,"/vaddr":6442469056,"@id":"EnumServicesStatusExWStub"}
-{"/procedure_size":263,"/rva":8640,"/size":263,"/vaddr":6442459584,"@id":"PerfpSaveKernelData"}
-{"/rva":87936,"/size":16,"/vaddr":6442538880,"@id":"RegOpenKeyExAStub"}
-{"/rva":98384,"/size":564,"/vaddr":6442549328,"@id":"WmiQuerySingleInstanceW"}
-{"/rva":473240,"/size":0,"/vaddr":6442924184,"@id":"__imp_CreateProcessAsUserA"}
-{"/rva":475424,"/size":0,"/vaddr":6442926368,"@id":"__imp_EnumDependentServicesW"}
-{"/rva":476456,"/size":0,"/vaddr":6442927400,"@id":"__imp_EtwEventWrite"}
-{"/rva":476752,"/size":0,"/vaddr":6442927696,"@id":"__imp_RtlInitUnicodeStringEx"}
+{"/rva":8400,"/size":256,"/vaddr":6442459344,"@id":"OpenEventLogW_Forwarder"}
+{"/rva":33704,"/size":0,"/vaddr":6442484648,"@id":"ext-ms-win-advapi32-msi-l1-1-0_NULL_THUNK_DATA_DLN"}
