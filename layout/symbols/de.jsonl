@@ -3,12 +3,12 @@
 {"/rva":579928,"/size":0,"/vaddr":6443030872,"@id":"??_C@_1BK@HNEMJPAC@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2?$AAw?$AAi?$AAn?$AAr?$AAe?$AAg@"}
 {"/rva":528720,"/size":0,"/vaddr":6442979664,"@id":"?PerflibKey@@3QBGB"}
 {"/rva":688120,"/size":0,"/vaddr":6443139064,"@id":"?gpfnMsiSetInternalUI@@3P6A?AW4tagINSTALLUILEVEL@@W41@PEAPEAUHWND__@@@ZEA"}
-{"/rva":137056,"/size":0,"/vaddr":6442588000,"@id":"CryptDuplicateKey"}
+{"/rva":137344,"/size":0,"/vaddr":6442588288,"@id":"CryptDuplicateKey"}
 {"/rva":44032,"/size":0,"/vaddr":6442494976,"@id":"RegEnumValueW"}
-{"/rva":54668,"/size":372,"/vaddr":6442505612,"@id":"SddlAddMandatoryAce"}
-{"/rva":647718,"/size":0,"/vaddr":6443098662,"@id":"TraceMessageVa"}
-{"/rva":193896,"/size":232,"/vaddr":6442644840,"@id":"UnicodeToMultiByte"}
+{"/rva":54652,"/size":372,"/vaddr":6442505596,"@id":"SddlAddMandatoryAce"}
+{"/rva":647766,"/size":0,"/vaddr":6443098710,"@id":"TraceMessageVa"}
+{"/rva":194184,"/size":232,"/vaddr":6442645128,"@id":"UnicodeToMultiByte"}
 {"/rva":511112,"/size":0,"/vaddr":6442962056,"@id":"__imp_RegLoadKeyW"}
 {"/rva":510544,"/size":0,"/vaddr":6442961488,"@id":"__imp_RpcStringFreeW"}
 {"/rva":514040,"/size":0,"/vaddr":6442964984,"@id":"__imp_RtlImpersonateSelf"}
-{"/rva":119321,"/size":18,"/vaddr":6442570265,"@id":"__imp_load_SystemFunction040"}
+{"/rva":119305,"/size":18,"/vaddr":6442570249,"@id":"__imp_load_SystemFunction040"}

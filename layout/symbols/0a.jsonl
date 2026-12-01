@@ -1,10 +1,10 @@
-{"/rva":122988,"/size":16,"/vaddr":6442573932,"@id":"??$?8UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@utl@@YA_N$$TAEBV?$unique_ptr@UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@0@@Z"}
-{"/rva":631451,"/size":0,"/vaddr":6443082395,"@id":"CreateTraceInstanceId"}
-{"/rva":201088,"/size":32,"/vaddr":6442652032,"@id":"CredProtectWStub"}
-{"/rva":48608,"/size":0,"/vaddr":6442499552,"@id":"GetKernelObjectSecurity"}
-{"/rva":302192,"/size":134,"/vaddr":6442753136,"@id":"GetServiceDisplayNameA"}
-{"/procedure_size":84,"/rva":206595,"/size":84,"/vaddr":6442657539,"@id":"ItCliUnregisterIdleTask$filt$0"}
-{"/procedure_size":141,"/rva":94432,"/size":141,"/vaddr":6442545376,"@id":"StringCbCopyExA"}
+{"/rva":122972,"/size":16,"/vaddr":6442573916,"@id":"??$?8UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@utl@@YA_N$$TAEBV?$unique_ptr@UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@0@@Z"}
+{"/rva":631499,"/size":0,"/vaddr":6443082443,"@id":"CreateTraceInstanceId"}
+{"/rva":201376,"/size":32,"/vaddr":6442652320,"@id":"CredProtectWStub"}
+{"/rva":48592,"/size":0,"/vaddr":6442499536,"@id":"GetKernelObjectSecurity"}
+{"/rva":302480,"/size":134,"/vaddr":6442753424,"@id":"GetServiceDisplayNameA"}
+{"/procedure_size":84,"/rva":206883,"/size":84,"/vaddr":6442657827,"@id":"ItCliUnregisterIdleTask$filt$0"}
+{"/procedure_size":141,"/rva":94416,"/size":141,"/vaddr":6442545360,"@id":"StringCbCopyExA"}
 {"/rva":511976,"/size":0,"/vaddr":6442962920,"@id":"__imp_AddAccessAllowedObjectAce"}
 {"/rva":713024,"/size":0,"/vaddr":6443163968,"@id":"__imp_CryptSetProviderExW"}
 {"/rva":510280,"/size":0,"/vaddr":6442961224,"@id":"__imp_GetStagedPackagePathByFullName"}

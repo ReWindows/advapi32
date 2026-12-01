@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200704,"/size":32,"@id":"CredGetSessionTypes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201792,"/size":32,"@id":"CryptEnumProvidersW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209536,"/size":34,"@id":"LsaConfigureAutoLogonCredentials$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203264,"/size":16,"@id":"LsaSetSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225672,"/size":232,"@id":"LsapWriteAuthInfoDataToHMAC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200992,"/size":32,"@id":"CredGetSessionTypes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202080,"/size":32,"@id":"CryptEnumProvidersW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209824,"/size":34,"@id":"LsaConfigureAutoLogonCredentials$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203552,"/size":16,"@id":"LsaSetSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225960,"/size":232,"@id":"LsapWriteAuthInfoDataToHMAC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38832,"/size":144,"@id":"RegQueryInfoKeyW"}

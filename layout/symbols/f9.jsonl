@@ -2,11 +2,11 @@
 {"/rva":577440,"/size":0,"/vaddr":6443028384,"@id":"??_C@_19LBCANDKL@?$AAh?$AAa?$AAs?$AAh@"}
 {"/rva":583344,"/size":0,"/vaddr":6443034288,"@id":"??_C@_1BK@DHFJHPDK@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2@"}
 {"/rva":528376,"/size":0,"/vaddr":6442979320,"@id":"?DefaultLangId@@3QBGB"}
-{"/rva":290096,"/size":112,"/vaddr":6442741040,"@id":"BaseRegCreateKey"}
+{"/rva":290384,"/size":112,"/vaddr":6442741328,"@id":"BaseRegCreateKey"}
 {"/rva":25704,"/size":756,"/vaddr":6442476648,"@id":"CodeAuthzLevelObjpLoadTable"}
-{"/procedure_size":589,"/rva":87648,"/size":589,"/vaddr":6442538592,"@id":"PerflibciGuidFromString"}
-{"/rva":293616,"/size":64,"/vaddr":6442744560,"@id":"RegOpenKeyTransactedA"}
-{"/rva":287888,"/size":32,"/vaddr":6442738832,"@id":"StopTraceA"}
+{"/procedure_size":589,"/rva":87632,"/size":589,"/vaddr":6442538576,"@id":"PerflibciGuidFromString"}
+{"/rva":293904,"/size":64,"/vaddr":6442744848,"@id":"RegOpenKeyTransactedA"}
+{"/rva":288176,"/size":32,"/vaddr":6442739120,"@id":"StopTraceA"}
 {"/rva":713496,"/size":0,"/vaddr":6443164440,"@id":"__imp_CredFree"}
 {"/rva":713528,"/size":0,"/vaddr":6443164472,"@id":"__imp_CredpEncodeSecret"}
 {"/rva":712824,"/size":0,"/vaddr":6443163768,"@id":"__imp_CryptHashData"}
@@ -14,4 +14,4 @@
 {"/rva":514784,"/size":0,"/vaddr":6442965728,"@id":"__imp_NtSetInformationKey"}
 {"/rva":514488,"/size":0,"/vaddr":6442965432,"@id":"__imp_RtlAddAccessAllowedAce"}
 {"/rva":509496,"/size":0,"/vaddr":6442960440,"@id":"__imp_WideCharToMultiByte"}
-{"/rva":132544,"/size":16,"/vaddr":6442583488,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":132832,"/size":16,"/vaddr":6442583776,"@id":"_guard_xfg_dispatch_icall_nop"}

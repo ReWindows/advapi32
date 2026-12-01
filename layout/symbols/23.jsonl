@@ -1,10 +1,10 @@
 {"/rva":583824,"/size":0,"/vaddr":6443034768,"@id":"??_C@_0M@ODFENJLC@getsockname@"}
 {"/rva":577184,"/size":0,"/vaddr":6443028128,"@id":"??_C@_1IM@IJHBDCNC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":270424,"/size":520,"/vaddr":6442721368,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
-{"/rva":286660,"/size":784,"/vaddr":6442737604,"@id":"AccProvpLoadDllEntryPoints"}
-{"/procedure_size":34,"/rva":348435,"/size":34,"/vaddr":6442799379,"@id":"ElfOpenEventLogA$filt$0"}
+{"/rva":270712,"/size":520,"/vaddr":6442721656,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
+{"/rva":286948,"/size":784,"/vaddr":6442737892,"@id":"AccProvpLoadDllEntryPoints"}
+{"/procedure_size":34,"/rva":348723,"/size":34,"/vaddr":6442799667,"@id":"ElfOpenEventLogA$filt$0"}
 {"/rva":687984,"/size":0,"/vaddr":6443138928,"@id":"FnSamOpenDomain"}
-{"/rva":220672,"/size":119,"/vaddr":6442671616,"@id":"LsaSetDomainInformationPolicy"}
+{"/rva":220960,"/size":119,"/vaddr":6442671904,"@id":"LsaSetDomainInformationPolicy"}
 {"/rva":36764,"/size":120,"/vaddr":6442487708,"@id":"McTemplateU0uzr0_EtwEventWriteTransfer"}
 {"/rva":5648,"/size":224,"/vaddr":6442456592,"@id":"PerfQueryCounterData"}
 {"/rva":512208,"/size":0,"/vaddr":6442963152,"@id":"__imp_ObjectPrivilegeAuditAlarmW"}
@@ -12,6 +12,6 @@
 {"/rva":514544,"/size":0,"/vaddr":6442965488,"@id":"__imp_RtlGetNtProductType"}
 {"/rva":510584,"/size":0,"/vaddr":6442961528,"@id":"__imp_StartTraceA"}
 {"/rva":513064,"/size":0,"/vaddr":6442964008,"@id":"__imp__stricmp"}
-{"/rva":119787,"/size":18,"/vaddr":6442570731,"@id":"__imp_load_GetWindowThreadProcessId"}
+{"/rva":119771,"/size":18,"/vaddr":6442570715,"@id":"__imp_load_GetWindowThreadProcessId"}
 {"/rva":513232,"/size":0,"/vaddr":6442964176,"@id":"__imp_wcscpy_s"}
-{"/procedure_size":50,"/rva":133700,"/size":50,"/vaddr":6442584644,"@id":"`QueryV1Provider'::`1'::filt$0"}
+{"/procedure_size":50,"/rva":133988,"/size":50,"/vaddr":6442584932,"@id":"`QueryV1Provider'::`1'::filt$0"}

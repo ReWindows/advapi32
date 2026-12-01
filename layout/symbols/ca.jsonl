@@ -1,14 +1,14 @@
-{"/rva":101900,"/size":180,"/vaddr":6442552844,"@id":"??$_PushBackOne2@UEXT_OBJ_LIST@@@?$vector@UEXT_OBJ_LIST@@V?$allocator@UEXT_OBJ_LIST@@@utl@@@utl@@AEAA_N$$QEAUEXT_OBJ_LIST@@@Z"}
+{"/rva":101884,"/size":180,"/vaddr":6442552828,"@id":"??$_PushBackOne2@UEXT_OBJ_LIST@@@?$vector@UEXT_OBJ_LIST@@V?$allocator@UEXT_OBJ_LIST@@@utl@@@utl@@AEAA_N$$QEAUEXT_OBJ_LIST@@@Z"}
 {"/rva":579744,"/size":0,"/vaddr":6443030688,"@id":"??_C@_0BK@JPENBADI@AccProvHandleGetAllRights@"}
 {"/rva":572040,"/size":0,"/vaddr":6443022984,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU@"}
 {"/rva":571972,"/size":0,"/vaddr":6443022916,"@id":"??_C@_15MBOGIADG@?$AAF?$AAW@"}
 {"/rva":574952,"/size":0,"/vaddr":6443025896,"@id":"??_C@_1BI@BNFKGMFK@?$AAs?$AAh?$AAe?$AAl?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":270016,"/size":32,"/vaddr":6442720960,"@id":"BuildTrusteeWithSidA"}
-{"/rva":200928,"/size":0,"/vaddr":6442651872,"@id":"CredMarshalCredentialW"}
-{"/rva":636564,"/size":0,"/vaddr":6443087508,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/procedure_size":476,"/rva":436072,"/size":476,"/vaddr":6442887016,"@id":"LookupRedirectionNode"}
+{"/rva":270304,"/size":32,"/vaddr":6442721248,"@id":"BuildTrusteeWithSidA"}
+{"/rva":201216,"/size":0,"/vaddr":6442652160,"@id":"CredMarshalCredentialW"}
+{"/rva":636612,"/size":0,"/vaddr":6443087556,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/procedure_size":476,"/rva":436360,"/size":476,"/vaddr":6442887304,"@id":"LookupRedirectionNode"}
 {"/rva":577728,"/size":0,"/vaddr":6443028672,"@id":"MS_Software_Restriction_Policies_Provider"}
-{"/rva":644436,"/size":0,"/vaddr":6443095380,"@id":"RemoveTraceCallback"}
+{"/rva":644484,"/size":0,"/vaddr":6443095428,"@id":"RemoveTraceCallback"}
 {"/rva":686056,"/size":0,"/vaddr":6443137000,"@id":"WPP_MAIN_CB"}
 {"/rva":712976,"/size":0,"/vaddr":6443163920,"@id":"__imp_CryptAcquireContextA"}
 {"/rva":510168,"/size":0,"/vaddr":6442961112,"@id":"__imp_EnumUILanguagesW"}
@@ -16,4 +16,4 @@
 {"/rva":509560,"/size":0,"/vaddr":6442960504,"@id":"__imp_LoadLibraryExW"}
 {"/rva":514120,"/size":0,"/vaddr":6442965064,"@id":"__imp_NtWaitForSingleObject"}
 {"/rva":510480,"/size":0,"/vaddr":6442961424,"@id":"__imp_RpcSsDestroyClientContext"}
-{"/rva":121400,"/size":18,"/vaddr":6442572344,"@id":"__imp_load_CredpConvertTargetInfo"}
+{"/rva":121384,"/size":18,"/vaddr":6442572328,"@id":"__imp_load_CredpConvertTargetInfo"}
