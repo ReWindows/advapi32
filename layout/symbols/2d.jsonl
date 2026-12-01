@@ -1,13 +1,2 @@
-{"/rva":364880,"/size":40,"/vaddr":6442815824,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
-{"/rva":585408,"/size":0,"/vaddr":6443036352,"@id":"??_C@_0N@IHCDPDIF@ldap_msgfree@"}
-{"/rva":557872,"/size":0,"/vaddr":6443008816,"@id":"??_C@_15OEMMNBIC@?$AA0?$AAx@"}
-{"/rva":576640,"/size":0,"/vaddr":6443027584,"@id":"??_C@_1BG@EDDCLAEJ@?$AAD?$AAi?$AAs?$AAa?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd@"}
-{"/rva":584664,"/size":0,"/vaddr":6443035608,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3?$AA?5@"}
-{"/rva":577648,"/size":0,"/vaddr":6443028592,"@id":"??_C@_1EE@FFIPNDPD@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAR?$AAe?$AAs@"}
-{"/rva":277648,"/size":32,"/vaddr":6442728592,"@id":"CredpEncodeCredentialStub"}
-{"/rva":278912,"/size":16,"/vaddr":6442729856,"@id":"LsaLookupSids2Stub"}
-{"/rva":192096,"/size":80,"/vaddr":6442643040,"@id":"RegEnumKeyExAStub"}
-{"/rva":545216,"/size":0,"/vaddr":6442996160,"@id":"__imp_RegKrnGetHKEY_ClassesRootAddress"}
-{"/rva":549328,"/size":0,"/vaddr":6443000272,"@id":"__imp_RtlWaitOnAddress"}
-{"/rva":547888,"/size":0,"/vaddr":6442998832,"@id":"__imp_StartServiceCtrlDispatcherA"}
-{"/procedure_size":12,"/rva":467007,"/size":12,"/vaddr":6442917951,"@id":"`WctGetCOMServerInfo'::`1'::dtor$0"}
+{"/rva":5591,"/size":21,"/vaddr":6442456535,"@id":"__imp_load_DecryptFileW"}
+{"/rva":5573,"/size":18,"/vaddr":6442456517,"@id":"__imp_load_FreeEncryptionCertificateHashList"}

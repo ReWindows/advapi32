@@ -1,9 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":361648,"/size":128,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239652,"/size":844,"@id":"?StartPerflibFunctionTimer@@YAPEAXPEAUOPEN_PROC_WAIT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199824,"/size":32,"@id":"GetSidSubAuthority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278512,"/size":16,"@id":"LsaDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250956,"/size":276,"@id":"LsapDuplicateSecretName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298644,"/size":780,"@id":"LsapEncryptAuthInfoAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457392,"/size":60,"@id":"LsarSetTrustedDomainInfoByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279872,"/size":32,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269641,"/size":18,"@id":"__imp_load_CredGetTargetInfoA"}

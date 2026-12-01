@@ -1,12 +1,5 @@
-{"/rva":556624,"/size":0,"/vaddr":6443007568,"@id":"??_C@_1PI@FBFAHOAL@?$AAA?$AAD?$AAE?$AA?$AA?$AAA?$AAD?$AAP?$AA?$AA?$AAB?$AAA?$AAS?$AA?$AA?$AAB?$AAA?$AAT?$AA?$AA@"}
-{"/rva":720480,"/size":0,"/vaddr":6443171424,"@id":"?pfnGetUserObjectInformationW@@3P6AHPEAXH0KPEAK@ZEA"}
-{"/rva":237984,"/size":0,"/vaddr":6442688928,"@id":"AddAccessDeniedAce"}
-{"/rva":258448,"/size":0,"/vaddr":6442709392,"@id":"ChangeServiceConfig2A"}
-{"/rva":666798,"/size":0,"/vaddr":6443117742,"@id":"EventWriteTransfer"}
-{"/procedure_size":34,"/rva":467192,"/size":34,"/vaddr":6442918136,"@id":"LsaAddPrivilegesToAccount$filt$0"}
-{"/procedure_size":34,"/rva":467272,"/size":34,"/vaddr":6442918216,"@id":"LsaSetTrustedDomainInformation$filt$0"}
-{"/rva":723360,"/size":0,"/vaddr":6443174304,"@id":"MSChapChangePassword"}
-{"/rva":746224,"/size":0,"/vaddr":6443197168,"@id":"__imp_CredUnmarshalCredentialW"}
-{"/rva":706368,"/size":0,"/vaddr":6443157312,"@id":"__security_cookie"}
-{"/rva":722528,"/size":0,"/vaddr":6443173472,"@id":"gAccProviders"}
-{"/rva":722980,"/size":0,"/vaddr":6443173924,"@id":"g_dwKeyOptions"}
+{"/rva":35711,"/size":0,"/vaddr":6442486655,"@id":"AddAccessDeniedAce"}
+{"/rva":39919,"/size":0,"/vaddr":6442490863,"@id":"ChangeServiceConfig2A"}
+{"/rva":50609,"/size":0,"/vaddr":6442501553,"@id":"EventWriteTransfer"}
+{"/rva":94552,"/size":0,"/vaddr":6442545496,"@id":"__imp_SaferCloseLevel"}
+{"/rva":86016,"/size":0,"/vaddr":6442536960,"@id":"__security_cookie"}

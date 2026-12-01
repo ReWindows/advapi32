@@ -1,14 +1,2 @@
-{"/rva":593944,"/size":0,"/vaddr":6443044888,"@id":"??_C@_1BK@JKILGBNI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAt?$AAc?$AAp@"}
-{"/rva":716776,"/size":0,"/vaddr":6443167720,"@id":"FnSamConnect"}
-{"/rva":197728,"/size":32,"/vaddr":6442648672,"@id":"GetAclInformationStub"}
-{"/rva":294752,"/size":128,"/vaddr":6442745696,"@id":"LsaDeleteTrustedDomain"}
-{"/rva":398276,"/size":284,"/vaddr":6442849220,"@id":"RegisterEventSourceA_Client"}
-{"/rva":384584,"/size":380,"/vaddr":6442835528,"@id":"SddlAddScopedPolicyIDAce"}
-{"/rva":406176,"/size":152,"/vaddr":6442857120,"@id":"WPP_SF_Zd"}
-{"/rva":62980,"/size":896,"/vaddr":6442513924,"@id":"__CodeAuthzpGetAuthzLevelInfo"}
-{"/rva":746352,"/size":0,"/vaddr":6443197296,"@id":"__imp_CredpConvertOneCredentialSize"}
-{"/rva":546888,"/size":0,"/vaddr":6442997832,"@id":"__imp_FreeSid"}
-{"/rva":547736,"/size":0,"/vaddr":6442998680,"@id":"__imp_QueryUserServiceName"}
-{"/rva":545384,"/size":0,"/vaddr":6442996328,"@id":"__imp_RegCreateKeyExInternalW"}
-{"/rva":545424,"/size":0,"/vaddr":6442996368,"@id":"__imp_RpcBindingBind"}
-{"/rva":268498,"/size":0,"/vaddr":6442719442,"@id":"__tailMerge_bcrypt_dll"}
+{"/rva":57573,"/size":0,"/vaddr":6442508517,"@id":"LsaDeleteTrustedDomain"}
+{"/rva":25620,"/size":0,"/vaddr":6442476564,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_safer_l1_1_0_dll"}

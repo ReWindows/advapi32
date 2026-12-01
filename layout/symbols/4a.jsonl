@@ -1,12 +1,3 @@
-{"/rva":556376,"/size":0,"/vaddr":6443007320,"@id":"??_C@_1BG@ICGFHEHF@?$AAS?$AAa?$AAf?$AAe?$AAr?$AAF?$AAl?$AAa?$AAg?$AAs@"}
-{"/rva":573656,"/size":0,"/vaddr":6443024600,"@id":"??_C@_1CA@JAGKEKPE@?$AAD?$AAe?$AAp?$AAl?$AAo?$AAy?$AAm?$AAe?$AAn?$AAt?$AA?5?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":569608,"/size":0,"/vaddr":6443020552,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe@"}
-{"/rva":44484,"/size":1308,"/vaddr":6442495428,"@id":"?PerflibciEnsureCounterSetList@@YAKXZ"}
-{"/rva":391488,"/size":192,"/vaddr":6442842432,"@id":"ClearEventLogW"}
-{"/rva":215152,"/size":20,"/vaddr":6442666096,"@id":"CreatePrivateObjectSecurityStub"}
-{"/rva":721808,"/size":0,"/vaddr":6443172752,"@id":"Feature_Servicing_WerWaitChainCritSecFix__private_lastUsedTickCount"}
-{"/rva":105824,"/size":1364,"/vaddr":6442556768,"@id":"LocalpConvertStringSidToSid"}
-{"/rva":352160,"/size":64,"/vaddr":6442803104,"@id":"RegDeleteKeyTransactedA"}
-{"/rva":355808,"/size":280,"/vaddr":6442806752,"@id":"WsdpAbortShutdown"}
-{"/rva":545240,"/size":0,"/vaddr":6442996184,"@id":"__imp_LocalAlloc"}
-{"/rva":548040,"/size":0,"/vaddr":6442998984,"@id":"__imp__wcstoi64"}
+{"/rva":9696,"/size":0,"/vaddr":6442460640,"@id":"ClearEventLogW"}
+{"/rva":10640,"/size":64,"/vaddr":6442461584,"@id":"ProcessIdleTasks_Forwarder"}
+{"/rva":69793,"/size":0,"/vaddr":6442520737,"@id":"RegDeleteKeyTransactedA"}

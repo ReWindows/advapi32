@@ -1,7 +1,2 @@
-{"@id":"?GetShared@?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAPEAVFeatureStateData@23@XZ","symbol_ids":["?GetShared@?$ProcessLocalStorage@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAPEAVFeatureStateData@23@XZ"]}
-{"@id":"DeregisterEventSource_Client$filt$0","symbol_ids":["DeregisterEventSource_Client$filt$0"]}
-{"@id":"ReadEventLogA","symbol_ids":["ReadEventLogA"]}
-{"@id":"RegQueryMultipleValuesA","symbol_ids":["RegQueryMultipleValuesA","RegQueryMultipleValuesAStub"]}
-{"@id":"SaferiSearchMatchingHashRules","symbol_ids":["SaferiSearchMatchingHashRules"]}
-{"@id":"WaitServiceState","symbol_ids":["WaitServiceState","WaitServiceStateStub"]}
-{"@id":"__imp_load_CryptEnumProviderTypesW","symbol_ids":["__imp_load_CryptEnumProviderTypesW"]}
+{"@id":"ReadEventLogA","symbol_ids":["ReadEventLogA","ReadEventLogA_Forwarder"]}
+{"@id":"SaferiSearchMatchingHashRules","symbol_ids":["SaferiSearchMatchingHashRules","SaferiSearchMatchingHashRules_Forwarder"]}
