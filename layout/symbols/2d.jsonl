@@ -1,12 +1,3 @@
-{"/rva":582536,"/size":0,"/vaddr":6443033480,"@id":"??_C@_0N@IHCDPDIF@ldap_msgfree@"}
-{"/rva":582644,"/size":0,"/vaddr":6443033588,"@id":"??_C@_15OEMMNBIC@?$AA0?$AAx@"}
-{"/rva":579592,"/size":0,"/vaddr":6443030536,"@id":"??_C@_1BG@EDDCLAEJ@?$AAD?$AAi?$AAs?$AAa?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd@"}
-{"/rva":412556,"/size":804,"/vaddr":6442863500,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAPEAXPEAW4_WCT_OBJECT_TYPE@@@Z"}
-{"/rva":209664,"/size":32,"/vaddr":6442660608,"@id":"CredpEncodeCredentialStub"}
-{"/rva":689080,"/size":0,"/vaddr":6443140024,"@id":"HotPatchSpareGlobal11"}
-{"/rva":211968,"/size":16,"/vaddr":6442662912,"@id":"LsaLookupSids2Stub"}
-{"/rva":142620,"/size":64,"/vaddr":6442593564,"@id":"LsarCreateSecret2"}
-{"/rva":17040,"/size":80,"/vaddr":6442467984,"@id":"RegEnumKeyExAStub"}
-{"/rva":513752,"/size":0,"/vaddr":6442964696,"@id":"__imp_RegKrnGetHKEY_ClassesRootAddress"}
-{"/rva":517688,"/size":0,"/vaddr":6442968632,"@id":"__imp_RtlWaitOnAddress"}
-{"/rva":516256,"/size":0,"/vaddr":6442967200,"@id":"__imp_StartServiceCtrlDispatcherA"}
+{"/rva":96208,"/size":0,"/vaddr":6442547152,"@id":"HotPatchSpareGlobal11"}
+{"/rva":18071,"/size":21,"/vaddr":6442469015,"@id":"__imp_load_DecryptFileW"}
+{"/rva":18053,"/size":18,"/vaddr":6442468997,"@id":"__imp_load_FreeEncryptionCertificateHashList"}

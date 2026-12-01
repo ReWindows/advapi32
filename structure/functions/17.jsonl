@@ -1,6 +1,2 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z"]}
-{"@id":"ReadEventLogA","symbol_ids":["ReadEventLogA"]}
-{"@id":"RegQueryMultipleValuesA","symbol_ids":["RegQueryMultipleValuesA","RegQueryMultipleValuesAStub"]}
-{"@id":"SaferiSearchMatchingHashRules","symbol_ids":["SaferiSearchMatchingHashRules"]}
-{"@id":"WaitServiceState","symbol_ids":["WaitServiceState","WaitServiceStateStub"]}
-{"@id":"__imp_load_CryptEnumProviderTypesW","symbol_ids":["__imp_load_CryptEnumProviderTypesW"]}
+{"@id":"ReadEventLogA","symbol_ids":["ReadEventLogA","ReadEventLogA_Forwarder"]}
+{"@id":"SaferiSearchMatchingHashRules","symbol_ids":["SaferiSearchMatchingHashRules","SaferiSearchMatchingHashRules_Forwarder"]}

@@ -1,12 +1,4 @@
-{"/rva":268700,"/size":96,"/vaddr":6442719644,"@id":"AipFreeFileSignature"}
-{"/rva":689048,"/size":0,"/vaddr":6443139992,"@id":"HotPatchSpareGlobal13"}
-{"/rva":211552,"/size":16,"/vaddr":6442662496,"@id":"LsaEnumerateAccountRightsStub"}
-{"/rva":119952,"/size":32,"/vaddr":6442570896,"@id":"QueryServiceConfig2WStub"}
-{"/rva":244032,"/size":208,"/vaddr":6442694976,"@id":"SaferGetLevelInformation"}
-{"/rva":250808,"/size":216,"/vaddr":6442701752,"@id":"StringCchCatW"}
-{"/rva":614904,"/size":0,"/vaddr":6443065848,"@id":"__DELAY_IMPORT_DESCRIPTOR_USER32_dll"}
-{"/rva":517752,"/size":0,"/vaddr":6442968696,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
-{"/rva":517960,"/size":0,"/vaddr":6442968904,"@id":"__imp_RtlSubAuthorityCountSid"}
-{"/rva":532672,"/size":0,"/vaddr":6442983616,"@id":"__sz_USER32_dll"}
-{"/rva":689312,"/size":0,"/vaddr":6443140256,"@id":"g_pAdminSid"}
-{"/rva":689328,"/size":0,"/vaddr":6443140272,"@id":"g_pServiceSid"}
+{"/rva":96176,"/size":0,"/vaddr":6442547120,"@id":"HotPatchSpareGlobal13"}
+{"/rva":9120,"/size":320,"/vaddr":6442460064,"@id":"ReadEventLogW_Forwarder"}
+{"/rva":13920,"/size":0,"/vaddr":6442464864,"@id":"SaferGetLevelInformation"}
+{"/rva":26592,"/size":0,"/vaddr":6442477536,"@id":"__sz_ext_ms_win_advapi32_eventlog_l1_1_0_dll"}
