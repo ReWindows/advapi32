@@ -1,4 +1,13 @@
-{"/rva":6048,"/size":0,"/vaddr":6442456992,"@id":"DecryptFileW"}
-{"/rva":66678,"/size":0,"/vaddr":6442517622,"@id":"LsaQueryForestTrustInformation"}
-{"/rva":12688,"/size":256,"/vaddr":6442463632,"@id":"SaferiCompareTokenLevels_Forwarder"}
-{"/rva":21144,"/size":0,"/vaddr":6442472088,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":517800,"/size":0,"/vaddr":6442968744,"@id":"??_C@_19MKNDFJNE@?$AAz?$AAo?$AAn?$AAe@"}
+{"/rva":525688,"/size":0,"/vaddr":6442976632,"@id":"??_C@_1DG@IOMDFJHH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":366040,"/size":264,"/vaddr":6442816984,"@id":"?WctInitPackage@@YAHXZ"}
+{"/rva":177792,"/size":0,"/vaddr":6442628736,"@id":"CredpConvertCredential"}
+{"/rva":177840,"/size":0,"/vaddr":6442628784,"@id":"CredpDecodeCredential"}
+{"/rva":172544,"/size":128,"/vaddr":6442623488,"@id":"DecryptFileW"}
+{"/rva":112064,"/size":16,"/vaddr":6442563008,"@id":"GetSidIdentifierAuthorityStub"}
+{"/rva":67804,"/size":52,"/vaddr":6442518748,"@id":"LocalConvertStringSidToSid"}
+{"/rva":186352,"/size":262,"/vaddr":6442637296,"@id":"LsaGetAppliedCAPIDs"}
+{"/rva":193152,"/size":98,"/vaddr":6442644096,"@id":"LsaQueryForestTrustInformation"}
+{"/rva":335804,"/size":140,"/vaddr":6442786748,"@id":"RtlStringCbCatW"}
+{"/rva":455944,"/size":0,"/vaddr":6442906888,"@id":"__imp_FileTimeToDosDateTime"}
+{"/rva":460168,"/size":0,"/vaddr":6442911112,"@id":"__imp_RtlCreateBoundaryDescriptor"}
