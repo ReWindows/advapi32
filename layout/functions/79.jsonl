@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26736,"/size":240,"@id":"OpenThreadWaitChainSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17296,"/size":288,"@id":"PerfRegSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29697,"/size":15,"@id":"__imp_load_WriteEncryptedFileRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219752,"/size":260,"@id":"CodeAuthzReloadCacheTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117488,"/size":16,"@id":"ControlTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179392,"/size":16,"@id":"CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271264,"/size":368,"@id":"LookupPrivilegeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188837,"/size":102,"@id":"LsaGetRemoteUserName$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328504,"/size":220,"@id":"McTemplateU0zzq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370256,"/size":256,"@id":"OpenThreadWaitChainSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314432,"/size":1148,"@id":"PerfRegSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88016,"/size":16,"@id":"RegCreateKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14976,"/size":63,"@id":"StringLengthWorkerW"}

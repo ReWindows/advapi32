@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16272,"/size":320,"@id":"GetSecurityInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185756,"/size":204,"@id":"AuditpQueryGlobalSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94624,"/size":588,"@id":"EnumServicesStatusExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88992,"/size":80,"@id":"GetSecurityInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388004,"/size":120,"@id":"LsapCreateCapRpcBindingHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42224,"/size":718,"@id":"PerflibciCreateOrFindCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118981,"/size":18,"@id":"__imp_load_CredDeleteW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119287,"/size":18,"@id":"__imp_load_CredReadDomainCredentialsW"}

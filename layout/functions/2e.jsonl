@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30923,"/size":12,"@id":"__imp_load_LsaSetInformationTrustedDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32282,"/size":133,"@id":"__imp_load_RemoteRegQueryMultipleValues2Wrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273172,"/size":288,"@id":"?StartSeclogonService@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199688,"/size":136,"@id":"?StringDuplicate@@YAPEAGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184672,"/size":304,"@id":"AuditComputeEffectivePolicyByToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104012,"/size":88,"@id":"ValidateObjectTypeCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120800,"/size":12,"@id":"memcmp"}

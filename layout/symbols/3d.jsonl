@@ -1,4 +1,10 @@
-{"/rva":76326,"/size":0,"/vaddr":6442527270,"@id":"FlushTraceW"}
-{"/rva":101024,"/size":0,"/vaddr":6442551968,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
-{"/rva":31007,"/size":12,"/vaddr":6442481951,"@id":"__imp_load_LsaSetSystemAccessAccount"}
-{"/rva":37712,"/size":0,"/vaddr":6442488656,"@id":"api-ms-win-security-provider-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":465040,"/size":0,"/vaddr":6442915984,"@id":"??_C@_1BA@ICOLHCKI@?$AA?2?$AAH?$AAa?$AAs?$AAh?$AAe?$AAs?$AA?$AA@"}
+{"/rva":370768,"/size":244,"/vaddr":6442821712,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
+{"/rva":624384,"/size":0,"/vaddr":6443075328,"@id":"?g_RuntimeSD@@3PAKA"}
+{"/rva":251824,"/size":32,"/vaddr":6442702768,"@id":"FlushTraceW"}
+{"/procedure_size":28,"/rva":192783,"/size":28,"/vaddr":6442643727,"@id":"LsaSetInformationTrustedDomain$filt$1"}
+{"/rva":181488,"/size":16,"/vaddr":6442632432,"@id":"QueryServiceDynamicInformationStub"}
+{"/rva":21104,"/size":12,"/vaddr":6442472048,"@id":"RegisterIdleTask"}
+{"/rva":265744,"/size":16,"/vaddr":6442716688,"@id":"SVCCTL_HANDLEA_bind"}
+{"/rva":459880,"/size":0,"/vaddr":6442910824,"@id":"__imp_RtlAdjustPrivilege"}
+{"/rva":554312,"/size":0,"/vaddr":6443005256,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}

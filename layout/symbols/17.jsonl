@@ -1,5 +1,8 @@
-{"/rva":32088,"/size":0,"/vaddr":6442483032,"@id":"IsMIDL_user_free_ExtPresent"}
-{"/rva":93398,"/size":0,"/vaddr":6442544342,"@id":"RegQueryMultipleValuesA"}
-{"/rva":26448,"/size":0,"/vaddr":6442477392,"@id":"SaferiSearchMatchingHashRules"}
-{"/rva":100748,"/size":0,"/vaddr":6442551692,"@id":"WaitServiceState"}
-{"/rva":114928,"/size":0,"/vaddr":6442565872,"@id":"__imp_LsaQueryTrustedDomainInfoByName"}
+{"/rva":468192,"/size":0,"/vaddr":6442919136,"@id":"??_C@_13BBDEGPLJ@?$AA?$CK?$AA?$AA@"}
+{"/rva":373176,"/size":88,"/vaddr":6442824120,"@id":"LocalOpenUsers"}
+{"/rva":306256,"/size":144,"/vaddr":6442757200,"@id":"ReadEventLogA"}
+{"/rva":181872,"/size":0,"/vaddr":6442632816,"@id":"RegQueryMultipleValuesA"}
+{"/rva":87360,"/size":144,"/vaddr":6442538304,"@id":"SaferiSearchMatchingHashRules"}
+{"/rva":182208,"/size":0,"/vaddr":6442633152,"@id":"WaitServiceState"}
+{"/rva":456344,"/size":0,"/vaddr":6442907288,"@id":"__imp_RpcBindingSetAuthInfoExW"}
+{"/rva":116914,"/size":18,"/vaddr":6442567858,"@id":"__imp_load_CryptEnumProviderTypesW"}

@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30959,"/size":12,"@id":"__imp_load_LsaGetSystemAccessAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89904,"/size":609,"@id":"?PerflibCreateSD@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229188,"/size":328,"@id":"CodeAuthzpCompareImagePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186416,"/size":64,"@id":"CredIsMarshaledCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377579,"/size":28,"@id":"LsaDelete$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86400,"/size":16,"@id":"OpenThreadToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265376,"/size":294,"@id":"QueryServiceLockStatusW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181552,"/size":16,"@id":"RegDeleteKeyExA"}

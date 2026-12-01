@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":240,"@id":"PerfRegCloseKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32631,"/size":12,"@id":"__imp_load_PerfRegQueryInfoKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30336,"/size":608,"@id":"?PerflibciFindProvider@@YAPEAU_PERFLIBCI_PROVIDER_NODE@@PEAU_GUID@@PEBG1H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178144,"/size":16,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236112,"/size":16,"@id":"GetTrusteeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35984,"/size":944,"@id":"InitializeSidLookupTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187440,"/size":28,"@id":"LsaEnumerateAccounts$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39028,"/size":268,"@id":"LsaQueryInformationPolicy#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105328,"/size":564,"@id":"PerfRegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256880,"/size":144,"@id":"RegCreateKeyTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331524,"/size":132,"@id":"WPP_SF_Sq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118173,"/size":139,"@id":"__imp_load_CertVerifyCertificateChainPolicy"}

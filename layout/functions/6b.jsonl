@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12064,"/size":240,"@id":"LsaGetSystemAccessAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":64,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32926,"/size":12,"@id":"__imp_load_SaferCloseLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10456,"/size":242,"@id":"?PerfpAddCounter@@YAKPEAU_PERF_QUERY@@PEAU_PERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27024,"/size":135,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235728,"/size":32,"@id":"BuildImpersonateTrusteeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84272,"/size":192,"@id":"CloseCodeAuthzLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89760,"/size":16,"@id":"DeleteAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188960,"/size":85,"@id":"LsaGetSystemAccessAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184528,"/size":16,"@id":"ProcessIdleTasksW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88928,"/size":32,"@id":"SaferpGenericTableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82240,"/size":312,"@id":"_DllInitialize"}

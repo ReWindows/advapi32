@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31732,"/size":78,"@id":"IsGetSecurityInfoPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32427,"/size":12,"@id":"__imp_load_RemoteRegQueryValueWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236896,"/size":100,"@id":"?ResizeTempBuffer@@YAPEAGPEAGAEAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177968,"/size":16,"@id":"AdjustTokenGroups"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179280,"/size":16,"@id":"CredReadW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180112,"/size":16,"@id":"GetExplicitEntriesFromAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305664,"/size":64,"@id":"NotifyChangeEventLog"}

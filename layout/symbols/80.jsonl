@@ -1,4 +1,12 @@
-{"/rva":72218,"/size":0,"/vaddr":6442523162,"@id":"CryptGetHashParam"}
-{"/rva":82215,"/size":0,"/vaddr":6442533159,"@id":"LookupPrivilegeValueW"}
-{"/rva":87992,"/size":0,"/vaddr":6442538936,"@id":"PerfSetCounterSetInfo"}
-{"/rva":114728,"/size":0,"/vaddr":6442565672,"@id":"__imp_QueryUsersOnEncryptedFile"}
+{"/rva":467864,"/size":0,"/vaddr":6442918808,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
+{"/rva":464944,"/size":0,"/vaddr":6442915888,"@id":"??_C@_1BK@IDHMMGND@?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":203836,"/size":404,"/vaddr":6442654780,"@id":"?GetBindingHandle@@YAKPEAPEAX@Z"}
+{"/rva":15720,"/size":0,"/vaddr":6442466664,"@id":"?To_SECL_BLOB_W@@YAKPEAXPEAU_SECL_BLOB@@@Z"}
+{"/rva":84912,"/size":0,"/vaddr":6442535856,"@id":"CryptGetHashParam"}
+{"/rva":39296,"/size":256,"/vaddr":6442490240,"@id":"LookupPrivilegeValueW"}
+{"/rva":109520,"/size":32,"/vaddr":6442560464,"@id":"LsaFreeMemoryStub"}
+{"/rva":581614,"/size":0,"/vaddr":6443032558,"@id":"PerfSetCounterSetInfo"}
+{"/procedure_size":1227,"/rva":327036,"/size":1227,"/vaddr":6442777980,"@id":"ValidateSafeBuffer"}
+{"/rva":66352,"/size":68,"/vaddr":6442517296,"@id":"WevtInitialize"}
+{"/rva":357780,"/size":140,"/vaddr":6442808724,"@id":"WmipInternalProvider"}
+{"/rva":119359,"/size":18,"/vaddr":6442570303,"@id":"__imp_load_CredGetTargetInfoW"}

@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11040,"/size":272,"@id":"LsaEnumerateAccounts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32451,"/size":12,"@id":"__imp_load_BaseRegRestoreKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117142,"/size":12,"@id":"ControlTraceW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187280,"/size":160,"@id":"LsaEnumerateAccounts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382847,"/size":28,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117968,"/size":12,"@id":"QueryUserServiceNameForContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118523,"/size":18,"@id":"__imp_load_BCryptHashData"}

@@ -1,4 +1,10 @@
-{"/rva":42888,"/size":0,"/vaddr":6442493832,"@id":"??_C@_1DI@BJMHDCMI@?$AAT?$AAr?$AAe?$AAe?$AAR?$AAe?$AAs?$AAe?$AAt?$AAN?$AAa?$AAm?$AAe?$AAd?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAI?$AAn?$AAf?$AAo?$AAW?$AA?$AA@"}
-{"/rva":32619,"/size":12,"/vaddr":6442483563,"@id":"__imp_load_PerfRegEnumValue"}
-{"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":115088,"/size":0,"/vaddr":6442566032,"@id":"ext-ms-win-advapi32-lsa-l1-1-2_NULL_THUNK_DATA_DLA"}
+{"/rva":251956,"/size":236,"/vaddr":6442702900,"@id":"AnsiToUnicode"}
+{"/rva":220432,"/size":308,"/vaddr":6442671376,"@id":"CodeAuthzpFormatIdentityKeyPath"}
+{"/rva":178384,"/size":16,"/vaddr":6442629328,"@id":"ControlServiceExWStub"}
+{"/procedure_size":82,"/rva":256532,"/size":82,"/vaddr":6442707476,"@id":"StringCopyWorkerW"}
+{"/rva":208180,"/size":88,"/vaddr":6442659124,"@id":"__CodeAuthzpCountIdentsForLevel"}
+{"/rva":621696,"/size":0,"/vaddr":6443072640,"@id":"__hmod__CRYPTBASE_dll"}
+{"/rva":651848,"/size":0,"/vaddr":6443102792,"@id":"__imp_CredGetTargetInfoA"}
+{"/rva":455696,"/size":0,"/vaddr":6442906640,"@id":"__imp_ReleaseMutex"}
+{"/rva":459608,"/size":0,"/vaddr":6442910552,"@id":"__imp_RtlAnsiCharToUnicodeChar"}
+{"/rva":456032,"/size":0,"/vaddr":6442906976,"@id":"__imp_SetFileInformationByHandle"}

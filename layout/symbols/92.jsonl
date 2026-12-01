@@ -1,5 +1,12 @@
-{"/rva":64844,"/size":0,"/vaddr":6442515788,"@id":"BuildSecurityDescriptorW"}
-{"/rva":30604,"/size":0,"/vaddr":6442481548,"@id":"IsLsaEnumeratePrivilegesOfAccountPresent"}
-{"/rva":85497,"/size":0,"/vaddr":6442536441,"@id":"NotifyServiceStatusChangeW"}
-{"/rva":23344,"/size":288,"/vaddr":6442474288,"@id":"RemoteRegQueryMultipleValues2Wrapper_Forwarder"}
-{"/rva":31043,"/size":12,"/vaddr":6442481987,"@id":"__imp_load_LsaGetRemoteUserName"}
+{"/rva":467392,"/size":0,"/vaddr":6442918336,"@id":"??_C@_1BM@DLCGNMPA@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
+{"/rva":112800,"/size":492,"/vaddr":6442563744,"@id":"BuildSecurityDescriptorW"}
+{"/rva":38696,"/size":332,"/vaddr":6442489640,"@id":"CacheDomainAndDnsDomainSids"}
+{"/rva":178560,"/size":16,"/vaddr":6442629504,"@id":"CreateRestrictedTokenStub"}
+{"/rva":180896,"/size":0,"/vaddr":6442631840,"@id":"LsaLookupNames2#1"}
+{"/rva":117888,"/size":16,"/vaddr":6442568832,"@id":"NotifyServiceStatusChangeW"}
+{"/rva":315988,"/size":92,"/vaddr":6442766932,"@id":"WPP_SF_dD"}
+{"/rva":455800,"/size":0,"/vaddr":6442906744,"@id":"__imp_GetComputerNameA"}
+{"/rva":458136,"/size":0,"/vaddr":6442909080,"@id":"__imp_SetPrivateObjectSecurity"}
+{"/rva":458000,"/size":0,"/vaddr":6442908944,"@id":"__imp_SetSecurityDescriptorOwner"}
+{"/rva":118487,"/size":18,"/vaddr":6442569431,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
+{"/rva":119269,"/size":18,"/vaddr":6442570213,"@id":"__imp_load_CredUnmarshalCredentialA"}
