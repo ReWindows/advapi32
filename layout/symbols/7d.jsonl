@@ -1,4 +1,13 @@
-{"/rva":23904,"/size":0,"/vaddr":6442474848,"@id":"??_C@_1CM@FGLFBDMK@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAE?$AAn?$AAc?$AAr?$AAy?$AAp?$AAt?$AAe?$AAd?$AAF?$AAi?$AAl?$AAe?$AAR?$AAa?$AAw?$AA?$AA@"}
-{"/rva":24968,"/size":0,"/vaddr":6442475912,"@id":"??_C@_1DM@KPMEAADL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?9?$AAh?$AAw?$AAp?$AAr?$AAo?$AAf?$AA?9?$AAl?$AA1?$AA?$AA@"}
-{"/rva":82330,"/size":0,"/vaddr":6442533274,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
-{"/rva":21112,"/size":0,"/vaddr":6442472056,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":483648,"/size":0,"/vaddr":6442934592,"@id":"?EventLogLevel@@3QBGB"}
+{"/rva":31244,"/size":268,"/vaddr":6442482188,"@id":"?PerflibciInsertRedBlackNode@@YAXPEAPEAU_PERFLIBCI_RED_BLACK_NODE@@PEAU1@@Z"}
+{"/rva":643920,"/size":0,"/vaddr":6443094864,"@id":"?pfnMsgWaitForMultipleObjects@@3P6AKKPEBQEAXHKK@ZEA"}
+{"/rva":645952,"/size":0,"/vaddr":6443096896,"@id":"?szPerflibSectionName@@3PAGA"}
+{"/rva":196672,"/size":156,"/vaddr":6442647616,"@id":"AuditSetGlobalSaclA"}
+{"/rva":122896,"/size":560,"/vaddr":6442573840,"@id":"LsapEncryptDataWithAES"}
+{"/rva":124512,"/size":88,"/vaddr":6442575456,"@id":"OpenUsersInternal"}
+{"/rva":273120,"/size":336,"/vaddr":6442724064,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
+{"/rva":648144,"/size":0,"/vaddr":6443099088,"@id":"WmipEventPumpBuffer"}
+{"/rva":400964,"/size":120,"/vaddr":6442851908,"@id":"Wow64DetectMachineTypeInternal"}
+{"/rva":401084,"/size":348,"/vaddr":6442852028,"@id":"Wow64DetermineEnvironment"}
+{"/rva":645880,"/size":0,"/vaddr":6443096824,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUhvxfirgbUzxxxgioCUhixUlyquivUznwGEUzxokxsOlyq@accsrc"}
+{"/rva":491248,"/size":0,"/vaddr":6442942192,"@id":"__sz_api_ms_win_devices_config_l1_1_1_dll"}

@@ -1,5 +1,8 @@
-{"/rva":23680,"/size":0,"/vaddr":6442474624,"@id":"??_C@_1CM@GAEJFHAK@?$AAO?$AAp?$AAe?$AAn?$AAE?$AAn?$AAc?$AAr?$AAy?$AAp?$AAt?$AAe?$AAd?$AAF?$AAi?$AAl?$AAe?$AAR?$AAa?$AAw?$AAW?$AA?$AA@"}
-{"/rva":6048,"/size":256,"/vaddr":6442456992,"@id":"DecryptFileW_Forwarder"}
-{"/rva":59272,"/size":0,"/vaddr":6442510216,"@id":"GetFileSecurityA"}
-{"/rva":61677,"/size":0,"/vaddr":6442512621,"@id":"GetTraceLoggerHandle"}
-{"/rva":26340,"/size":0,"/vaddr":6442477284,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":482112,"/size":0,"/vaddr":6442933056,"@id":"?cszLibraryValidationData@@3QBGB"}
+{"/rva":197068,"/size":261,"/vaddr":6442648012,"@id":"AuditpSetGlobalSacl"}
+{"/rva":645808,"/size":0,"/vaddr":6443096752,"@id":"FnSamFreeMemory"}
+{"/rva":279584,"/size":176,"/vaddr":6442730528,"@id":"GetFileSecurityA"}
+{"/rva":596541,"/size":0,"/vaddr":6443047485,"@id":"GetTraceLoggerHandle"}
+{"/procedure_size":28,"/rva":277718,"/size":28,"/vaddr":6442728662,"@id":"QueryServiceLockStatusW$filt$0"}
+{"/rva":543992,"/size":0,"/vaddr":6442994936,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":476560,"/size":0,"/vaddr":6442927504,"@id":"__imp_NtQueryPerformanceCounter"}

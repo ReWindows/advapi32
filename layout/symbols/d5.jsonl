@@ -1,5 +1,12 @@
-{"/rva":58736,"/size":0,"/vaddr":6442509680,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
-{"/rva":11184,"/size":224,"/vaddr":6442462128,"@id":"InstallApplication_Forwarder"}
-{"/rva":19248,"/size":0,"/vaddr":6442470192,"@id":"IsSaferComputeTokenFromLevelPresent"}
-{"/rva":76935,"/size":0,"/vaddr":6442527879,"@id":"RegCreateKeyW"}
-{"/rva":15828,"/size":316,"/vaddr":6442466772,"@id":"__DllMainCRTStartup"}
+{"/rva":482696,"/size":0,"/vaddr":6442933640,"@id":"??_C@_1BA@HANLFFFG@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AA?$AA@"}
+{"/rva":491456,"/size":0,"/vaddr":6442942400,"@id":"??_C@_1EO@PCHFFKDO@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAt?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?9@"}
+{"/rva":190208,"/size":16,"/vaddr":6442641152,"@id":"CredGetTargetInfoWStub"}
+{"/rva":191264,"/size":0,"/vaddr":6442642208,"@id":"GetDynamicTimeZoneInformationEffectiveYears"}
+{"/rva":307000,"/size":52,"/vaddr":6442757944,"@id":"IsLegalAttributeChar2"}
+{"/procedure_size":28,"/rva":127727,"/size":28,"/vaddr":6442578671,"@id":"LsapSetSecretAes$filt$0"}
+{"/procedure_size":213,"/rva":342836,"/size":213,"/vaddr":6442793780,"@id":"OpenRemoteExtObjectLibrary"}
+{"/rva":86688,"/size":96,"/vaddr":6442537632,"@id":"RegCreateKeyW"}
+{"/rva":193040,"/size":16,"/vaddr":6442643984,"@id":"RegSetKeyValueAStub"}
+{"/rva":195232,"/size":16,"/vaddr":6442646176,"@id":"SC_MIDL_user_free"}
+{"/rva":350592,"/size":432,"/vaddr":6442801536,"@id":"WmiEnumerateGuids"}
+{"/rva":119270,"/size":18,"/vaddr":6442570214,"@id":"__imp_load_LookupAccountNameLocalA"}
