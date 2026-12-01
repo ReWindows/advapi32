@@ -1,11 +1,4 @@
-{"/rva":543384,"/size":0,"/vaddr":6442994328,"@id":"??_C@_1BK@JKILGBNI@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAb?$AA_?$AAt?$AAc?$AAp?$AA?$AA@"}
-{"/rva":645464,"/size":0,"/vaddr":6443096408,"@id":"?PerflibResourceTableLock@@3U_RTL_SRWLOCK@@A"}
-{"/rva":596977,"/size":0,"/vaddr":6443047921,"@id":"I_ScQueryServiceConfig"}
-{"/rva":107280,"/size":0,"/vaddr":6442558224,"@id":"InitializeSid"}
-{"/procedure_size":79,"/rva":132954,"/size":79,"/vaddr":6442583898,"@id":"LsaGetUserName$fin$1"}
-{"/rva":110368,"/size":16,"/vaddr":6442561312,"@id":"LsaOpenPolicyStub"}
-{"/rva":132044,"/size":80,"/vaddr":6442582988,"@id":"LsapFreeAesCipherValue"}
-{"/rva":115312,"/size":0,"/vaddr":6442566256,"@id":"MakeAbsoluteSD"}
-{"/rva":21648,"/size":128,"/vaddr":6442472592,"@id":"RegQueryInfoKeyAStub"}
-{"/rva":475904,"/size":0,"/vaddr":6442926848,"@id":"__imp_RtlDeleteElementGenericTable"}
-{"/rva":132800,"/size":12,"/vaddr":6442583744,"@id":"memset"}
+{"/rva":62412,"/size":0,"/vaddr":6442513356,"@id":"I_ScQueryServiceConfig"}
+{"/rva":63818,"/size":0,"/vaddr":6442514762,"@id":"InitializeSid"}
+{"/rva":70556,"/size":0,"/vaddr":6442521500,"@id":"MakeAbsoluteSD"}
+{"/rva":88428,"/size":0,"/vaddr":6442539372,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
