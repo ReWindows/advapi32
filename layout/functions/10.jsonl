@@ -1,2 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4416,"/size":224,"@id":"_CRT_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22166,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337008,"/size":148,"@id":"?GetTrusteeWForSid@@YAKPEAXPEAU_TRUSTEE_W@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341392,"/size":56,"@id":"BaseRegRestoreKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366432,"/size":43,"@id":"BaseSetLastNTError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275072,"/size":32,"@id":"CredProfileLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275232,"/size":32,"@id":"CredReadDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135344,"/size":96,"@id":"DeleteAdvapiCriticalSections"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206048,"/size":32,"@id":"GetSidSubAuthorityCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180000,"/size":20,"@id":"GetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285472,"/size":240,"@id":"LsaOpenPolicySce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433932,"/size":172,"@id":"LsaStorePrivateData#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200528,"/size":240,"@id":"OperationStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263936,"/size":16,"@id":"QueryLocalUserServiceName"}
