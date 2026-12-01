@@ -1,6 +1,4 @@
-{"/procedure_size":54,"/rva":338352,"/size":54,"/vaddr":6442789296,"@id":"BaseRegDeleteKeyEx"}
-{"/procedure_size":411,"/rva":249648,"/size":411,"/vaddr":6442700592,"@id":"LsaLookupNames"}
-{"/rva":667925,"/size":0,"/vaddr":6443118869,"@id":"SystemFunction022"}
-{"/procedure_size":159,"/rva":377940,"/size":159,"/vaddr":6442828884,"@id":"sub_0005C454"}
-{"/procedure_size":121,"/rva":444188,"/size":121,"/vaddr":6442895132,"@id":"sub_0006C71C"}
-{"/procedure_size":30,"/rva":452992,"/size":30,"/vaddr":6442903936,"@id":"sub_0006E980"}
+{"/rva":38200,"/size":0,"/vaddr":6442489144,"@id":"BaseRegDeleteKeyEx"}
+{"/rva":59411,"/size":0,"/vaddr":6442510355,"@id":"LsaLookupNames"}
+{"/rva":79151,"/size":0,"/vaddr":6442530095,"@id":"SystemFunction022"}
+{"/rva":12656,"/size":112,"/vaddr":6442463600,"@id":"__delayLoadHelper2"}

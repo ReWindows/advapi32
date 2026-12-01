@@ -1,7 +1,4 @@
-{"/procedure_size":107,"/rva":225632,"/size":107,"/vaddr":6442676576,"@id":"CreateProcessAsUserA"}
-{"/rva":259072,"/size":7,"/vaddr":6442710016,"@id":"CredDeleteA"}
-{"/rva":267968,"/size":6,"/vaddr":6442718912,"@id":"GetEncryptedFileMetadata"}
-{"/procedure_size":631,"/rva":324880,"/size":631,"/vaddr":6442775824,"@id":"GetSecurityInfoExA"}
-{"/procedure_size":88,"/rva":273264,"/size":88,"/vaddr":6442724208,"@id":"LsaICLookupNames"}
-{"/procedure_size":1642,"/rva":220548,"/size":1642,"/vaddr":6442671492,"@id":"sub_00035D84"}
-{"/procedure_size":85,"/rva":389268,"/size":85,"/vaddr":6442840212,"@id":"sub_0005F094"}
+{"/rva":42635,"/size":0,"/vaddr":6442493579,"@id":"CreateProcessAsUserA"}
+{"/rva":43222,"/size":0,"/vaddr":6442494166,"@id":"CredDeleteA"}
+{"/rva":58866,"/size":0,"/vaddr":6442509810,"@id":"LsaICLookupNames"}
+{"/rva":94440,"/size":0,"/vaddr":6442545384,"@id":"__imp_OpenBackupEventLogW"}

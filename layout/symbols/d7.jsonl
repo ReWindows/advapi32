@@ -1,5 +1,4 @@
-{"/procedure_size":160,"/rva":285536,"/size":160,"/vaddr":6442736480,"@id":"LsaSetLocalSystemAccess"}
-{"/rva":253616,"/size":7,"/vaddr":6442704560,"@id":"QueryServiceConfig2A"}
-{"/procedure_size":401,"/rva":92492,"/size":401,"/vaddr":6442543436,"@id":"sub_0001694C"}
-{"/procedure_size":962,"/rva":96908,"/size":962,"/vaddr":6442547852,"@id":"sub_00017A8C"}
-{"/procedure_size":464,"/rva":437120,"/size":464,"/vaddr":6442888064,"@id":"sub_0006AB80"}
+{"/rva":6132,"/size":84,"/vaddr":6442457076,"@id":"IsReadEventLogWPresent"}
+{"/rva":62069,"/size":0,"/vaddr":6442513013,"@id":"LsaSetLocalSystemAccess"}
+{"/rva":67887,"/size":0,"/vaddr":6442518831,"@id":"QueryServiceConfig2A"}
+{"/rva":6439,"/size":18,"/vaddr":6442457383,"@id":"__imp_load_OpenEventLogW"}

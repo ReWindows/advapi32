@@ -1,8 +1,4 @@
-{"/rva":211472,"/size":7,"/vaddr":6442662416,"@id":"DuplicateToken"}
-{"/procedure_size":769,"/rva":317696,"/size":769,"/vaddr":6442768640,"@id":"LookupSecurityDescriptorPartsA"}
-{"/rva":228352,"/size":5,"/vaddr":6442679296,"@id":"LsaEnumerateAccountsWithUserRight"}
-{"/rva":274160,"/size":7,"/vaddr":6442725104,"@id":"RegDeleteKeyValueA"}
-{"/procedure_size":276,"/rva":229072,"/size":276,"/vaddr":6442680016,"@id":"sub_00037ED0"}
-{"/procedure_size":172,"/rva":320920,"/size":172,"/vaddr":6442771864,"@id":"sub_0004E598"}
-{"/procedure_size":449,"/rva":359144,"/size":449,"/vaddr":6442810088,"@id":"sub_00057AE8"}
-{"/procedure_size":126,"/rva":393412,"/size":126,"/vaddr":6442844356,"@id":"sub_000600C4"}
+{"/rva":48643,"/size":0,"/vaddr":6442499587,"@id":"DuplicateToken"}
+{"/rva":58055,"/size":0,"/vaddr":6442508999,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/rva":70044,"/size":0,"/vaddr":6442520988,"@id":"RegDeleteKeyValueA"}
+{"/rva":12064,"/size":128,"/vaddr":6442463008,"@id":"SaferSetPolicyInformation_Forwarder"}

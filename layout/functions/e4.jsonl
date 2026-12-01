@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272256,"/size":7,"@id":"CredpConvertCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272352,"/size":7,"@id":"CredpDecodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266896,"/size":124,"@id":"DecryptFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280416,"/size":286,"@id":"LsaGetAppliedCAPIDs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287712,"/size":139,"@id":"LsaQueryForestTrustInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110800,"/size":5580,"@id":"sub_0001B0D0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184008,"/size":251,"@id":"sub_0002CEC8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222196,"/size":200,"@id":"sub_000363F4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393216,"/size":188,"@id":"sub_00060000"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436800,"/size":182,"@id":"sub_0006AA40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8288,"/size":80,"@id":"DecryptFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6668,"/size":20,"@id":"__imp_load_BackupEventLogW"}

@@ -1,6 +1,5 @@
-{"/rva":295264,"/size":5,"/vaddr":6442746208,"@id":"InstallApplication"}
-{"/procedure_size":164,"/rva":154480,"/size":164,"/vaddr":6442605424,"@id":"LookupAccountSidW"}
-{"/rva":661640,"/size":0,"/vaddr":6443112584,"@id":"PerfDecrementULongCounterValue"}
-{"/rva":225008,"/size":7,"/vaddr":6442675952,"@id":"PrivilegeCheck"}
-{"/procedure_size":784,"/rva":35084,"/size":784,"/vaddr":6442486028,"@id":"sub_0000890C"}
-{"/procedure_size":3259,"/rva":72608,"/size":3259,"/vaddr":6442523552,"@id":"sub_00011BA0"}
+{"/rva":11056,"/size":0,"/vaddr":6442462000,"@id":"InstallApplication"}
+{"/rva":56409,"/size":0,"/vaddr":6442507353,"@id":"LookupAccountSidW"}
+{"/rva":64995,"/size":0,"/vaddr":6442515939,"@id":"PerfDecrementULongCounterValue"}
+{"/rva":67071,"/size":0,"/vaddr":6442518015,"@id":"PrivilegeCheck"}
+{"/rva":6300,"/size":139,"/vaddr":6442457244,"@id":"__imp_load_NotifyChangeEventLog"}

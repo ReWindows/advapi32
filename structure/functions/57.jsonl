@@ -1,9 +1,1 @@
-{"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA","symbol_ids":["ConvertStringSecurityDescriptorToSecurityDescriptorA"]}
-{"@id":"GetOldestEventLogRecord","symbol_ids":["GetOldestEventLogRecord"]}
-{"@id":"PerfRegEnumKey","symbol_ids":["PerfRegEnumKey"]}
-{"@id":"RegSetValueA","symbol_ids":["RegSetValueA"]}
-{"@id":"WmiSetSingleInstanceA","symbol_ids":["WmiSetSingleInstanceA"]}
-{"@id":"sub_000011C4","symbol_ids":["sub_000011C4"]}
-{"@id":"sub_00050F14","symbol_ids":["sub_00050F14"]}
-{"@id":"sub_00066D9C","symbol_ids":["sub_00066D9C"]}
-{"@id":"sub_0006B460","symbol_ids":["sub_0006B460"]}
+{"@id":"GetOldestEventLogRecord","symbol_ids":["GetOldestEventLogRecord","GetOldestEventLogRecord_Forwarder"]}

@@ -1,8 +1,5 @@
-{"/procedure_size":201,"/rva":240928,"/size":201,"/vaddr":6442691872,"@id":"GetFileSecurityA"}
-{"/rva":656926,"/size":0,"/vaddr":6443107870,"@id":"GetTraceLoggerHandle"}
-{"/procedure_size":934,"/rva":66160,"/size":934,"/vaddr":6442517104,"@id":"sub_00010270"}
-{"/procedure_size":207,"/rva":224048,"/size":207,"/vaddr":6442674992,"@id":"sub_00036B30"}
-{"/procedure_size":383,"/rva":238852,"/size":383,"/vaddr":6442689796,"@id":"sub_0003A504"}
-{"/rva":249408,"/size":19,"/vaddr":6442700352,"@id":"sub_0003CE40"}
-{"/procedure_size":99,"/rva":315612,"/size":99,"/vaddr":6442766556,"@id":"sub_0004D0DC"}
-{"/procedure_size":73,"/rva":350592,"/size":73,"/vaddr":6442801536,"@id":"sub_00055980"}
+{"/rva":8288,"/size":80,"/vaddr":6442459232,"@id":"DecryptFileW_Forwarder"}
+{"/rva":51950,"/size":0,"/vaddr":6442502894,"@id":"GetFileSecurityA"}
+{"/rva":54119,"/size":0,"/vaddr":6442505063,"@id":"GetTraceLoggerHandle"}
+{"/rva":87776,"/size":0,"/vaddr":6442538720,"@id":"HotPatchSpareGlobals"}
+{"/rva":23948,"/size":0,"/vaddr":6442474892,"@id":"__ResolveDelayLoadedAPIFlags"}

@@ -1,5 +1,4 @@
-{"/rva":271152,"/size":7,"/vaddr":6442722096,"@id":"ControlServiceExW"}
-{"/procedure_size":309,"/rva":285840,"/size":309,"/vaddr":6442736784,"@id":"LsaSetSecurityObject"}
-{"/procedure_size":61,"/rva":193968,"/size":61,"/vaddr":6442644912,"@id":"sub_0002F5B0"}
-{"/procedure_size":305,"/rva":426536,"/size":305,"/vaddr":6442877480,"@id":"sub_00068228"}
-{"/procedure_size":141,"/rva":436016,"/size":141,"/vaddr":6442886960,"@id":"sub_0006A730"}
+{"/rva":40857,"/size":0,"/vaddr":6442491801,"@id":"ControlServiceExW"}
+{"/rva":62208,"/size":0,"/vaddr":6442513152,"@id":"LsaSetSecurityObject"}
+{"/rva":25552,"/size":0,"/vaddr":6442476496,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_eventlog_l1_1_0_dll"}
+{"/rva":87648,"/size":0,"/vaddr":6442538592,"@id":"__hmod__ext_ms_win_advapi32_eventlog_l1_1_2_dll"}

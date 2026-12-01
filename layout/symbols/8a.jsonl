@@ -1,10 +1,4 @@
-{"/procedure_size":44,"/rva":338416,"/size":44,"/vaddr":6442789360,"@id":"BaseRegDeleteValue"}
-{"/rva":200768,"/size":7,"/vaddr":6442651712,"@id":"CloseServiceHandle"}
-{"/procedure_size":130,"/rva":216000,"/size":130,"/vaddr":6442666944,"@id":"EnableTrace"}
-{"/rva":253904,"/size":7,"/vaddr":6442704848,"@id":"StartServiceCtrlDispatcherA"}
-{"/procedure_size":2435,"/rva":42956,"/size":2435,"/vaddr":6442493900,"@id":"sub_0000A7CC"}
-{"/procedure_size":291,"/rva":61844,"/size":291,"/vaddr":6442512788,"@id":"sub_0000F194"}
-{"/procedure_size":595,"/rva":182452,"/size":595,"/vaddr":6442633396,"@id":"sub_0002C8B4"}
-{"/rva":360288,"/size":25,"/vaddr":6442811232,"@id":"sub_00057F60"}
-{"/procedure_size":143,"/rva":389732,"/size":143,"/vaddr":6442840676,"@id":"sub_0005F264"}
-{"/procedure_size":229,"/rva":444712,"/size":229,"/vaddr":6442895656,"@id":"sub_0006C928"}
+{"/rva":38274,"/size":0,"/vaddr":6442489218,"@id":"BaseRegDeleteValue"}
+{"/rva":40482,"/size":0,"/vaddr":6442491426,"@id":"CloseServiceHandle"}
+{"/rva":48768,"/size":0,"/vaddr":6442499712,"@id":"EnableTrace"}
+{"/rva":77838,"/size":0,"/vaddr":6442528782,"@id":"StartServiceCtrlDispatcherA"}

@@ -1,7 +1,2 @@
-{"@id":"CredGetTargetInfoW","symbol_ids":["CredGetTargetInfoW"]}
-{"@id":"CredpEncodeSecret","symbol_ids":["CredpEncodeSecret"]}
-{"@id":"OpenEventLogA","symbol_ids":["OpenEventLogA"]}
-{"@id":"RegOpenKeyTransactedW","symbol_ids":["RegOpenKeyTransactedW"]}
-{"@id":"sub_000029D0","symbol_ids":["sub_000029D0"]}
-{"@id":"sub_00058534","symbol_ids":["sub_00058534"]}
-{"@id":"sub_0006E942","symbol_ids":["sub_0006E942"]}
+{"@id":"OpenEventLogA","symbol_ids":["OpenEventLogA","OpenEventLogA_Forwarder"]}
+{"@id":"__imp_load_OpenBackupEventLogW","symbol_ids":["__imp_load_OpenBackupEventLogW"]}

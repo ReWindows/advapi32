@@ -1,6 +1,4 @@
-{"/procedure_size":286,"/rva":337936,"/size":286,"/vaddr":6442788880,"@id":"InitiateSystemShutdownW"}
-{"/procedure_size":243,"/rva":169100,"/size":243,"/vaddr":6442620044,"@id":"sub_0002948C"}
-{"/procedure_size":132,"/rva":183728,"/size":132,"/vaddr":6442634672,"@id":"sub_0002CDB0"}
-{"/procedure_size":138,"/rva":257860,"/size":138,"/vaddr":6442708804,"@id":"sub_0003EF44"}
-{"/procedure_size":52,"/rva":260664,"/size":52,"/vaddr":6442711608,"@id":"sub_0003FA38"}
-{"/procedure_size":54,"/rva":445672,"/size":54,"/vaddr":6442896616,"@id":"sub_0006CCE8"}
+{"/rva":55331,"/size":0,"/vaddr":6442506275,"@id":"InitiateSystemShutdownW"}
+{"/rva":87608,"/size":0,"/vaddr":6442538552,"@id":"__hmod__ext_ms_win_advapi32_eventlog_ansi_l1_1_0_dll"}
+{"/rva":94536,"/size":0,"/vaddr":6442545480,"@id":"__imp_SaferRecordEventLogEntry"}
+{"/rva":7068,"/size":20,"/vaddr":6442458012,"@id":"__imp_load_UnregisterIdleTask"}

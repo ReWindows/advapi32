@@ -1,7 +1,4 @@
-{"/rva":657127,"/size":0,"/vaddr":6443108071,"@id":"I_QueryTagInformation"}
-{"/procedure_size":94,"/rva":279648,"/size":94,"/vaddr":6442730592,"@id":"LsaDisableUserArso"}
-{"/rva":274096,"/size":7,"/vaddr":6442725040,"@id":"QueryServiceDynamicInformation"}
-{"/procedure_size":96,"/rva":201104,"/size":96,"/vaddr":6442652048,"@id":"RegOpenKeyA"}
-{"/procedure_size":2460,"/rva":54368,"/size":2460,"/vaddr":6442505312,"@id":"sub_0000D460"}
-{"/procedure_size":371,"/rva":110308,"/size":371,"/vaddr":6442561252,"@id":"sub_0001AEE4"}
-{"/procedure_size":30,"/rva":353416,"/size":30,"/vaddr":6442804360,"@id":"sub_00056488"}
+{"/rva":6132,"/size":0,"/vaddr":6442457076,"@id":"IsCloseEventLogPresent"}
+{"/rva":57742,"/size":0,"/vaddr":6442508686,"@id":"LsaDisableUserArso"}
+{"/rva":68201,"/size":0,"/vaddr":6442519145,"@id":"QueryServiceDynamicInformation"}
+{"/rva":71775,"/size":0,"/vaddr":6442522719,"@id":"RegOpenKeyA"}

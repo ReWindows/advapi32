@@ -1,10 +1,5 @@
-{"/rva":272256,"/size":7,"/vaddr":6442723200,"@id":"CredpConvertCredential"}
-{"/rva":272352,"/size":7,"/vaddr":6442723296,"@id":"CredpDecodeCredential"}
-{"/procedure_size":124,"/rva":266896,"/size":124,"/vaddr":6442717840,"@id":"DecryptFileW"}
-{"/procedure_size":286,"/rva":280416,"/size":286,"/vaddr":6442731360,"@id":"LsaGetAppliedCAPIDs"}
-{"/procedure_size":139,"/rva":287712,"/size":139,"/vaddr":6442738656,"@id":"LsaQueryForestTrustInformation"}
-{"/procedure_size":5580,"/rva":110800,"/size":5580,"/vaddr":6442561744,"@id":"sub_0001B0D0"}
-{"/procedure_size":251,"/rva":184008,"/size":251,"/vaddr":6442634952,"@id":"sub_0002CEC8"}
-{"/procedure_size":200,"/rva":222196,"/size":200,"/vaddr":6442673140,"@id":"sub_000363F4"}
-{"/procedure_size":188,"/rva":393216,"/size":188,"/vaddr":6442844160,"@id":"sub_00060000"}
-{"/procedure_size":182,"/rva":436800,"/size":182,"/vaddr":6442887744,"@id":"sub_0006AA40"}
+{"/rva":8288,"/size":0,"/vaddr":6442459232,"@id":"DecryptFileW"}
+{"/rva":60700,"/size":0,"/vaddr":6442511644,"@id":"LsaQueryForestTrustInformation"}
+{"/rva":12192,"/size":112,"/vaddr":6442463136,"@id":"SaferiCompareTokenLevels_Forwarder"}
+{"/rva":6668,"/size":20,"/vaddr":6442457612,"@id":"__imp_load_BackupEventLogW"}
+{"/rva":21240,"/size":0,"/vaddr":6442472184,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

@@ -1,8 +1,5 @@
-{"/rva":274192,"/size":7,"/vaddr":6442725136,"@id":"RegDeleteTreeA"}
-{"/rva":666818,"/size":0,"/vaddr":6443117762,"@id":"SetTraceCallback"}
-{"/rva":667273,"/size":0,"/vaddr":6443118217,"@id":"SystemFunction006"}
-{"/procedure_size":259,"/rva":181524,"/size":259,"/vaddr":6442632468,"@id":"sub_0002C514"}
-{"/procedure_size":101,"/rva":199444,"/size":101,"/vaddr":6442650388,"@id":"sub_00030B14"}
-{"/procedure_size":119,"/rva":354552,"/size":119,"/vaddr":6442805496,"@id":"sub_000568F8"}
-{"/procedure_size":484,"/rva":412104,"/size":484,"/vaddr":6442863048,"@id":"sub_000649C8"}
-{"/procedure_size":6,"/rva":453248,"/size":6,"/vaddr":6442904192,"@id":"sub_0006EA80"}
+{"/rva":8448,"/size":80,"/vaddr":6442459392,"@id":"FreeEncryptionCertificateHashList_Forwarder"}
+{"/rva":70240,"/size":0,"/vaddr":6442521184,"@id":"RegDeleteTreeA"}
+{"/rva":77696,"/size":0,"/vaddr":6442528640,"@id":"SetTraceCallback"}
+{"/rva":78535,"/size":0,"/vaddr":6442529479,"@id":"SystemFunction006"}
+{"/rva":21224,"/size":0,"/vaddr":6442472168,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

@@ -1,9 +1,1 @@
-{"@id":"AuditLookupCategoryIdFromCategoryGuid","symbol_ids":["AuditLookupCategoryIdFromCategoryGuid"]}
-{"@id":"CommandLineFromMsiDescriptor","symbol_ids":["CommandLineFromMsiDescriptor"]}
-{"@id":"CryptEnumProvidersA","symbol_ids":["CryptEnumProvidersA"]}
-{"@id":"GetOverlappedAccessResults","symbol_ids":["GetOverlappedAccessResults"]}
-{"@id":"LsaLookupPrivilegeValue","symbol_ids":["LsaLookupPrivilegeValue"]}
-{"@id":"ProcessTrace","symbol_ids":["ProcessTrace"]}
-{"@id":"SetServiceBits","symbol_ids":["SetServiceBits"]}
-{"@id":"sub_00030B80","symbol_ids":["sub_00030B80"]}
-{"@id":"sub_000599A0","symbol_ids":["sub_000599A0"]}
+{"@id":"CommandLineFromMsiDescriptor","symbol_ids":["CommandLineFromMsiDescriptor","CommandLineFromMsiDescriptor_Forwarder"]}

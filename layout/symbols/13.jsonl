@@ -1,7 +1,4 @@
-{"/rva":657561,"/size":0,"/vaddr":6443108505,"@id":"I_ScSendPnPMessage"}
-{"/rva":130896,"/size":5,"/vaddr":6442581840,"@id":"LsaQueryInformationPolicy"}
-{"/rva":213968,"/size":7,"/vaddr":6442664912,"@id":"SetEntriesInAclW"}
-{"/procedure_size":482,"/rva":79092,"/size":482,"/vaddr":6442530036,"@id":"sub_000134F4"}
-{"/rva":238564,"/size":71,"/vaddr":6442689508,"@id":"sub_0003A3E4"}
-{"/procedure_size":191,"/rva":360440,"/size":191,"/vaddr":6442811384,"@id":"sub_00057FF8"}
-{"/procedure_size":157,"/rva":392720,"/size":157,"/vaddr":6442843664,"@id":"sub_0005FE10"}
+{"/rva":8368,"/size":80,"/vaddr":6442459312,"@id":"EncryptFileW_Forwarder"}
+{"/rva":60871,"/size":0,"/vaddr":6442511815,"@id":"LsaQueryInformationPolicy"}
+{"/rva":76116,"/size":0,"/vaddr":6442527060,"@id":"SetEntriesInAclW"}
+{"/rva":25776,"/size":0,"/vaddr":6442476720,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}

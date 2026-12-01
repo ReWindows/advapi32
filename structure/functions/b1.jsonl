@@ -1,9 +1,1 @@
-{"@id":"AuditLookupSubCategoryNameW","symbol_ids":["AuditLookupSubCategoryNameW"]}
-{"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA","symbol_ids":["ConvertSecurityDescriptorToStringSecurityDescriptorA"]}
-{"@id":"ConvertSidToStringSidA","symbol_ids":["ConvertSidToStringSidA"]}
-{"@id":"EnumerateTraceGuidsEx","symbol_ids":["EnumerateTraceGuidsEx"]}
-{"@id":"LsaOpenTrustedDomain","symbol_ids":["LsaOpenTrustedDomain"]}
-{"@id":"WmiDevInstToInstanceNameW","symbol_ids":["WmiDevInstToInstanceNameW"]}
-{"@id":"sub_0000DEA0","symbol_ids":["sub_0000DEA0"]}
-{"@id":"sub_000146BC","symbol_ids":["sub_000146BC"]}
-{"@id":"sub_00043580","symbol_ids":["sub_00043580"]}
+{"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA","symbol_ids":["ConvertSecurityDescriptorToStringSecurityDescriptorA","ConvertStringSecurityDescriptorToSecurityDescriptorA"]}

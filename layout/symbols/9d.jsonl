@@ -1,6 +1,5 @@
-{"/procedure_size":31,"/rva":204640,"/size":31,"/vaddr":6442655584,"@id":"IsTextUnicode"}
-{"/rva":157552,"/size":5,"/vaddr":6442608496,"@id":"LsaClose"}
-{"/rva":667043,"/size":0,"/vaddr":6443117987,"@id":"SystemFunction001"}
-{"/procedure_size":348,"/rva":201652,"/size":348,"/vaddr":6442652596,"@id":"sub_000313B4"}
-{"/procedure_size":52,"/rva":259556,"/size":52,"/vaddr":6442710500,"@id":"sub_0003F5E4"}
-{"/procedure_size":114,"/rva":435888,"/size":114,"/vaddr":6442886832,"@id":"sub_0006A6B0"}
+{"/rva":7572,"/size":0,"/vaddr":6442458516,"@id":"IsSaferRecordEventLogEntryPresent"}
+{"/rva":55420,"/size":0,"/vaddr":6442506364,"@id":"IsTextUnicode"}
+{"/rva":57154,"/size":0,"/vaddr":6442508098,"@id":"LsaClose"}
+{"/rva":78305,"/size":0,"/vaddr":6442529249,"@id":"SystemFunction001"}
+{"/rva":25872,"/size":0,"/vaddr":6442476816,"@id":"ext-ms-win-advapi32-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLN"}

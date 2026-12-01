@@ -1,6 +1,4 @@
-{"/rva":211440,"/size":7,"/vaddr":6442662384,"@id":"CryptDecrypt"}
-{"/rva":214656,"/size":7,"/vaddr":6442665600,"@id":"GetSecurityDescriptorSacl"}
-{"/rva":243744,"/size":7,"/vaddr":6442694688,"@id":"IsValidAcl"}
-{"/procedure_size":155,"/rva":287872,"/size":155,"/vaddr":6442738816,"@id":"LsaQueryForestTrustInformation2"}
-{"/procedure_size":333,"/rva":40540,"/size":333,"/vaddr":6442491484,"@id":"sub_00009E5C"}
-{"/procedure_size":224,"/rva":60676,"/size":224,"/vaddr":6442511620,"@id":"sub_0000ED04"}
+{"/rva":45724,"/size":0,"/vaddr":6442496668,"@id":"CryptDecrypt"}
+{"/rva":53060,"/size":0,"/vaddr":6442504004,"@id":"GetSecurityDescriptorSacl"}
+{"/rva":55541,"/size":0,"/vaddr":6442506485,"@id":"IsValidAcl"}
+{"/rva":87664,"/size":0,"/vaddr":6442538608,"@id":"__hmod__ext_ms_win_advapi32_hwprof_l1_1_0_dll"}

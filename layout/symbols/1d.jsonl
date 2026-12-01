@@ -1,3 +1,5 @@
-{"/rva":270640,"/size":7,"/vaddr":6442721584,"@id":"AreAnyAccessesGranted"}
-{"/rva":667405,"/size":0,"/vaddr":6443118349,"@id":"SystemFunction009"}
-{"/procedure_size":31,"/rva":368088,"/size":31,"/vaddr":6442819032,"@id":"sub_00059DD8"}
+{"/rva":36772,"/size":0,"/vaddr":6442487716,"@id":"AreAnyAccessesGranted"}
+{"/rva":78667,"/size":0,"/vaddr":6442529611,"@id":"SystemFunction009"}
+{"/rva":8080,"/size":12,"/vaddr":6442459024,"@id":"__C_specific_handler"}
+{"/rva":7415,"/size":139,"/vaddr":6442458359,"@id":"__imp_load_CommandLineFromMsiDescriptor"}
+{"/rva":7836,"/size":139,"/vaddr":6442458780,"@id":"__imp_load_SaferIdentifyLevel"}

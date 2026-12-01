@@ -1,11 +1,5 @@
-{"/rva":271680,"/size":7,"/vaddr":6442722624,"@id":"CredIsProtectedA"}
-{"/rva":189456,"/size":7,"/vaddr":6442640400,"@id":"RegGetValueW"}
-{"/procedure_size":113,"/rva":400400,"/size":113,"/vaddr":6442851344,"@id":"WmiReceiveNotificationsA"}
-{"/procedure_size":478,"/rva":401552,"/size":478,"/vaddr":6442852496,"@id":"WmiSetSingleItemW"}
-{"/procedure_size":113,"/rva":138400,"/size":113,"/vaddr":6442589344,"@id":"sub_00021CA0"}
-{"/procedure_size":63,"/rva":199216,"/size":63,"/vaddr":6442650160,"@id":"sub_00030A30"}
-{"/procedure_size":357,"/rva":295476,"/size":357,"/vaddr":6442746420,"@id":"sub_00048234"}
-{"/procedure_size":98,"/rva":360336,"/size":98,"/vaddr":6442811280,"@id":"sub_00057F90"}
-{"/procedure_size":189,"/rva":411256,"/size":189,"/vaddr":6442862200,"@id":"sub_00064678"}
-{"/procedure_size":154,"/rva":415000,"/size":154,"/vaddr":6442865944,"@id":"sub_00065518"}
-{"/procedure_size":34,"/rva":453917,"/size":34,"/vaddr":6442904861,"@id":"sub_0006ED1D"}
+{"/rva":44048,"/size":0,"/vaddr":6442494992,"@id":"CredIsProtectedA"}
+{"/rva":64613,"/size":0,"/vaddr":6442515557,"@id":"OpenTraceFromRealTimeLoggerWithAllocationOptions"}
+{"/rva":71196,"/size":0,"/vaddr":6442522140,"@id":"RegGetValueW"}
+{"/rva":11456,"/size":128,"/vaddr":6442462400,"@id":"SaferGetLevelInformation_Forwarder"}
+{"/rva":6923,"/size":0,"/vaddr":6442457867,"@id":"__tailMerge_ext_ms_win_advapi32_idletask_l1_1_0_dll"}

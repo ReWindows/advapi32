@@ -1,6 +1,2 @@
-{"@id":"ReadEventLogA","symbol_ids":["ReadEventLogA"]}
-{"@id":"RegQueryMultipleValuesA","symbol_ids":["RegQueryMultipleValuesA"]}
-{"@id":"SaferiSearchMatchingHashRules","symbol_ids":["SaferiSearchMatchingHashRules"]}
-{"@id":"WaitServiceState","symbol_ids":["WaitServiceState"]}
-{"@id":"sub_00010E10","symbol_ids":["sub_00010E10"]}
-{"@id":"sub_0006BDB4","symbol_ids":["sub_0006BDB4"]}
+{"@id":"ReadEventLogA","symbol_ids":["ReadEventLogA","ReadEventLogA_Forwarder"]}
+{"@id":"SaferiSearchMatchingHashRules","symbol_ids":["SaferiSearchMatchingHashRules","SaferiSearchMatchingHashRules_Forwarder"]}

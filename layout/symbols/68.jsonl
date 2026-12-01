@@ -1,9 +1,7 @@
-{"/rva":271456,"/size":7,"/vaddr":6442722400,"@id":"CredEnumerateA"}
-{"/rva":271744,"/size":7,"/vaddr":6442722688,"@id":"CredMarshalCredentialA"}
-{"/procedure_size":133,"/rva":267808,"/size":133,"/vaddr":6442718752,"@id":"FlushEfsCache"}
-{"/procedure_size":111,"/rva":273504,"/size":111,"/vaddr":6442724448,"@id":"LsaICLookupSidsWithCreds"}
-{"/procedure_size":293,"/rva":178304,"/size":293,"/vaddr":6442629248,"@id":"sub_0002B880"}
-{"/procedure_size":173,"/rva":335132,"/size":173,"/vaddr":6442786076,"@id":"sub_00051D1C"}
-{"/rva":369472,"/size":82,"/vaddr":6442820416,"@id":"sub_0005A340"}
-{"/procedure_size":184,"/rva":444316,"/size":184,"/vaddr":6442895260,"@id":"sub_0006C79C"}
-{"/procedure_size":108,"/rva":445300,"/size":108,"/vaddr":6442896244,"@id":"sub_0006CB74"}
+{"/rva":43351,"/size":0,"/vaddr":6442494295,"@id":"CredEnumerateA"}
+{"/rva":44200,"/size":0,"/vaddr":6442495144,"@id":"CredMarshalCredentialA"}
+{"/rva":6688,"/size":0,"/vaddr":6442457632,"@id":"IsGetCurrentHwProfileAPresent"}
+{"/rva":59103,"/size":0,"/vaddr":6442510047,"@id":"LsaICLookupSidsWithCreds"}
+{"/rva":6650,"/size":18,"/vaddr":6442457594,"@id":"__imp_load_GetNumberOfEventLogRecords"}
+{"/rva":27488,"/size":0,"/vaddr":6442478432,"@id":"ext-ms-win-advapi32-eventlog-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":27544,"/size":0,"/vaddr":6442478488,"@id":"ext-ms-win-advapi32-eventlog-l1-1-2_NULL_THUNK_DATA_DLB"}

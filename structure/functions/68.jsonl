@@ -1,9 +1,2 @@
-{"@id":"CredEnumerateA","symbol_ids":["CredEnumerateA"]}
-{"@id":"CredMarshalCredentialA","symbol_ids":["CredMarshalCredentialA"]}
-{"@id":"FlushEfsCache","symbol_ids":["FlushEfsCache"]}
-{"@id":"LsaICLookupSidsWithCreds","symbol_ids":["LsaICLookupSidsWithCreds"]}
-{"@id":"sub_0002B880","symbol_ids":["sub_0002B880"]}
-{"@id":"sub_00051D1C","symbol_ids":["sub_00051D1C"]}
-{"@id":"sub_0005A340","symbol_ids":["sub_0005A340"]}
-{"@id":"sub_0006C79C","symbol_ids":["sub_0006C79C"]}
-{"@id":"sub_0006CB74","symbol_ids":["sub_0006CB74"]}
+{"@id":"IsGetCurrentHwProfileAPresent","symbol_ids":["IsGetCurrentHwProfileAPresent","IsGetCurrentHwProfileWPresent"]}
+{"@id":"__imp_load_GetNumberOfEventLogRecords","symbol_ids":["__imp_load_GetNumberOfEventLogRecords"]}

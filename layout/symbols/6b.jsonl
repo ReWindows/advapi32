@@ -1,7 +1,5 @@
-{"/rva":319152,"/size":11,"/vaddr":6442770096,"@id":"BuildImpersonateTrusteeA"}
-{"/procedure_size":42,"/rva":92240,"/size":42,"/vaddr":6442543184,"@id":"CloseCodeAuthzLevel"}
-{"/rva":230624,"/size":7,"/vaddr":6442681568,"@id":"DeleteAce"}
-{"/procedure_size":107,"/rva":281168,"/size":107,"/vaddr":6442732112,"@id":"LsaGetSystemAccessAccount"}
-{"/rva":276560,"/size":5,"/vaddr":6442727504,"@id":"ProcessIdleTasksW"}
-{"/rva":445900,"/size":11,"/vaddr":6442896844,"@id":"sub_0006CDCC"}
-{"/procedure_size":34,"/rva":455792,"/size":34,"/vaddr":6442906736,"@id":"sub_0006F470"}
+{"/rva":39172,"/size":0,"/vaddr":6442490116,"@id":"BuildImpersonateTrusteeA"}
+{"/rva":48353,"/size":0,"/vaddr":6442499297,"@id":"DeleteAce"}
+{"/rva":58731,"/size":0,"/vaddr":6442509675,"@id":"LsaGetSystemAccessAccount"}
+{"/rva":4336,"/size":68,"/vaddr":6442455280,"@id":"_DllMainCRTStartup"}
+{"/rva":7818,"/size":18,"/vaddr":6442458762,"@id":"__imp_load_SaferCloseLevel"}

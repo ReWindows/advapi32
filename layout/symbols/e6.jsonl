@@ -1,9 +1,5 @@
-{"/procedure_size":65,"/rva":375088,"/size":65,"/vaddr":6442826032,"@id":"CloseEventLog"}
-{"/procedure_size":136,"/rva":138248,"/size":136,"/vaddr":6442589192,"@id":"sub_00021C08"}
-{"/procedure_size":1408,"/rva":161752,"/size":1408,"/vaddr":6442612696,"@id":"sub_000277D8"}
-{"/procedure_size":185,"/rva":315020,"/size":185,"/vaddr":6442765964,"@id":"sub_0004CE8C"}
-{"/procedure_size":3528,"/rva":370480,"/size":3528,"/vaddr":6442821424,"@id":"sub_0005A730"}
-{"/procedure_size":130,"/rva":393080,"/size":130,"/vaddr":6442844024,"@id":"sub_0005FF78"}
-{"/procedure_size":1072,"/rva":449924,"/size":1072,"/vaddr":6442900868,"@id":"sub_0006DD84"}
-{"/procedure_size":40,"/rva":453361,"/size":40,"/vaddr":6442904305,"@id":"sub_0006EAF1"}
-{"/procedure_size":84,"/rva":454776,"/size":84,"/vaddr":6442905720,"@id":"sub_0006F078"}
+{"/rva":9808,"/size":0,"/vaddr":6442460752,"@id":"CloseEventLog"}
+{"/rva":9808,"/size":80,"/vaddr":6442460752,"@id":"CloseEventLog_Forwarder"}
+{"/rva":5176,"/size":84,"/vaddr":6442456120,"@id":"IsRemoveUsersFromEncryptedFilePresent"}
+{"/rva":8800,"/size":96,"/vaddr":6442459744,"@id":"ReadEncryptedFileRaw_Forwarder"}
+{"/rva":25744,"/size":0,"/vaddr":6442476688,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_shutdown_l1_1_0_dll"}

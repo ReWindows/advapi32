@@ -1,10 +1,5 @@
-{"/procedure_size":232,"/rva":283504,"/size":232,"/vaddr":6442734448,"@id":"LsaQueryInfoTrustedDomain"}
-{"/rva":229056,"/size":3,"/vaddr":6442680000,"@id":"RegDisableReflectionKey"}
-{"/rva":237392,"/size":7,"/vaddr":6442688336,"@id":"RegFlushKey"}
-{"/procedure_size":289,"/rva":93156,"/size":289,"/vaddr":6442544100,"@id":"sub_00016BE4"}
-{"/procedure_size":220,"/rva":105960,"/size":220,"/vaddr":6442556904,"@id":"sub_00019DE8"}
-{"/procedure_size":54,"/rva":297984,"/size":54,"/vaddr":6442748928,"@id":"sub_00048C00"}
-{"/procedure_size":233,"/rva":391508,"/size":233,"/vaddr":6442842452,"@id":"sub_0005F954"}
-{"/procedure_size":145,"/rva":392200,"/size":145,"/vaddr":6442843144,"@id":"sub_0005FC08"}
-{"/procedure_size":89,"/rva":445204,"/size":89,"/vaddr":6442896148,"@id":"sub_0006CB14"}
-{"/procedure_size":39,"/rva":456550,"/size":39,"/vaddr":6442907494,"@id":"sub_0006F766"}
+{"/rva":10960,"/size":96,"/vaddr":6442461904,"@id":"CommandLineFromMsiDescriptor_Forwarder"}
+{"/rva":60788,"/size":0,"/vaddr":6442511732,"@id":"LsaQueryInfoTrustedDomain"}
+{"/rva":10176,"/size":96,"/vaddr":6442461120,"@id":"OpenBackupEventLogW_Forwarder"}
+{"/rva":71013,"/size":0,"/vaddr":6442521957,"@id":"RegFlushKey"}
+{"/rva":23948,"/size":0,"/vaddr":6442474892,"@id":"__DefaultResolveDelayLoadedAPIFlags"}

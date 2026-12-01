@@ -1,5 +1,4 @@
-{"/rva":230064,"/size":7,"/vaddr":6442681008,"@id":"GetServiceDisplayNameW"}
-{"/procedure_size":94,"/rva":286272,"/size":94,"/vaddr":6442737216,"@id":"LsaValidateProcUniqueLuid"}
-{"/procedure_size":312,"/rva":278188,"/size":312,"/vaddr":6442729132,"@id":"sub_00043EAC"}
-{"/procedure_size":305,"/rva":418724,"/size":305,"/vaddr":6442869668,"@id":"sub_000663A4"}
-{"/procedure_size":96,"/rva":452532,"/size":96,"/vaddr":6442903476,"@id":"sub_0006E7B4"}
+{"/rva":53291,"/size":0,"/vaddr":6442504235,"@id":"GetServiceDisplayNameW"}
+{"/rva":62630,"/size":0,"/vaddr":6442513574,"@id":"LsaValidateProcUniqueLuid"}
+{"/rva":94616,"/size":0,"/vaddr":6442545560,"@id":"__imp_SaferiIsExecutableFileType"}
+{"/rva":26048,"/size":0,"/vaddr":6442476992,"@id":"ext-ms-win-advapi32-eventlog-l1-1-2_NULL_THUNK_DATA_DLN"}

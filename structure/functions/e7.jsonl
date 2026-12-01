@@ -1,13 +1,1 @@
-{"@id":"ClearEventLogA","symbol_ids":["ClearEventLogA"]}
-{"@id":"ConvertSecurityDescriptorToAccessNamedW","symbol_ids":["ConvertSecurityDescriptorToAccessNamedW","ConvertSecurityDescriptorToAccessW"]}
-{"@id":"CryptHashData","symbol_ids":["CryptHashData"]}
-{"@id":"GetLocalManagedApplicationData","symbol_ids":["GetLocalManagedApplicationData"]}
-{"@id":"NotifyServiceStatusChangeA","symbol_ids":["NotifyServiceStatusChangeA"]}
-{"@id":"OpenTraceA","symbol_ids":["OpenTraceA"]}
-{"@id":"RegGetKeySecurity","symbol_ids":["RegGetKeySecurity"]}
-{"@id":"sub_0004C848","symbol_ids":["sub_0004C848"]}
-{"@id":"sub_00066FB8","symbol_ids":["sub_00066FB8"]}
-{"@id":"sub_0006794C","symbol_ids":["sub_0006794C"]}
-{"@id":"sub_00069904","symbol_ids":["sub_00069904"]}
-{"@id":"sub_0006A870","symbol_ids":["sub_0006A870"]}
-{"@id":"sub_0006F6AD","symbol_ids":["sub_0006F6AD"]}
+{"@id":"ClearEventLogA","symbol_ids":["ClearEventLogA","ClearEventLogA_Forwarder"]}

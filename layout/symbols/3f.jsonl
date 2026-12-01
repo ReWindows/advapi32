@@ -1,11 +1,4 @@
-{"/procedure_size":73,"/rva":164112,"/size":73,"/vaddr":6442615056,"@id":"EnumServicesStatusW"}
-{"/procedure_size":106,"/rva":268704,"/size":106,"/vaddr":6442719648,"@id":"QueryUsersOnEncryptedFile"}
-{"/procedure_size":116,"/rva":376704,"/size":116,"/vaddr":6442827648,"@id":"RegisterEventSourceA"}
-{"/procedure_size":1806,"/rva":51408,"/size":1806,"/vaddr":6442502352,"@id":"sub_0000C8D0"}
-{"/procedure_size":1448,"/rva":76368,"/size":1448,"/vaddr":6442527312,"@id":"sub_00012A50"}
-{"/procedure_size":151,"/rva":85272,"/size":151,"/vaddr":6442536216,"@id":"sub_00014D18"}
-{"/procedure_size":902,"/rva":85432,"/size":902,"/vaddr":6442536376,"@id":"sub_00014DB8"}
-{"/procedure_size":341,"/rva":103456,"/size":341,"/vaddr":6442554400,"@id":"sub_00019420"}
-{"/procedure_size":327,"/rva":336096,"/size":327,"/vaddr":6442787040,"@id":"sub_000520E0"}
-{"/procedure_size":124,"/rva":346316,"/size":124,"/vaddr":6442797260,"@id":"sub_000548CC"}
-{"/procedure_size":26,"/rva":455826,"/size":26,"/vaddr":6442906770,"@id":"sub_0006F492"}
+{"/rva":49461,"/size":0,"/vaddr":6442500405,"@id":"EnumServicesStatusW"}
+{"/rva":8720,"/size":0,"/vaddr":6442459664,"@id":"QueryUsersOnEncryptedFile"}
+{"/rva":73970,"/size":0,"/vaddr":6442524914,"@id":"RegisterEventSourceA"}
+{"/rva":26016,"/size":0,"/vaddr":6442476960,"@id":"ext-ms-win-advapi32-eventlog-l1-1-1_NULL_THUNK_DATA_DLN"}

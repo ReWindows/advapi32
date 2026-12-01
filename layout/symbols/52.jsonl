@@ -1,6 +1,3 @@
-{"/procedure_size":57,"/rva":321744,"/size":57,"/vaddr":6442772688,"@id":"ConvertSecurityDescriptorToAccessA"}
-{"/procedure_size":75,"/rva":249488,"/size":75,"/vaddr":6442700432,"@id":"FileEncryptionStatusW"}
-{"/procedure_size":67,"/rva":204400,"/size":67,"/vaddr":6442655344,"@id":"RegEnumKeyA"}
-{"/procedure_size":4228,"/rva":45408,"/size":4228,"/vaddr":6442496352,"@id":"sub_0000B160"}
-{"/procedure_size":107,"/rva":333928,"/size":107,"/vaddr":6442784872,"@id":"sub_00051868"}
-{"/procedure_size":260,"/rva":392452,"/size":260,"/vaddr":6442843396,"@id":"sub_0005FD04"}
+{"/rva":5176,"/size":0,"/vaddr":6442456120,"@id":"IsAddUsersToEncryptedFilePresent"}
+{"/rva":70661,"/size":0,"/vaddr":6442521605,"@id":"RegEnumKeyA"}
+{"/rva":80820,"/size":0,"/vaddr":6442531764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}

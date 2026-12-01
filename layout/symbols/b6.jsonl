@@ -1,10 +1,5 @@
-{"/procedure_size":235,"/rva":279392,"/size":235,"/vaddr":6442730336,"@id":"LsaCreateTrustedDomain"}
-{"/procedure_size":165,"/rva":158768,"/size":165,"/vaddr":6442609712,"@id":"LsaLookupPrivilegeName"}
-{"/procedure_size":106,"/rva":268592,"/size":106,"/vaddr":6442719536,"@id":"QueryRecoveryAgentsOnEncryptedFile"}
-{"/rva":274224,"/size":7,"/vaddr":6442725168,"@id":"RegDisablePredefinedCacheEx"}
-{"/rva":667969,"/size":0,"/vaddr":6443118913,"@id":"SystemFunction023"}
-{"/procedure_size":158,"/rva":4384,"/size":158,"/vaddr":6442455328,"@id":"sub_00001120"}
-{"/procedure_size":613,"/rva":169664,"/size":613,"/vaddr":6442620608,"@id":"sub_000296C0"}
-{"/procedure_size":23,"/rva":227224,"/size":23,"/vaddr":6442678168,"@id":"sub_00037798"}
-{"/procedure_size":807,"/rva":242164,"/size":807,"/vaddr":6442693108,"@id":"sub_0003B1F4"}
-{"/procedure_size":229,"/rva":412956,"/size":229,"/vaddr":6442863900,"@id":"sub_00064D1C"}
+{"/rva":57454,"/size":0,"/vaddr":6442508398,"@id":"LsaCreateTrustedDomain"}
+{"/rva":59640,"/size":0,"/vaddr":6442510584,"@id":"LsaLookupPrivilegeName"}
+{"/rva":8624,"/size":0,"/vaddr":6442459568,"@id":"QueryRecoveryAgentsOnEncryptedFile"}
+{"/rva":70589,"/size":0,"/vaddr":6442521533,"@id":"RegDisablePredefinedCacheEx"}
+{"/rva":79195,"/size":0,"/vaddr":6442530139,"@id":"SystemFunction023"}

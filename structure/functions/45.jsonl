@@ -1,10 +1,1 @@
-{"@id":"CheckTokenMembership","symbol_ids":["CheckTokenMembership"]}
-{"@id":"CloseEncryptedFileRaw","symbol_ids":["CloseEncryptedFileRaw"]}
-{"@id":"sub_0000C1EC","symbol_ids":["sub_0000C1EC"]}
-{"@id":"sub_000386F0","symbol_ids":["sub_000386F0"]}
-{"@id":"sub_0003D2BC","symbol_ids":["sub_0003D2BC"]}
-{"@id":"sub_0003FA18","symbol_ids":["sub_0003FA18"]}
-{"@id":"sub_00040EEC","symbol_ids":["sub_00040EEC"]}
-{"@id":"sub_00057EF0","symbol_ids":["sub_00057EF0"]}
-{"@id":"sub_00058EA0","symbol_ids":["sub_00058EA0"]}
-{"@id":"sub_0006EAC0","symbol_ids":["sub_0006EAC0"]}
+{"@id":"CloseEncryptedFileRaw","symbol_ids":["CloseEncryptedFileRaw","CloseEncryptedFileRaw_Forwarder"]}

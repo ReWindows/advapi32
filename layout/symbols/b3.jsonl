@@ -1,7 +1,7 @@
-{"/procedure_size":65,"/rva":375168,"/size":65,"/vaddr":6442826112,"@id":"DeregisterEventSource"}
-{"/rva":273232,"/size":5,"/vaddr":6442724176,"@id":"LsaCreateSecret"}
-{"/procedure_size":223,"/rva":284416,"/size":223,"/vaddr":6442735360,"@id":"LsaSetCAPs"}
-{"/rva":230752,"/size":7,"/vaddr":6442681696,"@id":"OpenTraceW"}
-{"/rva":180480,"/size":7,"/vaddr":6442631424,"@id":"RegOpenKeyExA"}
-{"/procedure_size":391,"/rva":315212,"/size":391,"/vaddr":6442766156,"@id":"sub_0004CF4C"}
-{"/procedure_size":34,"/rva":455106,"/size":34,"/vaddr":6442906050,"@id":"sub_0006F1C2"}
+{"/rva":22112,"/size":0,"/vaddr":6442473056,"@id":"??_C@_1FC@JMOKECAI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
+{"/rva":48482,"/size":0,"/vaddr":6442499426,"@id":"DeregisterEventSource"}
+{"/rva":57378,"/size":0,"/vaddr":6442508322,"@id":"LsaCreateSecret"}
+{"/rva":64709,"/size":0,"/vaddr":6442515653,"@id":"OpenTraceW"}
+{"/rva":71833,"/size":0,"/vaddr":6442522777,"@id":"RegOpenKeyExA"}
+{"/rva":21264,"/size":0,"/vaddr":6442472208,"@id":"__imp_GetProcessHeap"}
+{"/rva":21296,"/size":0,"/vaddr":6442472240,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

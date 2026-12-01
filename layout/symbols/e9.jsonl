@@ -1,7 +1,5 @@
-{"/procedure_size":198,"/rva":366464,"/size":198,"/vaddr":6442817408,"@id":"ConvertStringSDToSDDomainW"}
-{"/procedure_size":102,"/rva":110688,"/size":102,"/vaddr":6442561632,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/rva":272384,"/size":7,"/vaddr":6442723328,"@id":"CredpEncodeCredential"}
-{"/rva":226848,"/size":7,"/vaddr":6442677792,"@id":"OpenSCManagerA"}
-{"/procedure_size":650,"/rva":180512,"/size":650,"/vaddr":6442631456,"@id":"SetEntriesInAclA"}
-{"/procedure_size":940,"/rva":41300,"/size":940,"/vaddr":6442492244,"@id":"sub_0000A154"}
-{"/procedure_size":518,"/rva":304568,"/size":518,"/vaddr":6442755512,"@id":"sub_0004A5B8"}
+{"/rva":41615,"/size":0,"/vaddr":6442492559,"@id":"ConvertStringSDToSDDomainW"}
+{"/rva":41890,"/size":0,"/vaddr":6442492834,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/rva":63869,"/size":0,"/vaddr":6442514813,"@id":"OpenSCManagerA"}
+{"/rva":76041,"/size":0,"/vaddr":6442526985,"@id":"SetEntriesInAclA"}
+{"/rva":5817,"/size":18,"/vaddr":6442456761,"@id":"__imp_load_BackupEventLogA"}

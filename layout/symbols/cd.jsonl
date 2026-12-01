@@ -1,7 +1,4 @@
-{"/procedure_size":693,"/rva":363392,"/size":693,"/vaddr":6442814336,"@id":"AddConditionalAce"}
-{"/procedure_size":461,"/rva":198192,"/size":461,"/vaddr":6442649136,"@id":"EnumerateTraceGuids"}
-{"/procedure_size":213,"/rva":361104,"/size":213,"/vaddr":6442812048,"@id":"LogonSecondaryUserIntoSessionW"}
-{"/procedure_size":86,"/rva":29052,"/size":86,"/vaddr":6442479996,"@id":"sub_0000717C"}
-{"/procedure_size":132,"/rva":183868,"/size":132,"/vaddr":6442634812,"@id":"sub_0002CE3C"}
-{"/procedure_size":785,"/rva":315720,"/size":785,"/vaddr":6442766664,"@id":"sub_0004D148"}
-{"/procedure_size":77,"/rva":453040,"/size":77,"/vaddr":6442903984,"@id":"sub_0006E9B0"}
+{"/rva":49534,"/size":0,"/vaddr":6442500478,"@id":"EnumerateTraceGuids"}
+{"/rva":21304,"/size":0,"/vaddr":6442472248,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":7746,"/size":18,"/vaddr":6442458690,"@id":"__imp_load_SaferCreateLevel"}
+{"/rva":27376,"/size":0,"/vaddr":6442478320,"@id":"ext-ms-win-advapi32-encryptedfile-l1-1-1_NULL_THUNK_DATA_DLB"}

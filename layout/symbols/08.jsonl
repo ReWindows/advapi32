@@ -1,10 +1,4 @@
-{"/rva":201216,"/size":7,"/vaddr":6442652160,"@id":"CryptDestroyHash"}
-{"/procedure_size":382,"/rva":157152,"/size":382,"/vaddr":6442608096,"@id":"LookupPrivilegeNameW"}
-{"/rva":197712,"/size":7,"/vaddr":6442648656,"@id":"RevertToSelf"}
-{"/rva":667493,"/size":0,"/vaddr":6443118437,"@id":"SystemFunction011"}
-{"/procedure_size":357,"/rva":89932,"/size":357,"/vaddr":6442540876,"@id":"sub_00015F4C"}
-{"/procedure_size":1873,"/rva":218668,"/size":1873,"/vaddr":6442669612,"@id":"sub_0003562C"}
-{"/procedure_size":90,"/rva":370304,"/size":90,"/vaddr":6442821248,"@id":"sub_0005A680"}
-{"/procedure_size":425,"/rva":380376,"/size":425,"/vaddr":6442831320,"@id":"sub_0005CDD8"}
-{"/procedure_size":119,"/rva":393576,"/size":119,"/vaddr":6442844520,"@id":"sub_00060168"}
-{"/procedure_size":34,"/rva":455204,"/size":34,"/vaddr":6442906148,"@id":"sub_0006F224"}
+{"/rva":45858,"/size":0,"/vaddr":6442496802,"@id":"CryptDestroyHash"}
+{"/rva":56760,"/size":0,"/vaddr":6442507704,"@id":"LookupPrivilegeNameW"}
+{"/rva":75535,"/size":0,"/vaddr":6442526479,"@id":"RevertToSelf"}
+{"/rva":78755,"/size":0,"/vaddr":6442529699,"@id":"SystemFunction011"}

@@ -1,7 +1,5 @@
-{"/procedure_size":430,"/rva":346848,"/size":430,"/vaddr":6442797792,"@id":"AccessCheckAndAuditAlarmA"}
-{"/procedure_size":63,"/rva":237056,"/size":63,"/vaddr":6442688000,"@id":"LogonUserW"}
-{"/procedure_size":99,"/rva":178112,"/size":99,"/vaddr":6442629056,"@id":"RegOpenKeyW"}
-{"/procedure_size":701,"/rva":290120,"/size":701,"/vaddr":6442741064,"@id":"sub_00046D48"}
-{"/procedure_size":311,"/rva":300548,"/size":311,"/vaddr":6442751492,"@id":"sub_00049604"}
-{"/procedure_size":468,"/rva":312576,"/size":468,"/vaddr":6442763520,"@id":"sub_0004C500"}
-{"/procedure_size":118,"/rva":445776,"/size":118,"/vaddr":6442896720,"@id":"sub_0006CD50"}
+{"/rva":7088,"/size":0,"/vaddr":6442458032,"@id":"IsProcessIdleTasksPresent"}
+{"/rva":56114,"/size":0,"/vaddr":6442507058,"@id":"LogonUserW"}
+{"/rva":72103,"/size":0,"/vaddr":6442523047,"@id":"RegOpenKeyW"}
+{"/rva":7270,"/size":0,"/vaddr":6442458214,"@id":"__tailMerge_ext_ms_win_advapi32_msi_l1_1_0_dll"}
+{"/rva":21336,"/size":0,"/vaddr":6442472280,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

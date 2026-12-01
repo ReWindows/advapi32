@@ -1,7 +1,5 @@
-{"/procedure_size":409,"/rva":316560,"/size":409,"/vaddr":6442767504,"@id":"BuildSecurityDescriptorA"}
-{"/rva":656827,"/size":0,"/vaddr":6443107771,"@id":"GetTraceEnableFlags"}
-{"/rva":200832,"/size":7,"/vaddr":6442651776,"@id":"ImpersonateLoggedOnUser"}
-{"/rva":204688,"/size":7,"/vaddr":6442655632,"@id":"SetSecurityInfo"}
-{"/procedure_size":100,"/rva":164840,"/size":100,"/vaddr":6442615784,"@id":"sub_000283E8"}
-{"/procedure_size":326,"/rva":443420,"/size":326,"/vaddr":6442894364,"@id":"sub_0006C41C"}
-{"/procedure_size":34,"/rva":453575,"/size":34,"/vaddr":6442904519,"@id":"sub_0006EBC7"}
+{"/rva":39342,"/size":0,"/vaddr":6442490286,"@id":"BuildSecurityDescriptorA"}
+{"/rva":53952,"/size":0,"/vaddr":6442504896,"@id":"GetTraceEnableFlags"}
+{"/rva":54491,"/size":0,"/vaddr":6442505435,"@id":"ImpersonateLoggedOnUser"}
+{"/rva":77335,"/size":0,"/vaddr":6442528279,"@id":"SetSecurityInfo"}
+{"/rva":94584,"/size":0,"/vaddr":6442545528,"@id":"__imp_SaferCreateLevel"}

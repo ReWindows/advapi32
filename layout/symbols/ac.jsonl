@@ -1,7 +1,5 @@
-{"/rva":271712,"/size":7,"/vaddr":6442722656,"@id":"CredIsProtectedW"}
-{"/rva":217504,"/size":7,"/vaddr":6442668448,"@id":"DestroyPrivateObjectSecurity"}
-{"/procedure_size":107,"/rva":280720,"/size":107,"/vaddr":6442731664,"@id":"LsaGetQuotasForAccount"}
-{"/rva":214688,"/size":7,"/vaddr":6442665632,"@id":"RegDeleteTreeW"}
-{"/rva":5464,"/size":41,"/vaddr":6442456408,"@id":"sub_00001558"}
-{"/procedure_size":140,"/rva":137760,"/size":140,"/vaddr":6442588704,"@id":"sub_00021A20"}
-{"/procedure_size":356,"/rva":405836,"/size":356,"/vaddr":6442856780,"@id":"sub_0006314C"}
+{"/rva":21872,"/size":0,"/vaddr":6442472816,"@id":"??_C@_1FC@ELOPCLLK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
+{"/rva":44121,"/size":0,"/vaddr":6442495065,"@id":"CredIsProtectedW"}
+{"/rva":48567,"/size":0,"/vaddr":6442499511,"@id":"DestroyPrivateObjectSecurity"}
+{"/rva":70302,"/size":0,"/vaddr":6442521246,"@id":"RegDeleteTreeW"}
+{"/rva":12768,"/size":48,"/vaddr":6442463712,"@id":"_guard_dispatch_icall"}

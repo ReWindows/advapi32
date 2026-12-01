@@ -1,7 +1,2 @@
-{"@id":"BuildImpersonateTrusteeA","symbol_ids":["BuildImpersonateTrusteeA","BuildImpersonateTrusteeW"]}
-{"@id":"CloseCodeAuthzLevel","symbol_ids":["CloseCodeAuthzLevel","SaferCloseLevel"]}
-{"@id":"DeleteAce","symbol_ids":["DeleteAce"]}
-{"@id":"LsaGetSystemAccessAccount","symbol_ids":["LsaGetSystemAccessAccount"]}
-{"@id":"ProcessIdleTasksW","symbol_ids":["ProcessIdleTasksW"]}
-{"@id":"sub_0006CDCC","symbol_ids":["sub_0006CDCC"]}
-{"@id":"sub_0006F470","symbol_ids":["sub_0006F470"]}
+{"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
+{"@id":"__imp_load_SaferCloseLevel","symbol_ids":["__imp_load_SaferCloseLevel"]}

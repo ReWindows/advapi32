@@ -1,10 +1,7 @@
-{"/rva":259136,"/size":7,"/vaddr":6442710080,"@id":"AuditSetGlobalSaclW"}
-{"/procedure_size":49,"/rva":338592,"/size":49,"/vaddr":6442789536,"@id":"BaseRegLoadKey"}
-{"/rva":204512,"/size":7,"/vaddr":6442655456,"@id":"GetSecurityDescriptorDacl"}
-{"/procedure_size":320,"/rva":336896,"/size":320,"/vaddr":6442787840,"@id":"InitiateShutdownA"}
-{"/procedure_size":114,"/rva":284288,"/size":114,"/vaddr":6442735232,"@id":"LsaRemovePrivilegesFromAccount"}
-{"/rva":231600,"/size":7,"/vaddr":6442682544,"@id":"StartTraceW"}
-{"/procedure_size":601,"/rva":6928,"/size":601,"/vaddr":6442457872,"@id":"sub_00001B10"}
-{"/procedure_size":234,"/rva":91624,"/size":234,"/vaddr":6442542568,"@id":"sub_000165E8"}
-{"/procedure_size":37,"/rva":353300,"/size":37,"/vaddr":6442804244,"@id":"sub_00056414"}
-{"/procedure_size":76,"/rva":416716,"/size":76,"/vaddr":6442867660,"@id":"sub_00065BCC"}
+{"/rva":22384,"/size":0,"/vaddr":6442473328,"@id":"??_C@_1EI@LBEOPKNK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
+{"/rva":37739,"/size":0,"/vaddr":6442488683,"@id":"AuditSetGlobalSaclW"}
+{"/rva":38484,"/size":0,"/vaddr":6442489428,"@id":"BaseRegLoadKey"}
+{"/rva":52622,"/size":0,"/vaddr":6442503566,"@id":"GetSecurityDescriptorDacl"}
+{"/rva":54926,"/size":0,"/vaddr":6442505870,"@id":"InitiateShutdownA"}
+{"/rva":61542,"/size":0,"/vaddr":6442512486,"@id":"LsaRemovePrivilegesFromAccount"}
+{"/rva":78121,"/size":0,"/vaddr":6442529065,"@id":"StartTraceW"}

@@ -1,14 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":338800,"/size":49,"@id":"BaseRegRestoreKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271840,"/size":7,"@id":"CredProfileLoaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272000,"/size":7,"@id":"CredReadDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204608,"/size":7,"@id":"GetSidSubAuthorityCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183616,"/size":7,"@id":"GetTokenInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282416,"/size":236,"@id":"LsaOpenPolicySce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200528,"/size":225,"@id":"OperationStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263328,"/size":6,"@id":"QueryLocalUserServiceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40420,"/size":114,"@id":"sub_00009DE4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42832,"/size":95,"@id":"sub_0000A750"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75888,"/size":461,"@id":"sub_00012870"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247252,"/size":2147,"@id":"sub_0003C5D4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412596,"/size":352,"@id":"sub_00064BB4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441488,"/size":283,"@id":"sub_0006BC90"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":232,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12966,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}

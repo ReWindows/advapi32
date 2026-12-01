@@ -1,8 +1,3 @@
-{"/procedure_size":171,"/rva":181168,"/size":171,"/vaddr":6442632112,"@id":"GetNamedSecurityInfoA"}
-{"/procedure_size":407,"/rva":386224,"/size":407,"/vaddr":6442837168,"@id":"PerfRegEnumValue"}
-{"/procedure_size":616,"/rva":330656,"/size":616,"/vaddr":6442781600,"@id":"TrusteeAccessToObjectA"}
-{"/procedure_size":559,"/rva":215228,"/size":559,"/vaddr":6442666172,"@id":"sub_000348BC"}
-{"/rva":249572,"/size":31,"/vaddr":6442700516,"@id":"sub_0003CEE4"}
-{"/procedure_size":66,"/rva":260172,"/size":66,"/vaddr":6442711116,"@id":"sub_0003F84C"}
-{"/procedure_size":289,"/rva":411808,"/size":289,"/vaddr":6442862752,"@id":"sub_000648A0"}
-{"/procedure_size":34,"/rva":453609,"/size":34,"/vaddr":6442904553,"@id":"sub_0006EBE9"}
+{"/rva":52230,"/size":0,"/vaddr":6442503174,"@id":"GetNamedSecurityInfoA"}
+{"/rva":66227,"/size":0,"/vaddr":6442517171,"@id":"PerfRegEnumValue"}
+{"/rva":6911,"/size":139,"/vaddr":6442457855,"@id":"__imp_load_GetCurrentHwProfileW"}

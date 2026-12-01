@@ -1,8 +1,1 @@
-{"/rva":657747,"/size":0,"/vaddr":6443108691,"@id":"I_ScValidatePnPService"}
-{"/procedure_size":188,"/rva":279872,"/size":188,"/vaddr":6442730816,"@id":"LsaEnumerateAccounts"}
-{"/rva":263360,"/size":6,"/vaddr":6442714304,"@id":"QueryUserServiceNameForContext"}
-{"/procedure_size":47,"/rva":138764,"/size":47,"/vaddr":6442589708,"@id":"sub_00021E0C"}
-{"/procedure_size":79,"/rva":189072,"/size":79,"/vaddr":6442640016,"@id":"sub_0002E290"}
-{"/procedure_size":156,"/rva":197544,"/size":156,"/vaddr":6442648488,"@id":"sub_000303A8"}
-{"/procedure_size":28,"/rva":350544,"/size":28,"/vaddr":6442801488,"@id":"sub_00055950"}
-{"/procedure_size":168,"/rva":411452,"/size":168,"/vaddr":6442862396,"@id":"sub_0006473C"}
+{"/rva":57969,"/size":0,"/vaddr":6442508913,"@id":"LsaEnumerateAccounts"}

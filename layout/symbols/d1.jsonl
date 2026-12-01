@@ -1,6 +1,5 @@
-{"/rva":216400,"/size":21,"/vaddr":6442667344,"@id":"BuildTrusteeWithNameA"}
-{"/procedure_size":799,"/rva":195072,"/size":799,"/vaddr":6442646016,"@id":"GetCurrentHwProfileW"}
-{"/procedure_size":395,"/rva":16608,"/size":395,"/vaddr":6442467552,"@id":"PerfQueryCounterSetRegistrationInfo"}
-{"/procedure_size":224,"/rva":239600,"/size":224,"/vaddr":6442690544,"@id":"sub_0003A7F0"}
-{"/procedure_size":78,"/rva":265828,"/size":78,"/vaddr":6442716772,"@id":"sub_00040E64"}
-{"/procedure_size":52,"/rva":346508,"/size":52,"/vaddr":6442797452,"@id":"sub_0005498C"}
+{"/rva":39509,"/size":0,"/vaddr":6442490453,"@id":"BuildTrusteeWithNameA"}
+{"/rva":10592,"/size":0,"/vaddr":6442461536,"@id":"GetCurrentHwProfileW"}
+{"/rva":65938,"/size":0,"/vaddr":6442516882,"@id":"PerfQueryCounterSetRegistrationInfo"}
+{"/rva":8624,"/size":96,"/vaddr":6442459568,"@id":"QueryRecoveryAgentsOnEncryptedFile_Forwarder"}
+{"/rva":94232,"/size":0,"/vaddr":6442545176,"@id":"__imp_OpenEncryptedFileRawW"}

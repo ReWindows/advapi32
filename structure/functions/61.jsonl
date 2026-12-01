@@ -1,6 +1,1 @@
-{"@id":"AdjustTokenGroups","symbol_ids":["AdjustTokenGroups"]}
-{"@id":"CredReadW","symbol_ids":["CredReadW"]}
-{"@id":"GetExplicitEntriesFromAclA","symbol_ids":["GetExplicitEntriesFromAclA","GetExplicitEntriesFromAclW"]}
-{"@id":"NotifyChangeEventLog","symbol_ids":["NotifyChangeEventLog"]}
-{"@id":"sub_00048C78","symbol_ids":["sub_00048C78"]}
-{"@id":"sub_0005FA44","symbol_ids":["sub_0005FA44"]}
+{"@id":"NotifyChangeEventLog","symbol_ids":["NotifyChangeEventLog","NotifyChangeEventLog_Forwarder"]}

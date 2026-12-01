@@ -1,10 +1,5 @@
-{"/procedure_size":101,"/rva":277104,"/size":101,"/vaddr":6442728048,"@id":"AuditLookupCategoryIdFromCategoryGuid"}
-{"/procedure_size":922,"/rva":209520,"/size":922,"/vaddr":6442660464,"@id":"CommandLineFromMsiDescriptor"}
-{"/rva":278752,"/size":28,"/vaddr":6442729696,"@id":"CredRenameW"}
-{"/rva":249616,"/size":7,"/vaddr":6442700560,"@id":"CryptEnumProvidersA"}
-{"/procedure_size":313,"/rva":324560,"/size":313,"/vaddr":6442775504,"@id":"GetOverlappedAccessResults"}
-{"/procedure_size":137,"/rva":158624,"/size":137,"/vaddr":6442609568,"@id":"LsaLookupPrivilegeValue"}
-{"/rva":215968,"/size":7,"/vaddr":6442666912,"@id":"ProcessTrace"}
-{"/procedure_size":60,"/rva":346640,"/size":60,"/vaddr":6442797584,"@id":"SetServiceBits"}
-{"/procedure_size":37,"/rva":199552,"/size":37,"/vaddr":6442650496,"@id":"sub_00030B80"}
-{"/procedure_size":588,"/rva":367008,"/size":588,"/vaddr":6442817952,"@id":"sub_000599A0"}
+{"/rva":10960,"/size":0,"/vaddr":6442461904,"@id":"CommandLineFromMsiDescriptor"}
+{"/rva":46382,"/size":0,"/vaddr":6442497326,"@id":"CryptEnumProvidersA"}
+{"/rva":59718,"/size":0,"/vaddr":6442510662,"@id":"LsaLookupPrivilegeValue"}
+{"/rva":67238,"/size":0,"/vaddr":6442518182,"@id":"ProcessTrace"}
+{"/rva":94424,"/size":0,"/vaddr":6442545368,"@id":"__imp_ClearEventLogW"}

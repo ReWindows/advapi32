@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":271456,"/size":7,"@id":"CredEnumerateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271744,"/size":7,"@id":"CredMarshalCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267808,"/size":133,"@id":"FlushEfsCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273504,"/size":111,"@id":"LsaICLookupSidsWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178304,"/size":293,"@id":"sub_0002B880"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335132,"/size":173,"@id":"sub_00051D1C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369472,"/size":82,"@id":"sub_0005A340"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444316,"/size":184,"@id":"sub_0006C79C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445300,"/size":108,"@id":"sub_0006CB74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6688,"/size":205,"@id":"IsGetCurrentHwProfileAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6650,"/size":18,"@id":"__imp_load_GetNumberOfEventLogRecords"}

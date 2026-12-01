@@ -1,7 +1,4 @@
-{"/procedure_size":116,"/rva":336768,"/size":116,"/vaddr":6442787712,"@id":"AbortSystemShutdownW"}
-{"/rva":218016,"/size":7,"/vaddr":6442668960,"@id":"IsValidSecurityDescriptor"}
-{"/rva":214928,"/size":11,"/vaddr":6442665872,"@id":"RegConnectRegistryW"}
-{"/procedure_size":1268,"/rva":35888,"/size":1268,"/vaddr":6442486832,"@id":"sub_00008C30"}
-{"/rva":197140,"/size":22,"/vaddr":6442648084,"@id":"sub_00030214"}
-{"/procedure_size":119,"/rva":265635,"/size":119,"/vaddr":6442716579,"@id":"sub_00040DA3"}
-{"/procedure_size":174,"/rva":383584,"/size":174,"/vaddr":6442834528,"@id":"sub_0005DA60"}
+{"/rva":34863,"/size":0,"/vaddr":6442485807,"@id":"AbortSystemShutdownW"}
+{"/rva":55718,"/size":0,"/vaddr":6442506662,"@id":"IsValidSecurityDescriptor"}
+{"/rva":69101,"/size":0,"/vaddr":6442520045,"@id":"RegConnectRegistryW"}
+{"/rva":5501,"/size":18,"/vaddr":6442456445,"@id":"__imp_load_QueryUsersOnEncryptedFile"}

@@ -1,9 +1,5 @@
-{"/rva":654839,"/size":0,"/vaddr":6443105783,"@id":"EventUnregister"}
-{"/rva":273488,"/size":5,"/vaddr":6442724432,"@id":"LsaICLookupSids"}
-{"/procedure_size":152,"/rva":283040,"/size":152,"/vaddr":6442733984,"@id":"LsaPurgeLocalSystemAccessTable"}
-{"/rva":274288,"/size":7,"/vaddr":6442725232,"@id":"RegLoadKeyA"}
-{"/procedure_size":265,"/rva":208788,"/size":265,"/vaddr":6442659732,"@id":"sub_00032F94"}
-{"/rva":266005,"/size":6,"/vaddr":6442716949,"@id":"sub_00040F15"}
-{"/procedure_size":74,"/rva":383164,"/size":74,"/vaddr":6442834108,"@id":"sub_0005D8BC"}
-{"/procedure_size":111,"/rva":405424,"/size":111,"/vaddr":6442856368,"@id":"sub_00062FB0"}
-{"/procedure_size":34,"/rva":456885,"/size":34,"/vaddr":6442907829,"@id":"sub_0006F8B5"}
+{"/rva":50444,"/size":0,"/vaddr":6442501388,"@id":"EventUnregister"}
+{"/rva":59025,"/size":0,"/vaddr":6442509969,"@id":"LsaICLookupSids"}
+{"/rva":60512,"/size":0,"/vaddr":6442511456,"@id":"LsaPurgeLocalSystemAccessTable"}
+{"/rva":71377,"/size":0,"/vaddr":6442522321,"@id":"RegLoadKeyA"}
+{"/rva":94592,"/size":0,"/vaddr":6442545536,"@id":"__imp_SaferComputeTokenFromLevel"}

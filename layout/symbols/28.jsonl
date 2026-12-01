@@ -1,6 +1,4 @@
-{"/rva":237952,"/size":7,"/vaddr":6442688896,"@id":"AuditQuerySystemPolicy"}
-{"/rva":319152,"/size":11,"/vaddr":6442770096,"@id":"BuildImpersonateTrusteeW"}
-{"/rva":272768,"/size":7,"/vaddr":6442723712,"@id":"EnumDynamicTimeZoneInformation"}
-{"/procedure_size":160,"/rva":239832,"/size":160,"/vaddr":6442690776,"@id":"sub_0003A8D8"}
-{"/procedure_size":322,"/rva":383776,"/size":322,"/vaddr":6442834720,"@id":"sub_0005DB20"}
-{"/procedure_size":551,"/rva":440928,"/size":551,"/vaddr":6442891872,"@id":"sub_0006BA60"}
+{"/rva":37663,"/size":0,"/vaddr":6442488607,"@id":"AuditQuerySystemPolicy"}
+{"/rva":39257,"/size":0,"/vaddr":6442490201,"@id":"BuildImpersonateTrusteeW"}
+{"/rva":49147,"/size":0,"/vaddr":6442500091,"@id":"EnumDynamicTimeZoneInformation"}
+{"/rva":7088,"/size":0,"/vaddr":6442458032,"@id":"IsRegisterIdleTaskPresent"}

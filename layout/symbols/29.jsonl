@@ -1,6 +1,4 @@
-{"/rva":259104,"/size":7,"/vaddr":6442710048,"@id":"AddAuditAccessAce"}
-{"/rva":272640,"/size":7,"/vaddr":6442723584,"@id":"CryptSetProviderExW"}
-{"/rva":89712,"/size":33,"/vaddr":6442540656,"@id":"SaferGetPolicyInformation"}
-{"/procedure_size":189,"/rva":398272,"/size":189,"/vaddr":6442849216,"@id":"WmiQueryGuidInformation"}
-{"/procedure_size":580,"/rva":174352,"/size":580,"/vaddr":6442625296,"@id":"sub_0002A910"}
-{"/procedure_size":137,"/rva":197400,"/size":137,"/vaddr":6442648344,"@id":"sub_00030318"}
+{"/rva":36078,"/size":0,"/vaddr":6442487022,"@id":"AddAuditAccessAce"}
+{"/rva":47844,"/size":0,"/vaddr":6442498788,"@id":"CryptSetProviderExW"}
+{"/rva":11584,"/size":0,"/vaddr":6442462528,"@id":"SaferGetPolicyInformation"}
+{"/rva":8992,"/size":96,"/vaddr":6442459936,"@id":"WriteEncryptedFileRaw_Forwarder"}

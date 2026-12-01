@@ -1,8 +1,2 @@
-{"/procedure_size":592,"/rva":246016,"/size":592,"/vaddr":6442696960,"@id":"EnumServicesStatusExA"}
-{"/procedure_size":67,"/rva":189168,"/size":67,"/vaddr":6442640112,"@id":"GetSecurityInfo"}
-{"/rva":668723,"/size":0,"/vaddr":6443119667,"@id":"TraceEventInstance"}
-{"/rva":317488,"/size":6,"/vaddr":6442768432,"@id":"TreeResetNamedSecurityInfoA"}
-{"/procedure_size":52,"/rva":200388,"/size":52,"/vaddr":6442651332,"@id":"sub_00030EC4"}
-{"/procedure_size":87,"/rva":260076,"/size":87,"/vaddr":6442711020,"@id":"sub_0003F7EC"}
-{"/rva":360132,"/size":7,"/vaddr":6442811076,"@id":"sub_00057EC4"}
-{"/procedure_size":42,"/rva":414800,"/size":42,"/vaddr":6442865744,"@id":"sub_00065450"}
+{"/rva":49308,"/size":0,"/vaddr":6442500252,"@id":"EnumServicesStatusExA"}
+{"/rva":53134,"/size":0,"/vaddr":6442504078,"@id":"GetSecurityInfo"}

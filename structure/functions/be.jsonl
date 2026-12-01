@@ -1,7 +1,1 @@
-{"@id":"AccessCheckAndAuditAlarmA","symbol_ids":["AccessCheckAndAuditAlarmA"]}
-{"@id":"LogonUserW","symbol_ids":["LogonUserW"]}
-{"@id":"RegOpenKeyW","symbol_ids":["RegOpenKeyW"]}
-{"@id":"sub_00046D48","symbol_ids":["sub_00046D48"]}
-{"@id":"sub_00049604","symbol_ids":["sub_00049604"]}
-{"@id":"sub_0004C500","symbol_ids":["sub_0004C500"]}
-{"@id":"sub_0006CD50","symbol_ids":["sub_0006CD50"]}
+{"@id":"IsProcessIdleTasksPresent","symbol_ids":["IsProcessIdleTasksPresent","IsRegisterIdleTaskPresent","IsUnregisterIdleTaskPresent"]}

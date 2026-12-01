@@ -1,6 +1,3 @@
-{"/procedure_size":468,"/rva":400864,"/size":468,"/vaddr":6442851808,"@id":"WmiSetSingleInstanceW"}
-{"/rva":358404,"/size":22,"/vaddr":6442809348,"@id":"sub_00057804"}
-{"/procedure_size":317,"/rva":369824,"/size":317,"/vaddr":6442820768,"@id":"sub_0005A4A0"}
-{"/procedure_size":286,"/rva":379680,"/size":286,"/vaddr":6442830624,"@id":"sub_0005CB20"}
-{"/procedure_size":222,"/rva":405608,"/size":222,"/vaddr":6442856552,"@id":"sub_00063068"}
-{"/procedure_size":48,"/rva":446016,"/size":48,"/vaddr":6442896960,"@id":"sub_0006CE40"}
+{"/rva":11584,"/size":144,"/vaddr":6442462528,"@id":"SaferGetPolicyInformation_Forwarder"}
+{"/rva":86120,"/size":0,"/vaddr":6442537064,"@id":"__dllonexit_data"}
+{"/rva":94320,"/size":0,"/vaddr":6442545264,"@id":"__imp_BackupEventLogA"}

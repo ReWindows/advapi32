@@ -1,12 +1,4 @@
-{"/rva":270896,"/size":7,"/vaddr":6442721840,"@id":"AuditQuerySecurity"}
-{"/rva":319504,"/size":5,"/vaddr":6442770448,"@id":"GetTrusteeNameA"}
-{"/procedure_size":1120,"/rva":53232,"/size":1120,"/vaddr":6442504176,"@id":"PerfRegCloseKey"}
-{"/procedure_size":142,"/rva":340480,"/size":142,"/vaddr":6442791424,"@id":"RegCreateKeyTransactedA"}
-{"/procedure_size":292,"/rva":17980,"/size":292,"/vaddr":6442468924,"@id":"sub_0000463C"}
-{"/procedure_size":115,"/rva":132808,"/size":115,"/vaddr":6442583752,"@id":"sub_000206C8"}
-{"/procedure_size":317,"/rva":202064,"/size":317,"/vaddr":6442653008,"@id":"sub_00031550"}
-{"/procedure_size":104,"/rva":260244,"/size":104,"/vaddr":6442711188,"@id":"sub_0003F894"}
-{"/procedure_size":23,"/rva":353484,"/size":23,"/vaddr":6442804428,"@id":"sub_000564CC"}
-{"/procedure_size":61,"/rva":369404,"/size":61,"/vaddr":6442820348,"@id":"sub_0005A2FC"}
-{"/procedure_size":517,"/rva":410732,"/size":517,"/vaddr":6442861676,"@id":"sub_0006446C"}
-{"/procedure_size":450,"/rva":416800,"/size":450,"/vaddr":6442867744,"@id":"sub_00065C20"}
+{"/rva":23696,"/size":0,"/vaddr":6442474640,"@id":"??_C@_1EC@LFGLOAFJ@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
+{"/rva":37588,"/size":0,"/vaddr":6442488532,"@id":"AuditQuerySecurity"}
+{"/rva":66092,"/size":0,"/vaddr":6442517036,"@id":"PerfRegCloseKey"}
+{"/rva":69481,"/size":0,"/vaddr":6442520425,"@id":"RegCreateKeyTransactedA"}

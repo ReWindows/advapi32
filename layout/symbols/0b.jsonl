@@ -1,6 +1,3 @@
-{"/rva":657362,"/size":0,"/vaddr":6443108306,"@id":"I_ScQueryServiceConfig"}
-{"/rva":201424,"/size":7,"/vaddr":6442652368,"@id":"InitializeSid"}
-{"/procedure_size":109,"/rva":227328,"/size":109,"/vaddr":6442678272,"@id":"MakeAbsoluteSD"}
-{"/procedure_size":254,"/rva":173040,"/size":254,"/vaddr":6442623984,"@id":"sub_0002A3F0"}
-{"/rva":369632,"/size":17,"/vaddr":6442820576,"@id":"sub_0005A3E0"}
-{"/procedure_size":34,"/rva":455858,"/size":34,"/vaddr":6442906802,"@id":"sub_0006F4B2"}
+{"/rva":54862,"/size":0,"/vaddr":6442505806,"@id":"InitializeSid"}
+{"/rva":62776,"/size":0,"/vaddr":6442513720,"@id":"MakeAbsoluteSD"}
+{"/rva":80880,"/size":0,"/vaddr":6442531824,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}

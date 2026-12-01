@@ -1,6 +1,5 @@
-{"/rva":270608,"/size":7,"/vaddr":6442721552,"@id":"AdjustTokenGroups"}
-{"/rva":237760,"/size":7,"/vaddr":6442688704,"@id":"CredReadW"}
-{"/rva":252704,"/size":7,"/vaddr":6442703648,"@id":"GetExplicitEntriesFromAclA"}
-{"/procedure_size":65,"/rva":375504,"/size":65,"/vaddr":6442826448,"@id":"NotifyChangeEventLog"}
-{"/procedure_size":173,"/rva":298104,"/size":173,"/vaddr":6442749048,"@id":"sub_00048C78"}
-{"/procedure_size":233,"/rva":391748,"/size":233,"/vaddr":6442842692,"@id":"sub_0005FA44"}
+{"/rva":36386,"/size":0,"/vaddr":6442487330,"@id":"AdjustTokenGroups"}
+{"/rva":44732,"/size":0,"/vaddr":6442495676,"@id":"CredReadW"}
+{"/rva":51775,"/size":0,"/vaddr":6442502719,"@id":"GetExplicitEntriesFromAclA"}
+{"/rva":10080,"/size":0,"/vaddr":6442461024,"@id":"NotifyChangeEventLog"}
+{"/rva":94352,"/size":0,"/vaddr":6442545296,"@id":"ext-ms-win-advapi32-eventlog-ansi-l1-1-0_NULL_THUNK_DATA_DLA"}

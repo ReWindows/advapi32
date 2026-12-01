@@ -1,6 +1,4 @@
-{"/procedure_size":105,"/rva":235504,"/size":105,"/vaddr":6442686448,"@id":"LsaIsUserArsoEnabled"}
-{"/procedure_size":106,"/rva":286160,"/size":106,"/vaddr":6442737104,"@id":"LsaSetSystemAccessAccount"}
-{"/procedure_size":287,"/rva":375584,"/size":287,"/vaddr":6442826528,"@id":"OpenBackupEventLogA"}
-{"/procedure_size":131,"/rva":233944,"/size":131,"/vaddr":6442684888,"@id":"sub_000391D8"}
-{"/procedure_size":34,"/rva":453951,"/size":34,"/vaddr":6442904895,"@id":"sub_0006ED3F"}
-{"/procedure_size":34,"/rva":456325,"/size":34,"/vaddr":6442907269,"@id":"sub_0006F685"}
+{"/rva":59344,"/size":0,"/vaddr":6442510288,"@id":"LsaIsUserArsoEnabled"}
+{"/rva":62286,"/size":0,"/vaddr":6442513230,"@id":"LsaSetSystemAccessAccount"}
+{"/rva":9280,"/size":0,"/vaddr":6442460224,"@id":"OpenBackupEventLogA"}
+{"/rva":21400,"/size":0,"/vaddr":6442472344,"@id":"__guard_dispatch_icall_fptr"}

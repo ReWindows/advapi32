@@ -1,6 +1,1 @@
-{"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleA","symbol_ids":["AccessCheckByTypeResultListAndAuditAlarmByHandleA"]}
-{"@id":"GetServiceKeyNameA","symbol_ids":["GetServiceKeyNameA"]}
-{"@id":"ReadEventLogW","symbol_ids":["ReadEventLogW"]}
-{"@id":"sub_00001D70","symbol_ids":["sub_00001D70"]}
-{"@id":"sub_0006A7D0","symbol_ids":["sub_0006A7D0"]}
-{"@id":"sub_0006F4F4","symbol_ids":["sub_0006F4F4"]}
+{"@id":"ReadEventLogW","symbol_ids":["ReadEventLogW","ReadEventLogW_Forwarder"]}

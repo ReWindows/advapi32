@@ -1,6 +1,5 @@
-{"/procedure_size":44,"/rva":338528,"/size":44,"/vaddr":6442789472,"@id":"BaseRegGetVersion"}
-{"/rva":215808,"/size":7,"/vaddr":6442666752,"@id":"CreateWellKnownSid"}
-{"/rva":228192,"/size":11,"/vaddr":6442679136,"@id":"RegDeleteKeyTransactedW"}
-{"/rva":274640,"/size":7,"/vaddr":6442725584,"@id":"SetAclInformation"}
-{"/procedure_size":151,"/rva":269328,"/size":151,"/vaddr":6442720272,"@id":"UsePinForEncryptedFilesW"}
-{"/procedure_size":209,"/rva":300332,"/size":209,"/vaddr":6442751276,"@id":"sub_0004952C"}
+{"/rva":38415,"/size":0,"/vaddr":6442489359,"@id":"BaseRegGetVersion"}
+{"/rva":43159,"/size":0,"/vaddr":6442494103,"@id":"CreateWellKnownSid"}
+{"/rva":67542,"/size":0,"/vaddr":6442518486,"@id":"ProcessTraceBufferIncrementReference"}
+{"/rva":69969,"/size":0,"/vaddr":6442520913,"@id":"RegDeleteKeyTransactedW"}
+{"/rva":75974,"/size":0,"/vaddr":6442526918,"@id":"SetAclInformation"}

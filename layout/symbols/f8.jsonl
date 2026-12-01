@@ -1,11 +1,5 @@
-{"/rva":229024,"/size":7,"/vaddr":6442679968,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
-{"/rva":6272,"/size":8,"/vaddr":6442457216,"@id":"PerfDeleteCounters"}
-{"/procedure_size":116,"/rva":376832,"/size":116,"/vaddr":6442827776,"@id":"RegisterEventSourceW"}
-{"/procedure_size":534,"/rva":241136,"/size":534,"/vaddr":6442692080,"@id":"ReportEventW"}
-{"/procedure_size":2468,"/rva":62992,"/size":2468,"/vaddr":6442513936,"@id":"sub_0000F610"}
-{"/rva":178076,"/size":12,"/vaddr":6442629020,"@id":"sub_0002B79C"}
-{"/procedure_size":150,"/rva":238676,"/size":150,"/vaddr":6442689620,"@id":"sub_0003A454"}
-{"/procedure_size":30,"/rva":353344,"/size":30,"/vaddr":6442804288,"@id":"sub_00056440"}
-{"/procedure_size":225,"/rva":357576,"/size":225,"/vaddr":6442808520,"@id":"sub_000574C8"}
-{"/procedure_size":362,"/rva":416276,"/size":362,"/vaddr":6442867220,"@id":"sub_00065A14"}
-{"/procedure_size":236,"/rva":428736,"/size":236,"/vaddr":6442879680,"@id":"sub_00068AC0"}
+{"/rva":42531,"/size":0,"/vaddr":6442493475,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
+{"/rva":64500,"/size":0,"/vaddr":6442515444,"@id":"OpenTraceFromRealTimeLogger"}
+{"/rva":65187,"/size":0,"/vaddr":6442516131,"@id":"PerfDeleteCounters"}
+{"/rva":74046,"/size":0,"/vaddr":6442524990,"@id":"RegisterEventSourceW"}
+{"/rva":75475,"/size":0,"/vaddr":6442526419,"@id":"ReportEventW"}

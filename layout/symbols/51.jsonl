@@ -1,5 +1,7 @@
-{"/procedure_size":203,"/rva":287072,"/size":203,"/vaddr":6442738016,"@id":"LsaEnumerateTrustedDomainsEx"}
-{"/rva":237888,"/size":7,"/vaddr":6442688832,"@id":"RegOpenUserClassesRoot"}
-{"/rva":668642,"/size":0,"/vaddr":6443119586,"@id":"SystemFunction041"}
-{"/procedure_size":158,"/rva":224264,"/size":158,"/vaddr":6442675208,"@id":"sub_00036C08"}
-{"/procedure_size":34,"/rva":454906,"/size":34,"/vaddr":6442905850,"@id":"sub_0006F0FA"}
+{"/rva":58418,"/size":0,"/vaddr":6442509362,"@id":"LsaEnumerateTrustedDomainsEx"}
+{"/rva":67432,"/size":0,"/vaddr":6442518376,"@id":"ProcessTraceBufferDecrementReference"}
+{"/rva":72170,"/size":0,"/vaddr":6442523114,"@id":"RegOpenUserClassesRoot"}
+{"/rva":79934,"/size":0,"/vaddr":6442530878,"@id":"SystemFunction041"}
+{"/rva":21392,"/size":0,"/vaddr":6442472336,"@id":"__guard_check_icall_fptr"}
+{"/rva":7554,"/size":18,"/vaddr":6442458498,"@id":"__imp_load_SaferSetPolicyInformation"}
+{"/rva":7427,"/size":0,"/vaddr":6442458371,"@id":"__tailMerge_ext_ms_win_advapi32_safer_l1_1_0_dll"}

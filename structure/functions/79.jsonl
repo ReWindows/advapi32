@@ -1,10 +1,2 @@
-{"@id":"ControlTraceA","symbol_ids":["ControlTraceA"]}
-{"@id":"CredWriteDomainCredentialsA","symbol_ids":["CredWriteDomainCredentialsA"]}
-{"@id":"LookupPrivilegeNameA","symbol_ids":["LookupPrivilegeNameA"]}
-{"@id":"OpenThreadWaitChainSession","symbol_ids":["OpenThreadWaitChainSession"]}
-{"@id":"PerfRegSetValue","symbol_ids":["PerfRegSetValue"]}
-{"@id":"RegCreateKeyExW","symbol_ids":["RegCreateKeyExW"]}
-{"@id":"sub_00028F08","symbol_ids":["sub_00028F08"]}
-{"@id":"sub_00048D2C","symbol_ids":["sub_00048D2C"]}
-{"@id":"sub_0005EF48","symbol_ids":["sub_0005EF48"]}
-{"@id":"sub_0006F028","symbol_ids":["sub_0006F028"]}
+{"@id":"__imp_load_OpenEventLogA","symbol_ids":["__imp_load_OpenEventLogA"]}
+{"@id":"__imp_load_WriteEncryptedFileRaw","symbol_ids":["__imp_load_WriteEncryptedFileRaw"]}
