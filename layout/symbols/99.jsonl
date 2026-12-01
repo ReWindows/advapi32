@@ -1,3 +1,13 @@
-{"/rva":43970,"/size":0,"/vaddr":6442494914,"@id":"AuditEnumeratePerUserPolicy"}
-{"/rva":7072,"/size":256,"/vaddr":6442458016,"@id":"BackupEventLogA_Forwarder"}
-{"/rva":56513,"/size":0,"/vaddr":6442507457,"@id":"EnumDependentServicesW"}
+{"/rva":644200,"/size":0,"/vaddr":6443095144,"@id":"?pComputerName@@3PEAGEA"}
+{"/rva":645848,"/size":0,"/vaddr":6443096792,"@id":"?pfnLoadStringW@@3P6AHPEAUHINSTANCE__@@IPEAGH@ZEA"}
+{"/rva":643904,"/size":0,"/vaddr":6443094848,"@id":"?pfnPeekMessageW@@3P6AHPEAUtagMSG@@PEAUHWND__@@III@ZEA"}
+{"/rva":106496,"/size":16,"/vaddr":6442557440,"@id":"AddAceStub"}
+{"/rva":189232,"/size":0,"/vaddr":6442640176,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":191136,"/size":0,"/vaddr":6442642080,"@id":"EnumDependentServicesW"}
+{"/rva":191360,"/size":16,"/vaddr":6442642304,"@id":"GetServiceKeyNameWStub"}
+{"/rva":127652,"/size":64,"/vaddr":6442578596,"@id":"LsarCreateTrustedDomainEx3"}
+{"/rva":115312,"/size":112,"/vaddr":6442566256,"@id":"MakeAbsoluteSDStub"}
+{"/rva":472696,"/size":0,"/vaddr":6442923640,"@id":"__imp_RegDeleteKeyExInternalW"}
+{"/rva":476168,"/size":0,"/vaddr":6442927112,"@id":"__imp_RtlInitAnsiStringEx"}
+{"/rva":472544,"/size":0,"/vaddr":6442923488,"@id":"__imp_SetErrorMode"}
+{"/rva":473672,"/size":0,"/vaddr":6442924616,"@id":"api-ms-win-core-registry-l1-1-2_NULL_THUNK_DATA"}
