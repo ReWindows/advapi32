@@ -1,8 +1,8 @@
-{"/rva":53175,"/size":0,"/vaddr":6442504119,"@id":"CreatePrivateObjectSecurityEx"}
+{"/rva":53255,"/size":0,"/vaddr":6442504199,"@id":"CreatePrivateObjectSecurityEx"}
 {"/rva":18092,"/size":0,"/vaddr":6442469036,"@id":"IsOpenEventLogAPresent"}
-{"/rva":71725,"/size":0,"/vaddr":6442522669,"@id":"LsaSetForestTrustInformation"}
-{"/rva":88483,"/size":0,"/vaddr":6442539427,"@id":"SystemFunction029"}
+{"/rva":71805,"/size":0,"/vaddr":6442522749,"@id":"LsaSetForestTrustInformation"}
+{"/rva":88563,"/size":0,"/vaddr":6442539507,"@id":"SystemFunction029"}
 {"/rva":102744,"/size":0,"/vaddr":6442553688,"@id":"__imp_SaferiCompareTokenLevels"}
 {"/rva":18853,"/size":18,"/vaddr":6442469797,"@id":"__imp_load_ReadEventLogW"}
 {"/rva":94280,"/size":0,"/vaddr":6442545224,"@id":"__security_cookie_complement"}
-{"/rva":37704,"/size":0,"/vaddr":6442488648,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":37784,"/size":0,"/vaddr":6442488728,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLN"}

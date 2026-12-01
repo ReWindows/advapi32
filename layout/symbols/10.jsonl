@@ -1,8 +1,8 @@
-{"/rva":49391,"/size":0,"/vaddr":6442500335,"@id":"BaseRegRestoreKey"}
-{"/rva":55320,"/size":0,"/vaddr":6442506264,"@id":"CredReadDomainCredentialsA"}
-{"/rva":64672,"/size":0,"/vaddr":6442515616,"@id":"GetSidSubAuthorityCount"}
-{"/rva":64812,"/size":0,"/vaddr":6442515756,"@id":"GetTokenInformation"}
+{"/rva":49471,"/size":0,"/vaddr":6442500415,"@id":"BaseRegRestoreKey"}
+{"/rva":55400,"/size":0,"/vaddr":6442506344,"@id":"CredReadDomainCredentialsA"}
+{"/rva":64752,"/size":0,"/vaddr":6442515696,"@id":"GetSidSubAuthorityCount"}
+{"/rva":64892,"/size":0,"/vaddr":6442515836,"@id":"GetTokenInformation"}
 {"/rva":7744,"/size":272,"/vaddr":6442458688,"@id":"OpenEventLogA_Forwarder"}
 {"/rva":16068,"/size":236,"/vaddr":6442467012,"@id":"_CRT_INIT"}
 {"/procedure_size":16,"/rva":20661,"/size":16,"/vaddr":6442471605,"@id":"__DllMainCRTStartup$fin$5"}
-{"/rva":30456,"/size":0,"/vaddr":6442481400,"@id":"__pfnDliFailureHook2"}
+{"/rva":30488,"/size":0,"/vaddr":6442481432,"@id":"__pfnDliFailureHook2"}

@@ -1,7 +1,7 @@
-{"/rva":55731,"/size":0,"/vaddr":6442506675,"@id":"CredUnprotectA"}
-{"/rva":66763,"/size":0,"/vaddr":6442517707,"@id":"LogonUserExA"}
-{"/rva":73230,"/size":0,"/vaddr":6442524174,"@id":"ObjectDeleteAuditAlarmW"}
-{"/rva":85846,"/size":0,"/vaddr":6442536790,"@id":"SetSecurityDescriptorControl"}
-{"/rva":88661,"/size":0,"/vaddr":6442539605,"@id":"SystemFunction033"}
+{"/rva":55811,"/size":0,"/vaddr":6442506755,"@id":"CredUnprotectA"}
+{"/rva":66843,"/size":0,"/vaddr":6442517787,"@id":"LogonUserExA"}
+{"/rva":73310,"/size":0,"/vaddr":6442524254,"@id":"ObjectDeleteAuditAlarmW"}
+{"/rva":85926,"/size":0,"/vaddr":6442536870,"@id":"SetSecurityDescriptorControl"}
+{"/rva":88741,"/size":0,"/vaddr":6442539685,"@id":"SystemFunction033"}
 {"/rva":25336,"/size":0,"/vaddr":6442476280,"@id":"__imp_TerminateProcess"}
 {"/rva":17824,"/size":18,"/vaddr":6442468768,"@id":"__imp_load_OpenEncryptedFileRawW"}

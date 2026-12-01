@@ -1,6 +1,6 @@
 {"/rva":12240,"/size":0,"/vaddr":6442463184,"@id":"SaferComputeTokenFromLevel"}
-{"/rva":86104,"/size":0,"/vaddr":6442537048,"@id":"SetSecurityDescriptorOwner"}
-{"/rva":86434,"/size":0,"/vaddr":6442537378,"@id":"SetServiceObjectSecurity"}
-{"/rva":87419,"/size":0,"/vaddr":6442538363,"@id":"SystemFunction003"}
+{"/rva":86184,"/size":0,"/vaddr":6442537128,"@id":"SetSecurityDescriptorOwner"}
+{"/rva":86514,"/size":0,"/vaddr":6442537458,"@id":"SetServiceObjectSecurity"}
+{"/rva":87499,"/size":0,"/vaddr":6442538443,"@id":"SystemFunction003"}
 {"/procedure_size":34,"/rva":20556,"/size":34,"/vaddr":6442471500,"@id":"__DllMainCRTStartup$filt$2"}
 {"/rva":102624,"/size":0,"/vaddr":6442553568,"@id":"__imp_GetCurrentHwProfileA"}
