@@ -1,8 +1,8 @@
-{"/rva":540640,"/size":0,"/vaddr":6442991584,"@id":"??_C@_1BK@NILCLPDE@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":198448,"/size":0,"/vaddr":6442649392,"@id":"CryptSetHashParam"}
-{"/rva":405848,"/size":244,"/vaddr":6442856792,"@id":"LsaRetrievePrivateData"}
-{"/rva":200336,"/size":16,"/vaddr":6442651280,"@id":"RegLoadMUIStringWStub"}
-{"/procedure_size":75,"/rva":412876,"/size":75,"/vaddr":6442863820,"@id":"RtlStringCopyWorkerW"}
-{"/rva":676952,"/size":0,"/vaddr":6443127896,"@id":"__imp_BCryptOpenAlgorithmProvider"}
-{"/rva":417336,"/size":0,"/vaddr":6442868280,"@id":"__imp_RtlGetThreadPreferredUILanguages"}
-{"/rva":415656,"/size":0,"/vaddr":6442866600,"@id":"__imp_StopTraceW"}
+{"/rva":551232,"/size":0,"/vaddr":6443002176,"@id":"??_C@_1BK@NILCLPDE@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
+{"/rva":198480,"/size":0,"/vaddr":6442649424,"@id":"CryptSetHashParam"}
+{"/rva":406400,"/size":276,"/vaddr":6442857344,"@id":"LsaRetrievePrivateData"}
+{"/rva":200272,"/size":16,"/vaddr":6442651216,"@id":"RegLoadMUIStringWStub"}
+{"/procedure_size":75,"/rva":418992,"/size":75,"/vaddr":6442869936,"@id":"RtlStringCopyWorkerW"}
+{"/rva":689240,"/size":0,"/vaddr":6443140184,"@id":"__imp_BCryptOpenAlgorithmProvider"}
+{"/rva":425528,"/size":0,"/vaddr":6442876472,"@id":"__imp_RtlGetThreadPreferredUILanguages"}
+{"/rva":423848,"/size":0,"/vaddr":6442874792,"@id":"__imp_StopTraceW"}

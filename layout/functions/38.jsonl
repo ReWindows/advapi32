@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":185360,"/size":400,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185392,"/size":400,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101968,"/size":16,"@id":"AdjustTokenPrivileges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392952,"/size":140,"@id":"BaseRegCloseKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198832,"/size":16,"@id":"I_ScSetServiceBitsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214688,"/size":123,"@id":"LsaQueryTrustedDomainInfoByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392888,"/size":140,"@id":"BaseRegCloseKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198864,"/size":16,"@id":"I_ScSetServiceBitsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214624,"/size":123,"@id":"LsaQueryTrustedDomainInfoByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84996,"/size":960,"@id":"PerflibciLocalEnumerateCounterSetInstances"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283812,"/size":88,"@id":"StringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283748,"/size":88,"@id":"StringCchLengthW"}
