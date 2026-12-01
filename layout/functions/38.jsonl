@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":123204,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@URtlThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":215,"@id":"?PerfpAllocateAndEnumerateKernelInstances@@YAKPEBU_UNICODE_STRING@@PEAPEAUPCW_INSTANCE_NAMES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309824,"/size":480,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46800,"/size":32,"@id":"AdjustTokenPrivileges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150666,"/size":158,"@id":"BaseRegCloseKeyInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207664,"/size":32,"@id":"I_ScSetServiceBitsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225648,"/size":144,"@id":"LsaQueryTrustedDomainInfoByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14184,"/size":192,"@id":"PerflibciLocalEnumerateCounterSetInstances"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14656,"/size":215,"@id":"?PerfpAllocateAndEnumerateKernelInstances@@YAKPEBU_UNICODE_STRING@@PEAPEAUPCW_INSTANCE_NAMES@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304656,"/size":480,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46736,"/size":32,"@id":"AdjustTokenPrivileges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145498,"/size":158,"@id":"BaseRegCloseKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202496,"/size":32,"@id":"I_ScSetServiceBitsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220480,"/size":144,"@id":"LsaQueryTrustedDomainInfoByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14120,"/size":192,"@id":"PerflibciLocalEnumerateCounterSetInstances"}

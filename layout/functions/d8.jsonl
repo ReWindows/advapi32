@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":287984,"/size":96,"@id":"?CleanupConvertNode@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321732,"/size":168,"@id":"?StartInfo_To_SECL_STARTUPINFOW@@YAKPEAU_STARTUPINFOW@@PEAU_SECL_STARTUPINFOW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207344,"/size":32,"@id":"EqualDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104540,"/size":76,"@id":"PerflibciPathIsRelative"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299120,"/size":112,"@id":"RegDeleteKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209488,"/size":32,"@id":"RegUnLoadKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119216,"/size":133,"@id":"StartTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120929,"/size":18,"@id":"__imp_load_CredEnumerateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118519,"/size":18,"@id":"__imp_load_CryptSignHashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139012,"/size":32,"@id":"`operator new'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282816,"/size":96,"@id":"?CleanupConvertNode@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316564,"/size":168,"@id":"?StartInfo_To_SECL_STARTUPINFOW@@YAKPEAU_STARTUPINFOW@@PEAU_SECL_STARTUPINFOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202176,"/size":32,"@id":"EqualDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104476,"/size":76,"@id":"PerflibciPathIsRelative"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293952,"/size":112,"@id":"RegDeleteKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204320,"/size":32,"@id":"RegUnLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119152,"/size":133,"@id":"StartTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120865,"/size":18,"@id":"__imp_load_CredEnumerateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118455,"/size":18,"@id":"__imp_load_CryptSignHashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133844,"/size":32,"@id":"`operator new'::`1'::catch$0"}
