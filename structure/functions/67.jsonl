@@ -1,5 +1,4 @@
-{"@id":"CryptVerifySignatureW","symbol_ids":["CryptVerifySignatureW","CryptVerifySignatureWStub"]}
-{"@id":"ExtractClassKey","symbol_ids":["ExtractClassKey"]}
-{"@id":"L32pNotifyMpr","symbol_ids":["L32pNotifyMpr"]}
-{"@id":"LsaQueryDomainInformationPolicy","symbol_ids":["LsaQueryDomainInformationPolicy"]}
-{"@id":"SafeBaseRegGetKeySecurity","symbol_ids":["SafeBaseRegGetKeySecurity"]}
+{"@id":"LsaQueryDomainInformationPolicy","symbol_ids":["LsaQueryDomainInformationPolicy","LsaQueryDomainInformationPolicy_Forwarder"]}
+{"@id":"SafeBaseRegGetKeySecurity","symbol_ids":["SafeBaseRegGetKeySecurity","SafeBaseRegGetKeySecurity_Forwarder"]}
+{"@id":"__imp_load_LsaEnumerateAccounts","symbol_ids":["__imp_load_LsaEnumerateAccounts"]}
+{"@id":"__imp_load_ReadEncryptedFileRaw","symbol_ids":["__imp_load_ReadEncryptedFileRaw"]}

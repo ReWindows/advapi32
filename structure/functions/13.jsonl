@@ -1,9 +1,1 @@
-{"@id":"?PerflibciHeapAlloc@@YAPEAX_K@Z","symbol_ids":["?PerflibciHeapAlloc@@YAPEAX_K@Z"]}
-{"@id":"EnumDependentServicesA$filt$0","symbol_ids":["EnumDependentServicesA$filt$0"]}
-{"@id":"LsaQueryInfoTrustedDomain$filt$0","symbol_ids":["LsaQueryInfoTrustedDomain$filt$0"]}
-{"@id":"LsaQueryInformationPolicy","symbol_ids":["LsaQueryInformationPolicy","LsaQueryInformationPolicyStub"]}
-{"@id":"SaferpQueryActualDriveLetterFromDriveLetter","symbol_ids":["SaferpQueryActualDriveLetterFromDriveLetter"]}
-{"@id":"SetEntriesInAclW","symbol_ids":["SetEntriesInAclW","SetEntriesInAclWStub"]}
-{"@id":"WctCalibrateCsWaitSyscallNumber","symbol_ids":["WctCalibrateCsWaitSyscallNumber"]}
-{"@id":"Wow64RedirectKeyPathInternal","symbol_ids":["Wow64RedirectKeyPathInternal"]}
-{"@id":"__imp_load_CryptDecrypt","symbol_ids":["__imp_load_CryptDecrypt"]}
+{"@id":"IsLsaAddPrivilegesToAccountPresent","symbol_ids":["IsLsaAddPrivilegesToAccountPresent","IsLsaCreateAccountPresent","IsLsaGetUserNamePresent","IsLsaOpenAccountPresent","IsLsaSetSystemAccessAccountPresent"]}

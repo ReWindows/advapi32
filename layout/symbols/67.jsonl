@@ -1,12 +1,5 @@
-{"/rva":510832,"/size":0,"/vaddr":6442961776,"@id":"??_C@_0BN@HPNOADFE@AccProvHandleSetAccessRights?$AA@"}
-{"/rva":148832,"/size":176,"/vaddr":6442599776,"@id":"AccessCheckByTypeAndAuditAlarmWStub"}
-{"/rva":78704,"/size":0,"/vaddr":6442529648,"@id":"CryptVerifySignatureW"}
-{"/rva":362720,"/size":372,"/vaddr":6442813664,"@id":"ExtractClassKey"}
-{"/rva":90136,"/size":748,"/vaddr":6442541080,"@id":"L32pNotifyMpr"}
-{"/rva":166784,"/size":114,"/vaddr":6442617728,"@id":"LsaQueryDomainInformationPolicy"}
-{"/rva":153440,"/size":16,"/vaddr":6442604384,"@id":"RegCopyTreeWStub"}
-{"/rva":80304,"/size":16,"/vaddr":6442531248,"@id":"RegisterServiceCtrlHandlerWStub"}
-{"/rva":76176,"/size":16,"/vaddr":6442527120,"@id":"RevertToSelfStub"}
-{"/rva":228272,"/size":64,"/vaddr":6442679216,"@id":"SafeBaseRegGetKeySecurity"}
-{"/rva":450544,"/size":0,"/vaddr":6442901488,"@id":"__imp__i64tow_s"}
-{"/rva":465888,"/size":0,"/vaddr":6442916832,"@id":"__sz_api_ms_win_security_credentials_l2_1_0_dll"}
+{"/rva":73526,"/size":0,"/vaddr":6442524470,"@id":"CryptVerifySignatureW"}
+{"/rva":10304,"/size":0,"/vaddr":6442461248,"@id":"LsaQueryDomainInformationPolicy"}
+{"/rva":21776,"/size":0,"/vaddr":6442472720,"@id":"SafeBaseRegGetKeySecurity"}
+{"/rva":31272,"/size":12,"/vaddr":6442482216,"@id":"__imp_load_LsaEnumerateAccounts"}
+{"/rva":29685,"/size":12,"/vaddr":6442480629,"@id":"__imp_load_ReadEncryptedFileRaw"}

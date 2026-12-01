@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":222044,"/size":216,"@id":"?ConvertExplicitAccessAToExplicitAccessW@@YAKKPEAU_EXPLICIT_ACCESS_A@@PEAPEAU_EXPLICIT_ACCESS_W@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266724,"/size":220,"@id":"AppendCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92432,"/size":16,"@id":"CryptEncrypt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284160,"/size":215,"@id":"ElfChangeNotify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151936,"/size":16,"@id":"EventAccessRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89440,"/size":16,"@id":"GetAclInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90884,"/size":76,"@id":"GetUshortStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238256,"/size":304,"@id":"InitiateSystemShutdownExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308848,"/size":112,"@id":"WPP_SF_Sd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30863,"/size":12,"@id":"__imp_load_LsaOpenTrustedDomain"}

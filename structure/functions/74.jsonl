@@ -1,5 +1,2 @@
-{"@id":"?GetDebugLogFileName@@YAHPEAGJ@Z","symbol_ids":["?GetDebugLogFileName@@YAHPEAGJ@Z"]}
-{"@id":"GetManagedApplicationCategories","symbol_ids":["GetManagedApplicationCategories"]}
-{"@id":"SetSecurityDescriptorOwner","symbol_ids":["SetSecurityDescriptorOwner","SetSecurityDescriptorOwnerStub"]}
-{"@id":"SetServiceObjectSecurity","symbol_ids":["SetServiceObjectSecurity","SetServiceObjectSecurityStub"]}
-{"@id":"WidenProcName","symbol_ids":["WidenProcName"]}
+{"@id":"SaferComputeTokenFromLevel","symbol_ids":["SaferComputeTokenFromLevel","SaferComputeTokenFromLevel_Forwarder"]}
+{"@id":"__DllMainCRTStartup$filt$2","symbol_ids":["__DllMainCRTStartup$filt$2"]}

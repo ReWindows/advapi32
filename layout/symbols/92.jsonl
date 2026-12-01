@@ -1,12 +1,5 @@
-{"/rva":457648,"/size":0,"/vaddr":6442908592,"@id":"??_C@_1BM@DLCGNMPA@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
-{"/rva":88176,"/size":488,"/vaddr":6442539120,"@id":"BuildSecurityDescriptorW"}
-{"/rva":35244,"/size":284,"/vaddr":6442486188,"@id":"CacheDomainAndDnsDomainSids"}
-{"/rva":80208,"/size":16,"/vaddr":6442531152,"@id":"CreateRestrictedTokenStub"}
-{"/rva":152768,"/size":0,"/vaddr":6442603712,"@id":"LsaLookupNames2#1"}
-{"/rva":96768,"/size":16,"/vaddr":6442547712,"@id":"NotifyServiceStatusChangeW"}
-{"/rva":291548,"/size":84,"/vaddr":6442742492,"@id":"WPP_SF_dD"}
-{"/rva":447392,"/size":0,"/vaddr":6442898336,"@id":"__imp_GetComputerNameA"}
-{"/rva":449744,"/size":0,"/vaddr":6442900688,"@id":"__imp_SetPrivateObjectSecurity"}
-{"/rva":449608,"/size":0,"/vaddr":6442900552,"@id":"__imp_SetSecurityDescriptorOwner"}
-{"/rva":97313,"/size":12,"/vaddr":6442548257,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
-{"/rva":97915,"/size":12,"/vaddr":6442548859,"@id":"__imp_load_CredUnmarshalCredentialA"}
+{"/rva":64844,"/size":0,"/vaddr":6442515788,"@id":"BuildSecurityDescriptorW"}
+{"/rva":30604,"/size":0,"/vaddr":6442481548,"@id":"IsLsaEnumeratePrivilegesOfAccountPresent"}
+{"/rva":85497,"/size":0,"/vaddr":6442536441,"@id":"NotifyServiceStatusChangeW"}
+{"/rva":23344,"/size":288,"/vaddr":6442474288,"@id":"RemoteRegQueryMultipleValues2Wrapper_Forwarder"}
+{"/rva":31043,"/size":12,"/vaddr":6442481987,"@id":"__imp_load_LsaGetRemoteUserName"}

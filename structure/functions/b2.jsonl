@@ -1,7 +1,2 @@
-{"@id":"?PerflibciCloseKey@@YAKPEAUHKEY__@@@Z","symbol_ids":["?PerflibciCloseKey@@YAKPEAUHKEY__@@@Z"]}
-{"@id":"?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z","symbol_ids":["?WctGetThreadWaitStatus@@YAKKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_SYSTEM_EXTENDED_THREAD_INFORMATION@@@Z"]}
-{"@id":"LsaQueryInfoTrustedDomain","symbol_ids":["LsaQueryInfoTrustedDomain"]}
-{"@id":"LsapCreateNullTerminatedString","symbol_ids":["LsapCreateNullTerminatedString"]}
-{"@id":"PerflibciCloseLocalQueryHandle","symbol_ids":["PerflibciCloseLocalQueryHandle"]}
-{"@id":"RegDisableReflectionKey","symbol_ids":["RegDisableReflectionKey","RegEnableReflectionKey","SaferpIsAllowed"]}
-{"@id":"RegFlushKey","symbol_ids":["RegFlushKey","RegFlushKeyStub"]}
+{"@id":"LsaQueryInfoTrustedDomain","symbol_ids":["LsaQueryInfoTrustedDomain","LsaQueryInfoTrustedDomain_Forwarder"]}
+{"@id":"__imp_load_LsaSetDomainInformationPolicy","symbol_ids":["__imp_load_LsaSetDomainInformationPolicy"]}

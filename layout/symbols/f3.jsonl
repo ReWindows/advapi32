@@ -1,13 +1,4 @@
-{"/rva":465672,"/size":0,"/vaddr":6442916616,"@id":"??_C@_07DJIBAOMD@mpr?4dll?$AA@"}
-{"/rva":515568,"/size":0,"/vaddr":6442966512,"@id":"??_C@_1FA@DCDCJLCC@?$AA?2?$AA?$HL?$AA9?$AA6?$AA3?$AAF?$AA9?$AAE?$AA1?$AAB?$AA?9?$AA1?$AA9?$AA7?$AAA?$AA?9?$AA4?$AA6?$AA6?$AA4?$AA?9?$AAB?$AA7?$AAD?$AA1?$AA?9?$AAB?$AAC?$AAF?$AA5?$AA4?$AA4@"}
-{"/rva":352020,"/size":400,"/vaddr":6442802964,"@id":"?WctGetMutantInfo@@YAKPEAXPEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/rva":239296,"/size":379,"/vaddr":6442690240,"@id":"EnumDependentServicesA"}
-{"/rva":227024,"/size":272,"/vaddr":6442677968,"@id":"InitiateSystemShutdownExA"}
-{"/procedure_size":28,"/rva":369622,"/size":28,"/vaddr":6442820566,"@id":"LsaICLookupSidsWithCreds$filt$0"}
-{"/rva":369652,"/size":100,"/vaddr":6442820596,"@id":"LsaLookupNames2"}
-{"/procedure_size":28,"/rva":369981,"/size":28,"/vaddr":6442820925,"@id":"LsaSetInformationPolicy$filt$0"}
-{"/rva":309096,"/size":128,"/vaddr":6442760040,"@id":"WPP_SF_diii"}
-{"/procedure_size":224,"/rva":357160,"/size":224,"/vaddr":6442808104,"@id":"WctWaitUntilThreadIsBlocked"}
-{"/rva":643824,"/size":0,"/vaddr":6443094768,"@id":"__imp_CredDeleteA"}
-{"/rva":452112,"/size":0,"/vaddr":6442903056,"@id":"__imp_RtlLeaveCriticalSection"}
-{"/rva":643552,"/size":0,"/vaddr":6443094496,"@id":"__imp_WTHelperProvDataFromStateData"}
+{"/rva":43392,"/size":0,"/vaddr":6442494336,"@id":"??_C@_1CA@KHLNAGEB@?$AAB?$AAa?$AAs?$AAe?$AAR?$AAe?$AAg?$AAC?$AAl?$AAo?$AAs?$AAe?$AAK?$AAe?$AAy?$AA?$AA@"}
+{"/rva":74539,"/size":0,"/vaddr":6442525483,"@id":"EnumDependentServicesA"}
+{"/rva":28128,"/size":0,"/vaddr":6442479072,"@id":"InitiateSystemShutdownExA"}
+{"/rva":83510,"/size":0,"/vaddr":6442534454,"@id":"LsaLookupNames2"}

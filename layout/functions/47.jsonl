@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":394,"@id":"?PerflibciQueryValue@@YAKPEAUHKEY__@@PEBGPEAK2PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178396,"/size":212,"@id":"CodeAuthzpInvertPrivs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160112,"/size":160,"@id":"LsaEnumeratePrivileges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367288,"/size":28,"@id":"LsaICLookupNames$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167088,"/size":176,"@id":"LsaQueryTrustedDomainInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167423,"/size":28,"@id":"LsaQueryTrustedDomainInfoByName$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77248,"/size":48,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228912,"/size":368,"@id":"PerfEnumerateCounterSetInstances"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328768,"/size":512,"@id":"WmiQueryAllDataMultipleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186680,"/size":56,"@id":"__GetEffectiveLevelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97855,"/size":12,"@id":"__imp_load_CredFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11312,"/size":272,"@id":"LsaEnumeratePrivileges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14800,"/size":256,"@id":"LsaQueryTrustedDomainInfo"}

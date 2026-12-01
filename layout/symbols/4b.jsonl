@@ -1,10 +1,2 @@
-{"/rva":456792,"/size":0,"/vaddr":6442907736,"@id":"??_C@_1BG@OILDLIOJ@?$AAu?$AAs?$AAe?$AAr?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":516608,"/size":0,"/vaddr":6442967552,"@id":"??_C@_1BK@BOJDEMAO@?$AA?2?$AAW?$AAo?$AAw?$AAA?$AAA?$AA6?$AA4?$AAN?$AAo?$AAd?$AAe?$AA?$AA@"}
-{"/rva":4112,"/size":92,"/vaddr":6442455056,"@id":"EnumServicesStatusExWStub"}
-{"/rva":77472,"/size":16,"/vaddr":6442528416,"@id":"RegOpenKeyExAStub"}
-{"/rva":331184,"/size":608,"/vaddr":6442782128,"@id":"WmiQuerySingleInstanceW"}
-{"/rva":447736,"/size":0,"/vaddr":6442898680,"@id":"__imp_CreateProcessAsUserA"}
-{"/rva":449920,"/size":0,"/vaddr":6442900864,"@id":"__imp_EnumDependentServicesW"}
-{"/rva":450968,"/size":0,"/vaddr":6442901912,"@id":"__imp_EtwEventWrite"}
-{"/rva":451264,"/size":0,"/vaddr":6442902208,"@id":"__imp_RtlInitUnicodeStringEx"}
-{"/rva":447488,"/size":0,"/vaddr":6442898432,"@id":"__imp_lstrcmpiA"}
+{"/rva":30604,"/size":0,"/vaddr":6442481548,"@id":"IsLsaOpenTrustedDomainByNamePresent"}
+{"/rva":51288,"/size":0,"/vaddr":6442502232,"@id":"ext-ms-win-advapi32-msi-l1-1-0_NULL_THUNK_DATA_DLN"}
