@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295396,"/size":44,"@id":"??1CLoadMsi@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370200,"/size":176,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272544,"/size":32,"@id":"CryptGetDefaultProviderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336464,"/size":32,"@id":"FlushTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298016,"/size":60,"@id":"InstallManageApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158316,"/size":152,"@id":"LsaClose#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470130,"/size":34,"@id":"LsaIsUserArsoAllowed$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18280,"/size":112,"@id":"PerflibciIsLocalQueryFromHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262026,"/size":18,"@id":"__imp_load_CryptDestroyHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":64,"@id":"_tlgCreate1Sz_wchar_t"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272512,"/size":7,"@id":"CryptGetDefaultProviderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336432,"/size":13,"@id":"FlushTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106188,"/size":544,"@id":"sub_00019ECC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251812,"/size":48,"@id":"sub_0003D7A4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378252,"/size":522,"@id":"sub_0005C58C"}

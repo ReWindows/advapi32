@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":338272,"/size":112,"@id":"BaseRegCreateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85432,"/size":908,"@id":"CodeAuthzLevelObjpLoadTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89772,"/size":160,"@id":"CodeAuthzpGetInformationCodeAuthzPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50336,"/size":640,"@id":"PerflibciGuidFromString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340672,"/size":64,"@id":"RegOpenKeyTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336528,"/size":32,"@id":"StopTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468432,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338240,"/size":101,"@id":"BaseRegCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340640,"/size":43,"@id":"RegOpenKeyTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336496,"/size":13,"@id":"StopTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130044,"/size":344,"@id":"sub_0001FBFC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258652,"/size":97,"@id":"sub_0003F25C"}

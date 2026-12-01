@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":350892,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278832,"/size":128,"@id":"LsaAddPrivilegesToAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197312,"/size":88,"@id":"MartaInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451360,"/size":160,"@id":"NewShutdownCallbackEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184272,"/size":1008,"@id":"PerfRegQueryInfoKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346540,"/size":68,"@id":"RQueryServiceLockStatusW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451712,"/size":32,"@id":"RegConn_nb_nb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262152,"/size":18,"@id":"__imp_load_CryptHashSessionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376024,"/size":144,"@id":"wil_details_NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278800,"/size":107,"@id":"LsaAddPrivilegesToAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184272,"/size":999,"@id":"PerfRegQueryInfoKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359824,"/size":79,"@id":"sub_00057D90"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383004,"/size":74,"@id":"sub_0005D81C"}

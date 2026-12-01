@@ -1,8 +1,9 @@
-{"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z","symbol_ids":["?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"]}
-{"@id":"AddAce","symbol_ids":["AddAce","AddAceStub"]}
-{"@id":"GetSidLengthRequired","symbol_ids":["GetSidLengthRequired","GetSidLengthRequiredStub"]}
-{"@id":"GetWindowsAccountDomainSid","symbol_ids":["GetWindowsAccountDomainSid","GetWindowsAccountDomainSidStub"]}
-{"@id":"LsaICLookupNamesWithCreds#1","symbol_ids":["LsaICLookupNamesWithCreds"]}
-{"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities","symbol_ids":["SaferpPol_GetInfoCommon_HonorUserIdentities"]}
+{"@id":"AddAce","symbol_ids":["AddAce"]}
+{"@id":"GetSidLengthRequired","symbol_ids":["GetSidLengthRequired"]}
+{"@id":"GetWindowsAccountDomainSid","symbol_ids":["GetWindowsAccountDomainSid"]}
 {"@id":"WmiNotificationRegistrationW","symbol_ids":["WmiNotificationRegistrationW"]}
-{"@id":"__CodeAuthzIsExecutableFileTypeHelper","symbol_ids":["__CodeAuthzIsExecutableFileTypeHelper"]}
+{"@id":"sub_00021E50","symbol_ids":["sub_00021E50"]}
+{"@id":"sub_000514C4","symbol_ids":["sub_000514C4"]}
+{"@id":"sub_0005D0D4","symbol_ids":["sub_0005D0D4"]}
+{"@id":"sub_0005D90C","symbol_ids":["sub_0005D90C"]}
+{"@id":"sub_00069B98","symbol_ids":["sub_00069B98"]}

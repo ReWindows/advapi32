@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":350904,"/size":80,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223944,"/size":104,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354064,"/size":96,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158940,"/size":2292,"@id":"LsaICLookupNames#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273712,"/size":16,"@id":"LsaQuerySecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245920,"/size":32,"@id":"SetKernelObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273680,"/size":5,"@id":"LsaQuerySecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199184,"/size":7,"@id":"MIDL_user_free_Ext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245920,"/size":7,"@id":"SetKernelObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116820,"/size":288,"@id":"sub_0001C854"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260356,"/size":31,"@id":"sub_0003F904"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262512,"/size":6,"@id":"sub_00040170"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351260,"/size":626,"@id":"sub_00055C1C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352876,"/size":169,"@id":"sub_0005626C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448124,"/size":555,"@id":"sub_0006D67C"}

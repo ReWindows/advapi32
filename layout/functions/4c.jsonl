@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":321136,"/size":112,"@id":"CancelOverlappedAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377928,"/size":456,"@id":"LogonUserCommonA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472065,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239312,"/size":24,"@id":"RegConn_np"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405776,"/size":160,"@id":"WPP_SF_dZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265539,"/size":18,"@id":"__imp_load_SetSecurityInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260736,"/size":424,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257112,"/size":124,"@id":"wRegConn_Netbios"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321104,"/size":99,"@id":"CancelOverlappedAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240576,"/size":273,"@id":"sub_0003ABC0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244788,"/size":110,"@id":"sub_0003BC34"}

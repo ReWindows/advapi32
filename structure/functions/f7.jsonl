@@ -1,10 +1,8 @@
-{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
-{"@id":"CodeAuthzPol_SetInfoDual_DefaultLevelFlags","symbol_ids":["CodeAuthzPol_SetInfoDual_DefaultLevelFlags"]}
 {"@id":"GetEventLogInformation","symbol_ids":["GetEventLogInformation"]}
-{"@id":"LsaFreeMemory","symbol_ids":["LsaFreeMemory","LsaFreeMemoryStub"]}
-{"@id":"LsapFreePrivateHandle$filt$0","symbol_ids":["LsapFreePrivateHandle$filt$0"]}
-{"@id":"RegEnumValueA","symbol_ids":["RegEnumValueA","RegEnumValueAStub"]}
+{"@id":"LsaFreeMemory","symbol_ids":["LsaFreeMemory"]}
+{"@id":"RegEnumValueA","symbol_ids":["RegEnumValueA"]}
 {"@id":"SaferSetPolicyInformation","symbol_ids":["SaferSetPolicyInformation","SetInformationCodeAuthzPolicyW"]}
-{"@id":"__imp_load_CredReadByTokenHandle","symbol_ids":["__imp_load_CredReadByTokenHandle"]}
-{"@id":"__imp_load_CryptEnumProviderTypesA","symbol_ids":["__imp_load_CryptEnumProviderTypesA"]}
-{"@id":"__imp_load_CryptVerifySignatureA","symbol_ids":["__imp_load_CryptVerifySignatureA"]}
+{"@id":"sub_0003B00C","symbol_ids":["sub_0003B00C"]}
+{"@id":"sub_00051B58","symbol_ids":["sub_00051B58"]}
+{"@id":"sub_00063E7C","symbol_ids":["sub_00063E7C"]}
+{"@id":"sub_0006EA90","symbol_ids":["sub_0006EA90"]}

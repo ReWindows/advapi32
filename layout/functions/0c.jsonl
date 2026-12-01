@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362548,"/size":92,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370940,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271584,"/size":32,"@id":"CredGetSessionTypes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259168,"/size":32,"@id":"CryptEnumProvidersW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273776,"/size":16,"@id":"LsaSetSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293508,"/size":236,"@id":"LsapWriteAuthInfoDataToHMAC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346228,"/size":120,"@id":"REnumServiceGroupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166512,"/size":128,"@id":"RegQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271552,"/size":7,"@id":"CredGetSessionTypes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259168,"/size":7,"@id":"CryptEnumProvidersW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273744,"/size":5,"@id":"LsaSetSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166512,"/size":121,"@id":"RegQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355528,"/size":104,"@id":"sub_00056CC8"}

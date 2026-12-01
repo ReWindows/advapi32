@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129472,"/size":316,"@id":"ConvertSidToStringSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272320,"/size":32,"@id":"CredpConvertOneCredentialSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244768,"/size":20,"@id":"RegCopyTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346640,"/size":32,"@id":"SVCCTL_HANDLEW_bind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421020,"/size":364,"@id":"WmipGetMofResourceList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129472,"/size":309,"@id":"ConvertSidToStringSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272288,"/size":7,"@id":"CredpConvertOneCredentialSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244768,"/size":7,"@id":"RegCopyTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8232,"/size":614,"@id":"sub_00002028"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15240,"/size":454,"@id":"sub_00003B88"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104856,"/size":444,"@id":"sub_00019998"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313052,"/size":358,"@id":"sub_0004C6DC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455569,"/size":26,"@id":"sub_0006F391"}

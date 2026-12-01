@@ -1,8 +1,5 @@
-{"/rva":589280,"/size":0,"/vaddr":6443040224,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL@"}
-{"/rva":672325,"/size":0,"/vaddr":6443123269,"@id":"EventWriteStartScenario"}
-{"/rva":273280,"/size":0,"/vaddr":6442724224,"@id":"LsaDelete#1"}
-{"/rva":285744,"/size":128,"/vaddr":6442736688,"@id":"LsaSetQuotasForAccount"}
-{"/rva":268512,"/size":112,"/vaddr":6442719456,"@id":"OpenEncryptedFileRawW"}
-{"/rva":548240,"/size":0,"/vaddr":6442999184,"@id":"__imp_DecodePointer"}
-{"/rva":264463,"/size":18,"/vaddr":6442715407,"@id":"__imp_load_CredReadA"}
-{"/rva":548528,"/size":0,"/vaddr":6442999472,"@id":"__imp_lstrcmpW"}
+{"/rva":655007,"/size":0,"/vaddr":6443105951,"@id":"EventWriteStartScenario"}
+{"/procedure_size":107,"/rva":285712,"/size":107,"/vaddr":6442736656,"@id":"LsaSetQuotasForAccount"}
+{"/procedure_size":103,"/rva":268480,"/size":103,"/vaddr":6442719424,"@id":"OpenEncryptedFileRawW"}
+{"/procedure_size":122,"/rva":56836,"/size":122,"/vaddr":6442507780,"@id":"sub_0000DE04"}
+{"/procedure_size":545,"/rva":218116,"/size":545,"/vaddr":6442669060,"@id":"sub_00035404"}

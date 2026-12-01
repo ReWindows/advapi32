@@ -1,12 +1,3 @@
-{"/rva":61184,"/size":448,"/vaddr":6442512128,"@id":"?PrivateRegQueryValueExT@@YAJPEAUHKEY__@@PEBGPEAK2PEAE2H@Z"}
-{"/rva":183636,"/size":92,"/vaddr":6442634580,"@id":"?reserve@?$vector@EV?$allocator@E@utl@@@utl@@QEAA_N_K@Z"}
-{"/rva":189312,"/size":112,"/vaddr":6442640256,"@id":"EnumServicesStatusExWStub"}
-{"/rva":394536,"/size":120,"/vaddr":6442845480,"@id":"McTemplateU0usr0_EtwEventWriteTransfer"}
-{"/rva":180480,"/size":32,"/vaddr":6442631424,"@id":"RegOpenKeyExAStub"}
-{"/rva":414960,"/size":624,"/vaddr":6442865904,"@id":"WmiQuerySingleInstanceW"}
-{"/rva":266025,"/size":12,"/vaddr":6442716969,"@id":"__CxxFrameHandler3"}
-{"/rva":548584,"/size":0,"/vaddr":6442999528,"@id":"__imp_CreateProcessAsUserA"}
-{"/rva":550808,"/size":0,"/vaddr":6443001752,"@id":"__imp_EnumDependentServicesW"}
-{"/rva":551856,"/size":0,"/vaddr":6443002800,"@id":"__imp_EtwEventWrite"}
-{"/rva":549584,"/size":0,"/vaddr":6443000528,"@id":"__imp_GetComputerNameExA"}
-{"/rva":552152,"/size":0,"/vaddr":6443003096,"@id":"__imp_RtlInitUnicodeStringEx"}
+{"/procedure_size":614,"/rva":399776,"/size":614,"/vaddr":6442850720,"@id":"WmiQuerySingleInstanceW"}
+{"/procedure_size":385,"/rva":428980,"/size":385,"/vaddr":6442879924,"@id":"sub_00068BB4"}
+{"/procedure_size":5,"/rva":453200,"/size":5,"/vaddr":6442904144,"@id":"sub_0006EA50"}

@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61632,"/size":160,"@id":"?PerfpWaitForExtObjList@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214256,"/size":20,"@id":"CryptReleaseContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122796,"/size":2260,"@id":"LocalConvertSDToStringSD_Rev1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350256,"/size":272,"@id":"PrivilegedServiceAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252640,"/size":32,"@id":"StartServiceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346752,"/size":128,"@id":"UnlockServiceDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260396,"/size":48,"@id":"WPP_SF_"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264409,"/size":18,"@id":"__imp_load_CredUnprotectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214256,"/size":7,"@id":"CryptReleaseContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350224,"/size":251,"@id":"PrivilegedServiceAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252640,"/size":7,"@id":"StartServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346720,"/size":109,"@id":"UnlockServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125144,"/size":24,"@id":"sub_0001E8D8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231620,"/size":859,"@id":"sub_000388C4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414756,"/size":37,"@id":"sub_00065424"}

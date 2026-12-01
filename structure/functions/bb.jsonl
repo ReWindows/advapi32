@@ -1,5 +1,9 @@
-{"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z","symbol_ids":["?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"]}
-{"@id":"AuditSetPerUserPolicy","symbol_ids":["AuditSetPerUserPolicy","AuditSetPerUserPolicyStub"]}
-{"@id":"EVENTLOG_HANDLE_W_bind","symbol_ids":["EVENTLOG_HANDLE_W_bind"]}
+{"@id":"AuditSetPerUserPolicy","symbol_ids":["AuditSetPerUserPolicy"]}
 {"@id":"LsaEnableUserArso","symbol_ids":["LsaEnableUserArso"]}
-{"@id":"SetServiceStatus","symbol_ids":["SetServiceStatus","SetServiceStatusStub"]}
+{"@id":"SetServiceStatus","symbol_ids":["SetServiceStatus"]}
+{"@id":"sub_00029EC4","symbol_ids":["sub_00029EC4"]}
+{"@id":"sub_00030F00","symbol_ids":["sub_00030F00"]}
+{"@id":"sub_00040587","symbol_ids":["sub_00040587"]}
+{"@id":"sub_00052DE0","symbol_ids":["sub_00052DE0"]}
+{"@id":"sub_0005F3A8","symbol_ids":["sub_0005F3A8"]}
+{"@id":"sub_00063794","symbol_ids":["sub_00063794"]}

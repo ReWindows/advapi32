@@ -1,9 +1,6 @@
-{"@id":"BaseRegReplaceKeyInternal","symbol_ids":["BaseRegReplaceKeyInternal"]}
-{"@id":"CheckEventLogBuffer","symbol_ids":["CheckEventLogBuffer"]}
-{"@id":"GetOperatorIndexByToken","symbol_ids":["GetOperatorIndexByToken"]}
 {"@id":"GetSecurityInfoExW","symbol_ids":["GetSecurityInfoExW"]}
-{"@id":"L32GetDefaultDomainName","symbol_ids":["L32GetDefaultDomainName"]}
-{"@id":"StopTraceW","symbol_ids":["StopTraceW","StopTraceWStub"]}
-{"@id":"TraceSetInformation","symbol_ids":["TraceSetInformation","TraceSetInformationStub"]}
+{"@id":"StopTraceW","symbol_ids":["StopTraceW"]}
+{"@id":"TraceSetInformation","symbol_ids":["TraceSetInformation"]}
 {"@id":"TreeSetNamedSecurityInfoW","symbol_ids":["TreeSetNamedSecurityInfoW"]}
-{"@id":"WmiDllInitialize","symbol_ids":["WmiDllInitialize"]}
+{"@id":"sub_00003D54","symbol_ids":["sub_00003D54"]}
+{"@id":"sub_0006B4FC","symbol_ids":["sub_0006B4FC"]}

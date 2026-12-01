@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":392832,"/size":104,"@id":"AssertThreadPrivilege"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243392,"/size":32,"@id":"CredWriteW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385664,"/size":3540,"@id":"LocalGetRelativeAttributeForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378480,"/size":96,"@id":"LogonUserExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283776,"/size":192,"@id":"LsaQueryLocalSystemAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260076,"/size":96,"@id":"WppCleanupUm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243392,"/size":7,"@id":"CredWriteW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363296,"/size":89,"@id":"LogonUserExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283744,"/size":183,"@id":"LsaQueryLocalSystemAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37312,"/size":537,"@id":"sub_000091C0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265975,"/size":6,"@id":"sub_00040EF7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292968,"/size":500,"@id":"sub_00047868"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305092,"/size":322,"@id":"sub_0004A7C4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456205,"/size":34,"@id":"sub_0006F60D"}

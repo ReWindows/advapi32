@@ -1,6 +1,10 @@
-{"@id":"FindFirstFreeAce","symbol_ids":["FindFirstFreeAce","FindFirstFreeAceStub"]}
+{"@id":"FindFirstFreeAce","symbol_ids":["FindFirstFreeAce"]}
 {"@id":"OpenEncryptedFileRawA","symbol_ids":["OpenEncryptedFileRawA"]}
 {"@id":"SetSecurityInfoExW","symbol_ids":["SetSecurityInfoExW"]}
-{"@id":"SetTokenInformation","symbol_ids":["SetTokenInformation","SetTokenInformationStub"]}
-{"@id":"StateObjectListAdd","symbol_ids":["StateObjectListAdd"]}
-{"@id":"__imp_load_WTHelperGetProvSignerFromChain","symbol_ids":["__imp_load_WTHelperGetProvSignerFromChain"]}
+{"@id":"SetTokenInformation","symbol_ids":["SetTokenInformation"]}
+{"@id":"sub_00019B5C","symbol_ids":["sub_00019B5C"]}
+{"@id":"sub_00025D28","symbol_ids":["sub_00025D28"]}
+{"@id":"sub_00027D60","symbol_ids":["sub_00027D60"]}
+{"@id":"sub_0002D410","symbol_ids":["sub_0002D410"]}
+{"@id":"sub_00040F04","symbol_ids":["sub_00040F04"]}
+{"@id":"sub_00064E08","symbol_ids":["sub_00064E08"]}

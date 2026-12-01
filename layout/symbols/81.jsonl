@@ -1,9 +1,7 @@
-{"/rva":37164,"/size":148,"/vaddr":6442488108,"@id":"?PerfpBoostPriority@@YAEJPEAJ@Z"}
-{"/rva":278540,"/size":164,"/vaddr":6442729484,"@id":"AuditpUnicodeToAnsi"}
-{"/rva":319312,"/size":128,"/vaddr":6442770256,"@id":"BuildTrusteeWithObjectsAndSidW"}
-{"/rva":674950,"/size":0,"/vaddr":6443125894,"@id":"I_ScSendTSMessage"}
-{"/rva":180304,"/size":0,"/vaddr":6442631248,"@id":"IsValidSid"}
-{"/rva":425736,"/size":144,"/vaddr":6442876680,"@id":"WmipProcessEventBuffer"}
-{"/rva":547840,"/size":0,"/vaddr":6442998784,"@id":"__imp_CreateFileW"}
-{"/rva":652072,"/size":0,"/vaddr":6443103016,"@id":"CRYPTSP_NULL_THUNK_DATA_DLN"}
-{"/rva":550848,"/size":0,"/vaddr":6443001792,"@id":"api-ms-win-service-core-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":319280,"/size":120,"/vaddr":6442770224,"@id":"BuildTrusteeWithObjectsAndSidW"}
+{"/rva":657632,"/size":0,"/vaddr":6443108576,"@id":"I_ScSendTSMessage"}
+{"/rva":180304,"/size":7,"/vaddr":6442631248,"@id":"IsValidSid"}
+{"/procedure_size":723,"/rva":5528,"/size":723,"/vaddr":6442456472,"@id":"sub_00001598"}
+{"/procedure_size":3284,"/rva":86412,"/size":3284,"/vaddr":6442537356,"@id":"sub_0001518C"}
+{"/procedure_size":360,"/rva":442080,"/size":360,"/vaddr":6442893024,"@id":"sub_0006BEE0"}
+{"/procedure_size":34,"/rva":454986,"/size":34,"/vaddr":6442905930,"@id":"sub_0006F14A"}

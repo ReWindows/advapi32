@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":364748,"/size":240,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450060,"/size":76,"@id":"EnumSubtreeStateClear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273904,"/size":128,"@id":"ObjectOpenAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180448,"/size":32,"@id":"OpenProcessToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416528,"/size":208,"@id":"WmiSetSingleItemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273872,"/size":117,"@id":"ObjectOpenAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180448,"/size":7,"@id":"OpenProcessToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401344,"/size":198,"@id":"WmiSetSingleItemA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92900,"/size":250,"@id":"sub_00016AE4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261683,"/size":119,"@id":"sub_0003FE33"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359760,"/size":45,"@id":"sub_00057D50"}

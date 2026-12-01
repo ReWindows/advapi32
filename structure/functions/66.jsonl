@@ -1,11 +1,6 @@
-{"@id":"?PerflibciEnsurePerflibV2StringTable@@YAKKGPEAPEAEPEAK@Z","symbol_ids":["?PerflibciEnsurePerflibV2StringTable@@YAKKGPEAPEAEPEAK@Z"]}
-{"@id":"AuditFree","symbol_ids":["AuditFree","AuditFreeStub"]}
-{"@id":"CodeAuthzHandleToLevelStruct","symbol_ids":["CodeAuthzHandleToLevelStruct"]}
-{"@id":"CryptSignHashW","symbol_ids":["CryptSignHashW","CryptSignHashWStub"]}
+{"@id":"AuditFree","symbol_ids":["AuditFree"]}
+{"@id":"CryptSignHashW","symbol_ids":["CryptSignHashW"]}
 {"@id":"EnumServiceGroupW","symbol_ids":["EnumServiceGroupW"]}
-{"@id":"LocalGetSidForString","symbol_ids":["LocalGetSidForString"]}
-{"@id":"LsaAddAccountRights","symbol_ids":["LsaAddAccountRights","LsaAddAccountRightsStub"]}
-{"@id":"RegConn_ip_tcp","symbol_ids":["RegConn_ip_tcp"]}
-{"@id":"SaferpGuidIdentsTableCompare","symbol_ids":["SaferpGuidIdentsTableCompare"]}
-{"@id":"SaferpIsNetworkVolume","symbol_ids":["SaferpIsNetworkVolume"]}
-{"@id":"__imp_load_CredpEncodeSecret","symbol_ids":["__imp_load_CredpEncodeSecret"]}
+{"@id":"LsaAddAccountRights","symbol_ids":["LsaAddAccountRights"]}
+{"@id":"sub_0000F0C0","symbol_ids":["sub_0000F0C0"]}
+{"@id":"sub_00066690","symbol_ids":["sub_00066690"]}

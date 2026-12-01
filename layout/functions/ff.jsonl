@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":431984,"/size":456,"@id":"?WctGetAlpcInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158468,"/size":156,"@id":"LsapFreePrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17024,"/size":208,"@id":"PerfCloseQueryHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326656,"/size":1200,"@id":"SetNamedSecurityInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468640,"/size":113,"@id":"`OpenExtensibleObjects'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471624,"/size":12,"@id":"`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17024,"/size":194,"@id":"PerfCloseQueryHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326624,"/size":1188,"@id":"SetNamedSecurityInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198716,"/size":49,"@id":"sub_0003083C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265776,"/size":12,"@id":"sub_00040E30"}

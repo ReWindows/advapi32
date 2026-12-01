@@ -1,13 +1,4 @@
-{"/rva":571648,"/size":0,"/vaddr":6443022592,"@id":"??_C@_1EG@FMJFMKGB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":559112,"/size":0,"/vaddr":6443010056,"@id":"?COSTLY_STRING@@3QBGB"}
-{"/procedure_size":66,"/rva":245140,"/size":66,"/vaddr":6442696084,"@id":"FreeReconnectionInfo"}
-{"/rva":594520,"/size":0,"/vaddr":6443045464,"@id":"PERFLIB_INCORRECT_OBJECT_LENGTH"}
-{"/rva":10964,"/size":284,"/vaddr":6442461908,"@id":"PerflibciLocalQueryCounterInfo"}
-{"/rva":274064,"/size":0,"/vaddr":6442725008,"@id":"PrivilegedServiceAuditAlarmW"}
-{"/rva":203004,"/size":56,"/vaddr":6442653948,"@id":"WinErrorFromRpcStatus"}
-{"/rva":754696,"/size":0,"/vaddr":6443205640,"@id":"__imp_BCryptCloseAlgorithmProvider"}
-{"/rva":550968,"/size":0,"/vaddr":6443001912,"@id":"__imp_QueryServiceStatusEx"}
-{"/rva":552608,"/size":0,"/vaddr":6443003552,"@id":"__imp_RtlCreateAcl"}
-{"/rva":552176,"/size":0,"/vaddr":6443003120,"@id":"__imp_RtlQueryPackageIdentity"}
-{"/rva":550656,"/size":0,"/vaddr":6443001600,"@id":"__imp_SetSecurityDescriptorDacl"}
-{"/rva":728672,"/size":0,"/vaddr":6443179616,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
+{"/rva":274032,"/size":7,"/vaddr":6442724976,"@id":"PrivilegedServiceAuditAlarmW"}
+{"/procedure_size":201,"/rva":91212,"/size":201,"/vaddr":6442542156,"@id":"sub_0001644C"}
+{"/procedure_size":438,"/rva":157872,"/size":438,"/vaddr":6442608816,"@id":"sub_000268B0"}
+{"/procedure_size":2018,"/rva":384104,"/size":2018,"/vaddr":6442835048,"@id":"sub_0005DC68"}

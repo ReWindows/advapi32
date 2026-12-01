@@ -1,9 +1,4 @@
-{"/rva":586736,"/size":0,"/vaddr":6443037680,"@id":"??_C@_1EK@CDBCGHNF@?$AA7?$AA6?$AA5?$AA2?$AA9?$AA4?$AAB?$AAA?$AA?9?$AA6?$AA0?$AAB?$AAC?$AA?9?$AA4@"}
-{"/rva":576832,"/size":0,"/vaddr":6443027776,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
-{"/rva":321632,"/size":144,"/vaddr":6442772576,"@id":"ConvertAccessToSecurityDescriptorW"}
-{"/procedure_size":34,"/rva":470599,"/size":34,"/vaddr":6442921543,"@id":"LsaGetSystemAccessAccount$filt$0"}
-{"/rva":553200,"/size":0,"/vaddr":6443004144,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
-{"/rva":754192,"/size":0,"/vaddr":6443205136,"@id":"__imp_CryptCATAdminAcquireContext"}
-{"/rva":548248,"/size":0,"/vaddr":6442999192,"@id":"__imp_LoadLibraryW"}
-{"/rva":552752,"/size":0,"/vaddr":6443003696,"@id":"__imp_RtlInitializeGenericTableAvl"}
-{"/rva":551376,"/size":0,"/vaddr":6443002320,"@id":"__imp__ultow"}
+{"/procedure_size":126,"/rva":321600,"/size":126,"/vaddr":6442772544,"@id":"ConvertAccessToSecurityDescriptorW"}
+{"/procedure_size":135,"/rva":37164,"/size":135,"/vaddr":6442488108,"@id":"sub_0000912C"}
+{"/procedure_size":304,"/rva":169352,"/size":304,"/vaddr":6442620296,"@id":"sub_00029588"}
+{"/procedure_size":36,"/rva":259896,"/size":36,"/vaddr":6442710840,"@id":"sub_0003F738"}

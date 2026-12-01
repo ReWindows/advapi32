@@ -1,10 +1,6 @@
-{"@id":"?PerfpDosError@@YAKJ@Z","symbol_ids":["?PerfpDosError@@YAKJ@Z"]}
-{"@id":"AccProvpLoadMartaFunctions","symbol_ids":["AccProvpLoadMartaFunctions"]}
-{"@id":"CloseTrace","symbol_ids":["CloseTrace","CloseTraceStub"]}
+{"@id":"CloseTrace","symbol_ids":["CloseTrace"]}
 {"@id":"LookupPrivilegeDisplayNameA","symbol_ids":["LookupPrivilegeDisplayNameA"]}
-{"@id":"LsaOpenSecret#1","symbol_ids":["LsaOpenSecret"]}
-{"@id":"MapSDToRpcSD","symbol_ids":["MapSDToRpcSD"]}
 {"@id":"OperationEnd","symbol_ids":["OperationEnd"]}
-{"@id":"QueryServiceStatusEx","symbol_ids":["QueryServiceStatusEx","QueryServiceStatusExStub"]}
-{"@id":"WmipEnumRegGuids","symbol_ids":["WmipEnumRegGuids"]}
-{"@id":"memmove","symbol_ids":["memmove"]}
+{"@id":"QueryServiceStatusEx","symbol_ids":["QueryServiceStatusEx"]}
+{"@id":"sub_0000E8FC","symbol_ids":["sub_0000E8FC"]}
+{"@id":"sub_00062314","symbol_ids":["sub_00062314"]}

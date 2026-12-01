@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":353924,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108080,"/size":184,"@id":"ConvertStringSidToSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283232,"/size":304,"@id":"LsaQueryCAPs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233008,"/size":32,"@id":"RegSetKeySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407536,"/size":100,"@id":"WPP_SF_ddd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108080,"/size":175,"@id":"ConvertStringSidToSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283200,"/size":285,"@id":"LsaQueryCAPs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233008,"/size":7,"@id":"RegSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193028,"/size":406,"@id":"sub_0002F204"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257088,"/size":18,"@id":"sub_0003EC40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265912,"/size":31,"@id":"sub_00040EB8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293476,"/size":216,"@id":"sub_00047A64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346576,"/size":7,"@id":"sub_000549D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388660,"/size":119,"@id":"sub_0005EE34"}

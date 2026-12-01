@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":257236,"/size":40,"@id":"??1?$unique_any@U?$handle_traits@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@Z$0A@@tlx@@@tlx@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446064,"/size":436,"@id":"?WctInitWinsock@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277248,"/size":176,"@id":"AuditLookupCategoryNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271248,"/size":32,"@id":"CreatePrivateObjectSecurityEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267072,"/size":160,"@id":"DuplicateEncryptionInfoFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398268,"/size":80,"@id":"ElfRpcOpenELA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119312,"/size":2000,"@id":"LookupSidInTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288640,"/size":176,"@id":"LsaSetForestTrustInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277216,"/size":160,"@id":"AuditLookupCategoryNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271216,"/size":7,"@id":"CreatePrivateObjectSecurityEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267040,"/size":148,"@id":"DuplicateEncryptionInfoFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288608,"/size":169,"@id":"LsaSetForestTrustInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204032,"/size":158,"@id":"sub_00031D00"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298044,"/size":52,"@id":"sub_00048C3C"}

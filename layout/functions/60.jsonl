@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":357872,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LogonSecondaryUserIntoSessionWForMcpServers@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295296,"/size":16,"@id":"InstallApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154480,"/size":172,"@id":"LookupAccountSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460600,"/size":84,"@id":"LsarLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225008,"/size":32,"@id":"PrivilegeCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295264,"/size":5,"@id":"InstallApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154480,"/size":164,"@id":"LookupAccountSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225008,"/size":7,"@id":"PrivilegeCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35084,"/size":784,"@id":"sub_0000890C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72608,"/size":3259,"@id":"sub_00011BA0"}

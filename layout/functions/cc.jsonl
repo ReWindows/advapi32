@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":260356,"/size":40,"@id":"??1?$unique_ptr@$$BY0A@EU?$default_delete@$$BY0A@E@utl@@@utl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270224,"/size":128,"@id":"AccessCheckByTypeResultList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270992,"/size":32,"@id":"AuditSetSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80820,"/size":204,"@id":"CodeAuthzGuidIdentsLoadTableAll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346348,"/size":132,"@id":"REnumServicesStatusExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217524,"/size":460,"@id":"SaferpIsDllAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417968,"/size":608,"@id":"WmiMofEnumerateResourcesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471867,"/size":12,"@id":"`WctGetThreadWaitChainWorker'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270192,"/size":108,"@id":"AccessCheckByTypeResultList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270960,"/size":7,"@id":"AuditSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402784,"/size":589,"@id":"WmiMofEnumerateResourcesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358436,"/size":42,"@id":"sub_00057824"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453649,"/size":34,"@id":"sub_0006EC11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455892,"/size":26,"@id":"sub_0006F4D4"}
