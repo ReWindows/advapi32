@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17632,"/size":139,"@id":"__imp_load_BackupEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111344,"/size":192,"@id":"ConvertStringSDToSDDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68976,"/size":104,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177856,"/size":16,"@id":"CredpEncodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89936,"/size":16,"@id":"OpenSCManagerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212624,"/size":536,"@id":"SaferpRecordEventLogEntryHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233648,"/size":592,"@id":"SetEntriesInAclA"}

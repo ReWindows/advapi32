@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17073,"/size":18,"@id":"__imp_load_ReadEncryptedFileRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89328,"/size":16,"@id":"CryptVerifySignatureW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372780,"/size":376,"@id":"ExtractClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273076,"/size":780,"@id":"L32pNotifyMpr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192992,"/size":114,"@id":"LsaQueryDomainInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253296,"/size":64,"@id":"SafeBaseRegGetKeySecurity"}

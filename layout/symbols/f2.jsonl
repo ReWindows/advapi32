@@ -1,3 +1,10 @@
-{"/rva":43940,"/size":0,"/vaddr":6442494884,"@id":"AuditLookupCategoryNameW"}
-{"/rva":10704,"/size":256,"/vaddr":6442461648,"@id":"UnregisterIdleTask_Forwarder"}
-{"/rva":22576,"/size":0,"/vaddr":6442473520,"@id":"__sz_ext_ms_win_advapi32_hwprof_l1_1_0_dll"}
+{"/rva":176432,"/size":0,"/vaddr":6442627376,"@id":"AuditLookupCategoryNameW"}
+{"/procedure_size":28,"/rva":186614,"/size":28,"/vaddr":6442637558,"@id":"LsaGetAppliedCAPIDs$filt$0"}
+{"/procedure_size":28,"/rva":189119,"/size":28,"/vaddr":6442640063,"@id":"LsaOpenPolicySce$filt$0"}
+{"/rva":59152,"/size":508,"/vaddr":6442510096,"@id":"SaferpIsV2PolicyPresent"}
+{"/procedure_size":195,"/rva":229624,"/size":195,"/vaddr":6442680568,"@id":"SaferpQueryCanonicalizedDriveLetterFromNtPathname"}
+{"/rva":340592,"/size":576,"/vaddr":6442791536,"@id":"WmiQueryAllDataW"}
+{"/rva":588380,"/size":0,"/vaddr":6443039324,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-2"}
+{"/rva":651368,"/size":0,"/vaddr":6443102312,"@id":"__imp_CryptContextAddRef"}
+{"/rva":651632,"/size":0,"/vaddr":6443102576,"@id":"__imp_CryptGetDefaultProviderW"}
+{"/rva":460704,"/size":0,"/vaddr":6442911648,"@id":"ntdll_NULL_THUNK_DATA"}
