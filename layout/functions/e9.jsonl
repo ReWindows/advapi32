@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128484,"/size":48,"@id":"??R?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@QEBAXPEAUWCT_QUERY_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330624,"/size":208,"@id":"ConvertStringSDToSDDomainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63280,"/size":112,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206656,"/size":32,"@id":"CredpEncodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107280,"/size":20,"@id":"OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253052,"/size":544,"@id":"SaferpRecordEventLogEntryHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274080,"/size":672,"@id":"SetEntriesInAclA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136104,"/size":48,"@id":"??R?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@QEBAXPEAUWCT_QUERY_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135528,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_724980025@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334592,"/size":208,"@id":"ConvertStringSDToSDDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68752,"/size":112,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209552,"/size":32,"@id":"CredpEncodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112752,"/size":20,"@id":"OpenSCManagerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255964,"/size":544,"@id":"SaferpRecordEventLogEntryHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276992,"/size":672,"@id":"SetEntriesInAclA"}
