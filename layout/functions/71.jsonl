@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10928,"/size":16,"@id":"GetNumberOfEventLogRecords#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6000,"/size":80,"@id":"OpenEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188336,"/size":16,"@id":"CredGetTargetInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188800,"/size":16,"@id":"CredpEncodeSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287664,"/size":112,"@id":"OpenEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115232,"/size":64,"@id":"RegOpenKeyTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301412,"/size":380,"@id":"SddlFilterSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358332,"/size":468,"@id":"WmipNotificationRegistration"}

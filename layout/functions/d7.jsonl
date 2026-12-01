@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9536,"/size":16,"@id":"ReadEncryptedFileRaw#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9584,"/size":16,"@id":"WriteEncryptedFileRaw#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10992,"/size":32,"@id":"__imp_load_OpenEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92112,"/size":48,"@id":"CodeAuthzInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299944,"/size":240,"@id":"LocalGetStringForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202648,"/size":80,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341072,"/size":1488,"@id":"PerflibciQueryV2Provider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190544,"/size":16,"@id":"QueryServiceConfig2A"}

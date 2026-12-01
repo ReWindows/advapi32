@@ -1,2 +1,13 @@
-{"/rva":6976,"/size":0,"/vaddr":6442457920,"@id":"SaferCloseLevel#1"}
-{"/rva":17048,"/size":0,"/vaddr":6442467992,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":262820,"/size":236,"/vaddr":6442713764,"@id":"AnsiToUnicode"}
+{"/rva":232808,"/size":308,"/vaddr":6442683752,"@id":"CodeAuthzpFormatIdentityKeyPath"}
+{"/rva":187680,"/size":16,"/vaddr":6442638624,"@id":"ControlServiceExWStub"}
+{"/procedure_size":78,"/rva":29264,"/size":78,"/vaddr":6442480208,"@id":"StringCopyWorkerW"}
+{"/rva":358928,"/size":36,"/vaddr":6442809872,"@id":"WmipProcessExternalEvent"}
+{"/rva":220668,"/size":88,"/vaddr":6442671612,"@id":"__CodeAuthzpCountIdentsForLevel"}
+{"/rva":638512,"/size":0,"/vaddr":6443089456,"@id":"__hmod__CRYPTBASE_dll"}
+{"/rva":668248,"/size":0,"/vaddr":6443119192,"@id":"__imp_CredGetTargetInfoA"}
+{"/rva":472064,"/size":0,"/vaddr":6442923008,"@id":"__imp_ReleaseMutex"}
+{"/rva":475896,"/size":0,"/vaddr":6442926840,"@id":"__imp_RtlAnsiCharToUnicodeChar"}
+{"/rva":472416,"/size":0,"/vaddr":6442923360,"@id":"__imp_SetFileInformationByHandle"}
+{"/rva":634828,"/size":0,"/vaddr":6443085772,"@id":"lPerflibConfigFlags"}
+{"/rva":642952,"/size":0,"/vaddr":6443093896,"@id":"lpPerflibSectionAddr"}

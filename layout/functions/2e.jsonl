@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10240,"/size":16,"@id":"ClearEventLogA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288964,"/size":288,"@id":"?StartSeclogonService@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212220,"/size":132,"@id":"?StringDuplicate@@YAPEAGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193584,"/size":304,"@id":"AuditComputeEffectivePolicyByToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82812,"/size":84,"@id":"ValidateObjectTypeCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131636,"/size":12,"@id":"memcmp"}

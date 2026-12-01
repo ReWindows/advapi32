@@ -1,3 +1,10 @@
-{"/rva":43610,"/size":0,"/vaddr":6442494554,"@id":"GetKernelObjectSecurity"}
-{"/rva":44725,"/size":0,"/vaddr":6442495669,"@id":"GetServiceDisplayNameA"}
-{"/procedure_size":34,"/rva":12648,"/size":34,"/vaddr":6442463592,"@id":"__DllMainCRTStartup$filt$0"}
+{"/rva":481040,"/size":0,"/vaddr":6442931984,"@id":"??_C@_0CD@GMHHCECA@MsiProvideComponentFromDescripto@"}
+{"/rva":588571,"/size":0,"/vaddr":6443039515,"@id":"CreateTraceInstanceId"}
+{"/rva":188496,"/size":16,"/vaddr":6442639440,"@id":"CredProtectWStub"}
+{"/rva":116176,"/size":0,"/vaddr":6442567120,"@id":"GetKernelObjectSecurity"}
+{"/rva":277312,"/size":121,"/vaddr":6442728256,"@id":"GetServiceDisplayNameA"}
+{"/procedure_size":81,"/rva":193200,"/size":81,"/vaddr":6442644144,"@id":"ItCliUnregisterIdleTask$filt$0"}
+{"/rva":474056,"/size":0,"/vaddr":6442925000,"@id":"__imp_AddAccessAllowedObjectAce"}
+{"/rva":668008,"/size":0,"/vaddr":6443118952,"@id":"__imp_CryptSetProviderExW"}
+{"/rva":476528,"/size":0,"/vaddr":6442927472,"@id":"__imp_RtlDestroyQueryDebugBuffer"}
+{"/rva":474752,"/size":0,"/vaddr":6442925696,"@id":"__imp_SetServiceObjectSecurity"}

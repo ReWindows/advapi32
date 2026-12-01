@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9872,"/size":16,"@id":"FreeEncryptionCertificateHashList#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100848,"/size":16,"@id":"CryptReleaseContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297348,"/size":1844,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285168,"/size":208,"@id":"PrivilegedServiceAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191136,"/size":16,"@id":"StartServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278512,"/size":87,"@id":"UnlockServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326912,"/size":36,"@id":"WPP_SF_"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129104,"/size":32,"@id":"__imp_load_CredUnprotectA"}
