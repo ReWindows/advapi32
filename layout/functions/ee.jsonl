@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":87920,"/size":48,"@id":"EVENTLOG_HANDLE_W_unbind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174256,"/size":16,"@id":"EventAccessControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88016,"/size":16,"@id":"FreeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184240,"/size":256,"@id":"LsaOpenAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357776,"/size":192,"@id":"RegisterWaitChainCOMCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211264,"/size":1224,"@id":"SaferpSetSingleIdentificationHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333232,"/size":208,"@id":"WmiQuerySingleInstanceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339308,"/size":60,"@id":"WmipCopyMRString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110869,"/size":12,"@id":"__imp_load_WTHelperGetProvCertFromChain"}

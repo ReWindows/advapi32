@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":171232,"/size":112,"@id":"AccessCheckAndAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230192,"/size":368,"@id":"ConvertAccessToSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88864,"/size":112,"@id":"CreateProcessAsUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172928,"/size":144,"@id":"CreateServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175168,"/size":16,"@id":"LsaOpenSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185552,"/size":176,"@id":"LsaQuerySecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377560,"/size":256,"@id":"LsapCrDecryptValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107168,"/size":16,"@id":"MakeSelfRelativeSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176064,"/size":16,"@id":"RegSaveKeyExA"}

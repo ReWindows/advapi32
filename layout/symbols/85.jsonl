@@ -1,0 +1,16 @@
+{"/rva":171232,"/size":0,"/vaddr":6442622176,"@id":"AccessCheckAndAuditAlarmW"}
+{"/rva":230192,"/size":368,"/vaddr":6442681136,"@id":"ConvertAccessToSecurityDescriptorA"}
+{"/rva":88864,"/size":0,"/vaddr":6442539808,"@id":"CreateProcessAsUserW"}
+{"/rva":172928,"/size":0,"/vaddr":6442623872,"@id":"CreateServiceA"}
+{"/rva":372508,"/size":240,"/vaddr":6442823452,"@id":"LsaOpenSecret"}
+{"/rva":185552,"/size":176,"/vaddr":6442636496,"@id":"LsaQuerySecurityObject"}
+{"/rva":377560,"/size":256,"/vaddr":6442828504,"@id":"LsapCrDecryptValue"}
+{"/rva":107168,"/size":0,"/vaddr":6442558112,"@id":"MakeSelfRelativeSD"}
+{"/rva":176064,"/size":0,"/vaddr":6442627008,"@id":"RegSaveKeyExA"}
+{"/rva":449528,"/size":0,"/vaddr":6442900472,"@id":"__imp_EqualDomainSid"}
+{"/rva":450384,"/size":0,"/vaddr":6442901328,"@id":"__imp_RtlUnicodeStringToInteger"}
+{"/rva":451032,"/size":0,"/vaddr":6442901976,"@id":"__imp_RtlValidAcl"}
+{"/rva":450096,"/size":0,"/vaddr":6442901040,"@id":"__imp___C_specific_handler"}
+{"/rva":618208,"/size":0,"/vaddr":6443069152,"@id":"hGlobalDataMutex"}
+{"/rva":459456,"/size":0,"/vaddr":6442910400,"@id":"pszRegFriendlyName"}
+{"/rva":644008,"/size":0,"/vaddr":6443094952,"@id":"api-ms-win-security-credentials-l2-1-0_NULL_THUNK_DATA_DLA"}

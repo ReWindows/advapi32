@@ -1,0 +1,15 @@
+{"/rva":172352,"/size":0,"/vaddr":6442623296,"@id":"AuditLookupSubCategoryNameW"}
+{"/rva":220212,"/size":344,"/vaddr":6442671156,"@id":"CodeAuthzPol_GetInfoCached_LevelListRaw"}
+{"/rva":274608,"/size":304,"/vaddr":6442725552,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA"}
+{"/rva":275104,"/size":288,"/vaddr":6442726048,"@id":"ConvertSidToStringSidA"}
+{"/rva":90128,"/size":0,"/vaddr":6442541072,"@id":"EnumerateTraceGuidsEx"}
+{"/rva":88848,"/size":16,"/vaddr":6442539792,"@id":"GetSecurityDescriptorDaclStub"}
+{"/rva":184752,"/size":256,"/vaddr":6442635696,"@id":"LsaOpenTrustedDomain"}
+{"/rva":360672,"/size":248,"/vaddr":6442811616,"@id":"OpenClassesRootInternal"}
+{"/rva":576384,"/size":0,"/vaddr":6443027328,"@id":"SystemFunction024"}
+{"/rva":328640,"/size":224,"/vaddr":6442779584,"@id":"WmiDevInstToInstanceNameW"}
+{"/rva":543160,"/size":0,"/vaddr":6442994104,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l2_1_0_dll"}
+{"/rva":643352,"/size":0,"/vaddr":6443094296,"@id":"__imp_CryptVerifySignatureA"}
+{"/rva":449992,"/size":0,"/vaddr":6442900936,"@id":"__imp_QueryServiceStatus"}
+{"/rva":450496,"/size":0,"/vaddr":6442901440,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
+{"/rva":643112,"/size":0,"/vaddr":6443094056,"@id":"__imp_SystemFunction005"}

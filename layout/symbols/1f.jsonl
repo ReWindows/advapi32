@@ -1,0 +1,10 @@
+{"/rva":172720,"/size":0,"/vaddr":6442623664,"@id":"ControlServiceExA"}
+{"/rva":173328,"/size":0,"/vaddr":6442624272,"@id":"CredFindBestCredentialW"}
+{"/rva":174944,"/size":16,"/vaddr":6442625888,"@id":"LsaICLookupSidsStub"}
+{"/rva":101744,"/size":96,"/vaddr":6442552688,"@id":"NotifyBootConfigStatus"}
+{"/rva":175408,"/size":0,"/vaddr":6442626352,"@id":"ObjectCloseAuditAlarmW"}
+{"/rva":89024,"/size":0,"/vaddr":6442539968,"@id":"OpenSCManagerW"}
+{"/rva":85072,"/size":0,"/vaddr":6442536016,"@id":"RegCloseKey"}
+{"/rva":248096,"/size":128,"/vaddr":6442699040,"@id":"RegConnectRegistryExA"}
+{"/rva":643936,"/size":0,"/vaddr":6443094880,"@id":"__imp_CredProfileLoaded"}
+{"/rva":448056,"/size":0,"/vaddr":6442899000,"@id":"__imp_GetCurrentProcessId"}

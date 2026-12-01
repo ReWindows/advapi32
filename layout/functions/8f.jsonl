@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":246720,"/size":48,"@id":"BaseRegSetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220556,"/size":420,"@id":"CodeAuthzPol_SetInfoDual_DefaultLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199480,"/size":296,"@id":"CodeAuthzpCreateLevelHandleFromRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173376,"/size":16,"@id":"CredGetTargetInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89504,"/size":16,"@id":"EqualSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107120,"/size":16,"@id":"LsaOpenPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86432,"/size":48,"@id":"PerflibAllocateMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18048,"/size":116,"@id":"RegQueryInfoKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333440,"/size":400,"@id":"WmiQuerySingleInstanceMultipleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345512,"/size":168,"@id":"WmipCountedToSzAndTrim"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112567,"/size":12,"@id":"__imp_load_CredFindBestCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112146,"/size":133,"@id":"__imp_load_CredProtectW"}

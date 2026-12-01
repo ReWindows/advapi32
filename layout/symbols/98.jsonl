@@ -1,0 +1,17 @@
+{"/rva":505816,"/size":0,"/vaddr":6442956760,"@id":"??_C@_1BC@CAKCJGKO@?$AAG?$AAP?$AAO?$AA?5?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":511656,"/size":0,"/vaddr":6442962600,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu?$AA?$AA@"}
+{"/rva":173248,"/size":16,"/vaddr":6442624192,"@id":"CredDeleteWStub"}
+{"/rva":205476,"/size":300,"/vaddr":6442656420,"@id":"GetPackagePathForMoniker"}
+{"/rva":174352,"/size":16,"/vaddr":6442625296,"@id":"GetSecurityDescriptorRMControlStub"}
+{"/rva":86832,"/size":16,"/vaddr":6442537776,"@id":"IsValidSidStub"}
+{"/rva":174960,"/size":128,"/vaddr":6442625904,"@id":"LsaICLookupSidsWithCredsStub"}
+{"/rva":175408,"/size":16,"/vaddr":6442626352,"@id":"ObjectCloseAuditAlarmWStub"}
+{"/rva":96080,"/size":16,"/vaddr":6442547024,"@id":"PREGISTRY_SERVER_NAME_bind"}
+{"/rva":326312,"/size":192,"/vaddr":6442777256,"@id":"PerfpAllocateCounterSetMultiInsts"}
+{"/rva":269648,"/size":552,"/vaddr":6442720592,"@id":"ReportEventA"}
+{"/rva":85104,"/size":192,"/vaddr":6442536048,"@id":"SaferCloseLevel"}
+{"/rva":335920,"/size":144,"/vaddr":6442786864,"@id":"WmipConvertWADToAnsi"}
+{"/rva":340348,"/size":1036,"/vaddr":6442791292,"@id":"WmipRegistryToImagePath"}
+{"/rva":449176,"/size":0,"/vaddr":6442900120,"@id":"__imp_MakeSelfRelativeSD"}
+{"/rva":450232,"/size":0,"/vaddr":6442901176,"@id":"__imp__errno"}
+{"/rva":547888,"/size":0,"/vaddr":6442998832,"@id":"USER32_NULL_THUNK_DATA_DLB"}
