@@ -1,13 +1,4 @@
-{"/rva":531168,"/size":0,"/vaddr":6442982112,"@id":"??_C@_1BG@IAIKOKIO@?$AAN?$AAo?$AAt?$AA_?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs@"}
-{"/rva":59316,"/size":920,"/vaddr":6442510260,"@id":"?PerflibciSendCounterUpdateRequest@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_QUERY_PROVIDER_NODE@@H@Z"}
-{"/rva":272208,"/size":0,"/vaddr":6442723152,"@id":"ControlServiceExW"}
-{"/rva":245892,"/size":144,"/vaddr":6442696836,"@id":"DeregisterEventSource_Client"}
-{"/procedure_size":34,"/rva":441388,"/size":34,"/vaddr":6442892332,"@id":"LsaOpenPolicy$filt$1"}
-{"/rva":285952,"/size":320,"/vaddr":6442736896,"@id":"LsaSetSecurityObject"}
-{"/rva":529120,"/size":0,"/vaddr":6442980064,"@id":"WPP_98cc76a206513ba905b421ef2a045de0_Traceguids"}
-{"/rva":300436,"/size":316,"/vaddr":6442751380,"@id":"__CodeAuthzpQueryIdentityRegValue"}
-{"/rva":519936,"/size":0,"/vaddr":6442970880,"@id":"__imp_AuditSetPerUserPolicy"}
-{"/rva":713800,"/size":0,"/vaddr":6443164744,"@id":"__imp_BCryptDestroyKey"}
-{"/rva":520568,"/size":0,"/vaddr":6442971512,"@id":"__imp_GetWindowsAccountDomainSid"}
-{"/rva":265033,"/size":18,"/vaddr":6442715977,"@id":"__imp_load_BCryptGenRandom"}
-{"/rva":519688,"/size":0,"/vaddr":6442970632,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":57665,"/size":0,"/vaddr":6442508609,"@id":"ControlServiceExW"}
+{"/rva":78672,"/size":0,"/vaddr":6442529616,"@id":"LsaSetSecurityObject"}
+{"/rva":42416,"/size":0,"/vaddr":6442493360,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_eventlog_l1_1_0_dll"}
+{"/rva":104288,"/size":0,"/vaddr":6442555232,"@id":"__hmod__ext_ms_win_advapi32_eventlog_l1_1_2_dll"}

@@ -1,11 +1,5 @@
-{"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"??_C@_0BK@DEKFELLI@GetUserObjectInformationW@"}
-{"/rva":528800,"/size":0,"/vaddr":6442979744,"@id":"??_C@_1BE@IHEFAICJ@?$AA?$CF?$AA?4?$AA?$CK?$AAl?$AAs?$AA?2?$AA?$CF?$AAl?$AAs@"}
-{"/rva":689936,"/size":0,"/vaddr":6443140880,"@id":"?g_RuntimeSD@@3PAKA"}
-{"/rva":227904,"/size":32,"/vaddr":6442678848,"@id":"FlushTraceW"}
-{"/procedure_size":34,"/rva":444000,"/size":34,"/vaddr":6442894944,"@id":"LsaSetInformationTrustedDomain$filt$1"}
-{"/rva":275152,"/size":32,"/vaddr":6442726096,"@id":"QueryServiceDynamicInformationStub"}
-{"/rva":259856,"/size":12,"/vaddr":6442710800,"@id":"RegisterIdleTask"}
-{"/rva":346016,"/size":32,"/vaddr":6442796960,"@id":"SVCCTL_HANDLEA_bind"}
-{"/rva":522384,"/size":0,"/vaddr":6442973328,"@id":"__imp_RtlAdjustPrivilege"}
-{"/rva":344356,"/size":0,"/vaddr":6442795300,"@id":"_tlgDefineProvider_annotation__Tlgg_ShutinitTraceLoggingProviderProv"}
-{"/rva":619016,"/size":0,"/vaddr":6443069960,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
+{"/rva":31584,"/size":0,"/vaddr":6442482528,"@id":"??_C@_1EM@EGIBFELA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
+{"/rva":67704,"/size":0,"/vaddr":6442518648,"@id":"FlushTraceW"}
+{"/rva":16496,"/size":0,"/vaddr":6442467440,"@id":"RegisterIdleTask"}
+{"/rva":42512,"/size":0,"/vaddr":6442493456,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_idletask_l1_1_0_dll"}
+{"/rva":97404,"/size":0,"/vaddr":6442548348,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
