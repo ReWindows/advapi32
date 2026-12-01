@@ -1,11 +1,3 @@
-{"/rva":36040,"/size":36,"/vaddr":6442486984,"@id":"?PerflibciLocalWaitForMutex@@YAKPEAX@Z"}
-{"/rva":90848,"/size":32,"/vaddr":6442541792,"@id":"AllocateAndInitializeSidStub"}
-{"/rva":254720,"/size":0,"/vaddr":6442705664,"@id":"ConvertSecurityDescriptorToAccessA"}
-{"/rva":189184,"/size":32,"/vaddr":6442640128,"@id":"CredpConvertCredentialStub"}
-{"/rva":183424,"/size":96,"/vaddr":6442634368,"@id":"FileEncryptionStatusW"}
-{"/rva":113744,"/size":80,"/vaddr":6442564688,"@id":"RegEnumKeyA"}
-{"/rva":17440,"/size":32,"/vaddr":6442468384,"@id":"StartTraceWStub"}
-{"/rva":648960,"/size":0,"/vaddr":6443099904,"@id":"WmipGNHead"}
-{"/rva":688832,"/size":0,"/vaddr":6443139776,"@id":"__imp_CredUnprotectA"}
-{"/rva":492224,"/size":0,"/vaddr":6442943168,"@id":"__imp_NtDeviceIoControlFile"}
-{"/rva":488720,"/size":0,"/vaddr":6442939664,"@id":"__imp_SetEvent"}
+{"/rva":17656,"/size":0,"/vaddr":6442468600,"@id":"IsAddUsersToEncryptedFilePresent"}
+{"/rva":79763,"/size":0,"/vaddr":6442530707,"@id":"RegEnumKeyA"}
+{"/rva":89824,"/size":0,"/vaddr":6442540768,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}

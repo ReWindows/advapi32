@@ -1,9 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":187072,"/size":32,"@id":"AuditQuerySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252496,"/size":16,"@id":"GetTrusteeNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69840,"/size":884,"@id":"InitializeSidLookupTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200339,"/size":34,"@id":"LsaEnumerateAccounts$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63556,"/size":316,"@id":"LsaQueryInformationPolicy#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73904,"/size":608,"@id":"PerfRegCloseKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274752,"/size":160,"@id":"RegCreateKeyTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354488,"/size":140,"@id":"WPP_SF_Sq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122637,"/size":139,"@id":"__imp_load_CertVerifyCertificateChainPolicy"}

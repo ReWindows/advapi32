@@ -1,11 +1,3 @@
-{"/rva":553808,"/size":0,"/vaddr":6443004752,"@id":"??_C@_0BJ@IBAGAPBE@AccProvRevokeAuditRights@"}
-{"/rva":547232,"/size":0,"/vaddr":6442998176,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO@"}
-{"/rva":501988,"/size":0,"/vaddr":6442952932,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD@"}
-{"/rva":190080,"/size":0,"/vaddr":6442641024,"@id":"CryptSignHashA"}
-{"/rva":97376,"/size":0,"/vaddr":6442548320,"@id":"ImpersonateSelf"}
-{"/rva":97376,"/size":32,"/vaddr":6442548320,"@id":"ImpersonateSelfStub"}
-{"/rva":417412,"/size":216,"/vaddr":6442868356,"@id":"LsapCreateBindingHandleForLocal"}
-{"/procedure_size":81,"/rva":22956,"/size":81,"/vaddr":6442473900,"@id":"PerflibciSetObjectsValidityState"}
-{"/rva":104264,"/size":396,"/vaddr":6442555208,"@id":"WsdpInitiateShutdown"}
-{"/rva":658616,"/size":0,"/vaddr":6443109560,"@id":"__hmod__WINTRUST_dll"}
-{"/rva":688680,"/size":0,"/vaddr":6443139624,"@id":"__imp_CM_Locate_DevNodeW"}
+{"/rva":58826,"/size":0,"/vaddr":6442509770,"@id":"CryptSignHashA"}
+{"/rva":65662,"/size":0,"/vaddr":6442516606,"@id":"ImpersonateSelf"}
+{"/rva":19496,"/size":139,"/vaddr":6442470440,"@id":"__imp_load_InstallApplication"}
