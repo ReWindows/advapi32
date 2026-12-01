@@ -1,3 +1,13 @@
-{"/rva":19792,"/size":0,"/vaddr":6442470736,"@id":"IsSaferGetPolicyInformationPresent"}
-{"/rva":25264,"/size":0,"/vaddr":6442476208,"@id":"__imp_SetLastError"}
-{"/rva":19149,"/size":139,"/vaddr":6442470093,"@id":"__imp_load_RegisterIdleTask"}
+{"/rva":555460,"/size":0,"/vaddr":6443006404,"@id":"??_C@_13PNBDBPLL@?$AAA@"}
+{"/rva":515416,"/size":0,"/vaddr":6442966360,"@id":"??_C@_17PJMHNJHG@?$AAA?$AAE?$AAS@"}
+{"/rva":402420,"/size":72,"/vaddr":6442853364,"@id":"?WctIsWow64@@YAHPEAX@Z"}
+{"/rva":250592,"/size":404,"/vaddr":6442701536,"@id":"CodeAuthzPol_SetInfoDual_HonorUserIdentities"}
+{"/rva":80512,"/size":0,"/vaddr":6442531456,"@id":"ComputeAccessTokenFromCodeAuthzLevel"}
+{"/rva":91904,"/size":32,"/vaddr":6442542848,"@id":"CryptExportKeyStub"}
+{"/rva":258848,"/size":32,"/vaddr":6442709792,"@id":"GetTrusteeFormW"}
+{"/rva":388044,"/size":176,"/vaddr":6442838988,"@id":"GuidToWString"}
+{"/rva":564920,"/size":0,"/vaddr":6443015864,"@id":"PERFLIB_INCORRECT_INSTANCE_LENGTH"}
+{"/rva":391312,"/size":360,"/vaddr":6442842256,"@id":"WmipOpenWmiDevice"}
+{"/rva":696656,"/size":0,"/vaddr":6443147600,"@id":"__imp_CryptGetProvParam"}
+{"/rva":498024,"/size":0,"/vaddr":6442948968,"@id":"__imp_QueryLocalUserServiceName"}
+{"/rva":495504,"/size":0,"/vaddr":6442946448,"@id":"__imp_SetLastError"}

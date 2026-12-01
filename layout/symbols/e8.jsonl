@@ -1,4 +1,12 @@
-{"/rva":96176,"/size":0,"/vaddr":6442547120,"@id":"HotPatchSpareGlobal13"}
-{"/rva":9120,"/size":320,"/vaddr":6442460064,"@id":"ReadEventLogW_Forwarder"}
-{"/rva":13920,"/size":0,"/vaddr":6442464864,"@id":"SaferGetLevelInformation"}
-{"/rva":26592,"/size":0,"/vaddr":6442477536,"@id":"__sz_ext_ms_win_advapi32_eventlog_l1_1_0_dll"}
+{"/rva":253804,"/size":96,"/vaddr":6442704748,"@id":"AipFreeFileSignature"}
+{"/rva":668568,"/size":0,"/vaddr":6443119512,"@id":"HotPatchSpareGlobal13"}
+{"/rva":196688,"/size":16,"/vaddr":6442647632,"@id":"LsaEnumerateAccountRightsStub"}
+{"/rva":119536,"/size":32,"/vaddr":6442570480,"@id":"QueryServiceConfig2WStub"}
+{"/rva":229136,"/size":208,"/vaddr":6442680080,"@id":"SaferGetLevelInformation"}
+{"/rva":235904,"/size":216,"/vaddr":6442686848,"@id":"StringCchCatW"}
+{"/rva":595020,"/size":0,"/vaddr":6443045964,"@id":"__DELAY_IMPORT_DESCRIPTOR_USER32_dll"}
+{"/rva":499664,"/size":0,"/vaddr":6442950608,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
+{"/rva":499856,"/size":0,"/vaddr":6442950800,"@id":"__imp_RtlSubAuthorityCountSid"}
+{"/rva":514528,"/size":0,"/vaddr":6442965472,"@id":"__sz_USER32_dll"}
+{"/rva":668800,"/size":0,"/vaddr":6443119744,"@id":"g_pAdminSid"}
+{"/rva":668816,"/size":0,"/vaddr":6443119760,"@id":"g_pServiceSid"}
