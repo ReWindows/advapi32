@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8582,"/size":26,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195244,"/size":148,"@id":"AuditpUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97248,"/size":16,"@id":"IsValidSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335968,"/size":578,"@id":"ReportError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359808,"/size":128,"@id":"WmipProcessEventBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400380,"/size":208,"@id":"Wow64NtQueryValueKey"}

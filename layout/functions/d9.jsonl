@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4768,"/size":16,"@id":"LsaNtStatusToWinError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12750,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10080,"/size":32,"@id":"__imp_load_ClearEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261932,"/size":192,"@id":"AccProvpGetProviderForHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184096,"/size":128,"@id":"EncryptedFileKeyInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95392,"/size":16,"@id":"LsaNtStatusToWinError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202723,"/size":28,"@id":"LsaSetLocalSystemAccess$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207212,"/size":540,"@id":"LsapEncryptAuthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192592,"/size":16,"@id":"RegQueryReflectionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399752,"/size":628,"@id":"Wow64NtCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127504,"/size":128,"@id":"__tailMerge_SspiCli_dll"}
