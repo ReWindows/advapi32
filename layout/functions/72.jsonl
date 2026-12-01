@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195184,"/size":176,"@id":"AuditLookupSubCategoryNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67040,"/size":2432,"@id":"IdentifyCodeAuthzLevelW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197632,"/size":80,"@id":"LsaDisablePasswordLessCurrentUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29136,"/size":32,"@id":"MIDL_user_allocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193312,"/size":608,"@id":"MSChapSrvInitializeChangePasswordFunctions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12160,"/size":200,"@id":"PerfEnumerateCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361584,"/size":15,"@id":"PerflibFreeMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421148,"/size":56,"@id":"Wow64pNtCreateKeyInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195056,"/size":176,"@id":"AuditLookupSubCategoryNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67232,"/size":2432,"@id":"IdentifyCodeAuthzLevelW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197504,"/size":80,"@id":"LsaDisablePasswordLessCurrentUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29184,"/size":32,"@id":"MIDL_user_allocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193184,"/size":608,"@id":"MSChapSrvInitializeChangePasswordFunctions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11680,"/size":200,"@id":"PerfEnumerateCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361456,"/size":15,"@id":"PerflibFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421020,"/size":56,"@id":"Wow64pNtCreateKeyInternal"}

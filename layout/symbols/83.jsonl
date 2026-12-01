@@ -1,12 +1,12 @@
-{"/rva":36080,"/size":0,"/vaddr":6442487024,"@id":"??3@YAXPEAX@Z"}
-{"/rva":510104,"/size":0,"/vaddr":6442961048,"@id":"??_C@_00CNPNBAHC@@"}
+{"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"??3@YAXPEAX@Z"}
+{"/rva":510026,"/size":0,"/vaddr":6442960970,"@id":"??_C@_00CNPNBAHC@@"}
 {"/rva":664864,"/size":0,"/vaddr":6443115808,"@id":"?g_getpeername@@3P6AH_KPEAUsockaddr@@PEAH@ZEA"}
-{"/rva":336288,"/size":16,"/vaddr":6442787232,"@id":"ElfReportEventAndSourceW"}
-{"/rva":29168,"/size":0,"/vaddr":6442480112,"@id":"GetLengthSid"}
-{"/procedure_size":81,"/rva":120793,"/size":81,"/vaddr":6442571737,"@id":"ItCliRegisterIdleTask$filt$0"}
-{"/procedure_size":223,"/rva":336304,"/size":223,"/vaddr":6442787248,"@id":"LogAppCompatTelemetryBreakEvent"}
-{"/rva":54720,"/size":232,"/vaddr":6442505664,"@id":"LsaGetUserName"}
-{"/procedure_size":37,"/rva":27520,"/size":37,"/vaddr":6442478464,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind_XFG"}
+{"/rva":336160,"/size":16,"/vaddr":6442787104,"@id":"ElfReportEventAndSourceW"}
+{"/rva":29216,"/size":0,"/vaddr":6442480160,"@id":"GetLengthSid"}
+{"/procedure_size":81,"/rva":120969,"/size":81,"/vaddr":6442571913,"@id":"ItCliRegisterIdleTask$filt$0"}
+{"/procedure_size":223,"/rva":336176,"/size":223,"/vaddr":6442787120,"@id":"LogAppCompatTelemetryBreakEvent"}
+{"/rva":54912,"/size":232,"/vaddr":6442505856,"@id":"LsaGetUserName"}
+{"/procedure_size":37,"/rva":27568,"/size":37,"/vaddr":6442478512,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind_XFG"}
 {"/rva":489088,"/size":0,"/vaddr":6442940032,"@id":"__imp_DeleteFileW"}
 {"/rva":488928,"/size":0,"/vaddr":6442939872,"@id":"__imp_GetProcAddress"}
 {"/rva":491504,"/size":0,"/vaddr":6442942448,"@id":"__imp_GetSidIdentifierAuthority"}
@@ -16,4 +16,4 @@
 {"/rva":491528,"/size":0,"/vaddr":6442942472,"@id":"__imp_PrivilegeCheck"}
 {"/rva":494112,"/size":0,"/vaddr":6442945056,"@id":"__imp_RtlInitAnsiString"}
 {"/rva":491720,"/size":0,"/vaddr":6442942664,"@id":"__imp_SetFileSecurityW"}
-{"/rva":115879,"/size":18,"/vaddr":6442566823,"@id":"__imp_load_CryptSetHashParam"}
+{"/rva":116055,"/size":18,"/vaddr":6442566999,"@id":"__imp_load_CryptSetHashParam"}
