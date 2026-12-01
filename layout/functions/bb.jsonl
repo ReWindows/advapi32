@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193760,"/size":32,"@id":"AuditSetPerUserPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17900,"/size":260,"@id":"EVENTLOG_HANDLE_W_bind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204480,"/size":85,"@id":"LsaEnableUserArso"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48272,"/size":32,"@id":"SetServiceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124512,"/size":120,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198720,"/size":32,"@id":"AuditSetPerUserPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18172,"/size":260,"@id":"EVENTLOG_HANDLE_W_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209440,"/size":85,"@id":"LsaEnableUserArso"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48544,"/size":32,"@id":"SetServiceStatus"}
