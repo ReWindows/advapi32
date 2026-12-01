@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327264,"/size":140,"@id":"GetNextNoneWhiteSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218162,"/size":34,"@id":"LsaEnumerateTrustedDomainsEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215376,"/size":888,"@id":"LsaSetInformationTrustedDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220016,"/size":930,"@id":"LsaSetTrustedDomainInfoByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299360,"/size":317,"@id":"QueryServiceLockStatusA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202976,"/size":32,"@id":"RegUnLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327504,"/size":140,"@id":"GetNextNoneWhiteSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218226,"/size":34,"@id":"LsaEnumerateTrustedDomainsEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215440,"/size":888,"@id":"LsaSetInformationTrustedDomain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220080,"/size":930,"@id":"LsaSetTrustedDomainInfoByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299600,"/size":317,"@id":"QueryServiceLockStatusA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203040,"/size":32,"@id":"RegUnLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124252,"/size":280,"@id":"RegpCalculateConnectionFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119031,"/size":18,"@id":"__imp_load_CredWriteA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116369,"/size":18,"@id":"__imp_load_CryptGetProvParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295736,"/size":120,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288852,"/size":120,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

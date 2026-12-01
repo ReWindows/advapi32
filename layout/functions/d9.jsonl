@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":95344,"/size":523,"@id":"?GetQueryType@@YAKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281124,"/size":200,"@id":"AccProvpGetProviderForHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192640,"/size":144,"@id":"EncryptedFileKeyInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281188,"/size":200,"@id":"AccProvpGetProviderForHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192704,"/size":144,"@id":"EncryptedFileKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27440,"/size":32,"@id":"LsaNtStatusToWinError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221296,"/size":608,"@id":"LsapEncryptAuthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360500,"/size":136,"@id":"McTemplateU0z_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221360,"/size":608,"@id":"LsapEncryptAuthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360740,"/size":136,"@id":"McTemplateU0z_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85360,"/size":121,"@id":"PerflibciExpandPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205216,"/size":16,"@id":"RegQueryReflectionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432372,"/size":680,"@id":"Wow64NtCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205280,"/size":16,"@id":"RegQueryReflectionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432612,"/size":680,"@id":"Wow64NtCreateKey"}
