@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":148953,"/size":34,"@id":"ElfOpenEventLogW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236720,"/size":16,"@id":"InstallApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91968,"/size":124,"@id":"LookupAccountSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230423,"/size":34,"@id":"LsaSetForestTrustInformation$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436333,"/size":34,"@id":"LspUpdatePrivateData$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":32,"@id":"PrivilegeCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11504,"/size":240,"@id":"InstallApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18696,"/size":18,"@id":"__imp_load_NotifyChangeEventLog"}
