@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193712,"/size":32,"@id":"CryptSignHashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193568,"/size":32,"@id":"CryptSignHashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38112,"/size":32,"@id":"ImpersonateSelf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424804,"/size":216,"@id":"LsapCreateBindingHandleForLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423780,"/size":216,"@id":"LsapCreateBindingHandleForLocal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98880,"/size":64,"@id":"PerflibciSetObjectsValidityState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105592,"/size":160,"@id":"WsdpInitiateShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105592,"/size":136,"@id":"WsdpInitiateShutdown"}

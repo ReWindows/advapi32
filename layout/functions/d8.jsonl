@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":273072,"/size":96,"@id":"?CleanupConvertNode@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306888,"/size":168,"@id":"?StartInfo_To_SECL_STARTUPINFOW@@YAKPEAU_STARTUPINFOW@@PEAU_SECL_STARTUPINFOW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193904,"/size":32,"@id":"EqualDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271408,"/size":96,"@id":"?CleanupConvertNode@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305864,"/size":168,"@id":"?StartInfo_To_SECL_STARTUPINFOW@@YAKPEAU_STARTUPINFOW@@PEAU_SECL_STARTUPINFOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193760,"/size":32,"@id":"EqualDomainSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105308,"/size":76,"@id":"PerflibciPathIsRelative"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17888,"/size":96,"@id":"RegDeleteKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196880,"/size":32,"@id":"RegUnLoadKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117040,"/size":133,"@id":"StartTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118753,"/size":18,"@id":"__imp_load_CredEnumerateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116343,"/size":18,"@id":"__imp_load_CryptSignHashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127652,"/size":32,"@id":"`operator new'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196736,"/size":32,"@id":"RegUnLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117024,"/size":133,"@id":"StartTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118737,"/size":18,"@id":"__imp_load_CredEnumerateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116327,"/size":18,"@id":"__imp_load_CryptSignHashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127508,"/size":32,"@id":"`operator new'::`1'::catch$0"}
