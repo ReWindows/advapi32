@@ -1,9 +1,6 @@
-{"/rva":458560,"/size":0,"/vaddr":6442909504,"@id":"?cszLibraryValidationData@@3QBGB"}
-{"/rva":184988,"/size":261,"/vaddr":6442635932,"@id":"AuditpSetGlobalSacl"}
-{"/rva":617296,"/size":0,"/vaddr":6443068240,"@id":"FnSamFreeMemory"}
-{"/rva":266240,"/size":168,"/vaddr":6442717184,"@id":"GetFileSecurityA"}
-{"/rva":567247,"/size":0,"/vaddr":6443018191,"@id":"GetTraceLoggerHandle"}
-{"/procedure_size":28,"/rva":264390,"/size":28,"/vaddr":6442715334,"@id":"QueryServiceLockStatusW$filt$0"}
-{"/rva":512608,"/size":0,"/vaddr":6442963552,"@id":"WPP_7afffa1ac7453ab59043ec010c65db49_Traceguids"}
-{"/rva":515016,"/size":0,"/vaddr":6442965960,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":451416,"/size":0,"/vaddr":6442902360,"@id":"__imp_NtQueryPerformanceCounter"}
+{"/rva":39904,"/size":0,"/vaddr":6442490848,"@id":"??_C@_1CM@GAEJFHAK@?$AAO?$AAp?$AAe?$AAn?$AAE?$AAn?$AAc?$AAr?$AAy?$AAp?$AAt?$AAe?$AAd?$AAF?$AAi?$AAl?$AAe?$AAR?$AAa?$AAw?$AAW?$AA?$AA@"}
+{"/rva":6032,"/size":256,"/vaddr":6442456976,"@id":"DecryptFileW_Forwarder"}
+{"/rva":77396,"/size":0,"/vaddr":6442528340,"@id":"GetFileSecurityA"}
+{"/rva":79468,"/size":0,"/vaddr":6442530412,"@id":"GetTraceLoggerHandle"}
+{"/rva":44996,"/size":0,"/vaddr":6442495940,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":39024,"/size":0,"/vaddr":6442489968,"@id":"__sz_ext_ms_win_advapi32_lsa_l1_1_1_dll"}

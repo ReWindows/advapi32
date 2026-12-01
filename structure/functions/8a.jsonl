@@ -1,4 +1,2 @@
-{"@id":"BaseRegDeleteValue","symbol_ids":["BaseRegDeleteValue"]}
-{"@id":"CloseServiceHandle","symbol_ids":["CloseServiceHandle","CloseServiceHandleStub"]}
-{"@id":"EnableTrace","symbol_ids":["EnableTrace"]}
-{"@id":"StartServiceCtrlDispatcherA","symbol_ids":["StartServiceCtrlDispatcherA","StartServiceCtrlDispatcherAStub"]}
+{"@id":"BaseRegDeleteValue","symbol_ids":["BaseRegDeleteValue","BaseRegDeleteValue_Forwarder"]}
+{"@id":"__imp_load_BaseRegUnLoadKey","symbol_ids":["__imp_load_BaseRegUnLoadKey"]}

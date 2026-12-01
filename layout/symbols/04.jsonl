@@ -1,13 +1,4 @@
-{"/rva":456440,"/size":0,"/vaddr":6442907384,"@id":"??_C@_0BK@DEKFELLI@GetUserObjectInformationW?$AA@"}
-{"/rva":475184,"/size":0,"/vaddr":6442926128,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI?$AA?$AA@"}
-{"/rva":460816,"/size":0,"/vaddr":6442911760,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?$AA@"}
-{"/rva":359252,"/size":296,"/vaddr":6442810196,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
-{"/rva":90416,"/size":0,"/vaddr":6442541360,"@id":"AllocateAndInitializeSid"}
-{"/rva":279936,"/size":176,"/vaddr":6442730880,"@id":"ConvertStringSDToSDRootDomainA"}
-{"/rva":179680,"/size":0,"/vaddr":6442630624,"@id":"LsaEnumerateAccountsWithUserRight#1"}
-{"/procedure_size":40,"/rva":191041,"/size":40,"/vaddr":6442641985,"@id":"LsaSetCAPs$fin$1"}
-{"/rva":96848,"/size":16,"/vaddr":6442547792,"@id":"QueryServiceStatusStub"}
-{"/rva":74496,"/size":640,"/vaddr":6442525440,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
-{"/rva":643696,"/size":0,"/vaddr":6443094640,"@id":"__imp_CredIsMarshaledCredentialW"}
-{"/rva":451600,"/size":0,"/vaddr":6442902544,"@id":"__imp_RtlReleaseSRWLockShared"}
-{"/rva":116649,"/size":12,"/vaddr":6442567593,"@id":"__imp_load_CryptAcquireContextW"}
+{"/rva":62695,"/size":0,"/vaddr":6442513639,"@id":"AllocateAndInitializeSid"}
+{"/rva":30524,"/size":80,"/vaddr":6442481468,"@id":"IsLsaSetTrustedDomainInformationPresent"}
+{"/procedure_size":34,"/rva":33412,"/size":34,"/vaddr":6442484356,"@id":"__DllMainCRTStartup$filt$1"}
+{"/rva":39872,"/size":0,"/vaddr":6442490816,"@id":"__sz_ext_ms_win_wer_wct_l1_1_0_dll"}

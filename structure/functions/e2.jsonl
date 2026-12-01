@@ -1,5 +1,1 @@
-{"@id":"BuildSecurityDescriptorA","symbol_ids":["BuildSecurityDescriptorA"]}
-{"@id":"EtwClientDllInitialize","symbol_ids":["EtwClientDllInitialize"]}
-{"@id":"ImpersonateLoggedOnUser","symbol_ids":["ImpersonateLoggedOnUser","ImpersonateLoggedOnUserStub"]}
-{"@id":"SaferpEnforceDefaultLevelDefinitions","symbol_ids":["SaferpEnforceDefaultLevelDefinitions"]}
-{"@id":"SetSecurityInfo","symbol_ids":["SetSecurityInfo","SetSecurityInfoStub"]}
+{"@id":"SetSecurityInfo","symbol_ids":["SetSecurityInfo","SetSecurityInfo_Forwarder"]}
