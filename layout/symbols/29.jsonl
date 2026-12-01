@@ -1,13 +1,4 @@
-{"/rva":512828,"/size":0,"/vaddr":6442963772,"@id":"??_C@_15ELMAKJHJ@?$AAW?$AAD?$AA?$AA@"}
-{"/rva":513032,"/size":0,"/vaddr":6442963976,"@id":"??_C@_15LAGCDKOC@?$AAN?$AAP?$AA?$AA@"}
-{"/rva":523680,"/size":0,"/vaddr":6442974624,"@id":"??_C@_1BE@BKDNKJD@?$AAN?$AAO?$AAT?$AA_?$AAT?$AAC?$AAP?$AAI?$AAP?$AA?$AA@"}
-{"/rva":201640,"/size":84,"/vaddr":6442652584,"@id":"?FreeApplicationInfo@@YAXPEAU__MIDL_appmgmt_0004@@@Z"}
-{"/rva":623392,"/size":0,"/vaddr":6443074336,"@id":"?gpfnMsiGetProductInfo@@3P6AIPEBG0PEAGPEAK@ZEA"}
-{"/rva":177936,"/size":0,"/vaddr":6442628880,"@id":"AddAuditAccessAce"}
-{"/rva":179856,"/size":0,"/vaddr":6442630800,"@id":"CryptSetProviderExW"}
-{"/rva":75552,"/size":76,"/vaddr":6442526496,"@id":"SaferGetPolicyInformation"}
-{"/rva":343568,"/size":160,"/vaddr":6442794512,"@id":"WmiQueryGuidInformation"}
-{"/rva":110828,"/size":564,"/vaddr":6442561772,"@id":"WsdpBindClient"}
-{"/rva":458456,"/size":0,"/vaddr":6442909400,"@id":"__imp_ChangeServiceConfig2W"}
-{"/rva":460120,"/size":0,"/vaddr":6442911064,"@id":"__imp_NtWriteFile"}
-{"/rva":460216,"/size":0,"/vaddr":6442911160,"@id":"__imp_RtlEnumerateGenericTableAvl"}
+{"/rva":43012,"/size":0,"/vaddr":6442493956,"@id":"AddAuditAccessAce"}
+{"/rva":54901,"/size":0,"/vaddr":6442505845,"@id":"CryptSetProviderExW"}
+{"/rva":14016,"/size":0,"/vaddr":6442464960,"@id":"SaferGetPolicyInformation"}
+{"/rva":4880,"/size":240,"/vaddr":6442455824,"@id":"WriteEncryptedFileRaw_Forwarder"}
