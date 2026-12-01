@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197024,"/size":16,"@id":"AuditLookupSubCategoryNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244744,"/size":320,"@id":"CodeAuthzPol_GetInfoCached_LevelListRaw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304560,"/size":304,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197072,"/size":16,"@id":"AuditLookupSubCategoryNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244808,"/size":320,"@id":"CodeAuthzPol_GetInfoCached_LevelListRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304624,"/size":304,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93056,"/size":272,"@id":"ConvertSidToStringSidA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198800,"/size":16,"@id":"EnumerateTraceGuidsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209904,"/size":209,"@id":"LsaOpenTrustedDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388932,"/size":256,"@id":"OpenClassesRootInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355120,"/size":224,"@id":"WmiDevInstToInstanceNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198848,"/size":16,"@id":"EnumerateTraceGuidsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209968,"/size":209,"@id":"LsaOpenTrustedDomain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389092,"/size":256,"@id":"OpenClassesRootInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355280,"/size":224,"@id":"WmiDevInstToInstanceNameW"}

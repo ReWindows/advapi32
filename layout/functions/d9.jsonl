@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":267892,"/size":192,"@id":"AccProvpGetProviderForHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193376,"/size":144,"@id":"EncryptedFileKeyInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267940,"/size":192,"@id":"AccProvpGetProviderForHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193440,"/size":144,"@id":"EncryptedFileKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95168,"/size":16,"@id":"LsaNtStatusToWinError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215320,"/size":540,"@id":"LsapEncryptAuthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215384,"/size":540,"@id":"LsapEncryptAuthInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34800,"/size":160,"@id":"PerflibciExpandPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202320,"/size":16,"@id":"RegQueryReflectionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405100,"/size":684,"@id":"Wow64NtCreateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125296,"/size":128,"@id":"__tailMerge_SspiCli_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202384,"/size":16,"@id":"RegQueryReflectionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405244,"/size":684,"@id":"Wow64NtCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125440,"/size":128,"@id":"__tailMerge_SspiCli_dll"}

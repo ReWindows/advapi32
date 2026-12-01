@@ -1,11 +1,11 @@
-{"/rva":529912,"/size":0,"/vaddr":6442980856,"@id":"??_C@_0BH@NEPENAND@AccProvCancelOperation?$AA@"}
-{"/rva":536328,"/size":0,"/vaddr":6442987272,"@id":"??_C@_1CG@BKMGCEOH@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2?$AAI?$AAn?$AAi?$AAt?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AA?$AA@"}
-{"/rva":347252,"/size":316,"/vaddr":6442798196,"@id":"CreateRpcBinding"}
+{"/rva":530376,"/size":0,"/vaddr":6442981320,"@id":"??_C@_0BH@NEPENAND@AccProvCancelOperation?$AA@"}
+{"/rva":536680,"/size":0,"/vaddr":6442987624,"@id":"??_C@_1CG@BKMGCEOH@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2?$AAI?$AAn?$AAi?$AAt?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AA?$AA@"}
+{"/rva":348308,"/size":316,"/vaddr":6442799252,"@id":"CreateRpcBinding"}
 {"/rva":95040,"/size":48,"/vaddr":6442545984,"@id":"SaferpLevelObjpTableCompare"}
-{"/rva":113344,"/size":16,"/vaddr":6442564288,"@id":"SetNamedSecurityInfoWStub"}
+{"/rva":113456,"/size":16,"/vaddr":6442564400,"@id":"SetNamedSecurityInfoWStub"}
 {"/rva":9952,"/size":276,"/vaddr":6442460896,"@id":"TreeResetNamedSecurityInfoW"}
-{"/rva":219440,"/size":76,"/vaddr":6442670384,"@id":"UninstallApplication"}
-{"/rva":358352,"/size":128,"/vaddr":6442809296,"@id":"WmiQueryAllDataMultipleA"}
+{"/rva":219504,"/size":76,"/vaddr":6442670448,"@id":"UninstallApplication"}
+{"/rva":358512,"/size":128,"/vaddr":6442809456,"@id":"WmiQueryAllDataMultipleA"}
 {"/rva":412376,"/size":0,"/vaddr":6442863320,"@id":"__imp_AreAnyAccessesGranted"}
 {"/rva":412520,"/size":0,"/vaddr":6442863464,"@id":"__imp_EnumServicesStatusExW"}
 {"/rva":413728,"/size":0,"/vaddr":6442864672,"@id":"__imp_NtOpenSymbolicLinkObject"}
