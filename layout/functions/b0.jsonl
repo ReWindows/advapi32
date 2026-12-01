@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":201312,"/size":80,"@id":"AccessCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179140,"/size":240,"@id":"CodeAuthzDeinitializeGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223072,"/size":32,"@id":"GetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377856,"/size":72,"@id":"LogonUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227488,"/size":32,"@id":"RegDeleteKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232496,"/size":32,"@id":"RegQueryMultipleValuesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203060,"/size":972,"@id":"ReportInitiateShutdownHelperTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258392,"/size":120,"@id":"WPP_SF_Z"}

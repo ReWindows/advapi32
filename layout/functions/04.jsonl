@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12894,"/size":18,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351300,"/size":80,"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142304,"/size":10048,"@id":"?AllocateAndInitializeExtObject@@YAPEAUEXT_OBJECT@@PEAUHKEY__@@0PEAU_UNICODE_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368716,"/size":156,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439020,"/size":432,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194688,"/size":32,"@id":"AllocateAndInitializeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381856,"/size":224,"@id":"ConvertStringSDToSDRootDomainA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228364,"/size":196,"@id":"LsaEnumerateAccountsWithUserRight#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471076,"/size":26,"@id":"LsaSetCAPs$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457632,"/size":124,"@id":"LsaSetSecret#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79580,"/size":636,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262368,"/size":18,"@id":"__imp_load_CryptAcquireContextW"}

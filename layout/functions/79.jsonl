@@ -1,2 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5853,"/size":18,"@id":"__imp_load_OpenEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5155,"/size":21,"@id":"__imp_load_WriteEncryptedFileRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356528,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34912,"/size":172,"@id":"?PerfpConvertToCounterSet@@YAKPEAUPCW_QUERYITEM_BUFFER@@PEAPEAUPERFLIBCI_MULTI_INSTS@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365164,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178304,"/size":304,"@id":"CodeAuthzReloadCacheTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262880,"/size":16,"@id":"ControlTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272224,"/size":32,"@id":"CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152432,"/size":448,"@id":"LookupPrivilegeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470819,"/size":111,"@id":"LsaGetRemoteUserName$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456964,"/size":300,"@id":"LsaRetrievePrivateDataAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445504,"/size":400,"@id":"OpenThreadWaitChainSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401824,"/size":1232,"@id":"PerfRegSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199600,"/size":32,"@id":"RegCreateKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200448,"/size":65,"@id":"StringLengthWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471849,"/size":12,"@id":"`WctGetThreadWaitChainWorker'::`1'::dtor$0"}

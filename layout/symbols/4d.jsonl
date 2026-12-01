@@ -1,4 +1,13 @@
-{"/rva":35358,"/size":0,"/vaddr":6442486302,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
-{"/rva":9616,"/size":0,"/vaddr":6442460560,"@id":"BackupEventLogW"}
-{"/rva":47919,"/size":0,"/vaddr":6442498863,"@id":"CryptSetProviderW"}
-{"/rva":5119,"/size":18,"/vaddr":6442456063,"@id":"__imp_load_EncryptFileW"}
+{"/rva":429908,"/size":32,"/vaddr":6442880852,"@id":"??1?$unique_ptr@UWCT_QUERY_CONTEXT@@U?$default_delete@UWCT_QUERY_CONTEXT@@@utl@@@utl@@QEAA@XZ"}
+{"/rva":269856,"/size":0,"/vaddr":6442720800,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleW"}
+{"/rva":389616,"/size":192,"/vaddr":6442840560,"@id":"BackupEventLogW"}
+{"/rva":272704,"/size":0,"/vaddr":6442723648,"@id":"CryptSetProviderW"}
+{"/rva":322768,"/size":320,"/vaddr":6442773712,"@id":"GetAccessPermissionsForObjectW"}
+{"/rva":319472,"/size":32,"/vaddr":6442770416,"@id":"GetMultipleTrusteeOperationW"}
+{"/rva":323776,"/size":816,"/vaddr":6442774720,"@id":"GetNamedSecurityInfoExW"}
+{"/procedure_size":34,"/rva":468993,"/size":34,"/vaddr":6442919937,"@id":"LsaICLookupNames$filt$0"}
+{"/rva":81024,"/size":2620,"/vaddr":6442531968,"@id":"SaferpGuidIdentsLoadTable"}
+{"/rva":574016,"/size":0,"/vaddr":6443024960,"@id":"_RpcTransferSyntax_2_0"}
+{"/rva":548192,"/size":0,"/vaddr":6442999136,"@id":"__imp_CreateMutexExW"}
+{"/rva":552120,"/size":0,"/vaddr":6443003064,"@id":"__imp_RtlMultiByteToUnicodeN"}
+{"/rva":551536,"/size":0,"/vaddr":6443002480,"@id":"__imp_swscanf_s"}

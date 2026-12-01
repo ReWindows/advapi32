@@ -1,2 +1,14 @@
-{"/rva":9984,"/size":96,"/vaddr":6442460928,"@id":"GetOldestEventLogRecord_Forwarder"}
-{"/rva":5835,"/size":18,"/vaddr":6442456779,"@id":"__imp_load_OpenBackupEventLogA"}
+{"/rva":573232,"/size":0,"/vaddr":6443024176,"@id":"??_C@_0BB@DHHKBNMB@TranslateMessage@"}
+{"/rva":581728,"/size":0,"/vaddr":6443032672,"@id":"??_C@_0BN@PJHEHIIL@AccProvHandleIsAccessAudited@"}
+{"/rva":572512,"/size":0,"/vaddr":6443023456,"@id":"??_C@_1BO@NFNDPLAO@?$AAM?$AAa?$AAr?$AAt?$AAa?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":29152,"/size":64,"/vaddr":6442480096,"@id":"?PerflibciLocalReleaseMutex@@YAKPEAX@Z"}
+{"/rva":182040,"/size":412,"/vaddr":6442632984,"@id":"?PerfpThrottleError@@YAKKPEAUHKEY__@@PEAUERROR_LOG@@@Z"}
+{"/rva":728496,"/size":0,"/vaddr":6443179440,"@id":"?pfnDispatchMessageW@@3P6A_JPEBUtagMSG@@@ZEA"}
+{"/rva":178940,"/size":200,"/vaddr":6442629884,"@id":"CreateGlobalSids"}
+{"/rva":225632,"/size":128,"/vaddr":6442676576,"@id":"CreateProcessAsUserAStub"}
+{"/rva":417648,"/size":320,"/vaddr":6442868592,"@id":"EnumUILanguageCallback"}
+{"/rva":200832,"/size":32,"/vaddr":6442651776,"@id":"ImpersonateLoggedOnUserStub"}
+{"/rva":227456,"/size":32,"/vaddr":6442678400,"@id":"IsWellKnownSidStub"}
+{"/rva":278960,"/size":112,"/vaddr":6442729904,"@id":"LsaClearAuditLog"}
+{"/rva":274096,"/size":32,"/vaddr":6442725040,"@id":"QuerySecurityAccessMaskStub"}
+{"/rva":753792,"/size":0,"/vaddr":6443204736,"@id":"__imp_CryptDeriveKey"}

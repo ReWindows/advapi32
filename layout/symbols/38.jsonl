@@ -1,3 +1,14 @@
-{"/rva":21760,"/size":0,"/vaddr":6442472704,"@id":"??_C@_1EA@IJPMBKOM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAd?$AAv?$AAa@"}
-{"/rva":36458,"/size":0,"/vaddr":6442487402,"@id":"AdjustTokenPrivileges"}
-{"/rva":61365,"/size":0,"/vaddr":6442512309,"@id":"LsaQueryTrustedDomainInfoByName"}
+{"/rva":573296,"/size":0,"/vaddr":6443024240,"@id":"??_C@_0BI@DFKBFLJE@GetProcessWindowStation@"}
+{"/rva":596024,"/size":0,"/vaddr":6443046968,"@id":"??_C@_1O@FBKOCLFA@?$AAM?$AAu?$AAt?$AAa?$AAn?$AAt@"}
+{"/rva":14992,"/size":248,"/vaddr":6442465936,"@id":"?PerfpAllocateAndEnumerateKernelInstances@@YAKPEBU_UNICODE_STRING@@PEAPEAUPCW_INSTANCE_NAMES@@PEAK@Z"}
+{"/rva":588496,"/size":0,"/vaddr":6443039440,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":225760,"/size":496,"/vaddr":6442676704,"@id":"AccessCheckByTypeResultListAndAuditAlarmA"}
+{"/rva":204368,"/size":0,"/vaddr":6442655312,"@id":"AdjustTokenPrivileges"}
+{"/rva":176448,"/size":156,"/vaddr":6442627392,"@id":"BaseRegCloseKeyInternal"}
+{"/rva":273056,"/size":0,"/vaddr":6442724000,"@id":"I_ScSetServiceBitsA"}
+{"/rva":288336,"/size":160,"/vaddr":6442739280,"@id":"LsaQueryTrustedDomainInfoByName"}
+{"/rva":273872,"/size":32,"/vaddr":6442724816,"@id":"ObjectDeleteAuditAlarmWStub"}
+{"/rva":19360,"/size":1344,"/vaddr":6442470304,"@id":"PerflibciLocalEnumerateCounterSetInstances"}
+{"/rva":215968,"/size":32,"/vaddr":6442666912,"@id":"ProcessTraceStub"}
+{"/rva":549432,"/size":0,"/vaddr":6443000376,"@id":"__imp_RegQueryValueExW"}
+{"/rva":551360,"/size":0,"/vaddr":6443002304,"@id":"__imp__wcstoui64"}
