@@ -1,14 +1,2 @@
-{"/rva":491056,"/size":0,"/vaddr":6442942000,"@id":"??_C@_17PJMHNJHG@?$AAA?$AAE?$AAS?$AA?$AA@"}
-{"/rva":484312,"/size":0,"/vaddr":6442935256,"@id":"??_C@_1BM@DLCGNMPA@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
-{"/rva":98144,"/size":496,"/vaddr":6442549088,"@id":"BuildSecurityDescriptorW"}
-{"/rva":60064,"/size":332,"/vaddr":6442511008,"@id":"CacheDomainAndDnsDomainSids"}
-{"/rva":101552,"/size":16,"/vaddr":6442552496,"@id":"CreateRestrictedTokenStub"}
-{"/rva":190016,"/size":0,"/vaddr":6442640960,"@id":"LsaLookupNames2#1"}
-{"/rva":127696,"/size":16,"/vaddr":6442578640,"@id":"NotifyServiceStatusChangeW"}
-{"/rva":646904,"/size":0,"/vaddr":6443097848,"@id":"PerflibResourceTableLock"}
-{"/rva":328316,"/size":92,"/vaddr":6442779260,"@id":"WPP_SF_dD"}
-{"/rva":472704,"/size":0,"/vaddr":6442923648,"@id":"__imp_GetComputerNameA"}
-{"/rva":474392,"/size":0,"/vaddr":6442925336,"@id":"__imp_SetPrivateObjectSecurity"}
-{"/rva":474624,"/size":0,"/vaddr":6442925568,"@id":"__imp_SetSecurityDescriptorOwner"}
-{"/rva":128720,"/size":32,"/vaddr":6442579664,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
-{"/rva":129712,"/size":32,"/vaddr":6442580656,"@id":"__imp_load_CredUnmarshalCredentialA"}
+{"/rva":31878,"/size":0,"/vaddr":6442482822,"@id":"BuildSecurityDescriptorW"}
+{"/rva":51310,"/size":0,"/vaddr":6442502254,"@id":"NotifyServiceStatusChangeW"}
