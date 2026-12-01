@@ -1,19 +1,7 @@
-{"/rva":570312,"/size":0,"/vaddr":6443021256,"@id":"??_C@_05LJFBFGIE@?$DMSID?$DN@"}
-{"/rva":570184,"/size":0,"/vaddr":6443021128,"@id":"??_C@_0BB@BLMAOMEM@ldap_first_entry@"}
-{"/rva":562528,"/size":0,"/vaddr":6443013472,"@id":"??_C@_15BCCPBLBP@?$AAT?$AAP@"}
-{"/rva":562276,"/size":0,"/vaddr":6443013220,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT@"}
-{"/rva":513840,"/size":0,"/vaddr":6442964784,"@id":"?OpenValue@@3QBGB"}
-{"/rva":677088,"/size":0,"/vaddr":6443128032,"@id":"CachedMachine"}
-{"/rva":201120,"/size":32,"/vaddr":6442652064,"@id":"CryptDeriveKeyStub"}
-{"/rva":348560,"/size":112,"/vaddr":6442799504,"@id":"EVENTLOG_HANDLE_A_bind"}
-{"/rva":111536,"/size":32,"/vaddr":6442562480,"@id":"GetKernelObjectSecurityStub"}
-{"/rva":340000,"/size":80,"/vaddr":6442790944,"@id":"GetNumberOfEventLogRecords"}
-{"/rva":202320,"/size":0,"/vaddr":6442653264,"@id":"GetPrivateObjectSecurity"}
-{"/rva":203136,"/size":0,"/vaddr":6442654080,"@id":"LsaICLookupSids#1"}
-{"/rva":94208,"/size":0,"/vaddr":6442545152,"@id":"RegQueryValueExA"}
-{"/rva":292384,"/size":368,"/vaddr":6442743328,"@id":"RemoteRegQueryMultipleValuesWrapper"}
-{"/rva":289568,"/size":160,"/vaddr":6442740512,"@id":"RemoteRegQueryValueWrapper"}
-{"/rva":635218,"/size":0,"/vaddr":6443086162,"@id":"SystemFunction008"}
-{"/rva":501304,"/size":0,"/vaddr":6442952248,"@id":"__imp_RegKrnGetTermsrvRegistryExtensionFlags"}
-{"/rva":504656,"/size":0,"/vaddr":6442955600,"@id":"__imp_RtlStringFromGUID"}
-{"/procedure_size":174,"/rva":108988,"/size":174,"/vaddr":6442559932,"@id":"utl::vector<EXT_OBJ_LIST,utl::allocator<EXT_OBJ_LIST> >::_SetCapacity"}
+{"/rva":9712,"/size":0,"/vaddr":6442460656,"@id":"GetNumberOfEventLogRecords"}
+{"/rva":63461,"/size":0,"/vaddr":6442514405,"@id":"GetPrivateObjectSecurity"}
+{"/rva":81772,"/size":0,"/vaddr":6442532716,"@id":"RegQueryValueExA"}
+{"/rva":84237,"/size":0,"/vaddr":6442535181,"@id":"RemoteRegQueryMultipleValuesWrapper"}
+{"/rva":84336,"/size":0,"/vaddr":6442535280,"@id":"RemoteRegQueryValueWrapper"}
+{"/rva":87725,"/size":0,"/vaddr":6442538669,"@id":"SystemFunction008"}
+{"/rva":38832,"/size":0,"/vaddr":6442489776,"@id":"ext-ms-win-advapi32-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}
