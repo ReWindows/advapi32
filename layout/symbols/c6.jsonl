@@ -8,7 +8,7 @@
 {"/rva":131232,"/size":0,"/vaddr":6442582176,"@id":"GetServiceKeyNameW"}
 {"/rva":46496,"/size":0,"/vaddr":6442497440,"@id":"OpenServiceW"}
 {"/procedure_size":82,"/rva":94488,"/size":82,"/vaddr":6442545432,"@id":"PerflibciRotateRight"}
-{"/procedure_size":204,"/rva":13816,"/size":204,"/vaddr":6442464760,"@id":"PerfpEnumerateKernelInstances"}
+{"/procedure_size":204,"/rva":14104,"/size":204,"/vaddr":6442465048,"@id":"PerfpEnumerateKernelInstances"}
 {"/rva":29528,"/size":188,"/vaddr":6442480472,"@id":"SaferpEnumerateHiddenLevels"}
 {"/rva":567344,"/size":0,"/vaddr":6443018288,"@id":"SrpEvt_AccessDisabledByPolicyOther"}
 {"/rva":704592,"/size":0,"/vaddr":6443155536,"@id":"__imp_CryptEnumProviderTypesA"}
