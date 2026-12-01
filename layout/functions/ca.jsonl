@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20624,"/size":37,"@id":"__DllMainCRTStartup$filt$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20074,"/size":142,"@id":"__imp_load_CheckForHiberboot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97264,"/size":32,"@id":"BuildTrusteeWithSidA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204464,"/size":32,"@id":"CredMarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435644,"/size":485,"@id":"LookupRedirectionNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124840,"/size":18,"@id":"__imp_load_CredpConvertTargetInfo"}

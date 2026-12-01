@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":12560,"/size":108,"@id":"BaseRegCchSpecialKeyLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205328,"/size":32,"@id":"CryptDecrypt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83536,"/size":324,"@id":"GetCurrentUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114448,"/size":32,"@id":"GetSecurityDescriptorSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206880,"/size":32,"@id":"IsValidAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125856,"/size":139,"@id":"LsaQueryForestTrustInformation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143276,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130204,"/size":236,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

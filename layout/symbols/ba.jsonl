@@ -1,6 +1,9 @@
-{"/rva":53793,"/size":0,"/vaddr":6442504737,"@id":"CreateRestrictedToken"}
-{"/rva":59544,"/size":0,"/vaddr":6442510488,"@id":"DuplicateTokenEx"}
-{"/rva":65724,"/size":0,"/vaddr":6442516668,"@id":"InitializeAcl"}
-{"/rva":19792,"/size":0,"/vaddr":6442470736,"@id":"IsSaferCloseLevelPresent"}
-{"/rva":69507,"/size":0,"/vaddr":6442520451,"@id":"LsaICLookupNamesWithCreds"}
-{"/rva":18188,"/size":0,"/vaddr":6442469132,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_ansi_l1_1_0_dll"}
+{"/rva":487904,"/size":0,"/vaddr":6442938848,"@id":"?PerfHost_StubDesc@@3U_MIDL_STUB_DESC@@B"}
+{"/rva":516560,"/size":0,"/vaddr":6442967504,"@id":"?cszPerflibFlags@@3QBGB"}
+{"/rva":17664,"/size":0,"/vaddr":6442468608,"@id":"CreateRestrictedToken"}
+{"/rva":96640,"/size":0,"/vaddr":6442547584,"@id":"DuplicateTokenEx"}
+{"/rva":94624,"/size":0,"/vaddr":6442545568,"@id":"InitializeAcl"}
+{"/rva":423476,"/size":475,"/vaddr":6442874420,"@id":"LsaICLookupNamesWithCreds"}
+{"/rva":208128,"/size":32,"/vaddr":6442659072,"@id":"OpenServiceAStub"}
+{"/rva":93968,"/size":32,"/vaddr":6442544912,"@id":"SetSecurityInfoStub"}
+{"/rva":364300,"/size":96,"/vaddr":6442815244,"@id":"WPP_SF_dq"}
