@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":101416,"/size":280,"@id":"AccProvpGetStringFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180272,"/size":112,"@id":"BackupEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257072,"/size":32,"@id":"GetTrusteeFormA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305280,"/size":91,"@id":"LockServiceDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408968,"/size":176,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96376,"/size":280,"@id":"AccProvpGetStringFromRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189552,"/size":112,"@id":"BackupEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262912,"/size":32,"@id":"GetTrusteeFormA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302832,"/size":91,"@id":"LockServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403108,"/size":168,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}

@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":116656,"/size":516,"@id":"ElfOpenEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104448,"/size":16,"@id":"GetSidSubAuthority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198992,"/size":16,"@id":"LsaDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119880,"/size":216,"@id":"LsapDuplicateSecretName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217092,"/size":688,"@id":"LsapEncryptAuthInfoAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200400,"/size":16,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239880,"/size":108,"@id":"SaferpSetExistingSingleIdentification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128800,"/size":32,"@id":"__imp_load_CredGetTargetInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111536,"/size":464,"@id":"ElfOpenEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97888,"/size":16,"@id":"GetSidSubAuthority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208224,"/size":16,"@id":"LsaDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115668,"/size":220,"@id":"LsapDuplicateSecretName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209600,"/size":16,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245736,"/size":108,"@id":"SaferpSetExistingSingleIdentification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134928,"/size":32,"@id":"__imp_load_CredGetTargetInfoA"}

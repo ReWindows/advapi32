@@ -1,8 +1,8 @@
-{"/rva":548096,"/size":0,"/vaddr":6442999040,"@id":"??_C@_1BC@MMHPLDLC@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAt?$AAe?$AA?$AA@"}
-{"/procedure_size":28,"/rva":212472,"/size":28,"/vaddr":6442663416,"@id":"LsaSetSecurityObject$filt$0"}
-{"/rva":624264,"/size":0,"/vaddr":6443075208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":425072,"/size":0,"/vaddr":6442876016,"@id":"__imp_ControlService"}
-{"/rva":422936,"/size":0,"/vaddr":6442873880,"@id":"__imp_RpcBindingFromStringBindingW"}
-{"/rva":426216,"/size":0,"/vaddr":6442877160,"@id":"__imp_RtlAddAuditAccessObjectAce"}
-{"/rva":440624,"/size":0,"/vaddr":6442891568,"@id":"g_LsapBindingHandleSecurity"}
-{"/rva":423872,"/size":0,"/vaddr":6442874816,"@id":"api-ms-win-eventing-controller-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":527584,"/size":0,"/vaddr":6442978528,"@id":"??_C@_1BC@MMHPLDLC@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAt?$AAe?$AA?$AA@"}
+{"/procedure_size":28,"/rva":221160,"/size":28,"/vaddr":6442672104,"@id":"LsaSetSecurityObject$filt$0"}
+{"/rva":603396,"/size":0,"/vaddr":6443054340,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":412808,"/size":0,"/vaddr":6442863752,"@id":"__imp_ControlService"}
+{"/rva":410648,"/size":0,"/vaddr":6442861592,"@id":"__imp_RpcBindingFromStringBindingW"}
+{"/rva":413944,"/size":0,"/vaddr":6442864888,"@id":"__imp_RtlAddAuditAccessObjectAce"}
+{"/rva":428896,"/size":0,"/vaddr":6442879840,"@id":"g_LsapBindingHandleSecurity"}
+{"/rva":411576,"/size":0,"/vaddr":6442862520,"@id":"api-ms-win-eventing-controller-l1-1-0_NULL_THUNK_DATA"}

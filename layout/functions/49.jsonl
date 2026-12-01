@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":258480,"/size":192,"@id":"?SetEntriesInAListW@@YAKKPEAU_ACTRL_ACCESS_ENTRYW@@W4_ACCESS_MODE@@KPEBGPEAU_ACTRL_ALISTW@@PEAPEAU3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105904,"/size":640,"@id":"ElfReportEventW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198672,"/size":16,"@id":"GetSecurityDescriptorRMControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199856,"/size":16,"@id":"ObjectPrivilegeAuditAlarmW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342340,"/size":113,"@id":"StringCopyWorkerW#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264320,"/size":192,"@id":"?SetEntriesInAListW@@YAKKPEAU_ACTRL_ACCESS_ENTRYW@@W4_ACCESS_MODE@@KPEBGPEAU_ACTRL_ALISTW@@PEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100784,"/size":636,"@id":"ElfReportEventW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207904,"/size":16,"@id":"GetSecurityDescriptorRMControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209056,"/size":16,"@id":"ObjectPrivilegeAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408704,"/size":67,"@id":"Wow64SelectWowNodePathInternal"}

@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":339072,"/size":12,"@id":"ElfReportEventAndSourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279840,"/size":940,"@id":"EtwpGetSessionTrackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97280,"/size":16,"@id":"GetLengthSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131651,"/size":81,"@id":"ItCliRegisterIdleTask$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339084,"/size":199,"@id":"LogAppCompatTelemetryBreakEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71936,"/size":220,"@id":"LsaGetUserName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126848,"/size":32,"@id":"__imp_load_CloseWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124208,"/size":32,"@id":"__imp_load_CryptSetHashParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336576,"/size":16,"@id":"ElfReportEventAndSourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284340,"/size":940,"@id":"EtwpGetSessionTrackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91696,"/size":16,"@id":"GetLengthSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137864,"/size":81,"@id":"ItCliRegisterIdleTask$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70800,"/size":220,"@id":"LsaGetUserName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133008,"/size":32,"@id":"__imp_load_CloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130336,"/size":32,"@id":"__imp_load_CryptSetHashParam"}
