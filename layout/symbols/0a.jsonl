@@ -1,0 +1,9 @@
+{"/rva":570527,"/size":0,"/vaddr":6443021471,"@id":"CreateTraceInstanceId"}
+{"/rva":177552,"/size":16,"/vaddr":6442628496,"@id":"CredProtectWStub"}
+{"/rva":109584,"/size":0,"/vaddr":6442560528,"@id":"GetKernelObjectSecurity"}
+{"/rva":263184,"/size":121,"/vaddr":6442714128,"@id":"GetServiceDisplayNameA"}
+{"/procedure_size":81,"/rva":182608,"/size":81,"/vaddr":6442633552,"@id":"ItCliUnregisterIdleTask$filt$0"}
+{"/rva":457776,"/size":0,"/vaddr":6442908720,"@id":"__imp_AddAccessAllowedObjectAce"}
+{"/rva":651616,"/size":0,"/vaddr":6443102560,"@id":"__imp_CryptSetProviderExW"}
+{"/rva":460360,"/size":0,"/vaddr":6442911304,"@id":"__imp_RtlDestroyQueryDebugBuffer"}
+{"/rva":458520,"/size":0,"/vaddr":6442909464,"@id":"__imp_SetServiceObjectSecurity"}

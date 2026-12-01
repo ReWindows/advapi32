@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":303296,"/size":128,"@id":"ClearEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237088,"/size":64,"@id":"ConvertSecurityDescriptorToAccessNamedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87024,"/size":16,"@id":"CryptHashData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198080,"/size":560,"@id":"GetLocalManagedApplicationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193472,"/size":28,"@id":"LsaQueryTrustedDomainInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179600,"/size":16,"@id":"NotifyServiceStatusChangeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251024,"/size":224,"@id":"OpenTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113984,"/size":16,"@id":"RegGetKeySecurity"}
