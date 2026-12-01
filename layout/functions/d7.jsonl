@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":84272,"/size":48,"@id":"CodeAuthzInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281588,"/size":236,"@id":"LocalGetStringForSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187232,"/size":48,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324708,"/size":1572,"@id":"PerflibciQueryV2Provider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175616,"/size":16,"@id":"QueryServiceConfig2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330500,"/size":156,"@id":"?PerfpConvertToCounterSet@@YAKPEAU_PCW_QUERYITEM_BUFFER@@PEAPEAU_PERFLIBCI_MULTI_INSTS@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87808,"/size":48,"@id":"CodeAuthzInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285676,"/size":236,"@id":"LocalGetStringForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192208,"/size":64,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180592,"/size":16,"@id":"QueryServiceConfig2A"}

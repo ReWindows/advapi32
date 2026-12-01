@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":101808,"/size":460,"@id":"ElfOpenEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87760,"/size":16,"@id":"GetSidSubAuthority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174640,"/size":16,"@id":"LsaDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375324,"/size":300,"@id":"LsapDuplicateSecretName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176128,"/size":16,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211128,"/size":104,"@id":"SaferpSetExistingSingleIdentification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113487,"/size":12,"@id":"__imp_load_CredGetTargetInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10800,"/size":179,"@id":"?PerfpCreateProvider@@YAKPEAPEAU_PERFLIBCI_QUERY_PROVIDER_NODE@@PEAU_PERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_QUERY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107072,"/size":460,"@id":"ElfOpenEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91136,"/size":16,"@id":"GetSidSubAuthority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179648,"/size":16,"@id":"LsaDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111384,"/size":216,"@id":"LsapDuplicateSecretName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181104,"/size":16,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215992,"/size":104,"@id":"SaferpSetExistingSingleIdentification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118671,"/size":12,"@id":"__imp_load_CredGetTargetInfoA"}

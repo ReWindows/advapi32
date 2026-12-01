@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":198780,"/size":176,"@id":"?ZAPInstall@CEvents@@QEAAXKPEBG00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244944,"/size":128,"@id":"AbortSystemShutdownW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17824,"/size":16,"@id":"IsValidSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178200,"/size":112,"@id":"ItCliUnregisterIdleTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374867,"/size":28,"@id":"LsaStorePrivateData_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103840,"/size":32,"@id":"RegConnectRegistryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315076,"/size":372,"@id":"?PerfpSendStateLessNotification@@YAKPEBU_GUID@@KPEAXKPEAPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203640,"/size":176,"@id":"?ZAPInstall@CEvents@@QEAAXKPEBG00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251856,"/size":128,"@id":"AbortSystemShutdownW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179488,"/size":16,"@id":"IsValidSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183192,"/size":112,"@id":"ItCliUnregisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377707,"/size":28,"@id":"LsaStorePrivateData_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109088,"/size":32,"@id":"RegConnectRegistryW"}

@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":350096,"/size":324,"@id":"?WctGetAlpcInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180269,"/size":28,"@id":"AuditpSetGlobalSacl$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39944,"/size":104,"@id":"LsapFreePrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4768,"/size":160,"@id":"PerfCloseQueryHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309932,"/size":848,"@id":"PerflibciSendCounterUpdateRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235056,"/size":1056,"@id":"SetNamedSecurityInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330992,"/size":80,"@id":"?PerflibDeleteV2ResourceTable@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354220,"/size":324,"@id":"?WctGetAlpcInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185249,"/size":28,"@id":"AuditpSetGlobalSacl$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47736,"/size":104,"@id":"LsapFreePrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4752,"/size":156,"@id":"PerfCloseQueryHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241952,"/size":1056,"@id":"SetNamedSecurityInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120224,"/size":101,"@id":"`OpenExtensibleObjects'::`1'::fin$0"}

@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":241300,"/size":32,"@id":"?ConvertAccessRightToAccessMask@@YAXKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173712,"/size":16,"@id":"CredWriteDomainCredentialsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168288,"/size":176,"@id":"DecryptFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206144,"/size":368,"@id":"SaferiIsDllAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111385,"/size":12,"@id":"__imp_load_CryptGetDefaultProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111217,"/size":12,"@id":"__imp_load_CryptSetKeyParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248212,"/size":32,"@id":"?ConvertAccessRightToAccessMask@@YAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324720,"/size":72,"@id":"?ExtpAlignBuffer@@YAKPEADPEAPEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313980,"/size":896,"@id":"?PerflibciSendCounterUpdateRequest@@YAKPEAU_PERF_QUERY@@PEAU_PERFLIBCI_QUERY_PROVIDER_NODE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178752,"/size":16,"@id":"CredWriteDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173472,"/size":176,"@id":"DecryptFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":368,"@id":"SaferiIsDllAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116553,"/size":12,"@id":"__imp_load_CryptGetDefaultProviderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116385,"/size":12,"@id":"__imp_load_CryptSetKeyParam"}

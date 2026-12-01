@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":173040,"/size":144,"@id":"CreateServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175168,"/size":16,"@id":"LsaRemoveAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205744,"/size":400,"@id":"SaferIdentifyLevel2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214688,"/size":1496,"@id":"SaferiPopulateDefaultsInRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321652,"/size":80,"@id":"?PerfpExceptionFilter@@YAKKPEBU_EXCEPTION_POINTERS@@PEAU_EXT_OBJECT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114816,"/size":144,"@id":"CreateServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180128,"/size":16,"@id":"LsaRemoveAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210608,"/size":400,"@id":"SaferIdentifyLevel2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219536,"/size":1496,"@id":"SaferiPopulateDefaultsInRegistry"}

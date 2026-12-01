@@ -3,9 +3,6 @@
 {"@id":"CredProtectA","symbol_ids":["CredProtectA","CredProtectAStub"]}
 {"@id":"GetSecurityDescriptorLength","symbol_ids":["GetSecurityDescriptorLength","GetSecurityDescriptorLengthStub"]}
 {"@id":"LsapLookupSids","symbol_ids":["LsapLookupSids"]}
-{"@id":"PerfGetNames","symbol_ids":["PerfGetNames"]}
-{"@id":"PerfpCheckErrorTime","symbol_ids":["PerfpCheckErrorTime"]}
-{"@id":"PerfpSendStateLessNotification","symbol_ids":["PerfpSendStateLessNotification"]}
 {"@id":"RemoteRegEnumValueWrapper","symbol_ids":["RemoteRegEnumValueWrapper"]}
 {"@id":"SddlAddProcessTrustLabelAce","symbol_ids":["SddlAddProcessTrustLabelAce"]}
 {"@id":"StringCchCopyA","symbol_ids":["StringCchCopyA"]}

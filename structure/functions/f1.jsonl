@@ -1,3 +1,4 @@
+{"@id":"?PerflibciFindProvider@@YAPEAU_PERFLIBCI_PROVIDER_NODE@@PEAU_GUID@@PEBG1H@Z","symbol_ids":["?PerflibciFindProvider@@YAPEAU_PERFLIBCI_PROVIDER_NODE@@PEAU_GUID@@PEBG1H@Z","PerflibciFindProvider"]}
 {"@id":"AuditQuerySecurity","symbol_ids":["AuditQuerySecurity","AuditQuerySecurityStub"]}
 {"@id":"GetTrusteeNameA","symbol_ids":["GetTrusteeNameA","GetTrusteeNameW"]}
 {"@id":"InitializeSidLookupTable","symbol_ids":["InitializeSidLookupTable"]}
@@ -5,6 +6,5 @@
 {"@id":"LsaQueryInformationPolicy#1","symbol_ids":["LsaQueryInformationPolicy"]}
 {"@id":"PerfRegCloseKey","symbol_ids":["PerfRegCloseKey"]}
 {"@id":"RegCreateKeyTransactedA","symbol_ids":["RegCreateKeyTransactedA"]}
-{"@id":"StringCbCopyW","symbol_ids":["StringCbCopyW"]}
 {"@id":"WPP_SF_Sq","symbol_ids":["WPP_SF_Sq"]}
 {"@id":"__imp_load_CertVerifyCertificateChainPolicy","symbol_ids":["__imp_load_CertVerifyCertificateChainPolicy"]}

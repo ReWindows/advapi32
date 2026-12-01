@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17164,"/size":356,"@id":"??0CLoadMsi@@QEAA@AEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352988,"/size":332,"@id":"?WctGetSmbInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172288,"/size":16,"@id":"AuditEnumerateSubCategories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174016,"/size":16,"@id":"CryptHashSessionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320672,"/size":72,"@id":"ExtpAlignBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374032,"/size":364,"@id":"LsaSetSecret_Old"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13960,"/size":196,"@id":"PerflibciIsLocalQueryFromMachine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329504,"/size":816,"@id":"WmiExecuteMethodW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17356,"/size":356,"@id":"??0CLoadMsi@@QEAA@AEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358484,"/size":332,"@id":"?WctGetSmbInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177568,"/size":16,"@id":"AuditEnumerateSubCategories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179040,"/size":16,"@id":"CryptHashSessionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377016,"/size":364,"@id":"LsaSetSecret_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14248,"/size":195,"@id":"PerflibciIsLocalQueryFromMachine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333632,"/size":832,"@id":"WmiExecuteMethodW"}

@@ -5,6 +5,6 @@
 {"@id":"LeaveWaitSddlSidLookup","symbol_ids":["LeaveWaitSddlSidLookup"]}
 {"@id":"LsaRemoveAccountRights#1","symbol_ids":["LsaRemoveAccountRights"]}
 {"@id":"QueryServiceConfigA","symbol_ids":["QueryServiceConfigA","QueryServiceConfigAStub"]}
+{"@id":"QueryTraceProcessingHandle","symbol_ids":["QueryTraceProcessingHandle","QueryTraceProcessingHandleStub"]}
 {"@id":"RegNotifyChangeKeyValue","symbol_ids":["RegNotifyChangeKeyValue","RegNotifyChangeKeyValueStub"]}
-{"@id":"StringCchCopyExW","symbol_ids":["StringCchCopyExW"]}
 {"@id":"__imp_load_CryptDuplicateKey","symbol_ids":["__imp_load_CryptDuplicateKey"]}

@@ -1,8 +1,9 @@
+{"@id":"?PerflibiIsEqualCounter@@YAEPEAU_PERF_COUNTER_IDENTIFIER@@0@Z","symbol_ids":["?PerflibiIsEqualCounter@@YAEPEAU_PERF_COUNTER_IDENTIFIER@@0@Z"]}
 {"@id":"AccessCheck","symbol_ids":["AccessCheck","AccessCheckStub"]}
 {"@id":"CodeAuthzDeinitializeGlobals","symbol_ids":["CodeAuthzDeinitializeGlobals"]}
 {"@id":"ElfRegisterEventSourceA","symbol_ids":["ElfRegisterEventSourceA"]}
 {"@id":"GetSecurityDescriptorGroup","symbol_ids":["GetSecurityDescriptorGroup","GetSecurityDescriptorGroupStub"]}
 {"@id":"LogonUserA","symbol_ids":["LogonUserA"]}
 {"@id":"RegDeleteKeyExW","symbol_ids":["RegDeleteKeyExW","RegDeleteKeyExWStub"]}
-{"@id":"RegQueryMultipleValuesW","symbol_ids":["RegQueryMultipleValuesW"]}
+{"@id":"RegQueryMultipleValuesW","symbol_ids":["RegQueryMultipleValuesW","RegQueryMultipleValuesWStub"]}
 {"@id":"WPP_SF_Z","symbol_ids":["WPP_SF_Z"]}

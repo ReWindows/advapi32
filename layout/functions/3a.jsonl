@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190888,"/size":2152,"@id":"?InstallApplicationInternal@@YAKPEAU_INSTALLDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296580,"/size":2324,"@id":"LocalGetStringForRelativeAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182501,"/size":28,"@id":"LsaGetQuotasForAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111157,"/size":12,"@id":"__imp_load_CryptSetProviderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113946,"/size":133,"@id":"__imp_load_GetSecurityInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112015,"/size":12,"@id":"__imp_load_SystemFunction002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195852,"/size":2152,"@id":"?InstallApplicationInternal@@YAKPEAU_INSTALLDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300700,"/size":2344,"@id":"LocalGetStringForRelativeAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187477,"/size":28,"@id":"LsaGetQuotasForAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116325,"/size":12,"@id":"__imp_load_CryptSetProviderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119130,"/size":133,"@id":"__imp_load_GetSecurityInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117183,"/size":12,"@id":"__imp_load_SystemFunction002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119920,"/size":44,"@id":"`CloseExtObjectLibrary'::`1'::filt$0"}

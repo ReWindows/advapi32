@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":222116,"/size":324,"@id":"CodeAuthzpCompareImagePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180448,"/size":64,"@id":"CredIsMarshaledCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365259,"/size":28,"@id":"LsaDelete$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87712,"/size":16,"@id":"OpenThreadToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259392,"/size":294,"@id":"QueryServiceLockStatusW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175696,"/size":16,"@id":"RegDeleteKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84880,"/size":615,"@id":"?PerflibCreateSD@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229024,"/size":324,"@id":"CodeAuthzpCompareImagePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185424,"/size":64,"@id":"CredIsMarshaledCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370011,"/size":28,"@id":"LsaDelete$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91152,"/size":16,"@id":"OpenThreadToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264096,"/size":294,"@id":"QueryServiceLockStatusW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180688,"/size":16,"@id":"RegDeleteKeyExA"}

@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":89872,"/size":16,"@id":"CryptReleaseContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279016,"/size":1840,"@id":"LocalConvertSDToStringSD_Rev1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266480,"/size":208,"@id":"PrivilegedServiceAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176240,"/size":16,"@id":"StartServiceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259824,"/size":87,"@id":"UnlockServiceDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308268,"/size":32,"@id":"WPP_SF_"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113199,"/size":12,"@id":"__imp_load_CredUnprotectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321936,"/size":136,"@id":"?PerfpWaitForExtObjList@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95472,"/size":16,"@id":"CryptReleaseContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283108,"/size":1840,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271408,"/size":208,"@id":"PrivilegedServiceAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181216,"/size":16,"@id":"StartServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264528,"/size":87,"@id":"UnlockServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312280,"/size":32,"@id":"WPP_SF_"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118383,"/size":12,"@id":"__imp_load_CredUnprotectA"}
