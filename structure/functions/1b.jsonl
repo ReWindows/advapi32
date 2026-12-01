@@ -1,1 +1,8 @@
-{"@id":"__imp_load_CloseEventLog","symbol_ids":["__imp_load_CloseEventLog"]}
+{"@id":"AddAce","symbol_ids":["AddAce","AddAceStub"]}
+{"@id":"GetSidLengthRequired","symbol_ids":["GetSidLengthRequired","GetSidLengthRequiredStub"]}
+{"@id":"GetWindowsAccountDomainSid","symbol_ids":["GetWindowsAccountDomainSid","GetWindowsAccountDomainSidStub"]}
+{"@id":"LsaICLookupNamesWithCreds#1","symbol_ids":["LsaICLookupNamesWithCreds"]}
+{"@id":"LsaSetQuotasForAccount$filt$0","symbol_ids":["LsaSetQuotasForAccount$filt$0"]}
+{"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities","symbol_ids":["SaferpPol_GetInfoCommon_HonorUserIdentities"]}
+{"@id":"WmiNotificationRegistrationW","symbol_ids":["WmiNotificationRegistrationW"]}
+{"@id":"__CodeAuthzIsExecutableFileTypeHelper","symbol_ids":["__CodeAuthzIsExecutableFileTypeHelper"]}

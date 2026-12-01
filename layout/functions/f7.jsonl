@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14784,"/size":288,"@id":"SaferSetPolicyInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387996,"/size":56,"@id":"?WctDereferenceEntry@@YAHPEAU_WCT_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243784,"/size":424,"@id":"CodeAuthzPol_SetInfoDual_DefaultLevelFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115328,"/size":48,"@id":"GetEventLogInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306444,"/size":160,"@id":"LookupAccessMaskInTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113200,"/size":32,"@id":"LsaFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126936,"/size":34,"@id":"LsapFreePrivateHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192704,"/size":80,"@id":"RegEnumValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225632,"/size":180,"@id":"SaferSetPolicyInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124160,"/size":18,"@id":"__imp_load_CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121071,"/size":18,"@id":"__imp_load_CryptEnumProviderTypesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121521,"/size":18,"@id":"__imp_load_CryptVerifySignatureA"}

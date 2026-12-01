@@ -1,3 +1,14 @@
-{"/rva":52550,"/size":0,"/vaddr":6442503494,"@id":"ConvertStringSDToSDRootDomainW"}
-{"/rva":83248,"/size":0,"/vaddr":6442534192,"@id":"RegisterServiceCtrlHandlerA"}
-{"/rva":39048,"/size":0,"/vaddr":6442489992,"@id":"ext-ms-win-advapi32-hwprof-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":549504,"/size":0,"/vaddr":6443000448,"@id":"??_C@_0BH@KINHPCEF@SamLookupNamesInDomain@"}
+{"/rva":546964,"/size":0,"/vaddr":6442997908,"@id":"??_C@_15FDFFOBPF@?$AAD?$AAC@"}
+{"/rva":186496,"/size":32,"/vaddr":6442637440,"@id":"AddAccessAllowedObjectAceStub"}
+{"/rva":181984,"/size":160,"/vaddr":6442632928,"@id":"AddUsersToEncryptedFileEx"}
+{"/rva":300160,"/size":112,"/vaddr":6442751104,"@id":"ConvertStringSDToSDRootDomainW"}
+{"/rva":95424,"/size":32,"/vaddr":6442546368,"@id":"DeleteAceStub"}
+{"/rva":190768,"/size":32,"/vaddr":6442641712,"@id":"GetWindowsAccountDomainSidStub"}
+{"/rva":16752,"/size":32,"/vaddr":6442467696,"@id":"RegSetValueExAStub"}
+{"/rva":114352,"/size":0,"/vaddr":6442565296,"@id":"RegisterServiceCtrlHandlerA"}
+{"/rva":384468,"/size":956,"/vaddr":6442835412,"@id":"WmipQueryAllInstanceInfo"}
+{"/rva":385540,"/size":300,"/vaddr":6442836484,"@id":"WmipQuerySingleInstanceInfo"}
+{"/rva":123005,"/size":18,"/vaddr":6442573949,"@id":"__imp_load_BCryptFinishHash"}
+{"/rva":123913,"/size":18,"/vaddr":6442574857,"@id":"__imp_load_CredWriteW"}
+{"/rva":491472,"/size":0,"/vaddr":6442942416,"@id":"api-ms-win-service-private-l1-1-0_NULL_THUNK_DATA"}

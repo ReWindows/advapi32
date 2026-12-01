@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10256,"/size":240,"@id":"GetCurrentHwProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186528,"/size":32,"@id":"AddAccessDeniedAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14044,"/size":236,"@id":"BaseRegTranslateToUserClassKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43716,"/size":556,"@id":"CodeAuthzpOpenPolicyRootKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17312,"/size":32,"@id":"ControlTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329648,"/size":213,"@id":"ElfBackupEventLogFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332009,"/size":34,"@id":"ElfOpenBackupEventLogW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181200,"/size":304,"@id":"GetCurrentHwProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195792,"/size":384,"@id":"ITRPC_HANDLE_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352136,"/size":140,"@id":"WPP_SF_SD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365424,"/size":80,"@id":"WmiFreeBuffer"}

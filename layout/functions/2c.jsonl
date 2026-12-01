@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18528,"/size":84,"@id":"IsCloseEventLogPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100508,"/size":40,"@id":"ElfGetTheRpcHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313068,"/size":428,"@id":"GetOperatorIndexByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41952,"/size":1352,"@id":"PerflibciBuildCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192384,"/size":32,"@id":"QueryServiceDynamicInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103904,"/size":80,"@id":"RegOpenKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":172,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
