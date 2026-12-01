@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":214676,"/size":216,"@id":"CodeAuthzpInvertPrivs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196736,"/size":160,"@id":"LsaEnumeratePrivileges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380078,"/size":28,"@id":"LsaICLookupNames$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203760,"/size":176,"@id":"LsaQueryTrustedDomainInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204095,"/size":28,"@id":"LsaQueryTrustedDomainInfoByName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96448,"/size":48,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87632,"/size":208,"@id":"PerfEnumerateCounterSetInstances"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343840,"/size":512,"@id":"WmiQueryAllDataMultipleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223084,"/size":68,"@id":"__GetEffectiveLevelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128912,"/size":32,"@id":"__imp_load_CredFree"}

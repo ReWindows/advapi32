@@ -1,4 +1,12 @@
-{"/rva":31622,"/size":0,"/vaddr":6442482566,"@id":"BaseRegUnLoadKey"}
-{"/rva":36693,"/size":0,"/vaddr":6442487637,"@id":"CredWriteA"}
-{"/rva":6352,"/size":0,"/vaddr":6442457296,"@id":"GetOldestEventLogRecord#1"}
-{"/rva":19131,"/size":0,"/vaddr":6442470075,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":255044,"/size":328,"/vaddr":6442705988,"@id":"?ConvertAListToNamedBasedW@@YAKPEAU_ACTRL_ALISTW@@AEAVCSList@@@Z"}
+{"/rva":622752,"/size":0,"/vaddr":6443073696,"@id":"?g_COM_IN_Offset@@3KA"}
+{"/rva":5496,"/size":20,"/vaddr":6442456440,"@id":"BaseRegReleaseKeySemantics"}
+{"/rva":261392,"/size":48,"/vaddr":6442712336,"@id":"BaseRegUnLoadKey"}
+{"/rva":188944,"/size":0,"/vaddr":6442639888,"@id":"CredWriteA"}
+{"/rva":518144,"/size":0,"/vaddr":6442969088,"@id":"LegalAttributeCharEnd"}
+{"/rva":512810,"/size":0,"/vaddr":6442963754,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":47568,"/size":1088,"/vaddr":6442498512,"@id":"__CodeAuthzpIdentifyOneCodeAuthzLevel"}
+{"/rva":454704,"/size":0,"/vaddr":6442905648,"@id":"__imp_FormatMessageW"}
+{"/rva":455344,"/size":0,"/vaddr":6442906288,"@id":"__imp_GetUserDefaultUILanguage"}
+{"/rva":130320,"/size":32,"/vaddr":6442581264,"@id":"__imp_load_GetNamedSecurityInfoW"}
+{"/rva":555120,"/size":0,"/vaddr":6443006064,"@id":"api-ms-win-devices-config-l1-1-1_NULL_THUNK_DATA_DLB"}
