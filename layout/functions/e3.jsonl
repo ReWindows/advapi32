@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124096,"/size":74,"@id":"?WctGetCurrentModule@@YA?AV?$unique_any@U?$handle_traits@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@Z$0A@@tlx@@@tlx@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199760,"/size":32,"@id":"AddAccessDeniedObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347688,"/size":173,"@id":"ElfBackupEventLogFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219056,"/size":434,"@id":"LsaCreateTrustedDomainEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127128,"/size":213,"@id":"LsaStorePrivateDataAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425020,"/size":324,"@id":"LsapNeutralizeNt4Emulation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199664,"/size":32,"@id":"AddAccessDeniedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347704,"/size":173,"@id":"ElfBackupEventLogFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219072,"/size":434,"@id":"LsaCreateTrustedDomainEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127068,"/size":213,"@id":"LsaStorePrivateDataAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425036,"/size":324,"@id":"LsapNeutralizeNt4Emulation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121445,"/size":18,"@id":"__imp_load_CredProtectA"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200560,"/size":32,"@id":"ControlServiceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201296,"/size":32,"@id":"CredFindBestCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200464,"/size":32,"@id":"ControlServiceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201200,"/size":32,"@id":"CredFindBestCredentialW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111104,"/size":96,"@id":"NotifyBootConfigStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204016,"/size":32,"@id":"ObjectCloseAuditAlarmW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204032,"/size":32,"@id":"ObjectCloseAuditAlarmW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48624,"/size":32,"@id":"OpenSCManagerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39136,"/size":32,"@id":"RegCloseKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293040,"/size":160,"@id":"RegConnectRegistryExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293056,"/size":160,"@id":"RegConnectRegistryExA"}

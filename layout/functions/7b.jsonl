@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":60240,"/size":1724,"@id":"?PerflibciLocalQueryCounterSetRegInfoEx@@YAKEPEBU_GUID@@W4_PerfRegInfoType@@KPEAEKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46832,"/size":32,"@id":"AddAccessAllowedAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329496,"/size":68,"@id":"FreeOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203184,"/size":32,"@id":"I_ScSetServiceBitsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335840,"/size":84,"@id":"IsEncodedAttributeChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218657,"/size":34,"@id":"LsaSetSystemAccessAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431348,"/size":76,"@id":"LspSecureFreeSecretValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138832,"/size":32,"@id":"MapGenericMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353380,"/size":96,"@id":"WPP_SF_Dd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329512,"/size":68,"@id":"FreeOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203088,"/size":32,"@id":"I_ScSetServiceBitsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335856,"/size":84,"@id":"IsEncodedAttributeChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218673,"/size":34,"@id":"LsaSetSystemAccessAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431220,"/size":76,"@id":"LspSecureFreeSecretValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138736,"/size":32,"@id":"MapGenericMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353396,"/size":96,"@id":"WPP_SF_Dd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121301,"/size":18,"@id":"__imp_load_CredDeleteA"}
