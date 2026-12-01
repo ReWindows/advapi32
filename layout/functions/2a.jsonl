@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202640,"/size":32,"@id":"CryptSignHashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128176,"/size":12,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203024,"/size":32,"@id":"CryptSignHashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128752,"/size":20,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108208,"/size":32,"@id":"ImpersonateSelf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431812,"/size":216,"@id":"LsapCreateBindingHandleForLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433956,"/size":216,"@id":"LsapCreateBindingHandleForLocal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50340,"/size":64,"@id":"PerflibciSetObjectsValidityState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109220,"/size":36,"@id":"WsdpInitiateShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405797,"/size":12,"@id":"`WctGetThreadWaitChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407941,"/size":12,"@id":"`WctGetThreadWaitChain'::`1'::dtor$2"}
