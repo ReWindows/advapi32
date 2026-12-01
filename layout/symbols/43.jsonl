@@ -1,9 +1,9 @@
-{"/rva":543760,"/size":0,"/vaddr":6442994704,"@id":"??_C@_0M@GBFFPFNJ@ldap_unbind?$AA@"}
-{"/rva":544392,"/size":0,"/vaddr":6442995336,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
+{"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"??_C@_0M@GBFFPFNJ@ldap_unbind?$AA@"}
+{"/rva":544376,"/size":0,"/vaddr":6442995320,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
 {"/rva":651272,"/size":0,"/vaddr":6443102216,"@id":"?gDebugEnabled@@3KA"}
 {"/rva":93600,"/size":304,"/vaddr":6442544544,"@id":"ConvertSidToStringSidW"}
 {"/rva":198656,"/size":0,"/vaddr":6442649600,"@id":"CredpConvertOneCredentialSize"}
-{"/rva":545752,"/size":0,"/vaddr":6442996696,"@id":"FOREIGN_STRING"}
+{"/rva":545736,"/size":0,"/vaddr":6442996680,"@id":"FOREIGN_STRING"}
 {"/rva":432232,"/size":0,"/vaddr":6442883176,"@id":"MachineStringKey"}
 {"/rva":200176,"/size":16,"/vaddr":6442651120,"@id":"MakeAbsoluteSD2Stub"}
 {"/rva":200528,"/size":0,"/vaddr":6442651472,"@id":"RegCopyTreeW"}
@@ -17,4 +17,4 @@
 {"/rva":415280,"/size":0,"/vaddr":6442866224,"@id":"__imp_RegOpenCurrentUser"}
 {"/rva":414544,"/size":0,"/vaddr":6442865488,"@id":"__imp_RemapPredefinedHandleInternal"}
 {"/rva":413944,"/size":0,"/vaddr":6442864888,"@id":"__imp_TermsrvDeleteKey"}
-{"/rva":535232,"/size":0,"/vaddr":6442986176,"@id":"g_LsapBindingHandleSecurityQos"}
+{"/rva":535216,"/size":0,"/vaddr":6442986160,"@id":"g_LsapBindingHandleSecurityQos"}

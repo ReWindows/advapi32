@@ -1,5 +1,5 @@
-{"/rva":547088,"/size":0,"/vaddr":6442998032,"@id":"??_C@_0M@ODDJDCDK@closesocket?$AA@"}
-{"/rva":540832,"/size":0,"/vaddr":6442991776,"@id":"??_C@_1EK@IPHFIJB@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAn?$AAg?$AAS?$AAi?$AAd?$AAs?$AAI?$AAn?$AAv?$AAe@"}
+{"/rva":547072,"/size":0,"/vaddr":6442998016,"@id":"??_C@_0M@ODDJDCDK@closesocket?$AA@"}
+{"/rva":540816,"/size":0,"/vaddr":6442991760,"@id":"??_C@_1EK@IPHFIJB@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAn?$AAg?$AAS?$AAi?$AAd?$AAs?$AAI?$AAn?$AAv?$AAe@"}
 {"/rva":197056,"/size":0,"/vaddr":6442648000,"@id":"AddAccessDeniedAceEx"}
 {"/rva":6668,"/size":148,"/vaddr":6442457612,"@id":"BaseRegTranslateToUserClassKey"}
 {"/rva":42448,"/size":512,"/vaddr":6442493392,"@id":"CodeAuthzpOpenPolicyRootKey"}
@@ -7,7 +7,7 @@
 {"/rva":333872,"/size":200,"/vaddr":6442784816,"@id":"ElfBackupEventLogFileA"}
 {"/procedure_size":28,"/rva":336261,"/size":28,"/vaddr":6442787205,"@id":"ElfOpenBackupEventLogW$filt$0"}
 {"/rva":199056,"/size":16,"/vaddr":6442650000,"@id":"EnumDynamicTimeZoneInformationStub"}
-{"/rva":598594,"/size":0,"/vaddr":6443049538,"@id":"EventWriteString"}
+{"/rva":598578,"/size":0,"/vaddr":6443049522,"@id":"EventWriteString"}
 {"/rva":184496,"/size":272,"/vaddr":6442635440,"@id":"GetCurrentHwProfileA"}
 {"/rva":114000,"/size":352,"/vaddr":6442564944,"@id":"ITRPC_HANDLE_bind"}
 {"/rva":122480,"/size":32,"/vaddr":6442573424,"@id":"RegLoadAppKeyWStub"}
@@ -20,4 +20,4 @@
 {"/rva":417552,"/size":0,"/vaddr":6442868496,"@id":"__imp_RtlCreateUnicodeString"}
 {"/rva":417232,"/size":0,"/vaddr":6442868176,"@id":"__imp__ui64tow_s"}
 {"/rva":652520,"/size":0,"/vaddr":6443103464,"@id":"g_Win64Registry"}
-{"/rva":582968,"/size":0,"/vaddr":6443033912,"@id":"api-ms-win-security-credentials-l2-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":582952,"/size":0,"/vaddr":6443033896,"@id":"api-ms-win-security-credentials-l2-1-0_NULL_THUNK_DATA_DLB"}

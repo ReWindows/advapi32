@@ -7,9 +7,9 @@
 {"/rva":340864,"/size":1412,"/vaddr":6442791808,"@id":"PerfRegSetValue"}
 {"/rva":97168,"/size":0,"/vaddr":6442548112,"@id":"RegCreateKeyExW"}
 {"/procedure_size":62,"/rva":14124,"/size":62,"/vaddr":6442465068,"@id":"StringLengthWorkerW"}
-{"/rva":610510,"/size":0,"/vaddr":6443061454,"@id":"SystemFunction014"}
-{"/rva":545720,"/size":0,"/vaddr":6442996664,"@id":"WPP_14e09cda5f65e695c11314312ac46c68_Traceguids"}
+{"/rva":610494,"/size":0,"/vaddr":6443061438,"@id":"SystemFunction014"}
+{"/rva":545704,"/size":0,"/vaddr":6442996648,"@id":"WPP_14e09cda5f65e695c11314312ac46c68_Traceguids"}
 {"/rva":415992,"/size":0,"/vaddr":6442866936,"@id":"__imp_EqualPrefixSid"}
 {"/rva":414720,"/size":0,"/vaddr":6442865664,"@id":"__imp_I_RpcMapWin32Status"}
 {"/rva":651216,"/size":0,"/vaddr":6443102160,"@id":"gAreChangePasswordFunctionsInitialized"}
-{"/rva":582480,"/size":0,"/vaddr":6443033424,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}
+{"/rva":582464,"/size":0,"/vaddr":6443033408,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}

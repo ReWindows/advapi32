@@ -6,9 +6,9 @@
 {"/rva":301312,"/size":384,"/vaddr":6442752256,"@id":"RegSaveKeyW"}
 {"/rva":649344,"/size":0,"/vaddr":6443100288,"@id":"RootDomSidBuf"}
 {"/rva":249024,"/size":32,"/vaddr":6442699968,"@id":"SaferpGenericTableFree"}
-{"/rva":610422,"/size":0,"/vaddr":6443061366,"@id":"SystemFunction012"}
-{"/rva":610598,"/size":0,"/vaddr":6443061542,"@id":"SystemFunction016"}
-{"/rva":610722,"/size":0,"/vaddr":6443061666,"@id":"SystemFunction020"}
+{"/rva":610406,"/size":0,"/vaddr":6443061350,"@id":"SystemFunction012"}
+{"/rva":610582,"/size":0,"/vaddr":6443061526,"@id":"SystemFunction016"}
+{"/rva":610706,"/size":0,"/vaddr":6443061650,"@id":"SystemFunction020"}
 {"/rva":231604,"/size":184,"/vaddr":6442682548,"@id":"__CodeAuthzpFetchIdentsForLevel"}
 {"/rva":676184,"/size":0,"/vaddr":6443127128,"@id":"__imp_CryptAcquireContextW"}
 {"/rva":676048,"/size":0,"/vaddr":6443126992,"@id":"__imp_CryptImportKey"}

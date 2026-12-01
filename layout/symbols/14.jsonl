@@ -1,6 +1,6 @@
-{"/rva":540720,"/size":0,"/vaddr":6442991664,"@id":"??_C@_1BK@JMIEMGJG@?$AAI?$AAn?$AAv?$AAe?$AAr?$AAt?$AAG?$AAr?$AAo?$AAu?$AAp?$AAs?$AA?$AA@"}
-{"/rva":543456,"/size":0,"/vaddr":6442994400,"@id":"??_C@_1M@MAEIBGOC@?$AA?2?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
-{"/rva":544696,"/size":0,"/vaddr":6442995640,"@id":"??_C@_1M@OEKLHGCN@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
+{"/rva":540704,"/size":0,"/vaddr":6442991648,"@id":"??_C@_1BK@JMIEMGJG@?$AAI?$AAn?$AAv?$AAe?$AAr?$AAt?$AAG?$AAr?$AAo?$AAu?$AAp?$AAs?$AA?$AA@"}
+{"/rva":543440,"/size":0,"/vaddr":6442994384,"@id":"??_C@_1M@MAEIBGOC@?$AA?2?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
+{"/rva":544680,"/size":0,"/vaddr":6442995624,"@id":"??_C@_1M@OEKLHGCN@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
 {"/rva":104320,"/size":16,"/vaddr":6442555264,"@id":"EqualSidStub"}
 {"/rva":393708,"/size":208,"/vaddr":6442844652,"@id":"LocalBaseRegQueryMultipleValues2"}
 {"/procedure_size":28,"/rva":403974,"/size":28,"/vaddr":6442854918,"@id":"LsaEnumerateAccountRights$filt$0"}
@@ -16,4 +16,4 @@
 {"/rva":417496,"/size":0,"/vaddr":6442868440,"@id":"__imp_RtlAllocateAndInitializeSid"}
 {"/rva":642864,"/size":0,"/vaddr":6443093808,"@id":"lEventLogLevel"}
 {"/rva":414824,"/size":0,"/vaddr":6442865768,"@id":"RPCRT4_NULL_THUNK_DATA"}
-{"/rva":579016,"/size":0,"/vaddr":6443029960,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}
+{"/rva":579000,"/size":0,"/vaddr":6443029944,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}

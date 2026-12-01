@@ -1,4 +1,4 @@
-{"/rva":540752,"/size":0,"/vaddr":6442991696,"@id":"??_C@_1EE@FFIPNDPD@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAn?$AAg?$AAS?$AAi?$AAd?$AAs?$AAA?$AAd?$AAd?$AAe@"}
+{"/rva":540736,"/size":0,"/vaddr":6442991680,"@id":"??_C@_1EE@FFIPNDPD@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?2?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAn?$AAg?$AAS?$AAi?$AAd?$AAs?$AAA?$AAd?$AAd?$AAe@"}
 {"/rva":10716,"/size":0,"/vaddr":6442461660,"@id":"?CreateProcessWithLogonCommonW@@YAHPEAXPEBG11K1PEAGK01PEAU_STARTUPINFOW@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":14340,"/size":0,"/vaddr":6442465284,"@id":"?c_SeclCreateProcessWithLogonW@@YAKPEAU_SECL_SLI@@PEAU_SECL_SLRI@@@Z"}
 {"/rva":500896,"/size":0,"/vaddr":6442951840,"@id":"?svcctl__MIDL_TypeFormatString@@3U_svcctl_MIDL_TYPE_FORMAT_STRING@@B"}
@@ -14,5 +14,5 @@
 {"/rva":676296,"/size":0,"/vaddr":6443127240,"@id":"__imp_GetWindowThreadProcessId"}
 {"/rva":415296,"/size":0,"/vaddr":6442866240,"@id":"__imp_RegSaveKeyExW"}
 {"/rva":415464,"/size":0,"/vaddr":6442866408,"@id":"__imp_RegSetKeyValueW"}
-{"/rva":548168,"/size":0,"/vaddr":6442999112,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":548152,"/size":0,"/vaddr":6442999096,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":122512,"/size":36,"/vaddr":6442573456,"@id":"__security_check_cookie"}

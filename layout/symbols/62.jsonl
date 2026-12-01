@@ -1,6 +1,6 @@
-{"/rva":543888,"/size":0,"/vaddr":6442994832,"@id":"??_C@_0BE@MHAIEGPK@LdapMapErrorToWin32?$AA@"}
-{"/rva":543672,"/size":0,"/vaddr":6442994616,"@id":"??_C@_0BI@MFGAHGOP@rootDomainNamingContext?$AA@"}
-{"/rva":543936,"/size":0,"/vaddr":6442994880,"@id":"??_C@_13BNMMGIII@?$AAO?$AA?$AA@"}
+{"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"??_C@_0BE@MHAIEGPK@LdapMapErrorToWin32?$AA@"}
+{"/rva":543656,"/size":0,"/vaddr":6442994600,"@id":"??_C@_0BI@MFGAHGOP@rootDomainNamingContext?$AA@"}
+{"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"??_C@_13BNMMGIII@?$AAO?$AA?$AA@"}
 {"/rva":117920,"/size":0,"/vaddr":6442568864,"@id":"ChangeServiceConfigW"}
 {"/rva":122384,"/size":16,"/vaddr":6442573328,"@id":"CryptGetUserKeyStub"}
 {"/rva":337216,"/size":305,"/vaddr":6442788160,"@id":"ElfReadEventLogW"}
@@ -13,7 +13,7 @@
 {"/rva":113952,"/size":0,"/vaddr":6442564896,"@id":"SetSecurityDescriptorGroup"}
 {"/rva":114816,"/size":0,"/vaddr":6442565760,"@id":"StartServiceW"}
 {"/rva":397124,"/size":108,"/vaddr":6442848068,"@id":"StateObjectListFind"}
-{"/rva":612049,"/size":0,"/vaddr":6443062993,"@id":"UnregisterTraceGuids"}
+{"/rva":612033,"/size":0,"/vaddr":6443062977,"@id":"UnregisterTraceGuids"}
 {"/rva":372832,"/size":68,"/vaddr":6442823776,"@id":"WmipConvertEventToAnsi"}
 {"/rva":651328,"/size":0,"/vaddr":6443102272,"@id":"WmipEventPumpOverlappedEvent"}
 {"/rva":416696,"/size":0,"/vaddr":6442867640,"@id":"__imp_CloseServiceHandle"}

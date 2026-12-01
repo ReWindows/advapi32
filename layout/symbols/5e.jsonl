@@ -1,6 +1,6 @@
-{"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"??_C@_0M@ODFENJLC@getsockname?$AA@"}
-{"/rva":544136,"/size":0,"/vaddr":6442995080,"@id":"??_C@_13GEEGGHPK@?$AA?$DM?$AA?$AA@"}
-{"/rva":547344,"/size":0,"/vaddr":6442998288,"@id":"??_C@_1CE@BMEBBCEF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AA?$AA@"}
+{"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"??_C@_0M@ODFENJLC@getsockname?$AA@"}
+{"/rva":544120,"/size":0,"/vaddr":6442995064,"@id":"??_C@_13GEEGGHPK@?$AA?$DM?$AA?$AA@"}
+{"/rva":547328,"/size":0,"/vaddr":6442998272,"@id":"??_C@_1CE@BMEBBCEF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AA?$AA@"}
 {"/rva":198752,"/size":16,"/vaddr":6442649696,"@id":"CryptDeriveKeyStub"}
 {"/rva":340080,"/size":96,"/vaddr":6442791024,"@id":"EVENTLOG_HANDLE_A_bind"}
 {"/rva":113936,"/size":16,"/vaddr":6442564880,"@id":"GetKernelObjectSecurityStub"}
@@ -10,6 +10,6 @@
 {"/rva":99456,"/size":0,"/vaddr":6442550400,"@id":"RegQueryValueExA"}
 {"/rva":299284,"/size":332,"/vaddr":6442750228,"@id":"RemoteRegQueryMultipleValuesWrapper"}
 {"/rva":300176,"/size":144,"/vaddr":6442751120,"@id":"RemoteRegQueryValueWrapper"}
-{"/rva":610246,"/size":0,"/vaddr":6443061190,"@id":"SystemFunction008"}
+{"/rva":610230,"/size":0,"/vaddr":6443061174,"@id":"SystemFunction008"}
 {"/rva":414472,"/size":0,"/vaddr":6442865416,"@id":"__imp_RegKrnGetTermsrvRegistryExtensionFlags"}
 {"/rva":417744,"/size":0,"/vaddr":6442868688,"@id":"__imp_RtlStringFromGUID"}

@@ -1,6 +1,6 @@
-{"/rva":542088,"/size":0,"/vaddr":6442993032,"@id":"??_C@_0BH@EGAGMHCB@CM_Free_Res_Des_Handle?$AA@"}
+{"/rva":542072,"/size":0,"/vaddr":6442993016,"@id":"??_C@_0BH@EGAGMHCB@CM_Free_Res_Des_Handle?$AA@"}
 {"/rva":258556,"/size":452,"/vaddr":6442709500,"@id":"?SetEntriesInAListA@@YAKKPEAU_ACTRL_ACCESS_ENTRYA@@W4_ACCESS_MODE@@KPEBDPEAU_ACTRL_ALISTA@@PEAPEAU3@@Z"}
-{"/rva":591837,"/size":0,"/vaddr":6443042781,"@id":"A_SHAUpdate"}
+{"/rva":591821,"/size":0,"/vaddr":6443042765,"@id":"A_SHAUpdate"}
 {"/rva":117856,"/size":28,"/vaddr":6442568800,"@id":"BuildTrusteeWithNameW"}
 {"/rva":257408,"/size":0,"/vaddr":6442708352,"@id":"BuildTrusteeWithObjectsAndSidA"}
 {"/rva":198384,"/size":0,"/vaddr":6442649328,"@id":"CredProtectA"}
@@ -11,7 +11,7 @@
 {"/rva":118224,"/size":384,"/vaddr":6442569168,"@id":"PerfpSendStateLessNotification"}
 {"/rva":295552,"/size":288,"/vaddr":6442746496,"@id":"RemoteRegEnumValueWrapper"}
 {"/rva":316300,"/size":348,"/vaddr":6442767244,"@id":"SddlAddProcessTrustLabelAce"}
-{"/rva":539248,"/size":0,"/vaddr":6442990192,"@id":"SrpEvt_AccessDisabledByPolicyDefault"}
+{"/rva":539232,"/size":0,"/vaddr":6442990176,"@id":"SrpEvt_AccessDisabledByPolicyDefault"}
 {"/rva":184768,"/size":108,"/vaddr":6442635712,"@id":"StringCchCopyA"}
 {"/rva":373728,"/size":60,"/vaddr":6442824672,"@id":"WmipFindGuidNotification"}
 {"/rva":373788,"/size":248,"/vaddr":6442824732,"@id":"WmipInitializeEventPump"}

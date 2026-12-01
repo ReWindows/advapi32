@@ -14,5 +14,5 @@
 {"/rva":127600,"/size":32,"/vaddr":6442578544,"@id":"__imp_load_CredReadW"}
 {"/rva":125376,"/size":32,"/vaddr":6442576320,"@id":"__imp_load_CryptCATAdminReleaseContext"}
 {"/rva":129232,"/size":20,"/vaddr":6442580176,"@id":"__imp_load_SetEntriesInAclW"}
-{"/rva":550072,"/size":0,"/vaddr":6443001016,"@id":"__real@43e0000000000000"}
+{"/rva":550056,"/size":0,"/vaddr":6443001000,"@id":"__real@43e0000000000000"}
 {"/rva":416584,"/size":0,"/vaddr":6442867528,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA"}

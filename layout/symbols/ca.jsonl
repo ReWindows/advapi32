@@ -2,8 +2,8 @@
 {"/rva":198320,"/size":0,"/vaddr":6442649264,"@id":"CredMarshalCredentialW"}
 {"/rva":125920,"/size":16,"/vaddr":6442576864,"@id":"I_ScRegisterPreshutdownRestart"}
 {"/procedure_size":445,"/rva":410616,"/size":445,"/vaddr":6442861560,"@id":"LookupRedirectionNode"}
-{"/rva":539264,"/size":0,"/vaddr":6442990208,"@id":"MS_Software_Restriction_Policies_Provider"}
-{"/rva":608404,"/size":0,"/vaddr":6443059348,"@id":"RemoveTraceCallback"}
+{"/rva":539248,"/size":0,"/vaddr":6442990192,"@id":"MS_Software_Restriction_Policies_Provider"}
+{"/rva":608388,"/size":0,"/vaddr":6443059332,"@id":"RemoveTraceCallback"}
 {"/rva":647360,"/size":0,"/vaddr":6443098304,"@id":"WPP_MAIN_CB"}
 {"/rva":676000,"/size":0,"/vaddr":6443126944,"@id":"__imp_CryptAcquireContextA"}
 {"/rva":414280,"/size":0,"/vaddr":6442865224,"@id":"__imp_EnumUILanguagesW"}

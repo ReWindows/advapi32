@@ -9,8 +9,8 @@
 {"/rva":191200,"/size":160,"/vaddr":6442642144,"@id":"ObjectPrivilegeAuditAlarmA"}
 {"/rva":49392,"/size":1488,"/vaddr":6442500336,"@id":"OpenExtensibleObjects"}
 {"/rva":293940,"/size":492,"/vaddr":6442744884,"@id":"Rpc_OpenPredefHandle"}
-{"/rva":539232,"/size":0,"/vaddr":6442990176,"@id":"SrpEvt_AccessDisabledNoSaferUIByPolicy"}
+{"/rva":539216,"/size":0,"/vaddr":6442990160,"@id":"SrpEvt_AccessDisabledNoSaferUIByPolicy"}
 {"/rva":273808,"/size":20,"/vaddr":6442724752,"@id":"UpdateTraceW"}
 {"/rva":122548,"/size":30,"/vaddr":6442573492,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":612880,"/size":0,"/vaddr":6443063824,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":613360,"/size":0,"/vaddr":6443064304,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":612864,"/size":0,"/vaddr":6443063808,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":613344,"/size":0,"/vaddr":6443064288,"@id":"__NULL_IMPORT_DESCRIPTOR"}

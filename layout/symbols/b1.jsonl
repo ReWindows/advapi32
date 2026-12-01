@@ -6,9 +6,9 @@
 {"/rva":103840,"/size":16,"/vaddr":6442554784,"@id":"GetSecurityDescriptorDaclStub"}
 {"/rva":210304,"/size":209,"/vaddr":6442661248,"@id":"LsaOpenTrustedDomain"}
 {"/rva":393396,"/size":256,"/vaddr":6442844340,"@id":"OpenClassesRootInternal"}
-{"/rva":610898,"/size":0,"/vaddr":6443061842,"@id":"SystemFunction024"}
+{"/rva":610882,"/size":0,"/vaddr":6443061826,"@id":"SystemFunction024"}
 {"/rva":359584,"/size":224,"/vaddr":6442810528,"@id":"WmiDevInstToInstanceNameW"}
-{"/rva":577748,"/size":0,"/vaddr":6443028692,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l2_1_0_dll"}
+{"/rva":577732,"/size":0,"/vaddr":6443028676,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l2_1_0_dll"}
 {"/rva":676096,"/size":0,"/vaddr":6443127040,"@id":"__imp_CryptVerifySignatureA"}
 {"/rva":416920,"/size":0,"/vaddr":6442867864,"@id":"__imp_QueryServiceStatus"}
 {"/rva":417472,"/size":0,"/vaddr":6442868416,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}

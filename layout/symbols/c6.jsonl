@@ -1,6 +1,6 @@
 {"/rva":104192,"/size":0,"/vaddr":6442555136,"@id":"CryptGetDefaultProviderW"}
 {"/rva":334608,"/size":175,"/vaddr":6442785552,"@id":"ElfClearEventLogFileA"}
-{"/rva":542160,"/size":0,"/vaddr":6442993104,"@id":"GUID_MOF_RESOURCE_ADDED_NOTIFICATION"}
+{"/rva":542144,"/size":0,"/vaddr":6442993088,"@id":"GUID_MOF_RESOURCE_ADDED_NOTIFICATION"}
 {"/rva":104400,"/size":0,"/vaddr":6442555344,"@id":"GetFileSecurityW"}
 {"/rva":199248,"/size":0,"/vaddr":6442650192,"@id":"GetServiceKeyNameW"}
 {"/rva":425872,"/size":0,"/vaddr":6442876816,"@id":"HELP_STRING"}
@@ -8,7 +8,7 @@
 {"/rva":29284,"/size":88,"/vaddr":6442480228,"@id":"PerflibciRotateRight"}
 {"/rva":9056,"/size":200,"/vaddr":6442460000,"@id":"PerfpEnumerateKernelInstances"}
 {"/rva":27456,"/size":168,"/vaddr":6442478400,"@id":"SaferpEnumerateHiddenLevels"}
-{"/rva":539200,"/size":0,"/vaddr":6442990144,"@id":"SrpEvt_AccessDisabledByPolicyOther"}
+{"/rva":539184,"/size":0,"/vaddr":6442990128,"@id":"SrpEvt_AccessDisabledByPolicyOther"}
 {"/rva":676152,"/size":0,"/vaddr":6443127096,"@id":"__imp_CryptEnumProviderTypesA"}
 {"/rva":415272,"/size":0,"/vaddr":6442866216,"@id":"__imp_RegDeleteTreeA"}
 {"/rva":125344,"/size":32,"/vaddr":6442576288,"@id":"__imp_load_CryptCATAdminReleaseCatalogContext"}

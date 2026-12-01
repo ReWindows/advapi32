@@ -2,7 +2,7 @@
 {"/rva":114832,"/size":36,"/vaddr":6442565776,"@id":"CheckForHiberboot"}
 {"/rva":92984,"/size":80,"/vaddr":6442543928,"@id":"CodeAuthzGuidIdentsEntireTableFree"}
 {"/rva":198272,"/size":16,"/vaddr":6442649216,"@id":"CredIsProtectedAStub"}
-{"/rva":600820,"/size":0,"/vaddr":6443051764,"@id":"I_ScPnPGetServiceName"}
+{"/rva":600804,"/size":0,"/vaddr":6443051748,"@id":"I_ScPnPGetServiceName"}
 {"/rva":199520,"/size":0,"/vaddr":6442650464,"@id":"LsaCreateSecret#1"}
 {"/rva":201008,"/size":16,"/vaddr":6442651952,"@id":"SetSecurityDescriptorRMControlStub"}
 {"/procedure_size":344,"/rva":380172,"/size":344,"/vaddr":6442831116,"@id":"WctCalibrateWFSOSyscallNumber"}
