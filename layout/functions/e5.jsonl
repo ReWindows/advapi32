@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9664,"/size":397,"@id":"?PerflibciReindexQuery@@YAXPEAU_PERF_QUERY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53632,"/size":344,"@id":"CodeAuthzpImmediateReloadCacheTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19408,"/size":32,"@id":"EVENTLOG_HANDLE_A_unbind_XFG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194320,"/size":32,"@id":"GetServiceDisplayNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120024,"/size":84,"@id":"IsQueryWin32SubsystemHostPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210864,"/size":85,"@id":"LsaValidateProcUniqueLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121652,"/size":736,"@id":"LsapEncryptAuthInfoAesWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312372,"/size":1340,"@id":"SddlpGetRootDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116595,"/size":18,"@id":"__imp_load_CryptDuplicateHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116824,"/size":18,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194176,"/size":32,"@id":"GetServiceDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120008,"/size":84,"@id":"IsQueryWin32SubsystemHostPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210720,"/size":85,"@id":"LsaValidateProcUniqueLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121636,"/size":736,"@id":"LsapEncryptAuthInfoAesWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311348,"/size":1340,"@id":"SddlpGetRootDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116579,"/size":18,"@id":"__imp_load_CryptDuplicateHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116808,"/size":18,"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData"}

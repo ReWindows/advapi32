@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37376,"/size":80,"@id":"AccessCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26056,"/size":152,"@id":"CodeAuthzDeinitializeGlobals"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18368,"/size":384,"@id":"ElfRegisterEventSourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194224,"/size":32,"@id":"GetSecurityDescriptorGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310064,"/size":72,"@id":"LogonUserA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131280,"/size":32,"@id":"RegDeleteKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196624,"/size":32,"@id":"RegQueryMultipleValuesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106756,"/size":740,"@id":"ReportInitiateShutdownHelperTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346032,"/size":120,"@id":"WPP_SF_Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194080,"/size":32,"@id":"GetSecurityDescriptorGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309040,"/size":72,"@id":"LogonUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131136,"/size":32,"@id":"RegDeleteKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196480,"/size":32,"@id":"RegQueryMultipleValuesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106748,"/size":740,"@id":"ReportInitiateShutdownHelperTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345008,"/size":120,"@id":"WPP_SF_Z"}
