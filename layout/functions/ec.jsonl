@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":387144,"/size":164,"@id":"?WctGetWaitThreadOrProcInfo@@YAKPEAXW4_WCT_OBJECT_TYPE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122880,"/size":16,"@id":"ControlService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410988,"/size":56,"@id":"LsarOpenSecret2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387240,"/size":164,"@id":"?WctGetWaitThreadOrProcInfo@@YAKPEAXW4_WCT_OBJECT_TYPE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122864,"/size":16,"@id":"ControlService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410404,"/size":56,"@id":"LsarOpenSecret2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194752,"/size":96,"@id":"ReadEncryptedFileRaw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200176,"/size":16,"@id":"RegLoadMUIStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263456,"/size":80,"@id":"SetEntriesInAccessListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200272,"/size":16,"@id":"RegLoadMUIStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263552,"/size":80,"@id":"SetEntriesInAccessListW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103808,"/size":16,"@id":"SetSecurityDescriptorDacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372192,"/size":64,"@id":"WmipCloseNotifyee"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372288,"/size":64,"@id":"WmipCloseNotifyee"}

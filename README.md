@@ -3,7 +3,7 @@
 What `advapi32` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-12 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+13 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -55,3 +55,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `1702968171-E5B4708F534B416A8C0511CF2710C95F-1` | Windows 10.0.10240.20402 | 3 |
 | `1705992215-866F448B05344C4799F1A3D3A4C7CB31-1` | Windows 10.0.10240.20469 | 3 |
 | `1707980332-716F7DF0E48947868C45DA4FDC063CD8-1` | Windows 10.0.10240.20526 | 3 |
+| `1717735847-94DC80BC335648DFADB67456A460537A-1` | Windows 10.0.10240.20680 | 3 |

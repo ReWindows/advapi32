@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":303163,"/size":28,"@id":"EnumDependentServicesA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210429,"/size":28,"@id":"LsaQueryInfoTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303275,"/size":28,"@id":"EnumDependentServicesA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210525,"/size":28,"@id":"LsaQueryInfoTrustedDomain$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105088,"/size":16,"@id":"LsaQueryInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251660,"/size":459,"@id":"SaferpQueryActualDriveLetterFromDriveLetter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251756,"/size":459,"@id":"SaferpQueryActualDriveLetterFromDriveLetter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104880,"/size":16,"@id":"SetEntriesInAclW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379320,"/size":269,"@id":"WctCalibrateCsWaitSyscallNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417528,"/size":748,"@id":"Wow64RedirectKeyPathInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125328,"/size":32,"@id":"__imp_load_CryptDecrypt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379416,"/size":269,"@id":"WctCalibrateCsWaitSyscallNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417376,"/size":748,"@id":"Wow64RedirectKeyPathInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125312,"/size":32,"@id":"__imp_load_CryptDecrypt"}

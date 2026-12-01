@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205936,"/size":209,"@id":"LsaCreateTrustedDomain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206032,"/size":209,"@id":"LsaCreateTrustedDomain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102416,"/size":144,"@id":"LsaLookupPrivilegeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405460,"/size":495,"@id":"LsaQuerySecret_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405428,"/size":495,"@id":"LsaQuerySecret_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113460,"/size":284,"@id":"PerfEnumTextValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91036,"/size":180,"@id":"PerflibciValidateCounters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203247,"/size":81,"@id":"ProcessIdleTasks$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203343,"/size":81,"@id":"ProcessIdleTasks$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194496,"/size":128,"@id":"QueryRecoveryAgentsOnEncryptedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200000,"/size":16,"@id":"RegDisablePredefinedCacheEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238944,"/size":548,"@id":"SaferpCreateNewSingleIdentification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372324,"/size":400,"@id":"WmipDeliverAllEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200096,"/size":16,"@id":"RegDisablePredefinedCacheEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239040,"/size":548,"@id":"SaferpCreateNewSingleIdentification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372420,"/size":400,"@id":"WmipDeliverAllEvents"}
