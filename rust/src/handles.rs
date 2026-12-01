@@ -14,6 +14,9 @@ pub struct CLoadMsi { _opaque: [u8; 0] }
 pub struct CSList { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct gshandler_internal__GsFailureOnError { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
 
 #[repr(C)]

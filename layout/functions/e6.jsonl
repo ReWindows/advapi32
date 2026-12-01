@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37312,"/size":544,"@id":"?PerflibciFindOutputInstance@@YAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAUPERFLIBCI_MULTI_INSTS@@PEAU_PERF_INSTANCE_HEADER@@PEAU_PERF_COUNTER_DATA@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443408,"/size":240,"@id":"?WctRemoveEntry@@YA?AV?$unique_ptr@UWCT_ENTRY@@U?$default_delete@UWCT_ENTRY@@@utl@@@utl@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370480,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387248,"/size":80,"@id":"CloseEventLog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49644,"/size":55,"@id":"PerflibciCloseKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263933,"/size":18,"@id":"__imp_load_BCryptCloseAlgorithmProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262314,"/size":18,"@id":"__imp_load_CryptSetProviderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54304,"/size":480,"@id":"?PerflibciFindOutputInstance@@YAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAUPERFLIBCI_MULTI_INSTS@@PEAU_PERF_INSTANCE_HEADER@@PEAU_PERF_COUNTER_DATA@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265152,"/size":236,"@id":"?WctRemoveEntry@@YA?AV?$unique_ptr@UWCT_ENTRY@@U?$default_delete@UWCT_ENTRY@@@utl@@@utl@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376000,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391680,"/size":80,"@id":"CloseEventLog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23512,"/size":55,"@id":"PerflibciCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268733,"/size":18,"@id":"__imp_load_BCryptCloseAlgorithmProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267112,"/size":18,"@id":"__imp_load_CryptSetProviderA"}

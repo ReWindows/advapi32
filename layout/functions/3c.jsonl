@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":428824,"/size":116,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29152,"/size":64,"@id":"?PerflibciLocalReleaseMutex@@YAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182040,"/size":412,"@id":"?PerfpThrottleError@@YAKKPEAUHKEY__@@PEAUERROR_LOG@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178940,"/size":200,"@id":"CreateGlobalSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414624,"/size":320,"@id":"EnumUILanguageCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279088,"/size":112,"@id":"LsaClearAuditLog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45792,"/size":64,"@id":"?PerflibciLocalReleaseMutex@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175864,"/size":392,"@id":"?PerfpThrottleError@@YAKKPEAUHKEY__@@PEAUERROR_LOG@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172764,"/size":200,"@id":"CreateGlobalSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418464,"/size":320,"@id":"EnumUILanguageCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284192,"/size":112,"@id":"LsaClearAuditLog"}

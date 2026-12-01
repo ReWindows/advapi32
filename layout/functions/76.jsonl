@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60908,"/size":44,"@id":"?_Uninit@?$vector@EV?$allocator@E@utl@@@utl@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85272,"/size":160,"@id":"CodeAuthzpRecomputeEffectiveDefaultLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213936,"/size":32,"@id":"CryptGenRandom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470263,"/size":34,"@id":"EnumServicesStatusA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345616,"/size":128,"@id":"RegCopyTreeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194160,"/size":32,"@id":"RegEnumKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175120,"/size":672,"@id":"RegQueryValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405044,"/size":196,"@id":"WPP_SF_SSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14136,"/size":44,"@id":"?_Uninit@?$vector@EV?$allocator@E@utl@@@utl@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82152,"/size":160,"@id":"CodeAuthzpRecomputeEffectiveDefaultLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213184,"/size":32,"@id":"CryptGenRandom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465511,"/size":34,"@id":"EnumServicesStatusA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351632,"/size":128,"@id":"RegCopyTreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192176,"/size":32,"@id":"RegEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167680,"/size":672,"@id":"RegQueryValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409292,"/size":196,"@id":"WPP_SF_SSD"}
