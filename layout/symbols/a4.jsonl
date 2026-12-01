@@ -3,11 +3,11 @@
 {"/rva":561728,"/size":0,"/vaddr":6443012672,"@id":"??_C@_1HG@FELAFNOA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":555796,"/size":0,"/vaddr":6443006740,"@id":"?__midl_frag4@@3U_NDR64_CONTEXT_HANDLE_FORMAT@@B"}
 {"/rva":513416,"/size":0,"/vaddr":6442964360,"@id":"EVENTLOG"}
-{"/procedure_size":40,"/rva":340838,"/size":40,"/vaddr":6442791782,"@id":"ElfReportEventA$filt$0"}
-{"/procedure_size":34,"/rva":209413,"/size":34,"/vaddr":6442660357,"@id":"LsaValidateProcUniqueLuid$filt$0"}
+{"/procedure_size":40,"/rva":340710,"/size":40,"/vaddr":6442791654,"@id":"ElfReportEventA$filt$0"}
+{"/procedure_size":34,"/rva":209285,"/size":34,"/vaddr":6442660229,"@id":"LsaValidateProcUniqueLuid$filt$0"}
 {"/rva":33136,"/size":0,"/vaddr":6442484080,"@id":"RegSetValueExW"}
 {"/rva":663904,"/size":0,"/vaddr":6443114848,"@id":"SidLookupDomOrRootDomRelative"}
-{"/rva":352300,"/size":148,"/vaddr":6442803244,"@id":"WPP_SF_dS"}
+{"/rva":352172,"/size":148,"/vaddr":6442803116,"@id":"WPP_SF_dS"}
 {"/rva":498168,"/size":0,"/vaddr":6442949112,"@id":"__imp_AddAccessDeniedAceEx"}
 {"/rva":498288,"/size":0,"/vaddr":6442949232,"@id":"__imp_GetSecurityDescriptorDacl"}
 {"/rva":500536,"/size":0,"/vaddr":6442951480,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}

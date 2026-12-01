@@ -1,10 +1,10 @@
 {"/rva":549736,"/size":0,"/vaddr":6443000680,"@id":"??_C@_0DH@IKCLNCEC@Microsoft?5LSAD?5MAC?5key?5AEAD?9AES@"}
 {"/rva":568408,"/size":0,"/vaddr":6443019352,"@id":"??_C@_1BE@KCAEANMM@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAs?$AAp?$AAx@"}
 {"/rva":569840,"/size":0,"/vaddr":6443020784,"@id":"??_C@_1EE@HDBCEPHC@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2@"}
-{"/rva":191920,"/size":32,"/vaddr":6442642864,"@id":"CryptHashSessionKeyStub"}
-{"/rva":192976,"/size":0,"/vaddr":6442643920,"@id":"IsTokenRestricted"}
+{"/rva":191792,"/size":32,"/vaddr":6442642736,"@id":"CryptHashSessionKeyStub"}
+{"/rva":192848,"/size":0,"/vaddr":6442643792,"@id":"IsTokenRestricted"}
 {"/rva":667456,"/size":0,"/vaddr":6443118400,"@id":"SddlSidLookupCritical"}
-{"/rva":352880,"/size":68,"/vaddr":6442803824,"@id":"WPP_SF_q"}
+{"/rva":352752,"/size":68,"/vaddr":6442803696,"@id":"WPP_SF_q"}
 {"/rva":505968,"/size":0,"/vaddr":6442956912,"@id":"__guard_iat_table"}
 {"/rva":500448,"/size":0,"/vaddr":6442951392,"@id":"__imp_NtSaveKey"}
-{"/rva":120421,"/size":27,"/vaddr":6442571365,"@id":"__imp_load_SystemFunction005"}
+{"/rva":120645,"/size":27,"/vaddr":6442571589,"@id":"__imp_load_SystemFunction005"}

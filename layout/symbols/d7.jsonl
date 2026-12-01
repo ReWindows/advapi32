@@ -3,7 +3,7 @@
 {"/rva":558764,"/size":0,"/vaddr":6443009708,"@id":"?NULL_STRING@@3QBGB"}
 {"/rva":663816,"/size":0,"/vaddr":6443114760,"@id":"?dwBoostPriority@@3KA"}
 {"/rva":25568,"/size":48,"/vaddr":6442476512,"@id":"CodeAuthzInitialize"}
-{"/rva":313936,"/size":260,"/vaddr":6442764880,"@id":"LocalGetStringForSid"}
-{"/rva":209456,"/size":88,"/vaddr":6442660400,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
-{"/rva":194400,"/size":0,"/vaddr":6442645344,"@id":"QueryServiceConfig2A"}
+{"/rva":313808,"/size":260,"/vaddr":6442764752,"@id":"LocalGetStringForSid"}
+{"/rva":209328,"/size":88,"/vaddr":6442660272,"@id":"LsapCreatePrivateHandleFromPrivateHandle"}
+{"/rva":194272,"/size":0,"/vaddr":6442645216,"@id":"QueryServiceConfig2A"}
 {"/rva":696816,"/size":0,"/vaddr":6443147760,"@id":"__imp_WTHelperGetProvCertFromChain"}

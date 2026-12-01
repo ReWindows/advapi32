@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":391268,"/size":104,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189712,"/size":32,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210258,"/size":34,"@id":"LsaDeleteTrustedDomain$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413887,"/size":34,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278400,"/size":16,"@id":"PerfDeleteCounters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391140,"/size":104,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189584,"/size":32,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210130,"/size":34,"@id":"LsaDeleteTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413759,"/size":34,"@id":"LsaICLookupNamesWithCreds$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278272,"/size":16,"@id":"PerfDeleteCounters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20896,"/size":128,"@id":"RegisterEventSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":624,"@id":"ReportEventW"}

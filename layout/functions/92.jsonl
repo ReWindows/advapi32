@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":354536,"/size":240,"@id":"?PerfpExceptionFilter@@YAKKPEBU_EXCEPTION_POINTERS@@PEAUEXT_OBJECT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354408,"/size":240,"@id":"?PerfpExceptionFilter@@YAKKPEBU_EXCEPTION_POINTERS@@PEAUEXT_OBJECT@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30672,"/size":700,"@id":"BuildSecurityDescriptorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62692,"/size":304,"@id":"CacheDomainAndDnsDomainSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415864,"/size":108,"@id":"LsaLookupNames2#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206357,"/size":34,"@id":"LsaProfileDeleted$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114816,"/size":32,"@id":"NotifyServiceStatusChangeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343852,"/size":96,"@id":"WPP_SF_dD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118231,"/size":18,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118887,"/size":18,"@id":"__imp_load_CredUnmarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415736,"/size":108,"@id":"LsaLookupNames2#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206229,"/size":34,"@id":"LsaProfileDeleted$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115040,"/size":32,"@id":"NotifyServiceStatusChangeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343724,"/size":96,"@id":"WPP_SF_dD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118455,"/size":18,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119111,"/size":18,"@id":"__imp_load_CredUnmarshalCredentialA"}

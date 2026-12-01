@@ -1,12 +1,12 @@
 {"/rva":549672,"/size":0,"/vaddr":6443000616,"@id":"??_C@_0DO@MEAMCLPB@Microsoft?5LSAD?5encryption?5key?5A@"}
 {"/rva":568872,"/size":0,"/vaddr":6443019816,"@id":"??_C@_1O@BDGOHPEN@?$AAl?$AAs?$AAa?$AAc?$AAa?$AAp@"}
 {"/rva":79952,"/size":80,"/vaddr":6442530896,"@id":"??_U@YAPEAX_KUzerofill_t@@@Z"}
-{"/rva":365596,"/size":340,"/vaddr":6442816540,"@id":"?PerfpConvertToMultiCounters@@YAKPEAUPCW_QUERYITEM_BUFFER@@PEAPEAX@Z"}
-{"/rva":403528,"/size":76,"/vaddr":6442854472,"@id":"?WctCleanupWinsock@@YAXXZ"}
+{"/rva":365468,"/size":340,"/vaddr":6442816412,"@id":"?PerfpConvertToMultiCounters@@YAKPEAUPCW_QUERYITEM_BUFFER@@PEAPEAX@Z"}
+{"/rva":403400,"/size":76,"/vaddr":6442854344,"@id":"?WctCleanupWinsock@@YAXXZ"}
 {"/procedure_size":88,"/rva":103444,"/size":88,"/vaddr":6442554388,"@id":"CallExtObj"}
 {"/rva":37264,"/size":32,"/vaddr":6442488208,"@id":"CryptVerifySignatureWStub"}
-{"/rva":120784,"/size":166,"/vaddr":6442571728,"@id":"LsaSetForestTrustInformation2"}
-{"/rva":623134,"/size":0,"/vaddr":6443074078,"@id":"MD5Init"}
+{"/rva":121008,"/size":166,"/vaddr":6442571952,"@id":"LsaSetForestTrustInformation2"}
+{"/rva":623118,"/size":0,"/vaddr":6443074062,"@id":"MD5Init"}
 {"/rva":20336,"/size":112,"/vaddr":6442471280,"@id":"OpenEventLogW"}
 {"/rva":561544,"/size":0,"/vaddr":6443012488,"@id":"SrpEvt_AccessAuditByPolicy"}
 {"/rva":696744,"/size":0,"/vaddr":6443147688,"@id":"__imp_GetUserObjectInformationW"}

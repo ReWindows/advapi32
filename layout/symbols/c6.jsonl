@@ -3,10 +3,10 @@
 {"/rva":562488,"/size":0,"/vaddr":6443013432,"@id":"??_C@_1CA@JFMIED@?$AAC?$AAo?$AAd?$AAe?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAe?$AAr?$AAs@"}
 {"/rva":506808,"/size":0,"/vaddr":6442957752,"@id":"?LibraryUnloadTime@@3QBGB"}
 {"/rva":33760,"/size":0,"/vaddr":6442484704,"@id":"CryptGetDefaultProviderW"}
-{"/rva":336704,"/size":152,"/vaddr":6442787648,"@id":"ElfClearEventLogFileA"}
+{"/rva":336576,"/size":152,"/vaddr":6442787520,"@id":"ElfClearEventLogFileA"}
 {"/rva":563752,"/size":0,"/vaddr":6443014696,"@id":"GUID_MOF_RESOURCE_ADDED_NOTIFICATION"}
 {"/rva":37136,"/size":0,"/vaddr":6442488080,"@id":"GetFileSecurityW"}
-{"/rva":129232,"/size":0,"/vaddr":6442580176,"@id":"GetServiceKeyNameW"}
+{"/rva":129456,"/size":0,"/vaddr":6442580400,"@id":"GetServiceKeyNameW"}
 {"/rva":36784,"/size":0,"/vaddr":6442487728,"@id":"OpenServiceW"}
 {"/procedure_size":82,"/rva":91788,"/size":82,"/vaddr":6442542732,"@id":"PerflibciRotateRight"}
 {"/procedure_size":204,"/rva":12580,"/size":204,"/vaddr":6442463524,"@id":"PerfpEnumerateKernelInstances"}
@@ -14,5 +14,5 @@
 {"/rva":561528,"/size":0,"/vaddr":6443012472,"@id":"SrpEvt_AccessDisabledByPolicyOther"}
 {"/rva":696400,"/size":0,"/vaddr":6443147344,"@id":"__imp_CryptEnumProviderTypesA"}
 {"/rva":496800,"/size":0,"/vaddr":6442947744,"@id":"__imp_RegDeleteTreeA"}
-{"/rva":117048,"/size":18,"/vaddr":6442567992,"@id":"__imp_load_CryptCATAdminReleaseCatalogContext"}
-{"/rva":119620,"/size":0,"/vaddr":6442570564,"@id":"__tailMerge_api_ms_win_security_provider_l1_1_0_dll"}
+{"/rva":117272,"/size":18,"/vaddr":6442568216,"@id":"__imp_load_CryptCATAdminReleaseCatalogContext"}
+{"/rva":119844,"/size":0,"/vaddr":6442570788,"@id":"__tailMerge_api_ms_win_security_provider_l1_1_0_dll"}

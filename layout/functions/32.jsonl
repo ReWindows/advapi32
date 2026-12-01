@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190160,"/size":32,"@id":"CredBackupCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191856,"/size":32,"@id":"CryptGetKeyParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297696,"/size":432,"@id":"LookupPrivilegeDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190032,"/size":32,"@id":"CredBackupCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191728,"/size":32,"@id":"CryptGetKeyParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297568,"/size":432,"@id":"LookupPrivilegeDisplayNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91876,"/size":491,"@id":"PerflibCheckPerfFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117552,"/size":16,"@id":"QueryUserServiceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117776,"/size":16,"@id":"QueryUserServiceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18064,"/size":80,"@id":"RegEnumKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194800,"/size":32,"@id":"RegGetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314196,"/size":580,"@id":"SddlAddAccessFilterAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366456,"/size":184,"@id":"StringCchCatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194672,"/size":32,"@id":"RegGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314068,"/size":580,"@id":"SddlAddAccessFilterAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366328,"/size":184,"@id":"StringCchCatA"}
