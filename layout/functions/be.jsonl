@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76140,"/size":125,"@id":"?PerfGetLangId@@YAXKEPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328648,"/size":580,"@id":"?PerflibciFindInstance@@YAPEAU_PERFLIBCI_INSTANCE_NODE@@PEAU_PERFLIBCI_COUNTERSET_NODE@@PEAGKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277840,"/size":368,"@id":"AccessCheckAndAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133714,"/size":28,"@id":"ElfGetLogInformation$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329352,"/size":580,"@id":"?PerflibciFindInstance@@YAPEAU_PERFLIBCI_INSTANCE_NODE@@PEAU_PERFLIBCI_COUNTERSET_NODE@@PEAGKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278544,"/size":368,"@id":"AccessCheckAndAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134418,"/size":28,"@id":"ElfGetLogInformation$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108944,"/size":68,"@id":"LogonUserW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297320,"/size":152,"@id":"LookupAceTypeInTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394811,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395468,"/size":271,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298024,"/size":152,"@id":"LookupAceTypeInTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395515,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396172,"/size":271,"@id":"LsaStorePrivateData_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87072,"/size":112,"@id":"RegOpenKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359676,"/size":280,"@id":"WmipBuildMUIPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360380,"/size":280,"@id":"WmipBuildMUIPath"}
