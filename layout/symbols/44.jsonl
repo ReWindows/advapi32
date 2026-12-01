@@ -1,14 +1,3 @@
-{"/rva":520560,"/size":0,"/vaddr":6442971504,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":358436,"/size":156,"/vaddr":6442809380,"@id":"?WctFindAndReferenceEntry@@YAPEAU_WCT_ENTRY@@PEAX@Z"}
-{"/rva":627448,"/size":0,"/vaddr":6443078392,"@id":"?handles@?1??PerfpInstallationMutexHandles@@9@4PAPEAXA"}
-{"/rva":86944,"/size":48,"/vaddr":6442537888,"@id":"GetUserNameW"}
-{"/procedure_size":363,"/rva":15140,"/size":363,"/vaddr":6442466084,"@id":"LoadUser32Funcs"}
-{"/rva":271648,"/size":148,"/vaddr":6442722592,"@id":"SetFileSecurityA"}
-{"/rva":175280,"/size":32,"/vaddr":6442626224,"@id":"WriteEncryptedFileRaw"}
-{"/rva":228760,"/size":320,"/vaddr":6442679704,"@id":"__CodeAuthzpCompareImagePathHelper"}
-{"/rva":457832,"/size":0,"/vaddr":6442908776,"@id":"__imp_DuplicateTokenEx"}
-{"/rva":459344,"/size":0,"/vaddr":6442910288,"@id":"__imp_NtOpenFile"}
-{"/rva":459184,"/size":0,"/vaddr":6442910128,"@id":"__imp_NtOpenKey"}
-{"/rva":459776,"/size":0,"/vaddr":6442910720,"@id":"__imp_NtSetInformationThread"}
-{"/rva":459312,"/size":0,"/vaddr":6442910256,"@id":"__imp_RtlEnumerateGenericTableWithoutSplaying"}
-{"/rva":118638,"/size":18,"/vaddr":6442569582,"@id":"__imp_load_CredProfileLoadedEx"}
+{"/rva":61073,"/size":0,"/vaddr":6442512017,"@id":"GetUserNameW"}
+{"/rva":81096,"/size":0,"/vaddr":6442532040,"@id":"SetFileSecurityA"}
+{"/rva":4880,"/size":0,"/vaddr":6442455824,"@id":"WriteEncryptedFileRaw"}
