@@ -1,13 +1,3 @@
-{"/rva":538328,"/size":0,"/vaddr":6442989272,"@id":"??_C@_0BJ@PDPIICAA@AccProvGrantAccessRights?$AA@"}
-{"/rva":539196,"/size":0,"/vaddr":6442990140,"@id":"??_C@_13NEIAEHFG@?$AA?$CC?$AA?$AA@"}
-{"/rva":535304,"/size":0,"/vaddr":6442986248,"@id":"??_C@_17FLPEJEEO@?$PO?$PP?$AA?$AN?$AA?6?$AA?$AA@"}
-{"/rva":541816,"/size":0,"/vaddr":6442992760,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AA?$AA@"}
-{"/rva":189008,"/size":0,"/vaddr":6442639952,"@id":"CryptSetProviderA"}
-{"/rva":115440,"/size":16,"/vaddr":6442566384,"@id":"InitializeSidStub"}
-{"/rva":343916,"/size":340,"/vaddr":6442794860,"@id":"PerfpConvertToMultiCounters"}
-{"/rva":604495,"/size":0,"/vaddr":6443055439,"@id":"SystemFunction004"}
-{"/rva":604983,"/size":0,"/vaddr":6443055927,"@id":"SystemFunction015"}
-{"/rva":474096,"/size":0,"/vaddr":6442925040,"@id":"__imp_EnumDynamicTimeZoneInformation"}
-{"/rva":129904,"/size":32,"/vaddr":6442580848,"@id":"__imp_load_CredIsMarshaledCredentialW"}
-{"/rva":130256,"/size":32,"/vaddr":6442581200,"@id":"__imp_load_CredpDecodeCredential"}
-{"/rva":645552,"/size":0,"/vaddr":6443096496,"@id":"g_DefaultCodeLevelMachine"}
+{"/rva":39277,"/size":0,"/vaddr":6442490221,"@id":"CryptSetProviderA"}
+{"/rva":6720,"/size":64,"/vaddr":6442457664,"@id":"GetCurrentHwProfileA_Forwarder"}
+{"/procedure_size":3,"/rva":4256,"/size":3,"/vaddr":6442455200,"@id":"_TlgDefineProvider_annotation__Tlgg_hForwarderLoggingProviderProv"}
