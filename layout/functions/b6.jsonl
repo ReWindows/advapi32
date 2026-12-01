@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196272,"/size":209,"@id":"LsaCreateTrustedDomain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118816,"/size":144,"@id":"LsaLookupPrivilegeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384236,"/size":495,"@id":"LsaQuerySecret_Old"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114464,"/size":224,"@id":"PerfEnumTextValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90468,"/size":188,"@id":"PerflibciValidateCounters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193583,"/size":81,"@id":"ProcessIdleTasks$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185648,"/size":112,"@id":"QueryRecoveryAgentsOnEncryptedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190944,"/size":16,"@id":"RegDisablePredefinedCacheEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225008,"/size":548,"@id":"SaferpCreateNewSingleIdentification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353560,"/size":400,"@id":"WmipDeliverAllEvents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131216,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_hPerfLibProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5376,"/size":80,"@id":"QueryRecoveryAgentsOnEncryptedFile"}

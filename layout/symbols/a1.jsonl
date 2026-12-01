@@ -1,14 +1,3 @@
-{"/rva":520456,"/size":0,"/vaddr":6442971400,"@id":"??_C@_1DC@HPJECOGA@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAL?$AAa?$AAn?$AAm?$AAa?$AAn?$AAR?$AAe?$AAd?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr?$AA?$AA@"}
-{"/rva":14224,"/size":0,"/vaddr":6442465168,"@id":"?SetupLocalRPCSecurity@@YAKPEAX@Z"}
-{"/rva":361304,"/size":204,"/vaddr":6442812248,"@id":"?WctCheckChain@@YAHPEAU_SYSTEM_PROCESS_INFORMATION@@PEAKPEAU_WAITCHAIN_NODE_INFO@@@Z"}
-{"/rva":324156,"/size":320,"/vaddr":6442775100,"@id":"CleanupV2Resources"}
-{"/rva":188048,"/size":0,"/vaddr":6442638992,"@id":"CreateProcessAsUserA"}
-{"/rva":188464,"/size":0,"/vaddr":6442639408,"@id":"CredDeleteA"}
-{"/rva":186016,"/size":0,"/vaddr":6442636960,"@id":"GetEncryptedFileMetadata"}
-{"/rva":247888,"/size":560,"/vaddr":6442698832,"@id":"GetSecurityInfoExA"}
-{"/rva":464296,"/size":0,"/vaddr":6442915240,"@id":"LibraryUnloadTime"}
-{"/rva":189856,"/size":0,"/vaddr":6442640800,"@id":"LsaAddAccountRights#1"}
-{"/rva":377920,"/size":2130,"/vaddr":6442828864,"@id":"LsaICLookupNames"}
-{"/procedure_size":28,"/rva":131371,"/size":28,"/vaddr":6442582315,"@id":"LsaLookupPrivilegeValue$filt$0"}
-{"/rva":94296,"/size":176,"/vaddr":6442545240,"@id":"Wow64NtOpenKey"}
-{"/rva":127376,"/size":32,"/vaddr":6442578320,"@id":"__imp_load_GetThreadDesktop"}
+{"/rva":34220,"/size":0,"/vaddr":6442485164,"@id":"CreateProcessAsUserA"}
+{"/rva":34807,"/size":0,"/vaddr":6442485751,"@id":"CredDeleteA"}
+{"/rva":49266,"/size":0,"/vaddr":6442500210,"@id":"LsaICLookupNames"}
