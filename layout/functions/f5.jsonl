@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":383672,"/size":56,"@id":"GetDigitFromChar2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140256,"/size":272,"@id":"LookupPrivilegeValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262048,"/size":16,"@id":"LsaEnumerateAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460536,"/size":184,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224768,"/size":32,"@id":"OpenServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462592,"/size":64,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350144,"/size":464,"@id":"RegSaveKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315272,"/size":472,"@id":"SaferpSetSingleIdentificationZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115584,"/size":224,"@id":"SddlpAnsiStringToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276336,"/size":32,"@id":"SetSecurityAccessMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278144,"/size":96,"@id":"SystemFunction017"}

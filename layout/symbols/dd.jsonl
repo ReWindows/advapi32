@@ -1,5 +1,9 @@
-{"/rva":8448,"/size":80,"/vaddr":6442459392,"@id":"FreeEncryptionCertificateHashList_Forwarder"}
-{"/rva":70240,"/size":0,"/vaddr":6442521184,"@id":"RegDeleteTreeA"}
-{"/rva":77696,"/size":0,"/vaddr":6442528640,"@id":"SetTraceCallback"}
-{"/rva":78535,"/size":0,"/vaddr":6442529479,"@id":"SystemFunction006"}
-{"/rva":21224,"/size":0,"/vaddr":6442472168,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":363336,"/size":68,"/vaddr":6442814280,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/rva":439352,"/size":892,"/vaddr":6442890296,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAV?$unique_any@Ufile_handle_traits@tlx@@@tlx@@PEAW4_WCT_OBJECT_TYPE@@@Z"}
+{"/rva":272544,"/size":32,"/vaddr":6442723488,"@id":"AuditSetPerUserPolicyStub"}
+{"/procedure_size":270,"/rva":403408,"/size":270,"/vaddr":6442854352,"@id":"PerfpIsValidCollectedBlock"}
+{"/rva":275792,"/size":0,"/vaddr":6442726736,"@id":"RegDeleteTreeA"}
+{"/rva":685376,"/size":0,"/vaddr":6443136320,"@id":"SetTraceCallback"}
+{"/rva":685831,"/size":0,"/vaddr":6443136775,"@id":"SystemFunction006"}
+{"/rva":427428,"/size":196,"/vaddr":6442878372,"@id":"WmipRemoveFromGNList"}
+{"/rva":550744,"/size":0,"/vaddr":6443001688,"@id":"api-ms-win-security-audit-l1-1-1_NULL_THUNK_DATA"}

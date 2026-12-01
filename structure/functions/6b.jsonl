@@ -1,2 +1,11 @@
-{"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
-{"@id":"__imp_load_SaferCloseLevel","symbol_ids":["__imp_load_SaferCloseLevel"]}
+{"@id":"?PerfpAddCounter@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@@Z","symbol_ids":["?PerfpAddCounter@@YAKPEAU_PERF_QUERY@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@@Z"]}
+{"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCbPrintfW@@YAJPEAG_KPEBGZZ"]}
+{"@id":"BuildImpersonateTrusteeA","symbol_ids":["BuildImpersonateTrusteeA","BuildImpersonateTrusteeW"]}
+{"@id":"CloseCodeAuthzLevel","symbol_ids":["CloseCodeAuthzLevel","SaferCloseLevel"]}
+{"@id":"DeleteAce","symbol_ids":["DeleteAce","DeleteAceStub"]}
+{"@id":"LsaGetSystemAccessAccount","symbol_ids":["LsaGetSystemAccessAccount"]}
+{"@id":"ProcessIdleTasksW","symbol_ids":["ProcessIdleTasksW"]}
+{"@id":"SaferpGenericTableAllocate","symbol_ids":["SaferpGenericTableAllocate"]}
+{"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
+{"@id":"_DllInitialize","symbol_ids":["_DllInitialize"]}
+{"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}
