@@ -1,7 +1,19 @@
-{"/rva":9456,"/size":0,"/vaddr":6442460400,"@id":"GetNumberOfEventLogRecords"}
-{"/rva":59269,"/size":0,"/vaddr":6442510213,"@id":"GetPrivateObjectSecurity"}
-{"/rva":77580,"/size":0,"/vaddr":6442528524,"@id":"RegQueryValueExA"}
-{"/rva":80045,"/size":0,"/vaddr":6442530989,"@id":"RemoteRegQueryMultipleValuesWrapper"}
-{"/rva":80144,"/size":0,"/vaddr":6442531088,"@id":"RemoteRegQueryValueWrapper"}
-{"/rva":83533,"/size":0,"/vaddr":6442534477,"@id":"SystemFunction008"}
-{"/rva":34640,"/size":0,"/vaddr":6442485584,"@id":"ext-ms-win-advapi32-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":521000,"/size":0,"/vaddr":6442971944,"@id":"??_C@_05LJFBFGIE@?$DMSID?$DN@"}
+{"/rva":520872,"/size":0,"/vaddr":6442971816,"@id":"??_C@_0BB@BLMAOMEM@ldap_first_entry@"}
+{"/rva":513392,"/size":0,"/vaddr":6442964336,"@id":"??_C@_15BCCPBLBP@?$AAT?$AAP@"}
+{"/rva":513140,"/size":0,"/vaddr":6442964084,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT@"}
+{"/rva":466800,"/size":0,"/vaddr":6442917744,"@id":"?OpenValue@@3QBGB"}
+{"/rva":627648,"/size":0,"/vaddr":6443078592,"@id":"CachedMachine"}
+{"/rva":177920,"/size":16,"/vaddr":6442628864,"@id":"CryptDeriveKeyStub"}
+{"/rva":311104,"/size":96,"/vaddr":6442762048,"@id":"EVENTLOG_HANDLE_A_bind"}
+{"/rva":109584,"/size":16,"/vaddr":6442560528,"@id":"GetKernelObjectSecurityStub"}
+{"/rva":303600,"/size":64,"/vaddr":6442754544,"@id":"GetNumberOfEventLogRecords"}
+{"/rva":178560,"/size":0,"/vaddr":6442629504,"@id":"GetPrivateObjectSecurity"}
+{"/rva":179168,"/size":0,"/vaddr":6442630112,"@id":"LsaICLookupSids#1"}
+{"/rva":86672,"/size":0,"/vaddr":6442537616,"@id":"RegQueryValueExA"}
+{"/rva":260032,"/size":320,"/vaddr":6442710976,"@id":"RemoteRegQueryMultipleValuesWrapper"}
+{"/rva":257488,"/size":144,"/vaddr":6442708432,"@id":"RemoteRegQueryValueWrapper"}
+{"/rva":585488,"/size":0,"/vaddr":6443036432,"@id":"SystemFunction008"}
+{"/rva":456384,"/size":0,"/vaddr":6442907328,"@id":"__imp_RegKrnGetTermsrvRegistryExtensionFlags"}
+{"/rva":459560,"/size":0,"/vaddr":6442910504,"@id":"__imp_RtlStringFromGUID"}
+{"/procedure_size":173,"/rva":103420,"/size":173,"/vaddr":6442554364,"@id":"utl::vector<EXT_OBJ_LIST,utl::allocator<EXT_OBJ_LIST> >::_SetCapacity"}
