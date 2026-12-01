@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":295896,"/size":216,"@id":"?ReadStringValue@@YAKPEAUHKEY__@@PEBGPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190180,"/size":256,"@id":"AccProvpLoadProviderDef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278064,"/size":64,"@id":"AuditLookupCategoryGuidFromCategoryId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272544,"/size":32,"@id":"CredFindBestCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273152,"/size":32,"@id":"CredUnmarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280048,"/size":96,"@id":"LsaConfigureAutoLogonCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444738,"/size":34,"@id":"LsaQuerySecret_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424464,"/size":160,"@id":"NewShutdownCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396576,"/size":156,"@id":"UnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394148,"/size":100,"@id":"WmipCopyCountedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265689,"/size":18,"@id":"__imp_load_CredIsProtectedA"}
