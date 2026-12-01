@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":7808,"/size":104,"@id":"CreateProcessWithTokenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151648,"/size":16,"@id":"CryptGetProvParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233264,"/size":128,"@id":"RegCreateKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154000,"/size":16,"@id":"SetSecurityDescriptorRMControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97843,"/size":12,"@id":"__imp_load_CredWriteDomainCredentialsA"}

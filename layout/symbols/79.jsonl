@@ -1,0 +1,16 @@
+{"/rva":459080,"/size":0,"/vaddr":6442910024,"@id":"?ObjListValue@@3QBGB"}
+{"/rva":191768,"/size":252,"/vaddr":6442642712,"@id":"CodeAuthzReloadCacheTables"}
+{"/rva":96400,"/size":16,"/vaddr":6442547344,"@id":"ControlTraceA"}
+{"/rva":151344,"/size":0,"/vaddr":6442602288,"@id":"CredWriteDomainCredentialsA"}
+{"/rva":247760,"/size":368,"/vaddr":6442698704,"@id":"LookupPrivilegeNameA"}
+{"/procedure_size":102,"/rva":161461,"/size":102,"/vaddr":6442612405,"@id":"LsaGetRemoteUserName$fin$1"}
+{"/rva":357984,"/size":256,"/vaddr":6442808928,"@id":"OpenThreadWaitChainSession"}
+{"/rva":290000,"/size":1168,"/vaddr":6442740944,"@id":"PerfRegSetValue"}
+{"/rva":76304,"/size":0,"/vaddr":6442527248,"@id":"RegCreateKeyExW"}
+{"/procedure_size":63,"/rva":11388,"/size":63,"/vaddr":6442462332,"@id":"StringLengthWorkerW"}
+{"/rva":576440,"/size":0,"/vaddr":6443027384,"@id":"SystemFunction014"}
+{"/rva":450208,"/size":0,"/vaddr":6442901152,"@id":"__imp_CreateServiceEx"}
+{"/rva":449800,"/size":0,"/vaddr":6442900744,"@id":"__imp_EqualPrefixSid"}
+{"/rva":447976,"/size":0,"/vaddr":6442898920,"@id":"__imp_I_RpcMapWin32Status"}
+{"/rva":616760,"/size":0,"/vaddr":6443067704,"@id":"gAreChangePasswordFunctionsInitialized"}
+{"/rva":548168,"/size":0,"/vaddr":6442999112,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}

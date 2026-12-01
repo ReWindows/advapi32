@@ -1,0 +1,14 @@
+{"/rva":512576,"/size":0,"/vaddr":6442963520,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
+{"/rva":150672,"/size":144,"/vaddr":6442601616,"@id":"CreateServiceWStub"}
+{"/procedure_size":28,"/rva":100396,"/size":28,"/vaddr":6442551340,"@id":"ElfCloseEventLog$filt$0"}
+{"/rva":206400,"/size":160,"/vaddr":6442657344,"@id":"GetEffectiveRightsFromAclW"}
+{"/rva":76896,"/size":112,"/vaddr":6442527840,"@id":"LookupAccountNameW"}
+{"/rva":152848,"/size":16,"/vaddr":6442603792,"@id":"LsaOpenSecretStub"}
+{"/rva":152896,"/size":16,"/vaddr":6442603840,"@id":"LsaRetrievePrivateDataStub"}
+{"/rva":153056,"/size":0,"/vaddr":6442604000,"@id":"MakeAbsoluteSD2"}
+{"/rva":186472,"/size":208,"/vaddr":6442637416,"@id":"__CodeAuthzpEnsureMapped"}
+{"/rva":448792,"/size":0,"/vaddr":6442899736,"@id":"__imp_GetSystemDirectoryW"}
+{"/rva":447776,"/size":0,"/vaddr":6442898720,"@id":"__imp_RegOpenKeyExInternalW"}
+{"/rva":451024,"/size":0,"/vaddr":6442901968,"@id":"__imp_RtlCopySid"}
+{"/rva":95726,"/size":12,"/vaddr":6442546670,"@id":"__imp_load_CryptImportKey"}
+{"/rva":643080,"/size":0,"/vaddr":6443094024,"@id":"CRYPT32_NULL_THUNK_DATA_DLA"}
