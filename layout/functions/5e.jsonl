@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14032,"/size":272,"@id":"GetNumberOfEventLogRecords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375360,"/size":324,"@id":"EVENTLOG_HANDLE_A_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366944,"/size":80,"@id":"GetNumberOfEventLogRecords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274080,"/size":32,"@id":"GetPrivateObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181796,"/size":1392,"@id":"LsaICLookupSids#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188704,"/size":32,"@id":"RegQueryValueExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345936,"/size":368,"@id":"RemoteRegQueryMultipleValuesWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343984,"/size":160,"@id":"RemoteRegQueryValueWrapper"}

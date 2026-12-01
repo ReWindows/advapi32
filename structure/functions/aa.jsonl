@@ -1,0 +1,8 @@
+{"@id":"BaseRegCchSpecialKeyLen","symbol_ids":["BaseRegCchSpecialKeyLen"]}
+{"@id":"CryptDecrypt","symbol_ids":["CryptDecrypt","CryptDecryptStub"]}
+{"@id":"GetCurrentUserSid","symbol_ids":["GetCurrentUserSid"]}
+{"@id":"GetSecurityDescriptorSacl","symbol_ids":["GetSecurityDescriptorSacl","GetSecurityDescriptorSaclStub"]}
+{"@id":"IsValidAcl","symbol_ids":["IsValidAcl","IsValidAclStub"]}
+{"@id":"LsaQueryForestTrustInformation2","symbol_ids":["LsaQueryForestTrustInformation2"]}
+{"@id":"memcpy","symbol_ids":["memcpy"]}
+{"@id":"wil_details_FeatureReporting_IncrementUsageInCache","symbol_ids":["wil_details_FeatureReporting_IncrementUsageInCache"]}
