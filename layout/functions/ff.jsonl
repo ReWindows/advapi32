@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369520,"/size":112,"@id":"?PerflibDeleteV2ResourceTable@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396652,"/size":353,"@id":"?WctGetAlpcInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207135,"/size":34,"@id":"AuditpSetGlobalSacl$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71088,"/size":128,"@id":"LsapFreePrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137264,"/size":192,"@id":"PerfCloseQueryHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276064,"/size":1184,"@id":"SetNamedSecurityInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132176,"/size":110,"@id":"`OpenExtensibleObjects'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395646,"/size":12,"@id":"`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376352,"/size":112,"@id":"?PerflibDeleteV2ResourceTable@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403484,"/size":353,"@id":"?WctGetAlpcInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213967,"/size":34,"@id":"AuditpSetGlobalSacl$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71440,"/size":128,"@id":"LsapFreePrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143840,"/size":192,"@id":"PerfCloseQueryHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282896,"/size":1184,"@id":"SetNamedSecurityInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138752,"/size":110,"@id":"`OpenExtensibleObjects'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402478,"/size":12,"@id":"`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$1"}
