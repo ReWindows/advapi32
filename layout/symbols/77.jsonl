@@ -1,4 +1,5 @@
-{"/rva":67252,"/size":0,"/vaddr":6442518196,"@id":"EventUnregister"}
-{"/rva":75833,"/size":0,"/vaddr":6442526777,"@id":"LsaICLookupSids"}
-{"/rva":87841,"/size":0,"/vaddr":6442538785,"@id":"RegLoadKeyA"}
+{"/rva":67468,"/size":0,"/vaddr":6442518412,"@id":"EventUnregister"}
+{"/rva":76049,"/size":0,"/vaddr":6442526993,"@id":"LsaICLookupSids"}
+{"/rva":77536,"/size":0,"/vaddr":6442528480,"@id":"LsaPurgeLocalSystemAccessTable"}
+{"/rva":88401,"/size":0,"/vaddr":6442539345,"@id":"RegLoadKeyA"}
 {"/rva":110976,"/size":0,"/vaddr":6442561920,"@id":"__imp_SaferComputeTokenFromLevel"}

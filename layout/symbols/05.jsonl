@@ -1,7 +1,7 @@
 {"/rva":21316,"/size":320,"/vaddr":6442472260,"@id":"DllMain"}
 {"/rva":6060,"/size":0,"/vaddr":6442457004,"@id":"IsFreeEncryptionCertificateHashListPresent"}
-{"/rva":73896,"/size":0,"/vaddr":6442524840,"@id":"LsaAddPrivilegesToAccount"}
-{"/rva":82764,"/size":0,"/vaddr":6442533708,"@id":"PerfRegQueryInfoKey"}
+{"/rva":74112,"/size":0,"/vaddr":6442525056,"@id":"LsaAddPrivilegesToAccount"}
+{"/rva":83324,"/size":0,"/vaddr":6442534268,"@id":"PerfRegQueryInfoKey"}
 {"/rva":104216,"/size":0,"/vaddr":6442555160,"@id":"__hmod__ext_ms_win_advapi32_encryptedfile_l1_1_0_dll"}
 {"/rva":110592,"/size":0,"/vaddr":6442561536,"@id":"__imp_CloseEncryptedFileRaw"}
 {"/rva":110648,"/size":0,"/vaddr":6442561592,"@id":"__imp_DecryptFileW"}

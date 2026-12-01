@@ -1,7 +1,7 @@
 {"/rva":14032,"/size":0,"/vaddr":6442464976,"@id":"GetNumberOfEventLogRecords"}
-{"/rva":69257,"/size":0,"/vaddr":6442520201,"@id":"GetPrivateObjectSecurity"}
-{"/rva":89134,"/size":0,"/vaddr":6442540078,"@id":"RegQueryValueExA"}
-{"/rva":91599,"/size":0,"/vaddr":6442542543,"@id":"RemoteRegQueryMultipleValuesWrapper"}
-{"/rva":91698,"/size":0,"/vaddr":6442542642,"@id":"RemoteRegQueryValueWrapper"}
-{"/rva":95087,"/size":0,"/vaddr":6442546031,"@id":"SystemFunction008"}
-{"/rva":44200,"/size":0,"/vaddr":6442495144,"@id":"ext-ms-win-advapi32-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":69473,"/size":0,"/vaddr":6442520417,"@id":"GetPrivateObjectSecurity"}
+{"/rva":89694,"/size":0,"/vaddr":6442540638,"@id":"RegQueryValueExA"}
+{"/rva":92159,"/size":0,"/vaddr":6442543103,"@id":"RemoteRegQueryMultipleValuesWrapper"}
+{"/rva":92258,"/size":0,"/vaddr":6442543202,"@id":"RemoteRegQueryValueWrapper"}
+{"/rva":95647,"/size":0,"/vaddr":6442546591,"@id":"SystemFunction008"}
+{"/rva":44368,"/size":0,"/vaddr":6442495312,"@id":"ext-ms-win-advapi32-encryptedfile-l1-1-0_NULL_THUNK_DATA_DLB"}

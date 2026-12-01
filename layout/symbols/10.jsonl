@@ -1,9 +1,9 @@
-{"/rva":55427,"/size":0,"/vaddr":6442506371,"@id":"BaseRegRestoreKey"}
-{"/rva":61371,"/size":0,"/vaddr":6442512315,"@id":"CredReadDomainCredentialsA"}
-{"/rva":70548,"/size":0,"/vaddr":6442521492,"@id":"GetSidSubAuthorityCount"}
-{"/rva":70688,"/size":0,"/vaddr":6442521632,"@id":"GetTokenInformation"}
+{"/rva":55643,"/size":0,"/vaddr":6442506587,"@id":"BaseRegRestoreKey"}
+{"/rva":61587,"/size":0,"/vaddr":6442512531,"@id":"CredReadDomainCredentialsA"}
+{"/rva":70764,"/size":0,"/vaddr":6442521708,"@id":"GetSidSubAuthorityCount"}
+{"/rva":70904,"/size":0,"/vaddr":6442521848,"@id":"GetTokenInformation"}
 {"/rva":12624,"/size":272,"/vaddr":6442463568,"@id":"OpenEventLogA_Forwarder"}
-{"/rva":83787,"/size":0,"/vaddr":6442534731,"@id":"ProcessTraceAddBufferToBufferStream"}
+{"/rva":84347,"/size":0,"/vaddr":6442535291,"@id":"ProcessTraceAddBufferToBufferStream"}
 {"/rva":4416,"/size":224,"/vaddr":6442455360,"@id":"_CRT_INIT"}
 {"/procedure_size":16,"/rva":22166,"/size":16,"/vaddr":6442473110,"@id":"__DllMainCRTStartup$fin$5"}
-{"/rva":34984,"/size":0,"/vaddr":6442485928,"@id":"__pfnDliFailureHook2"}
+{"/rva":35064,"/size":0,"/vaddr":6442486008,"@id":"__pfnDliFailureHook2"}
