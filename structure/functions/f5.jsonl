@@ -3,6 +3,7 @@
 {"@id":"GetDigitFromChar2","symbol_ids":["GetDigitFromChar2"]}
 {"@id":"LookupPrivilegeValueA","symbol_ids":["LookupPrivilegeValueA"]}
 {"@id":"LsaEnumerateAccountRights","symbol_ids":["LsaEnumerateAccountRights","LsaEnumerateAccountRightsStub"]}
+{"@id":"LsapClientDecryptRPCUnicodeStringAes","symbol_ids":["LsapClientDecryptRPCUnicodeStringAes"]}
 {"@id":"OpenServiceA","symbol_ids":["OpenServiceA","OpenServiceAStub"]}
 {"@id":"RegSaveKeyA","symbol_ids":["RegSaveKeyA"]}
 {"@id":"SaferpSetSingleIdentificationZone","symbol_ids":["SaferpSetSingleIdentificationZone"]}
