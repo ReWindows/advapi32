@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99472,"/size":16,"@id":"CreateRestrictedToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98384,"/size":16,"@id":"DuplicateTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98112,"/size":16,"@id":"InitializeAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208256,"/size":128,"@id":"LsaICLookupNamesWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345696,"/size":88,"@id":"WPP_SF_dq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99824,"/size":16,"@id":"CreateRestrictedToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99136,"/size":16,"@id":"DuplicateTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98864,"/size":16,"@id":"InitializeAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190192,"/size":128,"@id":"LsaICLookupNamesWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328996,"/size":88,"@id":"WPP_SF_dq"}

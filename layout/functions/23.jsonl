@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":262992,"/size":480,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277860,"/size":652,"@id":"AccProvpLoadDllEntryPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334131,"/size":28,"@id":"ElfOpenEventLogA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222992,"/size":106,"@id":"LsaSetDomainInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23584,"/size":224,"@id":"PerfQueryCounterData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133408,"/size":32,"@id":"__imp_load_GetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243208,"/size":480,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257916,"/size":652,"@id":"AccProvpLoadDllEntryPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131449,"/size":44,"@id":"CloseExtObjectLibrary$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317395,"/size":28,"@id":"ElfOpenEventLogA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204304,"/size":106,"@id":"LsaSetDomainInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81856,"/size":224,"@id":"PerfQueryCounterData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127104,"/size":32,"@id":"__imp_load_GetWindowThreadProcessId"}

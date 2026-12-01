@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190464,"/size":368,"@id":"ClearEventLogW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334493,"/size":28,"@id":"ElfReadEventLogA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66192,"/size":908,"@id":"LocalpConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292976,"/size":64,"@id":"RegDeleteKeyTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300372,"/size":284,"@id":"WsdpAbortShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282816,"/size":368,"@id":"ClearEventLogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317757,"/size":28,"@id":"ElfReadEventLogA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67632,"/size":900,"@id":"LocalpConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264064,"/size":64,"@id":"RegDeleteKeyTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271524,"/size":284,"@id":"WsdpAbortShutdown"}

@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":387048,"/size":420,"@id":"?WctInitWinsock@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213136,"/size":144,"@id":"AuditLookupCategoryNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206224,"/size":16,"@id":"CreatePrivateObjectSecurityEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201792,"/size":176,"@id":"DuplicateEncryptionInfoFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65140,"/size":108,"@id":"LocalGetSDDLDeliminator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63440,"/size":768,"@id":"LookupSidInTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223136,"/size":124,"@id":"LsaSetForestTrustInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370592,"/size":384,"@id":"?WctInitWinsock@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194464,"/size":144,"@id":"AuditLookupCategoryNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188160,"/size":16,"@id":"CreatePrivateObjectSecurityEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184112,"/size":160,"@id":"DuplicateEncryptionInfoFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65920,"/size":768,"@id":"LookupSidInTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204448,"/size":124,"@id":"LsaSetForestTrustInformation"}

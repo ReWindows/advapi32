@@ -1,7 +1,7 @@
-{"/rva":641792,"/size":0,"/vaddr":6443092736,"@id":"?pfnMsgWaitForMultipleObjects@@3P6AKKPEBQEAXHKK@ZEA"}
-{"/rva":213616,"/size":184,"/vaddr":6442664560,"@id":"AuditSetGlobalSaclA"}
-{"/rva":286580,"/size":348,"/vaddr":6442737524,"@id":"EtwpLogOpticalMediaInfo"}
-{"/rva":296792,"/size":332,"/vaddr":6442747736,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
-{"/rva":643064,"/size":0,"/vaddr":6443094008,"@id":"WmipEventPumpBuffer"}
-{"/rva":408424,"/size":184,"/vaddr":6442859368,"@id":"Wow64DetectMachineTypeInternal"}
-{"/rva":429776,"/size":0,"/vaddr":6442880720,"@id":"__sz_api_ms_win_devices_config_l1_1_1_dll"}
+{"/rva":621336,"/size":0,"/vaddr":6443072280,"@id":"?pfnMsgWaitForMultipleObjects@@3P6AKKPEBQEAXHKK@ZEA"}
+{"/rva":194944,"/size":184,"/vaddr":6442645888,"@id":"AuditSetGlobalSaclA"}
+{"/rva":267884,"/size":332,"/vaddr":6442718828,"@id":"RemoteRegQueryMultipleValues2Wrapper"}
+{"/rva":622736,"/size":0,"/vaddr":6443073680,"@id":"WmipEventPumpBuffer"}
+{"/rva":390504,"/size":120,"/vaddr":6442841448,"@id":"Wow64DetectMachineTypeInternal"}
+{"/rva":390624,"/size":348,"/vaddr":6442841568,"@id":"Wow64DetermineEnvironment"}
+{"/rva":473136,"/size":0,"/vaddr":6442924080,"@id":"__sz_api_ms_win_devices_config_l1_1_1_dll"}

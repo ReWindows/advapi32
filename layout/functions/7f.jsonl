@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":306528,"/size":192,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332782,"/size":28,"@id":"ElfNumberOfRecords$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335439,"/size":28,"@id":"ElfReconnect$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118852,"/size":108,"@id":"LsapVerifyReturnedNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109376,"/size":16,"@id":"QueryServiceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115024,"/size":16,"@id":"SetFileSecurityW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273792,"/size":264,"@id":"TrusteeAccessToObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104672,"/size":220,"@id":"WmiOpenBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289568,"/size":192,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316046,"/size":28,"@id":"ElfNumberOfRecords$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318703,"/size":28,"@id":"ElfReconnect$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119828,"/size":108,"@id":"LsapVerifyReturnedNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115520,"/size":16,"@id":"QueryServiceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100080,"/size":16,"@id":"SetFileSecurityW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253872,"/size":240,"@id":"TrusteeAccessToObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105456,"/size":220,"@id":"WmiOpenBlock"}

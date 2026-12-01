@@ -1,8 +1,8 @@
-{"/rva":644200,"/size":0,"/vaddr":6443095144,"@id":"?g_InitMutex@@3PEAXEA"}
-{"/procedure_size":28,"/rva":404021,"/size":28,"/vaddr":6442854965,"@id":"LspReadPrivateData$filt$0"}
-{"/rva":34524,"/size":52,"/vaddr":6442485468,"@id":"PerflibciHeapFree"}
-{"/rva":251712,"/size":1296,"/vaddr":6442702656,"@id":"SaferpBuildRestrictedToken"}
-{"/rva":356392,"/size":124,"/vaddr":6442807336,"@id":"StringCbPrintfA"}
-{"/rva":667832,"/size":0,"/vaddr":6443118776,"@id":"__imp_CryptHashSessionKey"}
-{"/rva":412032,"/size":0,"/vaddr":6442862976,"@id":"__imp_EqualSid"}
-{"/rva":429120,"/size":0,"/vaddr":6442880064,"@id":"__sz_CRYPTBASE_dll"}
+{"/rva":622760,"/size":0,"/vaddr":6443073704,"@id":"?g_InitMutex@@3PEAXEA"}
+{"/procedure_size":28,"/rva":387593,"/size":28,"/vaddr":6442838537,"@id":"LspReadPrivateData$filt$0"}
+{"/rva":79816,"/size":56,"/vaddr":6442530760,"@id":"PerflibciHeapFree"}
+{"/rva":232080,"/size":1296,"/vaddr":6442683024,"@id":"SaferpBuildRestrictedToken"}
+{"/rva":340072,"/size":124,"/vaddr":6442791016,"@id":"StringCbPrintfA"}
+{"/rva":647320,"/size":0,"/vaddr":6443098264,"@id":"__imp_CryptHashSessionKey"}
+{"/rva":457232,"/size":0,"/vaddr":6442908176,"@id":"__imp_EqualSid"}
+{"/rva":472704,"/size":0,"/vaddr":6442923648,"@id":"__sz_CRYPTBASE_dll"}
