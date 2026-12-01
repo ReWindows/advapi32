@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":260840,"/size":424,"@id":"CodeAuthzPol_SetInfoDual_DefaultLevelFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260024,"/size":424,"@id":"CodeAuthzPol_SetInfoDual_DefaultLevelFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32880,"/size":48,"@id":"GetEventLogInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112996,"/size":136,"@id":"LookupAccessMaskInTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48192,"/size":32,"@id":"LsaFreeMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134056,"/size":34,"@id":"LsapFreePrivateHandle$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138784,"/size":80,"@id":"RegEnumValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243152,"/size":172,"@id":"SaferSetPolicyInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133240,"/size":34,"@id":"LsapFreePrivateHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137968,"/size":80,"@id":"RegEnumValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242336,"/size":172,"@id":"SaferSetPolicyInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120994,"/size":18,"@id":"__imp_load_CredReadByTokenHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117887,"/size":18,"@id":"__imp_load_CryptEnumProviderTypesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118337,"/size":18,"@id":"__imp_load_CryptVerifySignatureA"}
