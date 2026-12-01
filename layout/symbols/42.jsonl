@@ -1,4 +1,4 @@
-{"/rva":523136,"/size":0,"/vaddr":6442974080,"@id":"??_C@_1BI@HHOOHKAG@?$AAN?$AAe?$AAu?$AAt?$AAr?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":523200,"/size":0,"/vaddr":6442974144,"@id":"??_C@_1BI@HHOOHKAG@?$AAN?$AAe?$AAu?$AAt?$AAr?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":356324,"/size":272,"/vaddr":6442807268,"@id":"?DisablePerfLibrary@@YAXPEAUEXT_OBJECT@@KK_K1@Z"}
 {"/rva":45488,"/size":128,"/vaddr":6442496432,"@id":"CreateProcessAsUserWStub"}
 {"/rva":46480,"/size":0,"/vaddr":6442497424,"@id":"DuplicateToken"}
@@ -10,7 +10,7 @@
 {"/procedure_size":34,"/rva":216607,"/size":34,"/vaddr":6442667551,"@id":"LsaSetCAPs$filt$0"}
 {"/rva":204144,"/size":0,"/vaddr":6442655088,"@id":"RegDeleteKeyValueA"}
 {"/rva":709560,"/size":0,"/vaddr":6443160504,"@id":"__imp_LookupAccountNameLocalA"}
-{"/rva":511064,"/size":0,"/vaddr":6442962008,"@id":"__imp_RtlAllocateHeap"}
-{"/rva":510072,"/size":0,"/vaddr":6442961016,"@id":"__imp_RtlQueryRegistryValuesEx"}
-{"/rva":615264,"/size":0,"/vaddr":6443066208,"@id":"CRYPT32_NULL_THUNK_DATA_DLB"}
-{"/rva":506616,"/size":0,"/vaddr":6442957560,"@id":"KERNEL32_NULL_THUNK_DATA"}
+{"/rva":511128,"/size":0,"/vaddr":6442962072,"@id":"__imp_RtlAllocateHeap"}
+{"/rva":510136,"/size":0,"/vaddr":6442961080,"@id":"__imp_RtlQueryRegistryValuesEx"}
+{"/rva":615392,"/size":0,"/vaddr":6443066336,"@id":"CRYPT32_NULL_THUNK_DATA_DLB"}
+{"/rva":506680,"/size":0,"/vaddr":6442957624,"@id":"KERNEL32_NULL_THUNK_DATA"}

@@ -1,7 +1,7 @@
-{"/rva":577992,"/size":0,"/vaddr":6443028936,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
-{"/rva":624503,"/size":0,"/vaddr":6443075447,"@id":"A_SHAInit"}
+{"/rva":578120,"/size":0,"/vaddr":6443029064,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
+{"/rva":624631,"/size":0,"/vaddr":6443075575,"@id":"A_SHAInit"}
 {"/rva":139840,"/size":192,"/vaddr":6442590784,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA"}
-{"/rva":630549,"/size":0,"/vaddr":6443081493,"@id":"EventProviderEnabled"}
+{"/rva":630677,"/size":0,"/vaddr":6443081621,"@id":"EventProviderEnabled"}
 {"/rva":141056,"/size":80,"/vaddr":6442592000,"@id":"GetOldestEventLogRecord"}
 {"/rva":684128,"/size":0,"/vaddr":6443135072,"@id":"Logon32LogonNotify"}
 {"/procedure_size":34,"/rva":422583,"/size":34,"/vaddr":6442873527,"@id":"LsaICLookupSids$filt$1"}
@@ -11,10 +11,10 @@
 {"/procedure_size":152,"/rva":45712,"/size":152,"/vaddr":6442496656,"@id":"PerfpInitializeCallback"}
 {"/rva":44528,"/size":32,"/vaddr":6442495472,"@id":"RegCreateKeyExWStub"}
 {"/rva":297888,"/size":368,"/vaddr":6442748832,"@id":"RegSetValueA"}
-{"/rva":517032,"/size":0,"/vaddr":6442967976,"@id":"S_Perflib"}
+{"/rva":517096,"/size":0,"/vaddr":6442968040,"@id":"S_Perflib"}
 {"/procedure_size":127,"/rva":59200,"/size":127,"/vaddr":6442510144,"@id":"StringCbPrintfW#1"}
 {"/rva":380096,"/size":224,"/vaddr":6442831040,"@id":"WmiSetSingleInstanceA"}
-{"/rva":508056,"/size":0,"/vaddr":6442959000,"@id":"__imp_AuditEnumerateCategories"}
-{"/rva":509112,"/size":0,"/vaddr":6442960056,"@id":"__imp_I_ScSetServiceBitsA"}
-{"/rva":509056,"/size":0,"/vaddr":6442960000,"@id":"__imp_NotifyServiceStatusChangeW"}
-{"/rva":510560,"/size":0,"/vaddr":6442961504,"@id":"__imp_RtlGetVersion"}
+{"/rva":508120,"/size":0,"/vaddr":6442959064,"@id":"__imp_AuditEnumerateCategories"}
+{"/rva":509176,"/size":0,"/vaddr":6442960120,"@id":"__imp_I_ScSetServiceBitsA"}
+{"/rva":509120,"/size":0,"/vaddr":6442960064,"@id":"__imp_NotifyServiceStatusChangeW"}
+{"/rva":510624,"/size":0,"/vaddr":6442961568,"@id":"__imp_RtlGetVersion"}

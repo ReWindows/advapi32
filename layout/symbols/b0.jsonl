@@ -1,4 +1,4 @@
-{"/rva":527016,"/size":0,"/vaddr":6442977960,"@id":"??_C@_0M@NJALGCHB@Application@"}
+{"/rva":527080,"/size":0,"/vaddr":6442978024,"@id":"??_C@_0M@NJALGCHB@Application@"}
 {"/rva":47920,"/size":0,"/vaddr":6442498864,"@id":"AccessCheck"}
 {"/rva":38024,"/size":152,"/vaddr":6442488968,"@id":"CodeAuthzDeinitializeGlobals"}
 {"/rva":349528,"/size":320,"/vaddr":6442800472,"@id":"ElfRegisterEventSourceA"}
@@ -10,6 +10,6 @@
 {"/rva":107528,"/size":740,"/vaddr":6442558472,"@id":"ReportInitiateShutdownHelperTelemetry"}
 {"/rva":353372,"/size":124,"/vaddr":6442804316,"@id":"WPP_SF_Z"}
 {"/rva":679560,"/size":0,"/vaddr":6443130504,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUzwnrmUdnrUvevmghUzwezkrUlyquivUznwGEUkivxlnkOlyq@elfapi"}
-{"/rva":610464,"/size":0,"/vaddr":6443061408,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l1_1_0_dll"}
+{"/rva":610592,"/size":0,"/vaddr":6443061536,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l1_1_0_dll"}
 {"/rva":709480,"/size":0,"/vaddr":6443160424,"@id":"__imp_CredProfileLoadedEx"}
-{"/rva":508408,"/size":0,"/vaddr":6442959352,"@id":"__imp_MapGenericMask"}
+{"/rva":508472,"/size":0,"/vaddr":6442959416,"@id":"__imp_MapGenericMask"}

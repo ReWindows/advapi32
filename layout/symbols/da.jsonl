@@ -1,4 +1,4 @@
-{"/rva":539504,"/size":0,"/vaddr":6442990448,"@id":"??_C@_1BI@FDKMPOEA@?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AAS?$AAc?$AAo?$AAp?$AAe@"}
+{"/rva":539568,"/size":0,"/vaddr":6442990512,"@id":"??_C@_1BI@FDKMPOEA@?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AAS?$AAc?$AAo?$AAp?$AAe@"}
 {"/rva":94228,"/size":0,"/vaddr":6442545172,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":208192,"/size":192,"/vaddr":6442659136,"@id":"AuditQueryGlobalSaclA"}
 {"/procedure_size":51,"/rva":133520,"/size":51,"/vaddr":6442584464,"@id":"EnumerateTraceGuids$fin$0"}
@@ -8,8 +8,8 @@
 {"/rva":110528,"/size":128,"/vaddr":6442561472,"@id":"LsapIsLocalServerName"}
 {"/rva":312256,"/size":208,"/vaddr":6442763200,"@id":"ObjectPrivilegeAuditAlarmA"}
 {"/rva":293228,"/size":548,"/vaddr":6442744172,"@id":"Rpc_OpenPredefHandle"}
-{"/rva":574576,"/size":0,"/vaddr":6443025520,"@id":"SrpEvt_AccessDisabledNoSaferUIByPolicy"}
+{"/rva":574704,"/size":0,"/vaddr":6443025648,"@id":"SrpEvt_AccessDisabledNoSaferUIByPolicy"}
 {"/rva":288288,"/size":20,"/vaddr":6442739232,"@id":"UpdateTraceW"}
 {"/rva":116644,"/size":32,"/vaddr":6442567588,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":645752,"/size":0,"/vaddr":6443096696,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":646432,"/size":0,"/vaddr":6443097376,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":645880,"/size":0,"/vaddr":6443096824,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":646560,"/size":0,"/vaddr":6443097504,"@id":"__NULL_IMPORT_DESCRIPTOR"}

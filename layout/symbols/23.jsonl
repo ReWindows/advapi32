@@ -1,5 +1,5 @@
-{"/rva":580688,"/size":0,"/vaddr":6443031632,"@id":"??_C@_0M@ODFENJLC@getsockname@"}
-{"/rva":574064,"/size":0,"/vaddr":6443025008,"@id":"??_C@_1IM@IJHBDCNC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":580816,"/size":0,"/vaddr":6443031760,"@id":"??_C@_0M@ODFENJLC@getsockname@"}
+{"/rva":574192,"/size":0,"/vaddr":6443025136,"@id":"??_C@_1IM@IJHBDCNC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":270760,"/size":520,"/vaddr":6442721704,"@id":"?ConvertSDToAccessA@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTA@@2PEAPEAD3@Z"}
 {"/rva":286996,"/size":784,"/vaddr":6442737940,"@id":"AccProvpLoadDllEntryPoints"}
 {"/procedure_size":34,"/rva":348883,"/size":34,"/vaddr":6442799827,"@id":"ElfOpenEventLogA$filt$0"}
@@ -7,11 +7,11 @@
 {"/rva":221008,"/size":119,"/vaddr":6442671952,"@id":"LsaSetDomainInformationPolicy"}
 {"/rva":36764,"/size":120,"/vaddr":6442487708,"@id":"McTemplateU0uzr0_EtwEventWriteTransfer"}
 {"/rva":5648,"/size":224,"/vaddr":6442456592,"@id":"PerfQueryCounterData"}
-{"/rva":508624,"/size":0,"/vaddr":6442959568,"@id":"__imp_ObjectPrivilegeAuditAlarmW"}
-{"/rva":507224,"/size":0,"/vaddr":6442958168,"@id":"__imp_OpenThread"}
-{"/rva":510976,"/size":0,"/vaddr":6442961920,"@id":"__imp_RtlGetNtProductType"}
-{"/rva":507016,"/size":0,"/vaddr":6442957960,"@id":"__imp_StartTraceA"}
-{"/rva":509496,"/size":0,"/vaddr":6442960440,"@id":"__imp__stricmp"}
+{"/rva":508688,"/size":0,"/vaddr":6442959632,"@id":"__imp_ObjectPrivilegeAuditAlarmW"}
+{"/rva":507288,"/size":0,"/vaddr":6442958232,"@id":"__imp_OpenThread"}
+{"/rva":511040,"/size":0,"/vaddr":6442961984,"@id":"__imp_RtlGetNtProductType"}
+{"/rva":507080,"/size":0,"/vaddr":6442958024,"@id":"__imp_StartTraceA"}
+{"/rva":509560,"/size":0,"/vaddr":6442960504,"@id":"__imp__stricmp"}
 {"/rva":119435,"/size":18,"/vaddr":6442570379,"@id":"__imp_load_GetWindowThreadProcessId"}
-{"/rva":509352,"/size":0,"/vaddr":6442960296,"@id":"__imp_wcscpy_s"}
+{"/rva":509416,"/size":0,"/vaddr":6442960360,"@id":"__imp_wcscpy_s"}
 {"/procedure_size":50,"/rva":134292,"/size":50,"/vaddr":6442585236,"@id":"`QueryV1Provider'::`1'::filt$0"}

@@ -1,6 +1,6 @@
-{"/rva":572048,"/size":0,"/vaddr":6443022992,"@id":"??_C@_1BC@MMHPLDLC@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAt?$AAe@"}
-{"/rva":574400,"/size":0,"/vaddr":6443025344,"@id":"??_C@_1BE@JFNOEEFJ@?$AAU?$AAn?$AAt?$AAr?$AAu?$AAs?$AAt?$AAe?$AAd@"}
-{"/rva":516736,"/size":0,"/vaddr":6442967680,"@id":"?ExtPath@@3QBGB"}
+{"/rva":572176,"/size":0,"/vaddr":6443023120,"@id":"??_C@_1BC@MMHPLDLC@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAt?$AAe@"}
+{"/rva":574528,"/size":0,"/vaddr":6443025472,"@id":"??_C@_1BE@JFNOEEFJ@?$AAU?$AAn?$AAt?$AAr?$AAu?$AAs?$AAt?$AAe?$AAd@"}
+{"/rva":516800,"/size":0,"/vaddr":6442967744,"@id":"?ExtPath@@3QBGB"}
 {"/rva":200128,"/size":0,"/vaddr":6442651072,"@id":"ControlServiceExA"}
 {"/rva":200864,"/size":0,"/vaddr":6442651808,"@id":"CredFindBestCredentialW"}
 {"/rva":203248,"/size":16,"/vaddr":6442654192,"@id":"LsaICLookupSidsStub"}
@@ -11,5 +11,5 @@
 {"/rva":39136,"/size":0,"/vaddr":6442490080,"@id":"RegCloseKey"}
 {"/rva":292800,"/size":160,"/vaddr":6442743744,"@id":"RegConnectRegistryExA"}
 {"/rva":709512,"/size":0,"/vaddr":6443160456,"@id":"__imp_CredProfileLoaded"}
-{"/rva":507176,"/size":0,"/vaddr":6442958120,"@id":"__imp_GetCurrentProcessId"}
-{"/rva":509576,"/size":0,"/vaddr":6442960520,"@id":"__imp_memcpy_s"}
+{"/rva":507240,"/size":0,"/vaddr":6442958184,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":509640,"/size":0,"/vaddr":6442960584,"@id":"__imp_memcpy_s"}

@@ -1,5 +1,5 @@
-{"/rva":516472,"/size":0,"/vaddr":6442967416,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
-{"/rva":575728,"/size":0,"/vaddr":6443026672,"@id":"??_C@_1M@NBCIMFHI@?$AAC?$AAo?$AAu?$AAn?$AAt@"}
+{"/rva":516536,"/size":0,"/vaddr":6442967480,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
+{"/rva":575856,"/size":0,"/vaddr":6443026800,"@id":"??_C@_1M@NBCIMFHI@?$AAC?$AAo?$AAu?$AAn?$AAt@"}
 {"/rva":683736,"/size":0,"/vaddr":6443134680,"@id":"?PerfpCachedBinding@@3PEAXEA"}
 {"/rva":199744,"/size":0,"/vaddr":6442650688,"@id":"AuditLookupSubCategoryNameW"}
 {"/rva":260008,"/size":360,"/vaddr":6442710952,"@id":"CodeAuthzPol_GetInfoCached_LevelListRaw"}
@@ -9,11 +9,11 @@
 {"/rva":47888,"/size":32,"/vaddr":6442498832,"@id":"GetSecurityDescriptorDaclStub"}
 {"/rva":214960,"/size":222,"/vaddr":6442665904,"@id":"LsaOpenTrustedDomain"}
 {"/rva":411208,"/size":280,"/vaddr":6442862152,"@id":"OpenClassesRootInternal"}
-{"/rva":579200,"/size":0,"/vaddr":6443030144,"@id":"PERFLIB_HEAP_ERROR"}
-{"/rva":643768,"/size":0,"/vaddr":6443094712,"@id":"SystemFunction024"}
+{"/rva":579328,"/size":0,"/vaddr":6443030272,"@id":"PERFLIB_HEAP_ERROR"}
+{"/rva":643896,"/size":0,"/vaddr":6443094840,"@id":"SystemFunction024"}
 {"/rva":372576,"/size":240,"/vaddr":6442823520,"@id":"WmiDevInstToInstanceNameW"}
-{"/rva":610496,"/size":0,"/vaddr":6443061440,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l2_1_0_dll"}
+{"/rva":610624,"/size":0,"/vaddr":6443061568,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l2_1_0_dll"}
 {"/rva":708888,"/size":0,"/vaddr":6443159832,"@id":"__imp_CryptVerifySignatureA"}
-{"/rva":509272,"/size":0,"/vaddr":6442960216,"@id":"__imp_QueryServiceStatus"}
-{"/rva":509760,"/size":0,"/vaddr":6442960704,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
+{"/rva":509336,"/size":0,"/vaddr":6442960280,"@id":"__imp_QueryServiceStatus"}
+{"/rva":509824,"/size":0,"/vaddr":6442960768,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
 {"/rva":708632,"/size":0,"/vaddr":6443159576,"@id":"__imp_SystemFunction005"}

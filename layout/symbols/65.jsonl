@@ -1,4 +1,4 @@
-{"/rva":574376,"/size":0,"/vaddr":6443025320,"@id":"??_C@_1BG@HGEFIHHK@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd@"}
+{"/rva":574504,"/size":0,"/vaddr":6443025448,"@id":"??_C@_1BG@HGEFIHHK@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd@"}
 {"/rva":96364,"/size":0,"/vaddr":6442547308,"@id":"?PerfOpenKey@@YAKPEAUHKEY__@@@Z"}
 {"/rva":18880,"/size":1024,"/vaddr":6442469824,"@id":"CodeAuthzpExpandWildcardList"}
 {"/procedure_size":34,"/rva":142285,"/size":34,"/vaddr":6442593229,"@id":"ElfOldestRecord$filt$0"}
@@ -8,11 +8,11 @@
 {"/rva":204272,"/size":0,"/vaddr":6442655216,"@id":"RegLoadAppKeyW"}
 {"/rva":248816,"/size":0,"/vaddr":6442699760,"@id":"SaferSetLevelInformation"}
 {"/rva":23744,"/size":1008,"/vaddr":6442474688,"@id":"__CodeAuthzpComputeAccessTokenFromCodeAuthzObject"}
-{"/rva":610368,"/size":0,"/vaddr":6443061312,"@id":"__DELAY_IMPORT_DESCRIPTOR_crypt32_dll"}
-{"/rva":506216,"/size":0,"/vaddr":6442957160,"@id":"__imp_DeleteCriticalSection"}
-{"/rva":508464,"/size":0,"/vaddr":6442959408,"@id":"__imp_GetSecurityDescriptorLength"}
-{"/rva":506952,"/size":0,"/vaddr":6442957896,"@id":"__imp_RpcBindingSetAuthInfoA"}
-{"/rva":510360,"/size":0,"/vaddr":6442961304,"@id":"__imp_RtlAddAuditAccessAceEx"}
-{"/rva":509528,"/size":0,"/vaddr":6442960472,"@id":"__imp_wcsncmp"}
+{"/rva":610496,"/size":0,"/vaddr":6443061440,"@id":"__DELAY_IMPORT_DESCRIPTOR_crypt32_dll"}
+{"/rva":506280,"/size":0,"/vaddr":6442957224,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":508528,"/size":0,"/vaddr":6442959472,"@id":"__imp_GetSecurityDescriptorLength"}
+{"/rva":507016,"/size":0,"/vaddr":6442957960,"@id":"__imp_RpcBindingSetAuthInfoA"}
+{"/rva":510424,"/size":0,"/vaddr":6442961368,"@id":"__imp_RtlAddAuditAccessAceEx"}
+{"/rva":509592,"/size":0,"/vaddr":6442960536,"@id":"__imp_wcsncmp"}
 {"/procedure_size":12,"/rva":397746,"/size":12,"/vaddr":6442848690,"@id":"`WctCalibrateCsWaitSyscallNumber'::`1'::dtor$0"}
-{"/rva":611168,"/size":0,"/vaddr":6443062112,"@id":"WINTRUST_NULL_THUNK_DATA_DLN"}
+{"/rva":611296,"/size":0,"/vaddr":6443062240,"@id":"WINTRUST_NULL_THUNK_DATA_DLN"}

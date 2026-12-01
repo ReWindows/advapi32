@@ -1,5 +1,5 @@
 {"/rva":123964,"/size":40,"/vaddr":6442574908,"@id":"??1?$unique_any@U?$handle_traits@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@Z$0A@@tlx@@@tlx@@QEAA@XZ"}
-{"/rva":568836,"/size":0,"/vaddr":6443019780,"@id":"??_C@_15IGNKAAHD@?$AAR?$AAC@"}
+{"/rva":568932,"/size":0,"/vaddr":6443019876,"@id":"??_C@_15IGNKAAHD@?$AAR?$AAC@"}
 {"/rva":409424,"/size":448,"/vaddr":6442860368,"@id":"?WctInitWinsock@@YAHXZ"}
 {"/rva":683688,"/size":0,"/vaddr":6443134632,"@id":"?ghRpc@@3PEAXEA"}
 {"/rva":683928,"/size":0,"/vaddr":6443134872,"@id":"?gpfnMsiDecomposeDescriptor@@3P6AIPEBGPEAG11PEAK@ZEA"}
@@ -9,12 +9,12 @@
 {"/rva":68836,"/size":124,"/vaddr":6442519780,"@id":"LocalGetSDDLDeliminator"}
 {"/rva":65952,"/size":1968,"/vaddr":6442516896,"@id":"LookupSidInTable"}
 {"/rva":221184,"/size":151,"/vaddr":6442672128,"@id":"LsaSetForestTrustInformation"}
-{"/rva":579120,"/size":0,"/vaddr":6443030064,"@id":"PERFLIB_OPEN_PROC_FAILURE"}
-{"/rva":643990,"/size":0,"/vaddr":6443094934,"@id":"SystemFunction029"}
-{"/rva":506680,"/size":0,"/vaddr":6442957624,"@id":"__imp_CreateProcessAsUserW"}
+{"/rva":579248,"/size":0,"/vaddr":6443030192,"@id":"PERFLIB_OPEN_PROC_FAILURE"}
+{"/rva":644118,"/size":0,"/vaddr":6443095062,"@id":"SystemFunction029"}
+{"/rva":506744,"/size":0,"/vaddr":6442957688,"@id":"__imp_CreateProcessAsUserW"}
 {"/rva":709472,"/size":0,"/vaddr":6443160416,"@id":"__imp_CredReadByTokenHandle"}
 {"/rva":708936,"/size":0,"/vaddr":6443159880,"@id":"__imp_CryptGenKey"}
-{"/rva":506120,"/size":0,"/vaddr":6442957064,"@id":"__imp_GetFileSizeEx"}
-{"/rva":507464,"/size":0,"/vaddr":6442958408,"@id":"__imp_RegSetValueExA"}
+{"/rva":506184,"/size":0,"/vaddr":6442957128,"@id":"__imp_GetFileSizeEx"}
+{"/rva":507528,"/size":0,"/vaddr":6442958472,"@id":"__imp_RegSetValueExA"}
 {"/rva":669528,"/size":0,"/vaddr":6443120472,"@id":"__security_cookie_complement"}
 {"/rva":681184,"/size":0,"/vaddr":6443132128,"@id":"g_bInitializedFirstTime"}

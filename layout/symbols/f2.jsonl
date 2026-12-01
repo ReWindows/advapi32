@@ -4,7 +4,7 @@
 {"/rva":81168,"/size":528,"/vaddr":6442532112,"@id":"SaferpIsV2PolicyPresent"}
 {"/procedure_size":208,"/rva":263888,"/size":208,"/vaddr":6442714832,"@id":"SaferpQueryCanonicalizedDriveLetterFromNtPathname"}
 {"/rva":377072,"/size":640,"/vaddr":6442828016,"@id":"WmiQueryAllDataW"}
-{"/rva":645992,"/size":0,"/vaddr":6443096936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-2"}
+{"/rva":646120,"/size":0,"/vaddr":6443097064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-2"}
 {"/rva":708712,"/size":0,"/vaddr":6443159656,"@id":"__imp_CryptContextAddRef"}
 {"/rva":708792,"/size":0,"/vaddr":6443159736,"@id":"__imp_CryptGetDefaultProviderW"}
-{"/rva":511248,"/size":0,"/vaddr":6442962192,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":511312,"/size":0,"/vaddr":6442962256,"@id":"ntdll_NULL_THUNK_DATA"}

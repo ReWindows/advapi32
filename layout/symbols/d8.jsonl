@@ -1,8 +1,8 @@
-{"/rva":572176,"/size":0,"/vaddr":6443023120,"@id":"??_C@_0BK@LPJAAOIP@MsgWaitForMultipleObjects@"}
-{"/rva":576400,"/size":0,"/vaddr":6443027344,"@id":"??_C@_0CC@OLNLEDEE@AccProvGetAccessInfoPerObjectTy@"}
-{"/rva":568844,"/size":0,"/vaddr":6443019788,"@id":"??_C@_15ELMAKJHJ@?$AAW?$AAD@"}
-{"/rva":575312,"/size":0,"/vaddr":6443026256,"@id":"??_C@_1JO@DGEHNJPJ@?$AA?$CF?$AAH?$AAK?$AAE?$AAY?$AA_?$AAL?$AAO?$AAC?$AAA?$AAL?$AA_?$AAM?$AAA?$AAC@"}
-{"/rva":524728,"/size":0,"/vaddr":6442975672,"@id":"?ADDHELP_STRING@@3QBGB"}
+{"/rva":572304,"/size":0,"/vaddr":6443023248,"@id":"??_C@_0BK@LPJAAOIP@MsgWaitForMultipleObjects@"}
+{"/rva":576528,"/size":0,"/vaddr":6443027472,"@id":"??_C@_0CC@OLNLEDEE@AccProvGetAccessInfoPerObjectTy@"}
+{"/rva":568940,"/size":0,"/vaddr":6443019884,"@id":"??_C@_15ELMAKJHJ@?$AAW?$AAD@"}
+{"/rva":575440,"/size":0,"/vaddr":6443026384,"@id":"??_C@_1JO@DGEHNJPJ@?$AA?$CF?$AAH?$AAK?$AAE?$AAY?$AA_?$AAL?$AAO?$AAC?$AAA?$AAL?$AA_?$AAM?$AAA?$AAC@"}
+{"/rva":524792,"/size":0,"/vaddr":6442975736,"@id":"?ADDHELP_STRING@@3QBGB"}
 {"/rva":283152,"/size":96,"/vaddr":6442734096,"@id":"?CleanupConvertNode@@YAXPEAX@Z"}
 {"/rva":317012,"/size":168,"/vaddr":6442767956,"@id":"?StartInfo_To_SECL_STARTUPINFOW@@YAKPEAU_STARTUPINFOW@@PEAU_SECL_STARTUPINFOW@@@Z"}
 {"/rva":202400,"/size":0,"/vaddr":6442653344,"@id":"EqualDomainSid"}
@@ -11,11 +11,11 @@
 {"/rva":116496,"/size":32,"/vaddr":6442567440,"@id":"RegGetKeySecurityStub"}
 {"/rva":204656,"/size":0,"/vaddr":6442655600,"@id":"RegUnLoadKeyW"}
 {"/rva":118800,"/size":133,"/vaddr":6442569744,"@id":"StartTraceA"}
-{"/rva":642844,"/size":0,"/vaddr":6443093788,"@id":"SystemFunction002"}
+{"/rva":642972,"/size":0,"/vaddr":6443093916,"@id":"SystemFunction002"}
 {"/rva":679416,"/size":0,"/vaddr":6443130360,"@id":"__hmod__CRYPT32_dll"}
-{"/rva":507936,"/size":0,"/vaddr":6442958880,"@id":"__imp_EventSetInformation"}
-{"/rva":509032,"/size":0,"/vaddr":6442959976,"@id":"__imp_QueryServiceConfigW"}
-{"/rva":507864,"/size":0,"/vaddr":6442958808,"@id":"__imp_TraceSetInformation"}
+{"/rva":508000,"/size":0,"/vaddr":6442958944,"@id":"__imp_EventSetInformation"}
+{"/rva":509096,"/size":0,"/vaddr":6442960040,"@id":"__imp_QueryServiceConfigW"}
+{"/rva":507928,"/size":0,"/vaddr":6442958872,"@id":"__imp_TraceSetInformation"}
 {"/rva":120513,"/size":18,"/vaddr":6442571457,"@id":"__imp_load_CredEnumerateA"}
 {"/rva":118103,"/size":18,"/vaddr":6442569047,"@id":"__imp_load_CryptSignHashA"}
 {"/procedure_size":32,"/rva":134436,"/size":32,"/vaddr":6442585380,"@id":"`operator new'::`1'::catch$0"}

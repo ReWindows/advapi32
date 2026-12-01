@@ -1,5 +1,5 @@
-{"/rva":580000,"/size":0,"/vaddr":6443030944,"@id":"??_C@_1EG@GFAIDJBN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
-{"/rva":556280,"/size":0,"/vaddr":6443007224,"@id":"??_C@_1O@HECGKAIN@?$AAS?$AAH?$AAA?$AA2?$AA5?$AA6@"}
+{"/rva":580128,"/size":0,"/vaddr":6443031072,"@id":"??_C@_1EG@GFAIDJBN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
+{"/rva":556296,"/size":0,"/vaddr":6443007240,"@id":"??_C@_1O@HECGKAIN@?$AAS?$AAH?$AAA?$AA2?$AA5?$AA6@"}
 {"/rva":46152,"/size":88,"/vaddr":6442497096,"@id":"?PerflibciValidateCode@@YAKXZ"}
 {"/rva":124188,"/size":116,"/vaddr":6442575132,"@id":"?StringCchCopyNW@@YAJPEA_W_KPEB_W1@Z"}
 {"/rva":683792,"/size":0,"/vaddr":6443134736,"@id":"?g_getsockopt@@3P6AH_KHHPEADPEAH@ZEA"}
@@ -8,9 +8,9 @@
 {"/procedure_size":34,"/rva":215651,"/size":34,"/vaddr":6442666595,"@id":"LsaQueryCAPs$filt$0"}
 {"/rva":311456,"/size":176,"/vaddr":6442762400,"@id":"ObjectCloseAuditAlarmA"}
 {"/rva":44032,"/size":80,"/vaddr":6442494976,"@id":"RegEnumValueWStub"}
-{"/rva":643812,"/size":0,"/vaddr":6443094756,"@id":"SystemFunction025"}
+{"/rva":643940,"/size":0,"/vaddr":6443094884,"@id":"SystemFunction025"}
 {"/rva":375088,"/size":528,"/vaddr":6442826032,"@id":"WmiFileHandleToInstanceNameW"}
 {"/rva":709296,"/size":0,"/vaddr":6443160240,"@id":"__imp_CredEnumerateA"}
-{"/rva":509248,"/size":0,"/vaddr":6442960192,"@id":"__imp_OpenServiceA"}
-{"/rva":510776,"/size":0,"/vaddr":6442961720,"@id":"__imp_RtlReleaseSRWLockExclusive"}
+{"/rva":509312,"/size":0,"/vaddr":6442960256,"@id":"__imp_OpenServiceA"}
+{"/rva":510840,"/size":0,"/vaddr":6442961784,"@id":"__imp_RtlReleaseSRWLockExclusive"}
 {"/rva":120068,"/size":18,"/vaddr":6442571012,"@id":"__imp_load_LookupAccountNameLocalW"}

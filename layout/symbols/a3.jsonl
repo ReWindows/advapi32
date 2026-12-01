@@ -1,5 +1,5 @@
-{"/rva":577624,"/size":0,"/vaddr":6443028568,"@id":"??_C@_0M@GBFFPFNJ@ldap_unbind@"}
-{"/rva":523608,"/size":0,"/vaddr":6442974552,"@id":"??_C@_1BK@BEAJOLDA@?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AAC?$AAo?$AAu?$AAn?$AAt@"}
+{"/rva":577752,"/size":0,"/vaddr":6443028696,"@id":"??_C@_0M@GBFFPFNJ@ldap_unbind@"}
+{"/rva":523672,"/size":0,"/vaddr":6442974616,"@id":"??_C@_1BK@BEAJOLDA@?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AAC?$AAo?$AAu?$AAn?$AAt@"}
 {"/rva":199360,"/size":0,"/vaddr":6442650304,"@id":"AddAuditAccessAceEx"}
 {"/rva":137744,"/size":32,"/vaddr":6442588688,"@id":"CryptGetProvParamStub"}
 {"/rva":43968,"/size":32,"/vaddr":6442494912,"@id":"DuplicateTokenExStub"}
@@ -7,8 +7,8 @@
 {"/rva":684136,"/size":0,"/vaddr":6443135080,"@id":"Logon32MprHandle"}
 {"/rva":320600,"/size":248,"/vaddr":6442771544,"@id":"LogonUserCommonW"}
 {"/procedure_size":34,"/rva":426270,"/size":34,"/vaddr":6442877214,"@id":"LsaCreateSecret$filt$0"}
-{"/rva":505040,"/size":0,"/vaddr":6442955984,"@id":"UserStringKey"}
+{"/rva":505104,"/size":0,"/vaddr":6442956048,"@id":"UserStringKey"}
 {"/rva":372336,"/size":240,"/vaddr":6442823280,"@id":"WmiDevInstToInstanceNameA"}
 {"/rva":679432,"/size":0,"/vaddr":6443130376,"@id":"__hmod__api_ms_win_security_lsalookup_l1_1_0_dll"}
-{"/rva":506184,"/size":0,"/vaddr":6442957128,"@id":"__imp_CompareFileTime"}
-{"/rva":525744,"/size":0,"/vaddr":6442976688,"@id":"__sz_bcrypt_dll"}
+{"/rva":506248,"/size":0,"/vaddr":6442957192,"@id":"__imp_CompareFileTime"}
+{"/rva":525808,"/size":0,"/vaddr":6442976752,"@id":"__sz_bcrypt_dll"}
