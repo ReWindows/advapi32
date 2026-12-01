@@ -1,11 +1,3 @@
-{"/rva":533656,"/size":0,"/vaddr":6442984600,"@id":"??_C@_1BG@ICGFHEHF@?$AAS?$AAa?$AAf?$AAe?$AAr?$AAF?$AAl?$AAa?$AAg?$AAs@"}
-{"/rva":550984,"/size":0,"/vaddr":6443001928,"@id":"??_C@_1CA@JAGKEKPE@?$AAD?$AAe?$AAp?$AAl?$AAo?$AAy?$AAm?$AAe?$AAn?$AAt?$AA?5?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":553552,"/size":0,"/vaddr":6443004496,"@id":"??_C@_1JG@JIILINJE@?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAI?$AAd?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAs@"}
-{"/rva":27776,"/size":1276,"/vaddr":6442478720,"@id":"?PerflibciEnsureCounterSetList@@YAKXZ"}
-{"/rva":366688,"/size":192,"/vaddr":6442817632,"@id":"ClearEventLogW"}
-{"/rva":216416,"/size":20,"/vaddr":6442667360,"@id":"CreatePrivateObjectSecurityStub"}
-{"/rva":108928,"/size":1380,"/vaddr":6442559872,"@id":"LocalpConvertStringSidToSid"}
-{"/rva":343488,"/size":64,"/vaddr":6442794432,"@id":"RegDeleteKeyTransactedA"}
-{"/rva":347248,"/size":264,"/vaddr":6442798192,"@id":"WsdpAbortShutdown"}
-{"/rva":522640,"/size":0,"/vaddr":6442973584,"@id":"__imp_LocalAlloc"}
-{"/rva":525416,"/size":0,"/vaddr":6442976360,"@id":"__imp__wcstoi64"}
+{"/rva":9712,"/size":0,"/vaddr":6442460656,"@id":"ClearEventLogW"}
+{"/rva":10672,"/size":64,"/vaddr":6442461616,"@id":"ProcessIdleTasks_Forwarder"}
+{"/rva":69889,"/size":0,"/vaddr":6442520833,"@id":"RegDeleteKeyTransactedA"}

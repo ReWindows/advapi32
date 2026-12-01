@@ -1,15 +1,2 @@
-{"/rva":562204,"/size":0,"/vaddr":6443013148,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW@"}
-{"/rva":554904,"/size":0,"/vaddr":6443005848,"@id":"??_C@_1BK@JMIEMGJG@?$AAI?$AAn?$AAv?$AAe?$AAr?$AAt?$AAG?$AAr?$AAo?$AAu?$AAp?$AAs@"}
-{"/rva":280552,"/size":244,"/vaddr":6442731496,"@id":"AuditpQueryGlobalSacl"}
-{"/rva":246000,"/size":600,"/vaddr":6442696944,"@id":"EnumServicesStatusExA"}
-{"/rva":189168,"/size":0,"/vaddr":6442640112,"@id":"GetSecurityInfo"}
-{"/rva":437568,"/size":124,"/vaddr":6442888512,"@id":"LsapCreateCapRpcBindingHandle"}
-{"/procedure_size":790,"/rva":26048,"/size":790,"/vaddr":6442476992,"@id":"PerflibciCreateOrFindCounterSet"}
-{"/rva":208720,"/size":32,"/vaddr":6442659664,"@id":"QueryServiceStatusExStub"}
-{"/rva":657760,"/size":0,"/vaddr":6443108704,"@id":"TraceEventInstance"}
-{"/rva":320096,"/size":0,"/vaddr":6442771040,"@id":"TreeResetNamedSecurityInfoA"}
-{"/rva":700412,"/size":0,"/vaddr":6443151356,"@id":"WmipEventPumpBufferSize"}
-{"/rva":524128,"/size":0,"/vaddr":6442975072,"@id":"__imp_GetSecurityDescriptorControl"}
-{"/rva":264375,"/size":18,"/vaddr":6442715319,"@id":"__imp_load_CredDeleteW"}
-{"/rva":264681,"/size":18,"/vaddr":6442715625,"@id":"__imp_load_CredReadDomainCredentialsW"}
-{"/rva":523728,"/size":0,"/vaddr":6442974672,"@id":"api-ms-win-core-sysinfo-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":49308,"/size":0,"/vaddr":6442500252,"@id":"EnumServicesStatusExA"}
+{"/rva":53134,"/size":0,"/vaddr":6442504078,"@id":"GetSecurityInfo"}
