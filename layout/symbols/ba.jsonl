@@ -1,10 +1,6 @@
-{"/rva":511132,"/size":0,"/vaddr":6442962076,"@id":"??_C@_15CFBLIDLO@?$AAK?$AAX?$AA?$AA@"}
-{"/rva":510916,"/size":0,"/vaddr":6442961860,"@id":"??_C@_15CNLFACFL@?$AAN?$AAW?$AA?$AA@"}
-{"/rva":522344,"/size":0,"/vaddr":6442973288,"@id":"??_C@_1DG@IOMDFJHH@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?$AA@"}
-{"/rva":100160,"/size":0,"/vaddr":6442551104,"@id":"CreateRestrictedToken"}
-{"/rva":99472,"/size":0,"/vaddr":6442550416,"@id":"DuplicateTokenEx"}
-{"/rva":99200,"/size":0,"/vaddr":6442550144,"@id":"InitializeAcl"}
-{"/rva":380156,"/size":456,"/vaddr":6442831100,"@id":"LsaICLookupNamesWithCreds"}
-{"/rva":190752,"/size":16,"/vaddr":6442641696,"@id":"OpenServiceAStub"}
-{"/rva":98928,"/size":16,"/vaddr":6442549872,"@id":"SetSecurityInfoStub"}
-{"/rva":328868,"/size":88,"/vaddr":6442779812,"@id":"WPP_SF_dq"}
+{"/rva":34541,"/size":0,"/vaddr":6442485485,"@id":"CreateRestrictedToken"}
+{"/rva":40232,"/size":0,"/vaddr":6442491176,"@id":"DuplicateTokenEx"}
+{"/rva":46312,"/size":0,"/vaddr":6442497256,"@id":"InitializeAcl"}
+{"/rva":12384,"/size":0,"/vaddr":6442463328,"@id":"IsSaferCloseLevelPresent"}
+{"/rva":49346,"/size":0,"/vaddr":6442500290,"@id":"LsaICLookupNamesWithCreds"}
+{"/rva":10112,"/size":128,"/vaddr":6442461056,"@id":"__tailMerge_ext_ms_win_advapi32_eventlog_ansi_l1_1_0_dll"}

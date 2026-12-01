@@ -1,11 +1,6 @@
-{"/rva":253984,"/size":208,"/vaddr":6442704928,"@id":"?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z"}
-{"/rva":188528,"/size":0,"/vaddr":6442639472,"@id":"CredEnumerateA"}
-{"/rva":188704,"/size":0,"/vaddr":6442639648,"@id":"CredMarshalCredentialA"}
-{"/rva":189488,"/size":16,"/vaddr":6442640432,"@id":"EventAccessControlStub"}
-{"/rva":184896,"/size":144,"/vaddr":6442635840,"@id":"FlushEfsCache"}
-{"/rva":380648,"/size":514,"/vaddr":6442831592,"@id":"LsaICLookupSidsWithCreds"}
-{"/rva":190432,"/size":112,"/vaddr":6442641376,"@id":"LsaSetSecretStub"}
-{"/rva":93312,"/size":16,"/vaddr":6442544256,"@id":"RegOpenKeyExWStub"}
-{"/procedure_size":50,"/rva":132141,"/size":50,"/vaddr":6442583085,"@id":"WsdpBindClient$fin$0"}
-{"/rva":459200,"/size":0,"/vaddr":6442910144,"@id":"__imp_EtwEventWriteTransfer"}
-{"/rva":459016,"/size":0,"/vaddr":6442909960,"@id":"__imp_EtwGetTraceLoggerHandle"}
+{"/rva":34936,"/size":0,"/vaddr":6442485880,"@id":"CredEnumerateA"}
+{"/rva":35785,"/size":0,"/vaddr":6442486729,"@id":"CredMarshalCredentialA"}
+{"/rva":11504,"/size":0,"/vaddr":6442462448,"@id":"IsGetCurrentHwProfileAPresent"}
+{"/rva":49503,"/size":0,"/vaddr":6442500447,"@id":"LsaICLookupSidsWithCreds"}
+{"/rva":10896,"/size":32,"/vaddr":6442461840,"@id":"__imp_load_GetNumberOfEventLogRecords"}
+{"/rva":21848,"/size":0,"/vaddr":6442472792,"@id":"ext-ms-win-advapi32-eventlog-l1-1-1_NULL_THUNK_DATA_DLB"}

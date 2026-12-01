@@ -1,13 +1,4 @@
-{"/rva":516720,"/size":0,"/vaddr":6442967664,"@id":"??_C@_19CKLLCGPO@?$AAP?$AAr?$AAi?$AAv?$AA?$AA@"}
-{"/rva":515272,"/size":0,"/vaddr":6442966216,"@id":"??_C@_1BC@FEHIIEEO@?$AAI?$AAt?$AAe?$AAm?$AAS?$AAi?$AAz?$AAe?$AA?$AA@"}
-{"/rva":516752,"/size":0,"/vaddr":6442967696,"@id":"??_C@_1CI@NAOMADND@?$AAH?$AAo?$AAn?$AAo?$AAr?$AAU?$AAs?$AAe?$AAr?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAt?$AAi?$AAe?$AAs?$AA?$AA@"}
-{"/rva":497904,"/size":0,"/vaddr":6442948848,"@id":"??_C@_1O@JABJGAKP@?$AAL?$AAe?$AAv?$AAe?$AAl?$AAs?$AA?$AA@"}
-{"/rva":368076,"/size":156,"/vaddr":6442819020,"@id":"?WctLoadUser32@@YAKPEAPEAUHINSTANCE__@@PEAP6APEAUHWND__@@K@Z@Z"}
-{"/rva":570558,"/size":0,"/vaddr":6443021502,"@id":"EventWriteStartScenario"}
-{"/rva":189904,"/size":0,"/vaddr":6442640848,"@id":"LsaDelete#1"}
-{"/rva":201840,"/size":85,"/vaddr":6442652784,"@id":"LsaSetQuotasForAccount"}
-{"/rva":185552,"/size":112,"/vaddr":6442636496,"@id":"OpenEncryptedFileRawW"}
-{"/rva":332320,"/size":96,"/vaddr":6442783264,"@id":"WPP_SF_ddD"}
-{"/rva":455104,"/size":0,"/vaddr":6442906048,"@id":"__imp_DecodePointer"}
-{"/rva":128688,"/size":32,"/vaddr":6442579632,"@id":"__imp_load_CredReadA"}
-{"/rva":455392,"/size":0,"/vaddr":6442906336,"@id":"__imp_lstrcmpW"}
+{"/rva":9984,"/size":96,"/vaddr":6442460928,"@id":"IsWriteEncryptedFileRawPresent"}
+{"/rva":9488,"/size":16,"/vaddr":6442460432,"@id":"OpenEncryptedFileRawW"}
+{"/rva":17032,"/size":0,"/vaddr":6442467976,"@id":"__imp_DecodePointer"}
+{"/rva":12288,"/size":32,"/vaddr":6442463232,"@id":"__imp_load_SaferiCompareTokenLevels"}
