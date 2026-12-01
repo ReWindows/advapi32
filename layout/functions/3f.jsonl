@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":226796,"/size":204,"@id":"?GetManagedApplicationsInternal@@YAKPEAU_GUID@@KKPEAKPEAPEAU_MANAGEDAPPLICATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410948,"/size":345,"@id":"?WctCreateSystemSnapshot@@YAKPEAV?$unique_ptr@U_SYSTEM_PROCESS_INFORMATION@@U?$generic_delete@U_SYSTEM_PROCESS_INFORMATION@@Uoperator_delete_deallocate@tlx@@@tlx@@@utl@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139968,"/size":76,"@id":"EnumServicesStatusW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197664,"/size":128,"@id":"QueryUsersOnEncryptedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348864,"/size":128,"@id":"RegisterEventSourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118963,"/size":18,"@id":"__imp_load_CryptVerifySignatureW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122797,"/size":18,"@id":"__imp_load_SystemFunction004"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123948,"/size":12,"@id":"_tlgDefineProvider_annotation__TlgPerfLibProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225564,"/size":204,"@id":"?GetManagedApplicationsInternal@@YAKPEAU_GUID@@KKPEAKPEAPEAU_MANAGEDAPPLICATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408068,"/size":345,"@id":"?WctCreateSystemSnapshot@@YAKPEAV?$unique_ptr@U_SYSTEM_PROCESS_INFORMATION@@U?$generic_delete@U_SYSTEM_PROCESS_INFORMATION@@Uoperator_delete_deallocate@tlx@@@tlx@@@utl@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138816,"/size":76,"@id":"EnumServicesStatusW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196432,"/size":128,"@id":"QueryUsersOnEncryptedFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345984,"/size":128,"@id":"RegisterEventSourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118067,"/size":18,"@id":"__imp_load_CryptVerifySignatureW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121901,"/size":18,"@id":"__imp_load_SystemFunction004"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122796,"/size":12,"@id":"_tlgDefineProvider_annotation__TlgPerfLibProviderProv"}
