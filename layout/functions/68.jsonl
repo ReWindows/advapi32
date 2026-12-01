@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6688,"/size":205,"@id":"IsGetCurrentHwProfileAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6650,"/size":18,"@id":"__imp_load_GetNumberOfEventLogRecords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266536,"/size":40,"@id":"??2@YAPEAX_KAEBUnothrow_t@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331552,"/size":224,"@id":"?AllocAndInsertCNode@@YAKAEAVCSList@@PEAPEAGPEAG2PEAKKK3KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272080,"/size":32,"@id":"CredEnumerateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272368,"/size":32,"@id":"CredMarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268432,"/size":144,"@id":"FlushEfsCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274128,"/size":128,"@id":"LsaICLookupSidsWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445580,"/size":660,"@id":"LsapCrDecryptDataWithAES"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30368,"/size":54,"@id":"PerflibciReleaseMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453074,"/size":62,"@id":"WsdpBindClient$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453801,"/size":12,"@id":"`WctCreateSystemSnapshot'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455097,"/size":12,"@id":"`WctGetAlpcInfo'::`1'::dtor$0"}

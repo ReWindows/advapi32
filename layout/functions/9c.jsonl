@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":242116,"/size":828,"@id":"?StartPerflibFunctionTimer@@YAPEAXPEAUOPEN_PROC_WAIT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202896,"/size":32,"@id":"GetSidSubAuthority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369932,"/size":72,"@id":"IsArrayType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273872,"/size":16,"@id":"LsaDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252460,"/size":308,"@id":"LsapDuplicateSecretName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291048,"/size":752,"@id":"LsapEncryptAuthInfoAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444492,"/size":60,"@id":"LsarSetTrustedDomainInfoByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275216,"/size":32,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265465,"/size":18,"@id":"__imp_load_CredGetTargetInfoA"}

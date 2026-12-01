@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":96,"@id":"CommandLineFromMsiDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295652,"/size":360,"@id":"?AppmgmtGetUserSid@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277680,"/size":112,"@id":"AuditLookupCategoryIdFromCategoryGuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208256,"/size":916,"@id":"CommandLineFromMsiDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250176,"/size":32,"@id":"CryptEnumProvidersA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434488,"/size":56,"@id":"EnumStateDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369344,"/size":72,"@id":"GetDigitFromChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324576,"/size":320,"@id":"GetOverlappedAccessResults"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119120,"/size":144,"@id":"LsaLookupPrivilegeValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214608,"/size":20,"@id":"ProcessTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98244,"/size":288,"@id":"SaferpCompareKeyStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346608,"/size":64,"@id":"SetServiceBits"}
