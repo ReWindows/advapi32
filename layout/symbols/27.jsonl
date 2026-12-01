@@ -1,12 +1,12 @@
-{"/rva":554808,"/size":0,"/vaddr":6443005752,"@id":"??_C@_15BKJBEIJF@?$AA?$CG?$AA?$CG?$AA?$AA@"}
+{"/rva":554920,"/size":0,"/vaddr":6443005864,"@id":"??_C@_15BKJBEIJF@?$AA?$CG?$AA?$CG?$AA?$AA@"}
 {"/rva":433956,"/size":0,"/vaddr":6442884900,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA?$AA?$AA@"}
 {"/rva":663556,"/size":0,"/vaddr":6443114500,"@id":"?gDebugInitialized@@3KA"}
-{"/rva":227640,"/size":256,"/vaddr":6442678584,"@id":"CodeAuthzCreateLevelHandle"}
-{"/rva":335456,"/size":309,"/vaddr":6442786400,"@id":"ElfOpenBackupEventLogW"}
+{"/rva":227656,"/size":256,"/vaddr":6442678600,"@id":"CodeAuthzCreateLevelHandle"}
+{"/rva":335776,"/size":309,"/vaddr":6442786720,"@id":"ElfOpenBackupEventLogW"}
 {"/rva":104192,"/size":0,"/vaddr":6442555136,"@id":"GetAce"}
 {"/rva":58576,"/size":444,"/vaddr":6442509520,"@id":"PrivateRegQueryValueExT"}
-{"/rva":200064,"/size":16,"/vaddr":6442651008,"@id":"RegDisablePredefinedCacheExStub"}
-{"/rva":200256,"/size":16,"/vaddr":6442651200,"@id":"RegOpenUserClassesRootStub"}
+{"/rva":200080,"/size":16,"/vaddr":6442651024,"@id":"RegDisablePredefinedCacheExStub"}
+{"/rva":200272,"/size":16,"/vaddr":6442651216,"@id":"RegOpenUserClassesRootStub"}
 {"/rva":424384,"/size":0,"/vaddr":6442875328,"@id":"__imp_AddAccessDeniedObjectAce"}
 {"/rva":688400,"/size":0,"/vaddr":6443139344,"@id":"__imp_CryptGetDefaultProviderA"}
 {"/rva":426424,"/size":0,"/vaddr":6442877368,"@id":"__imp_EtwUnregisterTraceGuids"}

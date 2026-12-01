@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":268584,"/size":16,"@id":"?CompStringNode@@YAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268600,"/size":16,"@id":"?CompStringNode@@YAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80536,"/size":60,"@id":"GetTimeAsLongLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199488,"/size":16,"@id":"LsaSetInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413500,"/size":1092,"@id":"LsapDecryptUnicodeStringAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119412,"/size":88,"@id":"LspUpdatePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199504,"/size":16,"@id":"LsaSetInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413636,"/size":944,"@id":"LsapDecryptUnicodeStringAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119556,"/size":88,"@id":"LspUpdatePrivateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76136,"/size":100,"@id":"Perflib004Update"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105200,"/size":16,"@id":"QueryTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263456,"/size":80,"@id":"SetEntriesInAccessListA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263472,"/size":80,"@id":"SetEntriesInAccessListA"}

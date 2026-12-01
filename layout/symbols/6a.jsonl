@@ -1,10 +1,10 @@
-{"/rva":554784,"/size":0,"/vaddr":6443005728,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN?$AA?$AA@"}
+{"/rva":554896,"/size":0,"/vaddr":6443005840,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN?$AA?$AA@"}
 {"/rva":97600,"/size":304,"/vaddr":6442548544,"@id":"ConstructKernelKeyPath"}
-{"/rva":223248,"/size":16,"/vaddr":6442674192,"@id":"GetManagedApplications"}
-{"/procedure_size":28,"/rva":210669,"/size":28,"/vaddr":6442661613,"@id":"LsaQuerySecurityObject$filt$0"}
+{"/rva":223264,"/size":16,"/vaddr":6442674208,"@id":"GetManagedApplications"}
+{"/procedure_size":28,"/rva":210685,"/size":28,"/vaddr":6442661629,"@id":"LsaQuerySecurityObject$filt$0"}
 {"/rva":616001,"/size":0,"/vaddr":6443066945,"@id":"PerfIncrementULongCounterValue"}
 {"/rva":85956,"/size":140,"/vaddr":6442536900,"@id":"PerflibciInitialize"}
-{"/rva":200000,"/size":16,"/vaddr":6442650944,"@id":"RegDeleteKeyExAStub"}
+{"/rva":200016,"/size":16,"/vaddr":6442650960,"@id":"RegDeleteKeyExAStub"}
 {"/rva":425144,"/size":0,"/vaddr":6442876088,"@id":"__imp_ControlServiceExA"}
 {"/rva":423040,"/size":0,"/vaddr":6442873984,"@id":"__imp_ControlTraceA"}
 {"/rva":423176,"/size":0,"/vaddr":6442874120,"@id":"__imp_GetCurrentThread"}

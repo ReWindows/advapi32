@@ -1,12 +1,12 @@
 {"/rva":436136,"/size":0,"/vaddr":6442887080,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
-{"/rva":557200,"/size":0,"/vaddr":6443008144,"@id":"??_C@_1DO@CCAPDOPB@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAD?$AAr?$AAi?$AAv?$AAe?$AAr?$AAs?$AA?2?$AA?$AA@"}
-{"/rva":197584,"/size":16,"/vaddr":6442648528,"@id":"CredEnumerateWStub"}
+{"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"??_C@_1DO@CCAPDOPB@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAD?$AAr?$AAi?$AAv?$AAe?$AAr?$AAs?$AA?2?$AA?$AA@"}
+{"/rva":197600,"/size":16,"/vaddr":6442648544,"@id":"CredEnumerateWStub"}
 {"/rva":609356,"/size":0,"/vaddr":6443060300,"@id":"EventWrite"}
 {"/rva":433632,"/size":0,"/vaddr":6442884576,"@id":"FirstCounter"}
 {"/rva":435664,"/size":0,"/vaddr":6442886608,"@id":"HelpValue"}
 {"/rva":91216,"/size":224,"/vaddr":6442542160,"@id":"PerfQueryCounterInfo"}
-{"/rva":356180,"/size":60,"/vaddr":6442807124,"@id":"PerflibciCounterSizeFromCounterType"}
-{"/rva":418204,"/size":640,"/vaddr":6442869148,"@id":"RpcpBindRpc"}
-{"/rva":263616,"/size":64,"/vaddr":6442714560,"@id":"SetEntriesInAuditListA"}
+{"/rva":356500,"/size":60,"/vaddr":6442807444,"@id":"PerflibciCounterSizeFromCounterType"}
+{"/rva":417880,"/size":640,"/vaddr":6442868824,"@id":"RpcpBindRpc"}
+{"/rva":263632,"/size":64,"/vaddr":6442714576,"@id":"SetEntriesInAuditListA"}
 {"/rva":422520,"/size":0,"/vaddr":6442873464,"@id":"__imp_FindNextFileW"}
 {"/rva":426808,"/size":0,"/vaddr":6442877752,"@id":"__imp_RtlLengthSecurityDescriptor"}
