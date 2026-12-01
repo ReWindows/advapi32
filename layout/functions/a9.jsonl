@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10288,"/size":16,"@id":"BackupEventLogA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185712,"/size":16,"@id":"?I_ScGetCurrentGroupStateW@@YAKPEAUSC_HANDLE__@@PEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97280,"/size":16,"@id":"CopySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304996,"/size":120,"@id":"GetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115920,"/size":80,"@id":"GetNamedSecurityInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382144,"/size":32,"@id":"RegConn_nb_tcp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359228,"/size":112,"@id":"WmipMakeEventCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128976,"/size":32,"@id":"__imp_load_LookupAccountSidLocalA"}
