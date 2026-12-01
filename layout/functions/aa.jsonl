@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14872,"/size":108,"@id":"BaseRegCchSpecialKeyLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199264,"/size":32,"@id":"CryptDecrypt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52760,"/size":280,"@id":"GetCurrentUserSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19824,"/size":32,"@id":"GetSecurityDescriptorSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200736,"/size":32,"@id":"IsValidAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120896,"/size":139,"@id":"LsaQueryForestTrustInformation2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132928,"/size":12,"@id":"memcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289204,"/size":236,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405704,"/size":108,"@id":"BaseRegCchSpecialKeyLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130016,"/size":32,"@id":"CryptDecrypt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25216,"/size":280,"@id":"GetCurrentUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17440,"/size":32,"@id":"GetSecurityDescriptorSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195824,"/size":32,"@id":"IsValidAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121696,"/size":139,"@id":"LsaQueryForestTrustInformation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125456,"/size":12,"@id":"memcpy"}

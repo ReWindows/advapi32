@@ -2,7 +2,6 @@
 {"@id":"CodeAuthzpImmediateReloadCacheTables","symbol_ids":["CodeAuthzpImmediateReloadCacheTables"]}
 {"@id":"EVENTLOG_HANDLE_A_unbind_XFG","symbol_ids":["EVENTLOG_HANDLE_A_unbind_XFG","EVENTLOG_HANDLE_W_unbind_XFG","ITRPC_HANDLE_unbind_XFG"]}
 {"@id":"GetServiceDisplayNameW","symbol_ids":["GetServiceDisplayNameW","GetServiceDisplayNameWStub"]}
-{"@id":"IsQueryWin32SubsystemHostPresent","symbol_ids":["IsQueryWin32SubsystemHostPresent"]}
 {"@id":"LsaValidateProcUniqueLuid","symbol_ids":["LsaValidateProcUniqueLuid"]}
 {"@id":"LsapEncryptAuthInfoAesWorker","symbol_ids":["LsapEncryptAuthInfoAesWorker"]}
 {"@id":"SddlpGetRootDomainSid","symbol_ids":["SddlpGetRootDomainSid"]}

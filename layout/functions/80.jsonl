@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229676,"/size":452,"@id":"?GetBindingHandle@@YAKPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314356,"/size":260,"@id":"?To_SECL_BLOB_W@@YAKPEAXPEAU_SECL_BLOB@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":32,"@id":"CryptGetHashParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64144,"/size":304,"@id":"LookupPrivilegeValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364080,"/size":1147,"@id":"ValidateSafeBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66976,"/size":256,"@id":"WevtInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397592,"/size":144,"@id":"WmipInternalProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119265,"/size":18,"@id":"__imp_load_CredGetTargetInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228792,"/size":452,"@id":"?GetBindingHandle@@YAKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311000,"/size":260,"@id":"?To_SECL_BLOB_W@@YAKPEAXPEAU_SECL_BLOB@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45216,"/size":32,"@id":"CryptGetHashParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70240,"/size":304,"@id":"LookupPrivilegeValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356764,"/size":1200,"@id":"ValidateSafeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81968,"/size":256,"@id":"WevtInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387452,"/size":144,"@id":"WmipInternalProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120257,"/size":18,"@id":"__imp_load_CredGetTargetInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395214,"/size":12,"@id":"`WctGetLockInfo'::`1'::dtor$0"}

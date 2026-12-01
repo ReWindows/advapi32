@@ -1,6 +1,7 @@
 {"@id":"?StartPerflibFunctionTimer@@YAPEAXPEAUOPEN_PROC_WAIT_INFO@@@Z","symbol_ids":["?StartPerflibFunctionTimer@@YAPEAXPEAUOPEN_PROC_WAIT_INFO@@@Z"]}
 {"@id":"ElfOpenEventLogW","symbol_ids":["ElfOpenEventLogW"]}
 {"@id":"GetSidSubAuthority","symbol_ids":["GetSidSubAuthority","GetSidSubAuthorityStub"]}
+{"@id":"IsArrayType","symbol_ids":["IsArrayType"]}
 {"@id":"LsaDelete","symbol_ids":["LsaDelete","LsaDeleteStub"]}
 {"@id":"LsapDuplicateSecretName","symbol_ids":["LsapDuplicateSecretName"]}
 {"@id":"LsapEncryptAuthInfoAes","symbol_ids":["LsapEncryptAuthInfoAes"]}

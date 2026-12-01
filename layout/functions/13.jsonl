@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297640,"/size":34,"@id":"EnumDependentServicesA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214691,"/size":34,"@id":"LsaQueryInfoTrustedDomain$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48528,"/size":12,"@id":"LsaQueryInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258136,"/size":510,"@id":"SaferpQueryActualDriveLetterFromDriveLetter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37088,"/size":32,"@id":"SetEntriesInAclW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400236,"/size":422,"@id":"WctCalibrateCsWaitSyscallNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435120,"/size":1108,"@id":"Wow64RedirectKeyPathInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116693,"/size":18,"@id":"__imp_load_CryptDecrypt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120476,"/size":140,"@id":"__imp_load_QueryWin32SubsystemHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294200,"/size":34,"@id":"EnumDependentServicesA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208996,"/size":34,"@id":"LsaQueryInfoTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48272,"/size":16,"@id":"LsaQueryInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256412,"/size":510,"@id":"SaferpQueryActualDriveLetterFromDriveLetter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46336,"/size":32,"@id":"SetEntriesInAclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390224,"/size":450,"@id":"WctCalibrateCsWaitSyscallNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427836,"/size":1112,"@id":"Wow64RedirectKeyPathInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117685,"/size":18,"@id":"__imp_load_CryptDecrypt"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":97852,"/size":100,"@id":"?PerflibciExtendBuffer@@YAPEAEPEAEKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260368,"/size":400,"@id":"BuildSecurityDescriptorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":16,"@id":"EtwClientDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":32,"@id":"ImpersonateLoggedOnUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49296,"/size":3276,"@id":"SaferpEnforceDefaultLevelDefinitions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36688,"/size":32,"@id":"SetSecurityInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53940,"/size":100,"@id":"?PerflibciExtendBuffer@@YAPEAEPEAEKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258640,"/size":400,"@id":"BuildSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45488,"/size":16,"@id":"EtwClientDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110384,"/size":32,"@id":"ImpersonateLoggedOnUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26252,"/size":3276,"@id":"SaferpEnforceDefaultLevelDefinitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44944,"/size":32,"@id":"SetSecurityInfo"}
