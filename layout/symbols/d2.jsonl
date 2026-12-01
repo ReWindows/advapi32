@@ -1,14 +1,2 @@
-{"/rva":562952,"/size":0,"/vaddr":6443013896,"@id":"??_C@_15CFBLIDLO@?$AAK?$AAX@"}
-{"/rva":571088,"/size":0,"/vaddr":6443022032,"@id":"??_C@_1EK@PENFFGPM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
-{"/rva":553840,"/size":0,"/vaddr":6443004784,"@id":"??_C@_1JI@JGOADMNK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":12608,"/size":80,"/vaddr":6442463552,"@id":"?GetTimeAsLongLong@@YA_JXZ"}
-{"/rva":174828,"/size":56,"/vaddr":6442625772,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":274976,"/size":32,"/vaddr":6442725920,"@id":"CredMarshalCredentialAStub"}
-{"/rva":243280,"/size":0,"/vaddr":6442694224,"@id":"CryptGetUserKey"}
-{"/rva":623360,"/size":0,"/vaddr":6443074304,"@id":"Feature_Standalone_25_08_NonSec__private_descriptor"}
-{"/rva":525184,"/size":0,"/vaddr":6442976128,"@id":"__imp_ControlServiceExW"}
-{"/rva":523176,"/size":0,"/vaddr":6442974120,"@id":"__imp_I_RpcExceptionFilter"}
-{"/rva":526920,"/size":0,"/vaddr":6442977864,"@id":"__imp_NtSetInformationFile"}
-{"/rva":263526,"/size":0,"/vaddr":6442714470,"@id":"__tailMerge_cryptbase_dll"}
-{"/rva":545792,"/size":0,"/vaddr":6442996736,"@id":"g_LsapLocalSystemSid"}
-{"/rva":701216,"/size":0,"/vaddr":6443152160,"@id":"pbSystemSidByte"}
+{"/rva":47118,"/size":0,"/vaddr":6442498062,"@id":"CryptGetUserKey"}
+{"/rva":5260,"/size":0,"/vaddr":6442456204,"@id":"IsEncryptFileWPresent"}
