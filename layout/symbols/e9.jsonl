@@ -1,0 +1,14 @@
+{"/rva":111600,"/size":184,"/vaddr":6442562544,"@id":"ConvertStringSDToSDDomainW"}
+{"/rva":38784,"/size":96,"/vaddr":6442489728,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/rva":178656,"/size":16,"/vaddr":6442629600,"@id":"CredUnmarshalCredentialAStub"}
+{"/rva":178848,"/size":0,"/vaddr":6442629792,"@id":"CredpEncodeCredential"}
+{"/rva":96768,"/size":0,"/vaddr":6442547712,"@id":"OpenSCManagerA"}
+{"/rva":112912,"/size":16,"/vaddr":6442563856,"@id":"RegDeleteKeyExWStub"}
+{"/rva":213804,"/size":528,"/vaddr":6442664748,"@id":"SaferpRecordEventLogEntryHelper"}
+{"/rva":114032,"/size":288,"/vaddr":6442564976,"@id":"SetEntriesInAclA"}
+{"/rva":580112,"/size":0,"/vaddr":6443031056,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-3"}
+{"/rva":449848,"/size":0,"/vaddr":6442900792,"@id":"__imp_ChangeServiceConfigW"}
+{"/rva":643384,"/size":0,"/vaddr":6443094328,"@id":"__imp_CryptSignHashW"}
+{"/rva":643232,"/size":0,"/vaddr":6443094176,"@id":"__imp_CryptVerifySignatureW"}
+{"/rva":451880,"/size":0,"/vaddr":6442902824,"@id":"__imp_NtSetSystemInformation"}
+{"/rva":448152,"/size":0,"/vaddr":6442899096,"@id":"__imp_RegGetValueW"}

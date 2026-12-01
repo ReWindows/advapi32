@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":67512,"/size":633,"@id":"?PerflibciFindProvider@@YAPEAU_PERFLIBCI_PROVIDER_NODE@@PEAU_GUID@@PEBG1H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177632,"/size":16,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235472,"/size":16,"@id":"GetTrusteeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43936,"/size":928,"@id":"InitializeSidLookupTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186448,"/size":28,"@id":"LsaEnumerateAccounts$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46660,"/size":300,"@id":"LsaQueryInformationPolicy#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96128,"/size":144,"@id":"PerfRegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255984,"/size":144,"@id":"RegCreateKeyTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325460,"/size":124,"@id":"WPP_SF_Sq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117671,"/size":133,"@id":"__imp_load_CertVerifyCertificateChainPolicy"}

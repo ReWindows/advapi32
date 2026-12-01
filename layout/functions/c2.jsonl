@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":236048,"/size":180,"@id":"?ConvertSDToAccessW@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTW@@2PEAPEAG3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177152,"/size":112,"@id":"AccessCheckByType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177344,"/size":16,"@id":"AddAccessAllowedObjectAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194734,"/size":28,"@id":"LsaSetTrustedDomainInfoByName$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115272,"/size":56,"@id":"__raise_securityfailure"}

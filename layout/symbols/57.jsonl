@@ -1,0 +1,17 @@
+{"/rva":558563,"/size":0,"/vaddr":6443009507,"@id":"A_SHAInit"}
+{"/rva":112544,"/size":144,"/vaddr":6442563488,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA"}
+{"/rva":565028,"/size":0,"/vaddr":6443015972,"@id":"EventProviderEnabled"}
+{"/rva":273296,"/size":64,"/vaddr":6442724240,"@id":"GetOldestEventLogRecord"}
+{"/rva":615328,"/size":0,"/vaddr":6443066272,"@id":"Logon32LogonNotify"}
+{"/procedure_size":28,"/rva":121228,"/size":28,"/vaddr":6442572172,"@id":"LsaICLookupSids$filt$1"}
+{"/rva":310640,"/size":96,"/vaddr":6442761584,"@id":"PerfRegEnumKey"}
+{"/procedure_size":242,"/rva":94816,"/size":242,"/vaddr":6442545760,"@id":"PerfpInitializeCallback"}
+{"/rva":91184,"/size":16,"/vaddr":6442542128,"@id":"RegCreateKeyExWStub"}
+{"/rva":259120,"/size":336,"/vaddr":6442710064,"@id":"RegSetValueA"}
+{"/rva":91376,"/size":0,"/vaddr":6442542320,"@id":"SVCCTL_HANDLEA_unbind"}
+{"/rva":332188,"/size":124,"/vaddr":6442783132,"@id":"StringCbPrintfW#1"}
+{"/rva":338736,"/size":192,"/vaddr":6442789680,"@id":"WmiSetSingleInstanceA"}
+{"/rva":448840,"/size":0,"/vaddr":6442899784,"@id":"__imp_AuditEnumerateCategories"}
+{"/rva":449896,"/size":0,"/vaddr":6442900840,"@id":"__imp_I_ScSetServiceBitsA"}
+{"/rva":449816,"/size":0,"/vaddr":6442900760,"@id":"__imp_NotifyServiceStatusChangeW"}
+{"/rva":451352,"/size":0,"/vaddr":6442902296,"@id":"__imp_RtlGetVersion"}
