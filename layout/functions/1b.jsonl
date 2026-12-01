@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":106496,"/size":16,"@id":"AddAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107264,"/size":16,"@id":"GetSidLengthRequired"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191712,"/size":16,"@id":"GetWindowsAccountDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390380,"/size":456,"@id":"LsaICLookupNamesWithCreds#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204789,"/size":28,"@id":"LsaSetQuotasForAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241500,"/size":184,"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353920,"/size":128,"@id":"WmiNotificationRegistrationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235316,"/size":1068,"@id":"__CodeAuthzIsExecutableFileTypeHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192464,"/size":16,"@id":"GetWindowsAccountDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391132,"/size":456,"@id":"LsaICLookupNamesWithCreds#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205541,"/size":28,"@id":"LsaSetQuotasForAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242252,"/size":184,"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354672,"/size":128,"@id":"WmiNotificationRegistrationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236068,"/size":1068,"@id":"__CodeAuthzIsExecutableFileTypeHelper"}

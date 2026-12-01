@@ -2,7 +2,7 @@
 {"/rva":85556,"/size":76,"/vaddr":6442536500,"@id":"AccProvUnload"}
 {"/rva":80364,"/size":260,"/vaddr":6442531308,"@id":"IsSystemProcessOrService"}
 {"/rva":110896,"/size":16,"/vaddr":6442561840,"@id":"LsaQueryInformationPolicyStub"}
-{"/rva":399472,"/size":212,"/vaddr":6442850416,"@id":"LsapCrEncryptValue"}
+{"/rva":400224,"/size":212,"/vaddr":6442851168,"@id":"LsapCrEncryptValue"}
 {"/rva":474944,"/size":0,"/vaddr":6442925888,"@id":"__imp_AccessCheckByType"}
 {"/rva":676496,"/size":0,"/vaddr":6443127440,"@id":"__imp_CredUnmarshalCredentialA"}
 {"/rva":473496,"/size":0,"/vaddr":6442924440,"@id":"__imp_NdrClientCall3"}

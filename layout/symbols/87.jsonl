@@ -1,10 +1,10 @@
-{"/rva":331524,"/size":380,"/vaddr":6442782468,"@id":"?PerfpSendStateLessNotification@@YAKPEBU_GUID@@KPEAXKPEAPEAXPEAK@Z"}
-{"/rva":217744,"/size":180,"/vaddr":6442668688,"@id":"?ZAPInstall@CEvents@@QEAAXKPEBG00@Z"}
-{"/rva":265040,"/size":128,"/vaddr":6442715984,"@id":"AbortSystemShutdownW"}
-{"/rva":190960,"/size":16,"/vaddr":6442641904,"@id":"CredpConvertOneCredentialSizeStub"}
-{"/rva":191824,"/size":0,"/vaddr":6442642768,"@id":"IsValidSecurityDescriptor"}
-{"/rva":195696,"/size":112,"/vaddr":6442646640,"@id":"ItCliUnregisterIdleTask"}
-{"/procedure_size":28,"/rva":396443,"/size":28,"/vaddr":6442847387,"@id":"LsaStorePrivateData_Old$filt$0"}
+{"/rva":332276,"/size":380,"/vaddr":6442783220,"@id":"?PerfpSendStateLessNotification@@YAKPEBU_GUID@@KPEAXKPEAPEAXPEAK@Z"}
+{"/rva":218496,"/size":180,"/vaddr":6442669440,"@id":"?ZAPInstall@CEvents@@QEAAXKPEBG00@Z"}
+{"/rva":265792,"/size":128,"/vaddr":6442716736,"@id":"AbortSystemShutdownW"}
+{"/rva":191712,"/size":16,"/vaddr":6442642656,"@id":"CredpConvertOneCredentialSizeStub"}
+{"/rva":192576,"/size":0,"/vaddr":6442643520,"@id":"IsValidSecurityDescriptor"}
+{"/rva":196448,"/size":112,"/vaddr":6442647392,"@id":"ItCliUnregisterIdleTask"}
+{"/procedure_size":28,"/rva":397195,"/size":28,"/vaddr":6442848139,"@id":"LsaStorePrivateData_Old$filt$0"}
 {"/rva":109568,"/size":32,"/vaddr":6442560512,"@id":"RegConnectRegistryW"}
 {"/rva":21824,"/size":16,"/vaddr":6442472768,"@id":"RegDeleteValueAStub"}
 {"/rva":474584,"/size":0,"/vaddr":6442925528,"@id":"__imp_AuditLookupSubCategoryNameW"}

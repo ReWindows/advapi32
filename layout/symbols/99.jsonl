@@ -2,9 +2,9 @@
 {"/rva":649880,"/size":0,"/vaddr":6443100824,"@id":"?pfnLoadStringW@@3P6AHPEAUHINSTANCE__@@IPEAGH@ZEA"}
 {"/rva":648000,"/size":0,"/vaddr":6443098944,"@id":"?pfnPeekMessageW@@3P6AHPEAUtagMSG@@PEAUHWND__@@III@ZEA"}
 {"/rva":106496,"/size":16,"/vaddr":6442557440,"@id":"AddAceStub"}
-{"/rva":189568,"/size":0,"/vaddr":6442640512,"@id":"AuditEnumeratePerUserPolicy"}
-{"/rva":191472,"/size":0,"/vaddr":6442642416,"@id":"EnumDependentServicesW"}
-{"/rva":191696,"/size":16,"/vaddr":6442642640,"@id":"GetServiceKeyNameWStub"}
+{"/rva":190320,"/size":0,"/vaddr":6442641264,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":192224,"/size":0,"/vaddr":6442643168,"@id":"EnumDependentServicesW"}
+{"/rva":192448,"/size":16,"/vaddr":6442643392,"@id":"GetServiceKeyNameWStub"}
 {"/rva":128748,"/size":64,"/vaddr":6442579692,"@id":"LsarCreateTrustedDomainEx3"}
 {"/rva":115440,"/size":112,"/vaddr":6442566384,"@id":"MakeAbsoluteSDStub"}
 {"/rva":473304,"/size":0,"/vaddr":6442924248,"@id":"__imp_RegDeleteKeyExInternalW"}

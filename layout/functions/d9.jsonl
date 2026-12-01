@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":64504,"/size":381,"@id":"?GetQueryType@@YAKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262920,"/size":196,"@id":"AccProvpGetProviderForHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186208,"/size":128,"@id":"EncryptedFileKeyInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263672,"/size":196,"@id":"AccProvpGetProviderForHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186960,"/size":128,"@id":"EncryptedFileKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85040,"/size":16,"@id":"LsaNtStatusToWinError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121939,"/size":28,"@id":"LsaSetLocalSystemAccess$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208972,"/size":672,"@id":"LsapEncryptAuthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195168,"/size":16,"@id":"RegQueryReflectionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399888,"/size":644,"@id":"Wow64NtCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209724,"/size":672,"@id":"LsapEncryptAuthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195920,"/size":16,"@id":"RegQueryReflectionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400640,"/size":644,"@id":"Wow64NtCreateKey"}
