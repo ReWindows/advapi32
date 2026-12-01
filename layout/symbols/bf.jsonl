@@ -1,3 +1,10 @@
-{"/rva":7192,"/size":0,"/vaddr":6442458136,"@id":"IsCommandLineFromMsiDescriptorPresent"}
-{"/rva":76660,"/size":0,"/vaddr":6442527604,"@id":"SetPrivateObjectSecurityEx"}
-{"/rva":27664,"/size":0,"/vaddr":6442478608,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":565336,"/size":0,"/vaddr":6443016280,"@id":"??_C@_0BH@NEPENAND@AccProvCancelOperation@"}
+{"/rva":354276,"/size":200,"/vaddr":6442805220,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/rva":706224,"/size":0,"/vaddr":6443157168,"@id":"?PerfpCritSect@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":27672,"/size":376,"/vaddr":6442478616,"@id":"?PerfpEnumerateKernelInstances@@YAKPEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_INSTANCE_HEADER@@KPEAK@Z"}
+{"/rva":363872,"/size":84,"/vaddr":6442814816,"@id":"GetStringConditionFromBinary"}
+{"/rva":319536,"/size":20,"/vaddr":6442770480,"@id":"GetTrusteeTypeW"}
+{"/procedure_size":34,"/rva":454364,"/size":34,"/vaddr":6442905308,"@id":"LsaSetForestTrustInformation2$filt$0"}
+{"/rva":275280,"/size":0,"/vaddr":6442726224,"@id":"SetPrivateObjectSecurityEx"}
+{"/rva":464960,"/size":0,"/vaddr":6442915904,"@id":"Wowx86NodeString"}
+{"/rva":536464,"/size":0,"/vaddr":6442987408,"@id":"__imp_NtReplaceKey"}
