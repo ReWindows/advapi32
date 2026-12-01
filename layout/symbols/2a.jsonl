@@ -1,11 +1,3 @@
-{"/rva":535824,"/size":0,"/vaddr":6442986768,"@id":"??_C@_1BC@PHIHPDEN@?$AAI?$AAt?$AAe?$AAm?$AAD?$AAa?$AAt?$AAa?$AA?$AA@"}
-{"/rva":542928,"/size":0,"/vaddr":6442993872,"@id":"??_C@_1EK@BFDNIFFD@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAU?$AAS?$AAE?$AAR?$AA?2?$AA?$CK?$AA_?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?2?$AAW?$AAo?$AAw?$AA6?$AA4?$AA3?$AA2@"}
-{"/rva":536096,"/size":0,"/vaddr":6442987040,"@id":"??_C@_1PI@FBFAHOAL@?$AAA?$AAD?$AAE?$AA?$AA?$AAA?$AAD?$AAP?$AA?$AA?$AAB?$AAA?$AAS?$AA?$AA?$AAB?$AAA?$AAT?$AA?$AA?$AAC?$AAH?$AAM?$AA?$AA?$AAC?$AAM?$AAD?$AA?$AA?$AAC?$AAO?$AAM?$AA?$AA?$AAC?$AAP?$AAL?$AA?$AA@"}
-{"/rva":121872,"/size":0,"/vaddr":6442572816,"@id":"CryptSignHashA"}
-{"/rva":10016,"/size":0,"/vaddr":6442460960,"@id":"ImpersonateSelf"}
-{"/rva":10016,"/size":16,"/vaddr":6442460960,"@id":"ImpersonateSelfStub"}
-{"/rva":117172,"/size":196,"/vaddr":6442568116,"@id":"LsapCreateBindingHandleForLocal"}
-{"/rva":22580,"/size":124,"/vaddr":6442473524,"@id":"PerflibciSetObjectsValidityState"}
-{"/rva":108648,"/size":280,"/vaddr":6442559592,"@id":"WsdpInitiateShutdown"}
-{"/rva":638504,"/size":0,"/vaddr":6443089448,"@id":"__hmod__WINTRUST_dll"}
-{"/rva":668216,"/size":0,"/vaddr":6443119160,"@id":"__imp_CM_Locate_DevNodeW"}
+{"/rva":39574,"/size":0,"/vaddr":6442490518,"@id":"CryptSignHashA"}
+{"/rva":46250,"/size":0,"/vaddr":6442497194,"@id":"ImpersonateSelf"}
+{"/rva":11600,"/size":32,"/vaddr":6442462544,"@id":"__imp_load_InstallApplication"}

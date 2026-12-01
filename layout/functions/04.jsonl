@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368672,"/size":288,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95376,"/size":16,"@id":"AllocateAndInitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294064,"/size":176,"@id":"ConvertStringSDToSDRootDomainA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387116,"/size":156,"@id":"LsaEnumerateAccountsWithUserRight#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201089,"/size":26,"@id":"LsaSetCAPs$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28824,"/size":360,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126304,"/size":32,"@id":"__imp_load_CryptAcquireContextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12682,"/size":34,"@id":"__DllMainCRTStartup$filt$1"}

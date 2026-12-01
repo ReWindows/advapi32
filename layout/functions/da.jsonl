@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13784,"/size":128,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194352,"/size":192,"@id":"AuditQueryGlobalSaclA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324640,"/size":96,"@id":"EVENTLOG_HANDLE_A_unbind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132480,"/size":45,"@id":"EnumerateTraceGuids$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388739,"/size":28,"@id":"LsaQuerySecretAes$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386108,"/size":376,"@id":"LsapIsLocalServerName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285008,"/size":160,"@id":"ObjectPrivilegeAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50032,"/size":1504,"@id":"OpenExtensibleObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266580,"/size":492,"@id":"Rpc_OpenPredefHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262800,"/size":20,"@id":"UpdateTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124244,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9744,"/size":32,"@id":"__imp_load_RemoveUsersFromEncryptedFile"}

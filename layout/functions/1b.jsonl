@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":114112,"/size":16,"@id":"AddAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328988,"/size":268,"@id":"DisableLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115296,"/size":16,"@id":"GetSidLengthRequired"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189344,"/size":16,"@id":"GetWindowsAccountDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384012,"/size":456,"@id":"LsaICLookupNamesWithCreds#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202181,"/size":28,"@id":"LsaSetQuotasForAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81012,"/size":192,"@id":"MonBuildPerfDataBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343264,"/size":80,"@id":"PerflibDeleteV2ResourceTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240200,"/size":176,"@id":"SaferpPol_GetInfoCommon_HonorUserIdentities"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346896,"/size":128,"@id":"WmiNotificationRegistrationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235148,"/size":644,"@id":"__CodeAuthzIsExecutableFileTypeHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12176,"/size":16,"@id":"SaferIdentifyLevel#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10544,"/size":32,"@id":"__imp_load_CloseEventLog"}
