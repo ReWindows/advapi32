@@ -1,8 +1,4 @@
-{"/rva":572828,"/size":0,"/vaddr":6443023772,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL@"}
-{"/rva":655253,"/size":0,"/vaddr":6443106197,"@id":"EventWriteStartScenario"}
-{"/rva":273872,"/size":0,"/vaddr":6442724816,"@id":"LsaDelete#1"}
-{"/rva":286080,"/size":112,"/vaddr":6442737024,"@id":"LsaSetQuotasForAccount"}
-{"/rva":269104,"/size":112,"/vaddr":6442720048,"@id":"OpenEncryptedFileRawW"}
-{"/rva":531824,"/size":0,"/vaddr":6442982768,"@id":"__imp_DecodePointer"}
-{"/rva":265087,"/size":18,"/vaddr":6442716031,"@id":"__imp_load_CredReadA"}
-{"/rva":532112,"/size":0,"/vaddr":6442983056,"@id":"__imp_lstrcmpW"}
+{"/rva":5260,"/size":84,"/vaddr":6442456204,"@id":"IsWriteEncryptedFileRawPresent"}
+{"/rva":8528,"/size":0,"/vaddr":6442459472,"@id":"OpenEncryptedFileRawW"}
+{"/rva":21368,"/size":0,"/vaddr":6442472312,"@id":"__imp_DecodePointer"}
+{"/rva":7728,"/size":18,"/vaddr":6442458672,"@id":"__imp_load_SaferiCompareTokenLevels"}
