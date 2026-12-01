@@ -1,0 +1,16 @@
+{"/rva":512744,"/size":0,"/vaddr":6442963688,"@id":"??_C@_19DKBMCHGL@?$AAA?$AAP?$AAP?$AAX@"}
+{"/rva":219624,"/size":2444,"/vaddr":6442670568,"@id":"?InstallApplicationInternal@@YAKPEAU_INSTALLDATA@@@Z"}
+{"/rva":129984,"/size":32,"/vaddr":6442580928,"@id":"CryptContextAddRefStub"}
+{"/rva":130496,"/size":32,"/vaddr":6442581440,"@id":"GetSecurityDescriptorLengthStub"}
+{"/rva":334288,"/size":2256,"/vaddr":6442785232,"@id":"LocalGetStringForRelativeAttribute"}
+{"/procedure_size":34,"/rva":205074,"/size":34,"/vaddr":6442656018,"@id":"LsaGetQuotasForAccount$filt$0"}
+{"/rva":598144,"/size":0,"/vaddr":6443049088,"@id":"__DELAY_IMPORT_DESCRIPTOR_cryptbase_dll"}
+{"/rva":696520,"/size":0,"/vaddr":6443147464,"@id":"__imp_CryptGenRandom"}
+{"/rva":496024,"/size":0,"/vaddr":6442946968,"@id":"__imp_ResetEvent"}
+{"/rva":499808,"/size":0,"/vaddr":6442950752,"@id":"__imp_RtlGetFullPathName_U"}
+{"/rva":117379,"/size":18,"/vaddr":6442568323,"@id":"__imp_load_CryptSetProviderW"}
+{"/rva":120888,"/size":139,"/vaddr":6442571832,"@id":"__imp_load_GetSecurityInfo"}
+{"/rva":118533,"/size":18,"/vaddr":6442569477,"@id":"__imp_load_SystemFunction002"}
+{"/procedure_size":44,"/rva":125652,"/size":44,"/vaddr":6442576596,"@id":"`CloseExtObjectLibrary'::`1'::filt$0"}
+{"/procedure_size":39,"/rva":122858,"/size":39,"/vaddr":6442573802,"@id":"`WctGetCurrentModule'::`1'::dtor$0"}
+{"/rva":599064,"/size":0,"/vaddr":6443050008,"@id":"api-ms-win-devices-config-l1-1-1_NULL_THUNK_DATA_DLN"}

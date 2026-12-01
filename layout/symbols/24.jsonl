@@ -1,0 +1,9 @@
+{"/rva":129856,"/size":32,"/vaddr":6442580800,"@id":"CredEnumerateWStub"}
+{"/rva":618517,"/size":0,"/vaddr":6443069461,"@id":"EventWrite"}
+{"/rva":5184,"/size":208,"/vaddr":6442456128,"@id":"PerfQueryCounterInfo"}
+{"/procedure_size":56,"/rva":364156,"/size":56,"/vaddr":6442815100,"@id":"PerflibciCounterSizeFromCounterType"}
+{"/rva":428948,"/size":772,"/vaddr":6442879892,"@id":"RpcpBindRpc"}
+{"/rva":270976,"/size":64,"/vaddr":6442721920,"@id":"SetEntriesInAuditListA"}
+{"/rva":496072,"/size":0,"/vaddr":6442947016,"@id":"__imp_FindNextFileW"}
+{"/rva":496576,"/size":0,"/vaddr":6442947520,"@id":"__imp_RpcMgmtInqServerPrincNameW"}
+{"/rva":500608,"/size":0,"/vaddr":6442951552,"@id":"__imp_RtlLengthSecurityDescriptor"}

@@ -1,0 +1,14 @@
+{"/rva":264320,"/size":196,"/vaddr":6442715264,"@id":"?ConvertSDToAccessW@@YAKW4_SE_OBJECT_TYPE@@PEAXPEAPEAU_ACTRL_ALISTW@@2PEAPEAG3@Z"}
+{"/rva":673184,"/size":0,"/vaddr":6443124128,"@id":"?g_WSACleanup@@3P6AHXZEA"}
+{"/rva":192176,"/size":0,"/vaddr":6442643120,"@id":"AccessCheckByType"}
+{"/rva":192304,"/size":0,"/vaddr":6442643248,"@id":"AddAccessAllowedObjectAce"}
+{"/rva":194672,"/size":32,"/vaddr":6442645616,"@id":"CredWriteDomainCredentialsAStub"}
+{"/rva":194928,"/size":32,"/vaddr":6442645872,"@id":"CryptDuplicateHashStub"}
+{"/procedure_size":34,"/rva":215443,"/size":34,"/vaddr":6442666387,"@id":"LsaSetTrustedDomainInfoByName$filt$1"}
+{"/procedure_size":490,"/rva":7744,"/size":490,"/vaddr":6442458688,"@id":"PerfpCollectKernelData"}
+{"/rva":131040,"/size":32,"/vaddr":6442581984,"@id":"QueryServiceConfigAStub"}
+{"/rva":231280,"/size":220,"/vaddr":6442682224,"@id":"SaferCreateLevel"}
+{"/rva":697344,"/size":0,"/vaddr":6443148288,"@id":"__imp_BCryptGenRandom"}
+{"/rva":498768,"/size":0,"/vaddr":6442949712,"@id":"__imp_WaitServiceState"}
+{"/rva":116276,"/size":60,"/vaddr":6442567220,"@id":"__raise_securityfailure"}
+{"/rva":668964,"/size":0,"/vaddr":6443119908,"@id":"gbDomainSidCached"}

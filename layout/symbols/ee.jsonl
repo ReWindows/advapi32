@@ -1,0 +1,16 @@
+{"/rva":195504,"/size":0,"/vaddr":6442646448,"@id":"EventAccessControl"}
+{"/rva":671600,"/size":0,"/vaddr":6443122544,"@id":"FnSamiChangePasswordUser"}
+{"/rva":46400,"/size":0,"/vaddr":6442497344,"@id":"FreeSid"}
+{"/rva":44528,"/size":32,"/vaddr":6442495472,"@id":"GetSidSubAuthorityCountStub"}
+{"/rva":207456,"/size":222,"/vaddr":6442658400,"@id":"LsaOpenAccount"}
+{"/rva":16704,"/size":20,"/vaddr":6442467648,"@id":"RegGetValueAStub"}
+{"/rva":197504,"/size":32,"/vaddr":6442648448,"@id":"RegRestoreKeyAStub"}
+{"/rva":401504,"/size":232,"/vaddr":6442852448,"@id":"RegisterWaitChainCOMCallback"}
+{"/rva":243064,"/size":1308,"/vaddr":6442694008,"@id":"SaferpSetSingleIdentificationHash"}
+{"/rva":370832,"/size":240,"/vaddr":6442821776,"@id":"WmiQuerySingleInstanceA"}
+{"/rva":377936,"/size":64,"/vaddr":6442828880,"@id":"WmipCopyMRString"}
+{"/rva":495840,"/size":0,"/vaddr":6442946784,"@id":"__imp_FindResourceExW"}
+{"/rva":500320,"/size":0,"/vaddr":6442951264,"@id":"__imp_NtWaitForMultipleObjects"}
+{"/rva":118238,"/size":18,"/vaddr":6442569182,"@id":"__imp_load_WTHelperGetProvCertFromChain"}
+{"/rva":496272,"/size":0,"/vaddr":6442947216,"@id":"__imp_lstrcmpiW"}
+{"/rva":603000,"/size":0,"/vaddr":6443053944,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

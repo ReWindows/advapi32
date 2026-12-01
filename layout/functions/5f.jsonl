@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":225424,"/size":64,"@id":"?AppmgmtGetHandleForCallingDll@@YAPEAUHINSTANCE__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7744,"/size":490,"@id":"?PerfpCollectKernelData@@YAKPEAU_PERF_QUERY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12500,"/size":375,"@id":"?PerfpCreateProvider@@YAKPEAPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@PEAUPERFLIBCI_COUNTERSET_NODE@@PEAU_PERF_QUERY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194096,"/size":32,"@id":"CredIsProtectedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205464,"/size":34,"@id":"LsaGetRemoteUserName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422552,"/size":196,"@id":"LsapFallBackIsAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44192,"/size":32,"@id":"RegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372768,"/size":128,"@id":"WmiReceiveNotificationsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373952,"/size":492,"@id":"WmiSetSingleItemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120540,"/size":18,"@id":"__imp_load_CredBackupCredentials"}

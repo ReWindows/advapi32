@@ -1,0 +1,15 @@
+{"/rva":516216,"/size":0,"/vaddr":6442967160,"@id":"??_C@_0M@NJALGCHB@Application@"}
+{"/rva":47712,"/size":0,"/vaddr":6442498656,"@id":"AccessCheck"}
+{"/rva":37816,"/size":152,"/vaddr":6442488760,"@id":"CodeAuthzDeinitializeGlobals"}
+{"/rva":342456,"/size":320,"/vaddr":6442793400,"@id":"ElfRegisterEventSourceA"}
+{"/rva":130464,"/size":0,"/vaddr":6442581408,"@id":"GetSecurityDescriptorGroup"}
+{"/rva":48080,"/size":32,"/vaddr":6442499024,"@id":"GetSecurityDescriptorOwnerStub"}
+{"/rva":313040,"/size":72,"/vaddr":6442763984,"@id":"LogonUserA"}
+{"/rva":17472,"/size":0,"/vaddr":6442468416,"@id":"RegDeleteKeyExW"}
+{"/rva":131440,"/size":0,"/vaddr":6442582384,"@id":"RegQueryMultipleValuesW"}
+{"/rva":107128,"/size":740,"/vaddr":6442558072,"@id":"ReportInitiateShutdownHelperTelemetry"}
+{"/rva":346300,"/size":124,"/vaddr":6442797244,"@id":"WPP_SF_Z"}
+{"/rva":667272,"/size":0,"/vaddr":6443118216,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUzwnrmUdnrUvevmghUzwezkrUlyquivUznwGEUkivxlnkOlyq@elfapi"}
+{"/rva":598336,"/size":0,"/vaddr":6443049280,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_credentials_l1_1_0_dll"}
+{"/rva":697192,"/size":0,"/vaddr":6443148136,"@id":"__imp_CredProfileLoadedEx"}
+{"/rva":498056,"/size":0,"/vaddr":6442949000,"@id":"__imp_MapGenericMask"}

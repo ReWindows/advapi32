@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":98152,"/size":108,"@id":"?GetNextNumberFromList@@YAKPEBGPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33240,"/size":80,"@id":"ElfRevertThreadPrivilege"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323252,"/size":56,"@id":"GetDigitFromChar2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109904,"/size":224,"@id":"LookupPrivilegeValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196032,"/size":16,"@id":"LsaEnumerateAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130944,"/size":32,"@id":"OpenServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289904,"/size":480,"@id":"RegSaveKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245072,"/size":460,"@id":"SaferpSetSingleIdentificationZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132464,"/size":218,"@id":"SddlpAnsiStringToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197888,"/size":32,"@id":"SetSecurityAccessMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200240,"/size":96,"@id":"SystemFunction017"}

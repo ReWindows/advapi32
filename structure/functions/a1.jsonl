@@ -1,0 +1,13 @@
+{"@id":"?SetupLocalRPCSecurity@@YAKPEAX@Z","symbol_ids":["?SetupLocalRPCSecurity@@YAKPEAX@Z"]}
+{"@id":"?WctCheckChain@@YAHPEAU_SYSTEM_PROCESS_INFORMATION@@PEAKPEAU_WAITCHAIN_NODE_INFO@@@Z","symbol_ids":["?WctCheckChain@@YAHPEAU_SYSTEM_PROCESS_INFORMATION@@PEAKPEAU_WAITCHAIN_NODE_INFO@@@Z"]}
+{"@id":"?WctDereferenceEntry@@YAHPEAUWCT_ENTRY@@@Z","symbol_ids":["?WctDereferenceEntry@@YAHPEAUWCT_ENTRY@@@Z"]}
+{"@id":"CleanupV2Resources","symbol_ids":["CleanupV2Resources"]}
+{"@id":"CreateProcessAsUserA","symbol_ids":["CreateProcessAsUserA","CreateProcessAsUserAStub"]}
+{"@id":"CredDeleteA","symbol_ids":["CredDeleteA","CredDeleteAStub"]}
+{"@id":"GetEncryptedFileMetadata","symbol_ids":["GetEncryptedFileMetadata"]}
+{"@id":"GetSecurityInfoExA","symbol_ids":["GetSecurityInfoExA"]}
+{"@id":"LsaAddAccountRights#1","symbol_ids":["LsaAddAccountRights"]}
+{"@id":"LsaICLookupNames","symbol_ids":["LsaICLookupNames","LsaICLookupNamesStub"]}
+{"@id":"LsaLookupPrivilegeValue$filt$0","symbol_ids":["LsaLookupPrivilegeValue$filt$0"]}
+{"@id":"Wow64NtOpenKey","symbol_ids":["Wow64NtOpenKey"]}
+{"@id":"__imp_load_GetThreadDesktop","symbol_ids":["__imp_load_GetThreadDesktop"]}
