@@ -4,6 +4,7 @@
 {"@id":"GetServiceDisplayNameW","symbol_ids":["GetServiceDisplayNameW","GetServiceDisplayNameWStub"]}
 {"@id":"IsQueryWin32SubsystemHostPresent","symbol_ids":["IsQueryWin32SubsystemHostPresent"]}
 {"@id":"LsaValidateProcUniqueLuid","symbol_ids":["LsaValidateProcUniqueLuid"]}
+{"@id":"LsapEncryptAuthInfoAesWorker","symbol_ids":["LsapEncryptAuthInfoAesWorker"]}
 {"@id":"SddlpGetRootDomainSid","symbol_ids":["SddlpGetRootDomainSid"]}
 {"@id":"__imp_load_CryptDuplicateHash","symbol_ids":["__imp_load_CryptDuplicateHash"]}
 {"@id":"__imp_load_WTHelperIsChainedToMicrosoftFromStateData","symbol_ids":["__imp_load_WTHelperIsChainedToMicrosoftFromStateData"]}

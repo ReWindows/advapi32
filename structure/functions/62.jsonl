@@ -1,6 +1,7 @@
 {"@id":"ChangeServiceConfigW","symbol_ids":["ChangeServiceConfigW","ChangeServiceConfigWStub"]}
 {"@id":"ElfReadEventLogW","symbol_ids":["ElfReadEventLogW"]}
 {"@id":"IsWellKnownSid","symbol_ids":["IsWellKnownSid","IsWellKnownSidStub"]}
+{"@id":"LsaInvokeTrustScanner","symbol_ids":["LsaInvokeTrustScanner"]}
 {"@id":"LsapCreatePrivateHandleFromString","symbol_ids":["LsapCreatePrivateHandleFromString"]}
 {"@id":"RegDeleteKeyW","symbol_ids":["RegDeleteKeyW"]}
 {"@id":"RemoteRegEnumKeyWrapper","symbol_ids":["RemoteRegEnumKeyWrapper"]}

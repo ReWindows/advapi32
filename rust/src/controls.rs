@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CSList@@QEAA@XZ
 pub unsafe fn CSList_CSList(this: *mut CSList) -> () {
-    let address = crate::resolve(0x3dc04);
+    let address = crate::resolve(0x3ee84);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSList) -> () = ::core::mem::transmute(address);
     f(this)
@@ -17,7 +17,7 @@ pub unsafe fn CSList_CSList(this: *mut CSList) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?Insert@CSList@@QEAAKPEAX@Z
 pub unsafe fn CSList_Insert(this: *mut CSList, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x41864);
+    let address = crate::resolve(0x42ae4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSList, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -25,7 +25,7 @@ pub unsafe fn CSList_Insert(this: *mut CSList, p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertIfUnique@CSList@@QEAAKPEAXP6AH00@Z@Z
 pub unsafe fn CSList_InsertIfUnique(this: *mut CSList, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x418d0);
+    let address = crate::resolve(0x42b50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CSList, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1)
