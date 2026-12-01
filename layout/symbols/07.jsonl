@@ -11,7 +11,7 @@
 {"/rva":94928,"/size":0,"/vaddr":6442545872,"@id":"OpenProcessToken"}
 {"/rva":19728,"/size":128,"/vaddr":6442470672,"@id":"PerfGetLangId"}
 {"/rva":98640,"/size":16,"/vaddr":6442549584,"@id":"RegCreateKeyExAStub"}
-{"/procedure_size":58,"/rva":13840,"/size":58,"/vaddr":6442464784,"@id":"StringCchCopyW#1"}
+{"/rva":27864,"/size":136,"/vaddr":6442478808,"@id":"StringCchCopyW#1"}
 {"/rva":601265,"/size":0,"/vaddr":6443052209,"@id":"SystemFunction031"}
 {"/rva":639088,"/size":0,"/vaddr":6443090032,"@id":"WPP_REGISTRATION_GUIDS"}
 {"/rva":363568,"/size":208,"/vaddr":6442814512,"@id":"WmiSetSingleItemA"}
