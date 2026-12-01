@@ -1,5 +1,5 @@
 {"@id":"AuditQuerySecurity","symbol_ids":["AuditQuerySecurity","AuditQuerySecurityStub"]}
-{"@id":"GetTrusteeNameA","symbol_ids":["GetTrusteeNameA","GetTrusteeNameW"]}
+{"@id":"GetTrusteeNameA","symbol_ids":["GetTrusteeNameA"]}
 {"@id":"InitializeSidLookupTable","symbol_ids":["InitializeSidLookupTable"]}
 {"@id":"LsaEnumerateAccounts$filt$0","symbol_ids":["LsaEnumerateAccounts$filt$0"]}
 {"@id":"LsaQueryInformationPolicy#1","symbol_ids":["LsaQueryInformationPolicy"]}

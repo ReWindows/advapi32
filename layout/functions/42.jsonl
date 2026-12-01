@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":360344,"/size":272,"@id":"?DisablePerfLibrary@@YAXPEAUEXT_OBJECT@@KK_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94448,"/size":32,"@id":"DuplicateToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98552,"/size":376,"@id":"ElfCreateReconnInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267488,"/size":720,"@id":"LookupSecurityDescriptorPartsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216558,"/size":34,"@id":"LsaCreateAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207968,"/size":16,"@id":"LsaEnumerateAccountsWithUserRight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133995,"/size":34,"@id":"LsaRetrievePrivateDataAes$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222303,"/size":34,"@id":"LsaSetCAPs$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209344,"/size":32,"@id":"RegDeleteKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343272,"/size":272,"@id":"?DisablePerfLibrary@@YAXPEAUEXT_OBJECT@@KK_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35328,"/size":32,"@id":"DuplicateToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22548,"/size":456,"@id":"ElfCreateReconnInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249568,"/size":768,"@id":"LookupSecurityDescriptorPartsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197310,"/size":34,"@id":"LsaCreateAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189648,"/size":16,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203999,"/size":34,"@id":"LsaSetCAPs$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191008,"/size":32,"@id":"RegDeleteKeyValueA"}

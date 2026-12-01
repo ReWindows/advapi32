@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":407160,"/size":1392,"@id":"?WctGetLockInfo@@YAKPEAU_WCT_ENTRY@@KPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@KPEAU_SYSTEM_PROCESS_INFORMATION@@P6APEAUHWND__@@K@ZPEAU_WAITCHAIN_NODE_INFO@@PEAK6@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203376,"/size":32,"@id":"AddAuditAccessAceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113000,"/size":216,"@id":"LogonUserCommonW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427954,"/size":34,"@id":"LsaCreateSecret$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353980,"/size":116,"@id":"StringCopyWorkerW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379008,"/size":240,"@id":"WmiDevInstToInstanceNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390296,"/size":1380,"@id":"?WctGetLockInfo@@YAKPEAU_WCT_ENTRY@@KPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@KPEAU_SYSTEM_PROCESS_INFORMATION@@P6APEAUHWND__@@K@ZPEAU_WAITCHAIN_NODE_INFO@@PEAK6@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185200,"/size":32,"@id":"AddAuditAccessAceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303576,"/size":248,"@id":"LogonUserCommonW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414158,"/size":34,"@id":"LsaCreateSecret$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362160,"/size":240,"@id":"WmiDevInstToInstanceNameA"}

@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202992,"/size":128,"@id":"AccessCheckByTypeResultList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203920,"/size":32,"@id":"AuditSetSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40572,"/size":204,"@id":"CodeAuthzGuidIdentsLoadTableAll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71472,"/size":224,"@id":"LocalGetAceCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245860,"/size":440,"@id":"SaferpIsDllAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388848,"/size":576,"@id":"WmiMofEnumerateResourcesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184816,"/size":128,"@id":"AccessCheckByTypeResultList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185744,"/size":32,"@id":"AuditSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64152,"/size":216,"@id":"CodeAuthzGuidIdentsLoadTableAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227716,"/size":432,"@id":"SaferpIsDllAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372048,"/size":576,"@id":"WmiMofEnumerateResourcesA"}

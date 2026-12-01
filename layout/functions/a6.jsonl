@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17824,"/size":108,"@id":"CreateProcessWithTokenW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206544,"/size":32,"@id":"CryptGetProvParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358916,"/size":224,"@id":"PerfpSendNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292336,"/size":144,"@id":"RegCreateKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210256,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124219,"/size":18,"@id":"__imp_load_CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301760,"/size":108,"@id":"CreateProcessWithTokenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125152,"/size":32,"@id":"CryptGetProvParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198101,"/size":34,"@id":"LsaEnableUserArso$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126884,"/size":224,"@id":"PerfpSendNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276256,"/size":144,"@id":"RegCreateKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191984,"/size":32,"@id":"SetSecurityDescriptorRMControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118361,"/size":18,"@id":"__imp_load_CredWriteDomainCredentialsA"}

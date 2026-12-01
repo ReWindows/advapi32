@@ -1,6 +1,8 @@
 {"@id":"?WctFreeClient@@YAXPEAU_WCT_CLIENT_HANDLE@@@Z","symbol_ids":["?WctFreeClient@@YAXPEAU_WCT_CLIENT_HANDLE@@@Z"]}
 {"@id":"?WctGetCritSecInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXKPEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z","symbol_ids":["?WctGetCritSecInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXKPEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"]}
 {"@id":"AuditQueryGlobalSaclW","symbol_ids":["AuditQueryGlobalSaclW","AuditQueryGlobalSaclWStub"]}
+{"@id":"BuildImpersonateExplicitAccessWithNameW","symbol_ids":["BuildImpersonateExplicitAccessWithNameW"]}
+{"@id":"BuildTrusteeWithObjectsAndNameW","symbol_ids":["BuildTrusteeWithObjectsAndNameW"]}
 {"@id":"GetAccountName","symbol_ids":["GetAccountName"]}
 {"@id":"QueryAllTracesA","symbol_ids":["QueryAllTracesA"]}
 {"@id":"RegDisablePredefinedCache","symbol_ids":["RegDisablePredefinedCache"]}

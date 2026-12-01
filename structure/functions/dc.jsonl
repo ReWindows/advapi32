@@ -1,4 +1,4 @@
-{"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z"]}
+{"@id":"?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","symbol_ids":["?StringCchCopyExW@@YAJPEAG_KPEBGPEAPEAGPEA_KK@Z","StringCchCopyExW"]}
 {"@id":"CodeAuthzpDeleteKeyRecursively","symbol_ids":["CodeAuthzpDeleteKeyRecursively"]}
 {"@id":"CodeAuthzpInvertAndAddSids","symbol_ids":["CodeAuthzpInvertAndAddSids"]}
 {"@id":"CredFree","symbol_ids":["CredFree","CredFreeStub"]}
@@ -8,7 +8,4 @@
 {"@id":"GetSidIdentifierAuthority","symbol_ids":["GetSidIdentifierAuthority","GetSidIdentifierAuthorityStub"]}
 {"@id":"RegDeleteValueA","symbol_ids":["RegDeleteValueA","RegDeleteValueAStub"]}
 {"@id":"SaferpLevelObjpCleanupEntry","symbol_ids":["SaferpLevelObjpCleanupEntry"]}
-{"@id":"TraceLoggingUnregister_EtwEventUnregister","symbol_ids":["TraceLoggingUnregister_EtwEventUnregister"]}
 {"@id":"WmipSendEventPumpRequest","symbol_ids":["WmipSendEventPumpRequest"]}
-{"@id":"wcscmp","symbol_ids":["wcscmp"]}
-{"@id":"wil_details_StagingConfig_Load","symbol_ids":["wil_details_StagingConfig_Load"]}

@@ -5,4 +5,6 @@
 {"@id":"CredpConvertTargetInfo","symbol_ids":["CredpConvertTargetInfo","CredpConvertTargetInfoStub"]}
 {"@id":"EncloseSubCondition","symbol_ids":["EncloseSubCondition"]}
 {"@id":"GetPrintableOperandValue","symbol_ids":["GetPrintableOperandValue"]}
+{"@id":"LsaDisablePasswordLessCurrentUser$filt$0","symbol_ids":["LsaDisablePasswordLessCurrentUser$filt$0"]}
+{"@id":"LsaGetDeviceRegistrationInfo","symbol_ids":["LsaGetDeviceRegistrationInfo"]}
 {"@id":"PathReplaceGreedy","symbol_ids":["PathReplaceGreedy"]}

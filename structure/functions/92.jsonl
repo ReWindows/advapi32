@@ -2,8 +2,8 @@
 {"@id":"BuildSecurityDescriptorW","symbol_ids":["BuildSecurityDescriptorW"]}
 {"@id":"CacheDomainAndDnsDomainSids","symbol_ids":["CacheDomainAndDnsDomainSids"]}
 {"@id":"LsaLookupNames2#1","symbol_ids":["LsaLookupNames2"]}
+{"@id":"LsaProfileDeleted$filt$0","symbol_ids":["LsaProfileDeleted$filt$0"]}
 {"@id":"NotifyServiceStatusChangeW","symbol_ids":["NotifyServiceStatusChangeW","NotifyServiceStatusChangeWStub"]}
-{"@id":"TraceLoggingRegister_EtwEventRegister_EtwEventSetInformation","symbol_ids":["TraceLoggingRegister_EtwEventRegister_EtwEventSetInformation"]}
 {"@id":"WPP_SF_dD","symbol_ids":["WPP_SF_dD"]}
 {"@id":"__imp_load_BCryptGenerateSymmetricKey","symbol_ids":["__imp_load_BCryptGenerateSymmetricKey"]}
 {"@id":"__imp_load_CredUnmarshalCredentialA","symbol_ids":["__imp_load_CredUnmarshalCredentialA"]}

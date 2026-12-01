@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":413764,"/size":72,"@id":"?WctIsWow64@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261872,"/size":404,"@id":"CodeAuthzPol_SetInfoDual_HonorUserIdentities"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80848,"/size":608,"@id":"ComputeAccessTokenFromCodeAuthzLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399388,"/size":176,"@id":"GuidToWString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402656,"/size":360,"@id":"WmipOpenWmiDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84560,"/size":141,"@id":"?StringCbCopyExA@@YAJPEAD_KPEBDPEAPEADPEA_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396896,"/size":72,"@id":"?WctIsWow64@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243696,"/size":404,"@id":"CodeAuthzPol_SetInfoDual_HonorUserIdentities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43712,"/size":608,"@id":"ComputeAccessTokenFromCodeAuthzLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252944,"/size":32,"@id":"GetTrusteeFormW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382508,"/size":176,"@id":"GuidToWString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385796,"/size":360,"@id":"WmipOpenWmiDevice"}

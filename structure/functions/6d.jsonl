@@ -3,9 +3,9 @@
 {"@id":"AuditLookupCategoryGuidFromCategoryId","symbol_ids":["AuditLookupCategoryGuidFromCategoryId"]}
 {"@id":"CredFindBestCredentialA","symbol_ids":["CredFindBestCredentialA","CredFindBestCredentialAStub"]}
 {"@id":"CredUnmarshalCredentialA","symbol_ids":["CredUnmarshalCredentialA","CredUnmarshalCredentialAStub"]}
+{"@id":"LsaConfigureAutoLogonCredentials","symbol_ids":["LsaConfigureAutoLogonCredentials"]}
 {"@id":"LsaQuerySecret_Old$filt$1","symbol_ids":["LsaQuerySecret_Old$filt$1"]}
 {"@id":"NewShutdownCallback","symbol_ids":["NewShutdownCallback"]}
 {"@id":"UnicodeToAnsi","symbol_ids":["UnicodeToAnsi"]}
 {"@id":"WmipCopyCountedString","symbol_ids":["WmipCopyCountedString"]}
 {"@id":"__imp_load_CredIsProtectedA","symbol_ids":["__imp_load_CredIsProtectedA"]}
-{"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}

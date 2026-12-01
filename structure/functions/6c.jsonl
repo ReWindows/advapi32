@@ -1,5 +1,6 @@
 {"@id":"CreateProcessWithLogonW","symbol_ids":["CreateProcessWithLogonW"]}
-{"@id":"GetMultipleTrusteeOperationA","symbol_ids":["GetMultipleTrusteeOperationA","GetMultipleTrusteeOperationW"]}
+{"@id":"GetMultipleTrusteeOperationA","symbol_ids":["GetMultipleTrusteeOperationA"]}
 {"@id":"InitSecurityAcls","symbol_ids":["InitSecurityAcls"]}
+{"@id":"SddlpReAlloc","symbol_ids":["SddlpReAlloc"]}
 {"@id":"__imp_load_CredUnmarshalCredentialW","symbol_ids":["__imp_load_CredUnmarshalCredentialW"]}
 {"@id":"__imp_load_SystemFunction028","symbol_ids":["__imp_load_SystemFunction028"]}
