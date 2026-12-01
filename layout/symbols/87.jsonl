@@ -1,12 +1,4 @@
-{"/rva":213516,"/size":180,"/vaddr":6442664460,"@id":"?ZAPInstall@CEvents@@QEAAXKPEBG00@Z"}
-{"/rva":259552,"/size":112,"/vaddr":6442710496,"@id":"AbortSystemShutdownW"}
-{"/rva":189024,"/size":16,"/vaddr":6442639968,"@id":"CredpConvertOneCredentialSizeStub"}
-{"/rva":189728,"/size":0,"/vaddr":6442640672,"@id":"IsValidSecurityDescriptor"}
-{"/rva":193324,"/size":112,"/vaddr":6442644268,"@id":"ItCliUnregisterIdleTask"}
-{"/procedure_size":28,"/rva":386123,"/size":28,"/vaddr":6442837067,"@id":"LsaStorePrivateData_Old$filt$0"}
-{"/rva":113248,"/size":32,"/vaddr":6442564192,"@id":"RegConnectRegistryW"}
-{"/rva":10112,"/size":16,"/vaddr":6442461056,"@id":"RegDeleteValueAStub"}
-{"/rva":456536,"/size":0,"/vaddr":6442907480,"@id":"__imp_AuditLookupSubCategoryNameW"}
-{"/rva":457712,"/size":0,"/vaddr":6442908656,"@id":"__imp_ChangeServiceConfigA"}
-{"/rva":647816,"/size":0,"/vaddr":6443098760,"@id":"__imp_CredWriteDomainCredentialsW"}
-{"/rva":456264,"/size":0,"/vaddr":6442907208,"@id":"__imp_RegSetKeyValueA"}
+{"/rva":27593,"/size":0,"/vaddr":6442478537,"@id":"AbortSystemShutdownW"}
+{"/rva":47165,"/size":0,"/vaddr":6442498109,"@id":"IsValidSecurityDescriptor"}
+{"/rva":56248,"/size":0,"/vaddr":6442507192,"@id":"RegConnectRegistryW"}
+{"/rva":9648,"/size":32,"/vaddr":6442460592,"@id":"__imp_load_QueryUsersOnEncryptedFile"}
