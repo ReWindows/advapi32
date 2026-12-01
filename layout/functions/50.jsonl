@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10848,"/size":112,"@id":"UnregisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414840,"/size":160,"@id":"?WctAddEntry@@YAXPEAUWCT_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232992,"/size":32,"@id":"CredUnmarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128212,"/size":1816,"@id":"LocalpGetStringForCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452828,"/size":34,"@id":"LsaGetUserName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199472,"/size":32,"@id":"SetThreadToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234096,"/size":24,"@id":"UnregisterIdleTask"}

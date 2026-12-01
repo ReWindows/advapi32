@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5519,"/size":18,"@id":"__imp_load_AddUsersToEncryptedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12864,"/size":12,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338224,"/size":112,"@id":"BaseRegCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70452,"/size":908,"@id":"CodeAuthzLevelObjpLoadTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214028,"/size":164,"@id":"CodeAuthzpGetInformationCodeAuthzPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22992,"/size":640,"@id":"PerflibciGuidFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340608,"/size":64,"@id":"RegOpenKeyTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336480,"/size":32,"@id":"StopTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451888,"/size":16,"@id":"_guard_xfg_dispatch_icall_nop"}
