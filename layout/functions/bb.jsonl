@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8564,"/size":18,"@id":"__imp_load_SaferRecordEventLogEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271984,"/size":32,"@id":"AuditSetPerUserPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198080,"/size":320,"@id":"EVENTLOG_HANDLE_W_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280736,"/size":112,"@id":"LsaEnableUserArso"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207408,"/size":20,"@id":"SetServiceStatus"}

@@ -1,3 +1,10 @@
-{"/rva":15392,"/size":336,"/vaddr":6442466336,"@id":"ReadEventLogW_Forwarder"}
-{"/rva":18416,"/size":0,"/vaddr":6442469360,"@id":"SaferGetLevelInformation"}
-{"/rva":30864,"/size":0,"/vaddr":6442481808,"@id":"__sz_ext_ms_win_advapi32_eventlog_l1_1_0_dll"}
+{"/rva":315400,"/size":104,"/vaddr":6442766344,"@id":"AipFreeFileSignature"}
+{"/rva":261728,"/size":16,"/vaddr":6442712672,"@id":"LsaEnumerateAccountRightsStub"}
+{"/rva":227744,"/size":32,"/vaddr":6442678688,"@id":"QueryServiceConfig2WStub"}
+{"/rva":230160,"/size":192,"/vaddr":6442681104,"@id":"SaferGetLevelInformation"}
+{"/rva":197572,"/size":220,"/vaddr":6442648516,"@id":"StringCchCatW"}
+{"/rva":522728,"/size":0,"/vaddr":6442973672,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
+{"/rva":522912,"/size":0,"/vaddr":6442973856,"@id":"__imp_RtlSubAuthorityCountSid"}
+{"/rva":545056,"/size":0,"/vaddr":6442996000,"@id":"__sz_USER32_dll"}
+{"/rva":691672,"/size":0,"/vaddr":6443142616,"@id":"g_pAdminSid"}
+{"/rva":691696,"/size":0,"/vaddr":6443142640,"@id":"g_pServiceSid"}

@@ -1,3 +1,14 @@
-{"/rva":32992,"/size":0,"/vaddr":6442483936,"@id":"??_C@_1BO@KIJMGDGF@?$AAC?$AAl?$AAe?$AAa?$AAr?$AAE?$AAv?$AAe?$AAn?$AAt?$AAL?$AAo?$AAg?$AAA@"}
-{"/rva":14304,"/size":272,"/vaddr":6442465248,"@id":"GetOldestEventLogRecord_Forwarder"}
-{"/rva":6635,"/size":18,"/vaddr":6442457579,"@id":"__imp_load_OpenBackupEventLogA"}
+{"/rva":543592,"/size":0,"/vaddr":6442994536,"@id":"??_C@_0BB@DHHKBNMB@TranslateMessage@"}
+{"/rva":552048,"/size":0,"/vaddr":6443002992,"@id":"??_C@_0BN@PJHEHIIL@AccProvHandleIsAccessAudited@"}
+{"/rva":542368,"/size":0,"/vaddr":6442993312,"@id":"??_C@_1BO@NFNDPLAO@?$AAM?$AAa?$AAr?$AAt?$AAa?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":40336,"/size":64,"/vaddr":6442491280,"@id":"?PerflibciLocalReleaseMutex@@YAKPEAX@Z"}
+{"/rva":178244,"/size":412,"/vaddr":6442629188,"@id":"?PerfpThrottleError@@YAKKPEAUHKEY__@@PEAUERROR_LOG@@@Z"}
+{"/rva":691552,"/size":0,"/vaddr":6443142496,"@id":"?pfnDispatchMessageW@@3P6A_JPEBUtagMSG@@@ZEA"}
+{"/rva":90976,"/size":200,"/vaddr":6442541920,"@id":"CreateGlobalSids"}
+{"/rva":225536,"/size":128,"/vaddr":6442676480,"@id":"CreateProcessAsUserAStub"}
+{"/rva":391184,"/size":320,"/vaddr":6442842128,"@id":"EnumUILanguageCallback"}
+{"/rva":201296,"/size":32,"/vaddr":6442652240,"@id":"ImpersonateLoggedOnUserStub"}
+{"/rva":227040,"/size":32,"/vaddr":6442677984,"@id":"IsWellKnownSidStub"}
+{"/rva":279936,"/size":112,"/vaddr":6442730880,"@id":"LsaClearAuditLog"}
+{"/rva":275120,"/size":32,"/vaddr":6442726064,"@id":"QuerySecurityAccessMaskStub"}
+{"/rva":712832,"/size":0,"/vaddr":6443163776,"@id":"__imp_CryptDeriveKey"}
