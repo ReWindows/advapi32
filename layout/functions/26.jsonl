@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208800,"/size":34,"@id":"AuditpQueryGlobalSacl$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212880,"/size":93,"@id":"LsaIsUserArsoEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218240,"/size":97,"@id":"LsaSetSystemAccessAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132528,"/size":68,"@id":"LsapFreeAesClearValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346272,"/size":288,"@id":"OpenBackupEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246172,"/size":332,"@id":"SaferpLoadV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202688,"/size":34,"@id":"AuditpQueryGlobalSacl$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206768,"/size":93,"@id":"LsaIsUserArsoEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212128,"/size":97,"@id":"LsaSetSystemAccessAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340048,"/size":288,"@id":"OpenBackupEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240060,"/size":332,"@id":"SaferpLoadV2"}

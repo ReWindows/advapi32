@@ -1,9 +1,9 @@
 {"@id":"CodeAuthzPol_GetInfoRegistry_MachineDword","symbol_ids":["CodeAuthzPol_GetInfoRegistry_MachineDword"]}
 {"@id":"ConvertSDToStringSDDomainW","symbol_ids":["ConvertSDToStringSDDomainW"]}
 {"@id":"CryptGenKey","symbol_ids":["CryptGenKey","CryptGenKeyStub"]}
-{"@id":"LsaQuerySecretAes","symbol_ids":["LsaQuerySecretAes"]}
 {"@id":"RegOverridePredefKey","symbol_ids":["RegOverridePredefKey"]}
 {"@id":"RegSaveKeyW","symbol_ids":["RegSaveKeyW"]}
 {"@id":"SaferpGenericTableFree","symbol_ids":["SaferpGenericTableFree"]}
 {"@id":"_WsdpInitiateShutdownHelper","symbol_ids":["_WsdpInitiateShutdownHelper"]}
 {"@id":"__CodeAuthzpFetchIdentsForLevel","symbol_ids":["__CodeAuthzpFetchIdentsForLevel"]}
+{"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache","symbol_ids":["wil_details_FeatureReporting_IncrementOpportunityInCache"]}

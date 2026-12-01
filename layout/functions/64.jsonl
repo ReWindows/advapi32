@@ -1,8 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":212,"@id":"??$Write@U?$_tlgWrapBuffer@U_UNICODE_STRING@@@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapBuffer@U_UNICODE_STRING@@@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13100,"/size":108,"@id":"?PerfpUpdateCounterIndices@@YAXPEAXPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269872,"/size":96,"@id":"BuildTrusteeWithObjectsAndNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243324,"/size":788,"@id":"CodeAuthzpComputeImageHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328976,"/size":312,"@id":"EncodeAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77960,"/size":296,"@id":"LocalBaseRegDeleteKeyEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129656,"/size":536,"@id":"LsapCrGenerateHMACWithSHA512"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391212,"/size":532,"@id":"WmipReceiveNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12884,"/size":108,"@id":"?PerfpUpdateCounterIndices@@YAXPEAXPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263760,"/size":96,"@id":"BuildTrusteeWithObjectsAndNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237212,"/size":788,"@id":"CodeAuthzpComputeImageHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322752,"/size":312,"@id":"EncodeAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78120,"/size":296,"@id":"LocalBaseRegDeleteKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384988,"/size":532,"@id":"WmipReceiveNotifications"}

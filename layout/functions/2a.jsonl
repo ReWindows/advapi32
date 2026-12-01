@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202304,"/size":32,"@id":"CryptSignHashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107312,"/size":32,"@id":"ImpersonateSelf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431588,"/size":216,"@id":"LsapCreateBindingHandleForLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49444,"/size":64,"@id":"PerflibciSetObjectsValidityState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108324,"/size":36,"@id":"WsdpInitiateShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405573,"/size":12,"@id":"`WctGetThreadWaitChain'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196192,"/size":32,"@id":"CryptSignHashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107472,"/size":32,"@id":"ImpersonateSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426596,"/size":216,"@id":"LsapCreateBindingHandleForLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49588,"/size":64,"@id":"PerflibciSetObjectsValidityState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108484,"/size":36,"@id":"WsdpInitiateShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399349,"/size":12,"@id":"`WctGetThreadWaitChain'::`1'::dtor$2"}
