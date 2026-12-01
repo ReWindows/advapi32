@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176880,"/size":16,"@id":"AuditSetGlobalSaclW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253296,"/size":48,"@id":"BaseRegLoadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89424,"/size":16,"@id":"GetSecurityDescriptorDacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251888,"/size":256,"@id":"InitiateShutdownA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190528,"/size":92,"@id":"LsaRemovePrivilegesFromAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386152,"/size":68,"@id":"LsapCrUnicodeToClearValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180256,"/size":16,"@id":"AuditSetGlobalSaclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257648,"/size":48,"@id":"BaseRegLoadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89632,"/size":16,"@id":"GetSecurityDescriptorDacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256240,"/size":256,"@id":"InitiateShutdownA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193904,"/size":92,"@id":"LsaRemovePrivilegesFromAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390504,"/size":68,"@id":"LsapCrUnicodeToClearValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16608,"/size":16,"@id":"StartTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356444,"/size":116,"@id":"WmipQueryInstanceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360796,"/size":116,"@id":"WmipQueryInstanceInfo"}

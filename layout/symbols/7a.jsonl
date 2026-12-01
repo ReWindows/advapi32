@@ -1,8 +1,9 @@
-{"/rva":520768,"/size":0,"/vaddr":6442971712,"@id":"??_C@_1EK@CDBCGHNF@?$AA7?$AA6?$AA5?$AA2?$AA9?$AA4?$AAB?$AAA?$AA?9?$AA6?$AA0?$AAB?$AAC?$AA?9?$AA4@"}
-{"/rva":237264,"/size":144,"/vaddr":6442688208,"@id":"ConvertAccessToSecurityDescriptorW"}
-{"/procedure_size":28,"/rva":306679,"/size":28,"/vaddr":6442757623,"@id":"ElfChangeNotify$filt$0"}
-{"/procedure_size":28,"/rva":187749,"/size":28,"/vaddr":6442638693,"@id":"LsaGetSystemAccessAccount$filt$0"}
-{"/rva":651800,"/size":0,"/vaddr":6443102744,"@id":"__imp_CryptCATAdminAcquireContext"}
-{"/rva":456024,"/size":0,"/vaddr":6442906968,"@id":"__imp_LoadLibraryW"}
-{"/rva":460328,"/size":0,"/vaddr":6442911272,"@id":"__imp_RtlInitializeGenericTableAvl"}
-{"/rva":458992,"/size":0,"/vaddr":6442909936,"@id":"__imp__ultow"}
+{"/rva":528800,"/size":0,"/vaddr":6442979744,"@id":"??_C@_1EK@CDBCGHNF@?$AA7?$AA6?$AA5?$AA2?$AA9?$AA4?$AAB?$AAA?$AA?9?$AA6?$AA0?$AAB?$AAC?$AA?9?$AA4@"}
+{"/rva":481832,"/size":0,"/vaddr":6442932776,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
+{"/rva":241616,"/size":144,"/vaddr":6442692560,"@id":"ConvertAccessToSecurityDescriptorW"}
+{"/procedure_size":28,"/rva":311031,"/size":28,"/vaddr":6442761975,"@id":"ElfChangeNotify$filt$0"}
+{"/procedure_size":28,"/rva":191125,"/size":28,"/vaddr":6442642069,"@id":"LsaGetSystemAccessAccount$filt$0"}
+{"/rva":659992,"/size":0,"/vaddr":6443110936,"@id":"__imp_CryptCATAdminAcquireContext"}
+{"/rva":462568,"/size":0,"/vaddr":6442913512,"@id":"__imp_LoadLibraryW"}
+{"/rva":466872,"/size":0,"/vaddr":6442917816,"@id":"__imp_RtlInitializeGenericTableAvl"}
+{"/rva":465536,"/size":0,"/vaddr":6442916480,"@id":"__imp__ultow"}
