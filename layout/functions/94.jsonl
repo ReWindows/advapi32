@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125752,"/size":592,"@id":"?WctIsSocketRestorable@@YAKPEAU_WCT_CLIENT_HANDLE@@_KPEAHHKPEA_WPEAT_SOCKADDR_INET@@4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209160,"/size":295,"@id":"AuditpSetGlobalSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306288,"/size":216,"@id":"GetFileSecurityA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304077,"/size":34,"@id":"QueryServiceLockStatusW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133076,"/size":136,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209176,"/size":295,"@id":"AuditpSetGlobalSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306304,"/size":216,"@id":"GetFileSecurityA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304093,"/size":34,"@id":"QueryServiceLockStatusW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132984,"/size":136,"@id":"__GSHandlerCheck_EH4"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356532,"/size":272,"@id":"?DisablePerfLibrary@@YAXPEAUEXT_OBJECT@@KK_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356548,"/size":272,"@id":"?DisablePerfLibrary@@YAXPEAUEXT_OBJECT@@KK_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46480,"/size":32,"@id":"DuplicateToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34492,"/size":372,"@id":"ElfCreateReconnInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267456,"/size":768,"@id":"LookupSecurityDescriptorPartsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210462,"/size":34,"@id":"LsaCreateAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203440,"/size":16,"@id":"LsaEnumerateAccountsWithUserRight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127087,"/size":34,"@id":"LsaRetrievePrivateDataAes$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216927,"/size":34,"@id":"LsaSetCAPs$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204464,"/size":32,"@id":"RegDeleteKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267472,"/size":768,"@id":"LookupSecurityDescriptorPartsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210478,"/size":34,"@id":"LsaCreateAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203344,"/size":16,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127027,"/size":34,"@id":"LsaRetrievePrivateDataAes$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216943,"/size":34,"@id":"LsaSetCAPs$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204480,"/size":32,"@id":"RegDeleteKeyValueA"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102088,"/size":136,"@id":"?PerflibciGetKeyPerflib@@YAPEAUHKEY__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17464,"/size":132,"@id":"?PerfpDeleteErrorLogs@@YAXPEAUERROR_LOG@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407736,"/size":48,"@id":"?reset@?$unique_any@Ufile_handle_traits@tlx@@@tlx@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133782,"/size":34,"@id":"ElfDeregisterEventSource$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240560,"/size":208,"@id":"GetInformationCodeAuthzLevelW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138352,"/size":32,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203824,"/size":16,"@id":"LsaLookupSids2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278320,"/size":64,"@id":"SetEntriesInAuditListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368716,"/size":132,"@id":"WPP_SF_sd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407752,"/size":48,"@id":"?reset@?$unique_any@Ufile_handle_traits@tlx@@@tlx@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133686,"/size":34,"@id":"ElfDeregisterEventSource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240576,"/size":208,"@id":"GetInformationCodeAuthzLevelW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138256,"/size":32,"@id":"GetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203728,"/size":16,"@id":"LsaLookupSids2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278336,"/size":64,"@id":"SetEntriesInAuditListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368732,"/size":132,"@id":"WPP_SF_sd"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117456,"/size":18,"@id":"ChangeServiceConfig2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201168,"/size":32,"@id":"CredDeleteW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201072,"/size":32,"@id":"CredDeleteW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122596,"/size":84,"@id":"IsGetProcessWindowStationPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138992,"/size":32,"@id":"RegCreateKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138896,"/size":32,"@id":"RegCreateKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39008,"/size":80,"@id":"RegEnumKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204656,"/size":32,"@id":"RegLoadKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394476,"/size":256,"@id":"WmipGetDevInstProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204672,"/size":32,"@id":"RegLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394492,"/size":256,"@id":"WmipGetDevInstProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121427,"/size":18,"@id":"__imp_load_CredFindBestCredentialA"}

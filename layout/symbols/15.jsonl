@@ -1,12 +1,12 @@
-{"/rva":583008,"/size":0,"/vaddr":6443033952,"@id":"??_C@_1BE@MFOEGDMN@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs@"}
+{"/rva":582992,"/size":0,"/vaddr":6443033936,"@id":"??_C@_1BE@MFOEGDMN@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAs@"}
 {"/rva":688240,"/size":0,"/vaddr":6443139184,"@id":"?gDebugRequestedMode@@3KA"}
 {"/rva":117456,"/size":0,"/vaddr":6442568400,"@id":"ChangeServiceConfig2W"}
-{"/rva":201168,"/size":0,"/vaddr":6442652112,"@id":"CredDeleteW"}
+{"/rva":201072,"/size":0,"/vaddr":6442652016,"@id":"CredDeleteW"}
 {"/rva":122596,"/size":0,"/vaddr":6442573540,"@id":"IsGetProcessWindowStationPresent"}
-{"/rva":138992,"/size":0,"/vaddr":6442589936,"@id":"RegCreateKeyExA"}
+{"/rva":138896,"/size":0,"/vaddr":6442589840,"@id":"RegCreateKeyExA"}
 {"/rva":39008,"/size":80,"/vaddr":6442489952,"@id":"RegEnumKeyW"}
-{"/rva":204656,"/size":0,"/vaddr":6442655600,"@id":"RegLoadKeyW"}
-{"/rva":394476,"/size":256,"/vaddr":6442845420,"@id":"WmipGetDevInstProperty"}
+{"/rva":204672,"/size":0,"/vaddr":6442655616,"@id":"RegLoadKeyW"}
+{"/rva":394492,"/size":256,"/vaddr":6442845436,"@id":"WmipGetDevInstProperty"}
 {"/rva":510136,"/size":0,"/vaddr":6442961080,"@id":"__imp_CreateThreadpoolIo"}
 {"/rva":514728,"/size":0,"/vaddr":6442965672,"@id":"__imp_DbgPrint"}
 {"/rva":509640,"/size":0,"/vaddr":6442960584,"@id":"__imp_ExpandEnvironmentStringsW"}
@@ -15,4 +15,4 @@
 {"/rva":509512,"/size":0,"/vaddr":6442960456,"@id":"__imp_LeaveCriticalSection"}
 {"/rva":121427,"/size":18,"/vaddr":6442572371,"@id":"__imp_load_CredFindBestCredentialA"}
 {"/rva":530912,"/size":0,"/vaddr":6442981856,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
-{"/rva":618504,"/size":0,"/vaddr":6443069448,"@id":"WINTRUST_NULL_THUNK_DATA_DLB"}
+{"/rva":618440,"/size":0,"/vaddr":6443069384,"@id":"WINTRUST_NULL_THUNK_DATA_DLB"}

@@ -1,8 +1,8 @@
 {"/rva":50644,"/size":36,"/vaddr":6442501588,"@id":"?PerflibciLocalWaitForMutex@@YAKPEAX@Z"}
 {"/rva":43136,"/size":32,"/vaddr":6442494080,"@id":"AllocateAndInitializeSidStub"}
-{"/rva":273264,"/size":80,"/vaddr":6442724208,"@id":"ConvertSecurityDescriptorToAccessA"}
-{"/rva":202128,"/size":32,"/vaddr":6442653072,"@id":"CredpConvertCredentialStub"}
-{"/rva":196432,"/size":96,"/vaddr":6442647376,"@id":"FileEncryptionStatusW"}
+{"/rva":273280,"/size":80,"/vaddr":6442724224,"@id":"ConvertSecurityDescriptorToAccessA"}
+{"/rva":202032,"/size":32,"/vaddr":6442652976,"@id":"CredpConvertCredentialStub"}
+{"/rva":196336,"/size":96,"/vaddr":6442647280,"@id":"FileEncryptionStatusW"}
 {"/rva":47280,"/size":76,"/vaddr":6442498224,"@id":"RegEnumKeyA"}
 {"/rva":49456,"/size":32,"/vaddr":6442500400,"@id":"StartTraceWStub"}
 {"/rva":673600,"/size":0,"/vaddr":6443124544,"@id":"WmipGNHead"}
