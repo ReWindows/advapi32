@@ -1,6 +1,1 @@
-{"@id":"CreateRestrictedToken","symbol_ids":["CreateRestrictedToken","CreateRestrictedTokenStub"]}
-{"@id":"DuplicateTokenEx","symbol_ids":["DuplicateTokenEx","DuplicateTokenExStub"]}
-{"@id":"InitializeAcl","symbol_ids":["InitializeAcl","InitializeAclStub"]}
-{"@id":"LsaICLookupNamesWithCreds","symbol_ids":["LsaICLookupNamesWithCreds","LsaICLookupNamesWithCredsStub"]}
-{"@id":"WPP_SF_dq","symbol_ids":["WPP_SF_dq"]}
-{"@id":"`WctRemoveEntry'::`1'::dtor$0","symbol_ids":["`WctRemoveEntry'::`1'::dtor$0"]}
+{"@id":"IsSaferCloseLevelPresent","symbol_ids":["IsSaferCloseLevelPresent","IsSaferComputeTokenFromLevelPresent","IsSaferCreateLevelPresent","IsSaferGetLevelInformationPresent","IsSaferGetPolicyInformationPresent","IsSaferIdentifyLevelPresent","IsSaferRecordEventLogEntryPresent","IsSaferSetLevelInformationPresent","IsSaferSetPolicyInformationPresent","IsSaferiCompareTokenLevelsPresent","IsSaferiIsExecutableFileTypePresent","IsSaferiSearchMatchingHashRulesPresent"]}
