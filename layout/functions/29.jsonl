@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":233140,"/size":124,"@id":"?FreeApplicationInfo@@YAXPEAU__MIDL_appmgmt_0004@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199728,"/size":32,"@id":"AddAuditAccessAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202576,"/size":32,"@id":"CryptSetProviderExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377936,"/size":192,"@id":"WmiQueryGuidInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233524,"/size":124,"@id":"?FreeApplicationInfo@@YAXPEAU__MIDL_appmgmt_0004@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200112,"/size":32,"@id":"AddAuditAccessAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202960,"/size":32,"@id":"CryptSetProviderExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380080,"/size":192,"@id":"WmiQueryGuidInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110480,"/size":624,"@id":"WsdpBindClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398371,"/size":12,"@id":"`WctCalibrateWFSOSyscallNumber'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433796,"/size":272,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400515,"/size":12,"@id":"`WctCalibrateWFSOSyscallNumber'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295480,"/size":272,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

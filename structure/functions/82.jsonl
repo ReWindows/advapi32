@@ -4,6 +4,7 @@
 {"@id":"LsaSetTrustedDomainInfoByName","symbol_ids":["LsaSetTrustedDomainInfoByName"]}
 {"@id":"QueryServiceLockStatusA","symbol_ids":["QueryServiceLockStatusA"]}
 {"@id":"RegUnLoadKeyA","symbol_ids":["RegUnLoadKeyA","RegUnLoadKeyAStub"]}
+{"@id":"RegpCalculateConnectionFlags","symbol_ids":["RegpCalculateConnectionFlags"]}
 {"@id":"__imp_load_CredWriteA","symbol_ids":["__imp_load_CredWriteA"]}
 {"@id":"__imp_load_CryptGetProvParam","symbol_ids":["__imp_load_CryptGetProvParam"]}
 {"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

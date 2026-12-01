@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":406580,"/size":312,"@id":"?WctInitPackage@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202032,"/size":32,"@id":"CredpConvertCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202128,"/size":32,"@id":"CredpDecodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195232,"/size":144,"@id":"DecryptFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408724,"/size":312,"@id":"?WctInitPackage@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202416,"/size":32,"@id":"CredpConvertCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202512,"/size":32,"@id":"CredpDecodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195616,"/size":144,"@id":"DecryptFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57304,"/size":56,"@id":"LocalConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211888,"/size":290,"@id":"LsaGetAppliedCAPIDs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220704,"/size":127,"@id":"LsaQueryForestTrustInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368040,"/size":164,"@id":"McTemplateU0zq_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438896,"/size":124,"@id":"RtlStringCbCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212272,"/size":290,"@id":"LsaGetAppliedCAPIDs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221088,"/size":127,"@id":"LsaQueryForestTrustInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370184,"/size":164,"@id":"McTemplateU0zq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439464,"/size":124,"@id":"RtlStringCbCatW"}

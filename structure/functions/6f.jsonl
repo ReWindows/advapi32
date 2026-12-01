@@ -2,6 +2,7 @@
 {"@id":"?PerfpExceptionHandler@@YAXK@Z","symbol_ids":["?PerfpExceptionHandler@@YAXK@Z"]}
 {"@id":"BaseRegGetVersion","symbol_ids":["BaseRegGetVersion"]}
 {"@id":"CreateWellKnownSid","symbol_ids":["CreateWellKnownSid","CreateWellKnownSidStub"]}
+{"@id":"Feature_1970613562__private_IsEnabledFallback","symbol_ids":["Feature_1970613562__private_IsEnabledFallback"]}
 {"@id":"LocalOpenLocalMachine","symbol_ids":["LocalOpenLocalMachine"]}
 {"@id":"LsaInvokeTrustScanner$filt$0","symbol_ids":["LsaInvokeTrustScanner$filt$0"]}
 {"@id":"RegDeleteKeyTransactedW","symbol_ids":["RegDeleteKeyTransactedW"]}
