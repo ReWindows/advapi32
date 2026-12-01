@@ -1,9 +1,9 @@
 {"/rva":540860,"/size":0,"/vaddr":6442991804,"@id":"??_C@_15NAFBOLGP@?$AAS?$AAD?$AA?$AA@"}
 {"/rva":434328,"/size":0,"/vaddr":6442885272,"@id":"??_C@_19DOLFOBJP@?$AA?4?$AAd?$AAa?$AAt?$AA?$AA@"}
-{"/rva":306528,"/size":76,"/vaddr":6442757472,"@id":"GetStringConditionFromBinary"}
-{"/rva":257024,"/size":20,"/vaddr":6442707968,"@id":"GetTrusteeTypeW"}
-{"/procedure_size":28,"/rva":215157,"/size":28,"/vaddr":6442666101,"@id":"LsaSetForestTrustInformation2$filt$0"}
-{"/rva":200352,"/size":0,"/vaddr":6442651296,"@id":"SetPrivateObjectSecurityEx"}
+{"/rva":306640,"/size":76,"/vaddr":6442757584,"@id":"GetStringConditionFromBinary"}
+{"/rva":257120,"/size":20,"/vaddr":6442708064,"@id":"GetTrusteeTypeW"}
+{"/procedure_size":28,"/rva":215253,"/size":28,"/vaddr":6442666197,"@id":"LsaSetForestTrustInformation2$filt$0"}
+{"/rva":200448,"/size":0,"/vaddr":6442651392,"@id":"SetPrivateObjectSecurityEx"}
 {"/rva":426760,"/size":0,"/vaddr":6442877704,"@id":"__imp_NtReplaceKey"}
 {"/rva":662512,"/size":0,"/vaddr":6443113456,"@id":"g_ProviderList"}
 {"/rva":423728,"/size":0,"/vaddr":6442874672,"@id":"api-ms-win-core-sysinfo-l1-2-1_NULL_THUNK_DATA"}

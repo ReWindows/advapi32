@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223384,"/size":288,"@id":"?AppmgmtGetUserSid@@YAPEAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203856,"/size":112,"@id":"AuditLookupCategoryIdFromCategoryGuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223480,"/size":288,"@id":"?AppmgmtGetUserSid@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203952,"/size":112,"@id":"AuditLookupCategoryIdFromCategoryGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7680,"/size":624,"@id":"CommandLineFromMsiDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198304,"/size":16,"@id":"CryptEnumProvidersA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395784,"/size":120,"@id":"EnumStateDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318880,"/size":68,"@id":"GetDigitFromChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261792,"/size":288,"@id":"GetOverlappedAccessResults"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198288,"/size":16,"@id":"CryptEnumProvidersA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395880,"/size":120,"@id":"EnumStateDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318992,"/size":68,"@id":"GetDigitFromChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261888,"/size":288,"@id":"GetOverlappedAccessResults"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59872,"/size":112,"@id":"LsaLookupPrivilegeValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105136,"/size":16,"@id":"ProcessTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122896,"/size":48,"@id":"SetServiceBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122880,"/size":48,"@id":"SetServiceBits"}

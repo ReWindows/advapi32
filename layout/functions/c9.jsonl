@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":382320,"/size":48,"@id":"?WctGetCurrentModule@@YAPEAUHINSTANCE__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382416,"/size":48,"@id":"?WctGetCurrentModule@@YAPEAUHINSTANCE__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193936,"/size":256,"@id":"LoadAndInitFeClient"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119104,"/size":12,"@id":"LsaStorePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410132,"/size":248,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265552,"/size":992,"@id":"SetSecurityInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342424,"/size":60,"@id":"WPP_SF_D"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359664,"/size":240,"@id":"WmiExecuteMethodA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409928,"/size":248,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265648,"/size":992,"@id":"SetSecurityInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342536,"/size":60,"@id":"WPP_SF_D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359760,"/size":240,"@id":"WmiExecuteMethodA"}

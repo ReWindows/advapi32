@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":291808,"/size":64,"@id":"BaseRegSaveKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291904,"/size":64,"@id":"BaseRegSaveKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70512,"/size":400,"@id":"ConvertStringSidToSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198496,"/size":16,"@id":"DeleteService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198480,"/size":16,"@id":"DeleteService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114768,"/size":184,"@id":"InitiateShutdownW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408504,"/size":136,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413616,"/size":212,"@id":"LsapCrPrepareDataForHMACSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348876,"/size":84,"@id":"WPP_SF_id"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361872,"/size":128,"@id":"WmiNotificationRegistrationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127520,"/size":128,"@id":"__tailMerge_api_ms_win_security_lsalookup_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408316,"/size":136,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413208,"/size":212,"@id":"LsapCrPrepareDataForHMACSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348988,"/size":84,"@id":"WPP_SF_id"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361968,"/size":128,"@id":"WmiNotificationRegistrationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127504,"/size":128,"@id":"__tailMerge_api_ms_win_security_lsalookup_l1_1_1_dll"}

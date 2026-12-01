@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":270860,"/size":324,"@id":"?ConvertTrusteeWToTrusteeA@@YAKPEAU_TRUSTEE_W@@PEAPEAU_TRUSTEE_A@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270956,"/size":324,"@id":"?ConvertTrusteeWToTrusteeA@@YAKPEAU_TRUSTEE_W@@PEAPEAU_TRUSTEE_A@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191984,"/size":128,"@id":"AddUsersToEncryptedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229516,"/size":248,"@id":"CodeAuthzpSidInSidAndAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130288,"/size":16,"@id":"DelayLoadFailureHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334448,"/size":72,"@id":"ElfFlushEventLog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229612,"/size":248,"@id":"CodeAuthzpSidInSidAndAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130272,"/size":16,"@id":"DelayLoadFailureHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334560,"/size":72,"@id":"ElfFlushEventLog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95936,"/size":356,"@id":"ElfRegisterEventSourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93520,"/size":96,"@id":"PerflibCompareResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90908,"/size":128,"@id":"PerflibiIsEqualCounter"}

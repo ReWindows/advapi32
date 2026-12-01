@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":270304,"/size":220,"@id":"?ConvertStringAToStringW@@YAKPEADPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270400,"/size":220,"@id":"?ConvertStringAToStringW@@YAKPEADPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118560,"/size":80,"@id":"AccProvpAllocateProviderList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192832,"/size":160,"@id":"EncryptFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412552,"/size":592,"@id":"LsapCrEncryptDataWithAES"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130800,"/size":101,"@id":"OpenExtensibleObjects$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283564,"/size":88,"@id":"StringCchLengthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333200,"/size":80,"@id":"ULongAddStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129312,"/size":20,"@id":"__imp_load_CredpEncodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412144,"/size":592,"@id":"LsapCrEncryptDataWithAES"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130784,"/size":101,"@id":"OpenExtensibleObjects$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283660,"/size":88,"@id":"StringCchLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333312,"/size":80,"@id":"ULongAddStringSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129296,"/size":20,"@id":"__imp_load_CredpEncodeCredential"}
