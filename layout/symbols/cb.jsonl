@@ -1,7 +1,8 @@
-{"/rva":244396,"/size":228,"/vaddr":6442695340,"@id":"AnsiToUnicode"}
-{"/rva":214196,"/size":304,"/vaddr":6442665140,"@id":"CodeAuthzpFormatIdentityKeyPath"}
-{"/rva":172736,"/size":16,"/vaddr":6442623680,"@id":"ControlServiceExWStub"}
-{"/rva":202060,"/size":84,"/vaddr":6442653004,"@id":"__CodeAuthzpCountIdentsForLevel"}
+{"/rva":244380,"/size":228,"/vaddr":6442695324,"@id":"AnsiToUnicode"}
+{"/rva":214180,"/size":304,"/vaddr":6442665124,"@id":"CodeAuthzpFormatIdentityKeyPath"}
+{"/rva":172720,"/size":16,"/vaddr":6442623664,"@id":"ControlServiceExWStub"}
+{"/procedure_size":75,"/rva":248684,"/size":75,"/vaddr":6442699628,"@id":"StringCopyWorkerW"}
+{"/rva":202044,"/size":84,"/vaddr":6442652988,"@id":"__CodeAuthzpCountIdentsForLevel"}
 {"/rva":613344,"/size":0,"/vaddr":6443064288,"@id":"__hmod__CRYPTBASE_dll"}
 {"/rva":643672,"/size":0,"/vaddr":6443094616,"@id":"__imp_CredGetTargetInfoA"}
 {"/rva":447088,"/size":0,"/vaddr":6442898032,"@id":"__imp_ReleaseMutex"}

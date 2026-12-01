@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99616,"/size":48,"@id":"BuildExplicitAccessWithNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181760,"/size":128,"@id":"LsaEnumeratePrivilegesOfAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86480,"/size":304,"@id":"RegQueryValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100512,"/size":48,"@id":"BuildExplicitAccessWithNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181744,"/size":89,"@id":"LsaEnumeratePrivilegesOfAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182044,"/size":28,"@id":"LsaEnumerateTrustedDomains$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87376,"/size":304,"@id":"RegQueryValueW"}

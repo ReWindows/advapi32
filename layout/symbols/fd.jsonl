@@ -1,10 +1,11 @@
 {"/rva":509944,"/size":0,"/vaddr":6442960888,"@id":"??_C@_0BH@NEPENAND@AccProvCancelOperation?$AA@"}
 {"/rva":513952,"/size":0,"/vaddr":6442964896,"@id":"??_C@_1CG@BKMGCEOH@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2?$AAI?$AAn?$AAi?$AAt?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AA?$AA@"}
-{"/rva":85328,"/size":48,"/vaddr":6442536272,"@id":"SaferpLevelObjpTableCompare"}
-{"/rva":98800,"/size":16,"/vaddr":6442549744,"@id":"SetNamedSecurityInfoWStub"}
-{"/rva":17776,"/size":272,"/vaddr":6442468720,"@id":"TreeResetNamedSecurityInfoW"}
-{"/rva":194768,"/size":80,"/vaddr":6442645712,"@id":"UninstallApplication"}
-{"/rva":331856,"/size":128,"/vaddr":6442782800,"@id":"WmiQueryAllDataMultipleA"}
+{"/procedure_size":307,"/rva":320380,"/size":307,"/vaddr":6442771324,"@id":"CreateRpcBinding"}
+{"/rva":86224,"/size":48,"/vaddr":6442537168,"@id":"SaferpLevelObjpTableCompare"}
+{"/rva":99696,"/size":16,"/vaddr":6442550640,"@id":"SetNamedSecurityInfoWStub"}
+{"/rva":18672,"/size":272,"/vaddr":6442469616,"@id":"TreeResetNamedSecurityInfoW"}
+{"/rva":194752,"/size":80,"/vaddr":6442645696,"@id":"UninstallApplication"}
+{"/rva":331840,"/size":128,"/vaddr":6442782784,"@id":"WmiQueryAllDataMultipleA"}
 {"/rva":449456,"/size":0,"/vaddr":6442900400,"@id":"__imp_AreAnyAccessesGranted"}
 {"/rva":449640,"/size":0,"/vaddr":6442900584,"@id":"__imp_EnumServicesStatusExW"}
 {"/rva":450856,"/size":0,"/vaddr":6442901800,"@id":"__imp_NtOpenSymbolicLinkObject"}

@@ -1,7 +1,8 @@
 {"/rva":509064,"/size":0,"/vaddr":6442960008,"@id":"??_C@_1BK@NILCLPDE@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":90288,"/size":0,"/vaddr":6442541232,"@id":"CryptSetHashParam"}
-{"/rva":373452,"/size":236,"/vaddr":6442824396,"@id":"LsaRetrievePrivateData"}
-{"/rva":176000,"/size":16,"/vaddr":6442626944,"@id":"RegLoadMUIStringWStub"}
+{"/rva":91184,"/size":0,"/vaddr":6442542128,"@id":"CryptSetHashParam"}
+{"/rva":373436,"/size":236,"/vaddr":6442824380,"@id":"LsaRetrievePrivateData"}
+{"/rva":175984,"/size":16,"/vaddr":6442626928,"@id":"RegLoadMUIStringWStub"}
+{"/procedure_size":75,"/rva":327996,"/size":75,"/vaddr":6442778940,"@id":"RtlStringCopyWorkerW"}
 {"/rva":644152,"/size":0,"/vaddr":6443095096,"@id":"__imp_BCryptOpenAlgorithmProvider"}
 {"/rva":450352,"/size":0,"/vaddr":6442901296,"@id":"__imp_RtlGetThreadPreferredUILanguages"}
 {"/rva":448656,"/size":0,"/vaddr":6442899600,"@id":"__imp_StopTraceW"}

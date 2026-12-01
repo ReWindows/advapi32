@@ -1,8 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197112,"/size":312,"@id":"?Bind@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104396,"/size":156,"@id":"AccProvpGetProviderCapabilities"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83600,"/size":16,"@id":"EtwDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363888,"/size":96,"@id":"NewAbortShutdownCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197096,"/size":312,"@id":"?Bind@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105292,"/size":156,"@id":"AccProvpGetProviderCapabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84496,"/size":16,"@id":"EtwDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115180,"/size":28,"@id":"LsaQueryInformationPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363872,"/size":96,"@id":"NewAbortShutdownCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":8,"@id":"PerfAddCounters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364656,"/size":32,"@id":"RegConn_nb_ipx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98640,"/size":96,"@id":"WmiCloseBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110369,"/size":12,"@id":"__imp_load_CryptContextAddRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364640,"/size":32,"@id":"RegConn_nb_ipx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259927,"/size":28,"@id":"UnlockServiceDatabase$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99536,"/size":96,"@id":"WmiCloseBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111265,"/size":12,"@id":"__imp_load_CryptContextAddRef"}

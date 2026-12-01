@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":110688,"/size":6,"@id":"ControlTraceW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181344,"/size":208,"@id":"LsaEnumerateAccounts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66560,"/size":1116,"@id":"QueryExtensibleData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111392,"/size":6,"@id":"QueryUserServiceNameForContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111905,"/size":12,"@id":"__imp_load_BCryptHashData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111584,"/size":6,"@id":"ControlTraceW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181328,"/size":160,"@id":"LsaEnumerateAccounts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372223,"/size":28,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67456,"/size":1116,"@id":"QueryExtensibleData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112288,"/size":6,"@id":"QueryUserServiceNameForContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112801,"/size":12,"@id":"__imp_load_BCryptHashData"}

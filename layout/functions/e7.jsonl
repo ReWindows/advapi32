@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":267824,"/size":128,"@id":"ClearEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230768,"/size":64,"@id":"ConvertSecurityDescriptorToAccessNamedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87888,"/size":16,"@id":"CryptHashData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193360,"/size":544,"@id":"GetLocalManagedApplicationData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175392,"/size":16,"@id":"NotifyServiceStatusChangeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244624,"/size":224,"@id":"OpenTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11508,"/size":128,"@id":"PerfpAddInstanceToBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105424,"/size":16,"@id":"RegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267808,"/size":128,"@id":"ClearEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230752,"/size":64,"@id":"ConvertSecurityDescriptorToAccessNamedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88784,"/size":16,"@id":"CryptHashData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193344,"/size":544,"@id":"GetLocalManagedApplicationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188800,"/size":28,"@id":"LsaQueryTrustedDomainInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175376,"/size":16,"@id":"NotifyServiceStatusChangeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244608,"/size":224,"@id":"OpenTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12392,"/size":128,"@id":"PerfpAddInstanceToBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106320,"/size":16,"@id":"RegGetKeySecurity"}

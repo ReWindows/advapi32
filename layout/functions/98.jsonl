@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205476,"/size":300,"@id":"GetPackagePathForMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96080,"/size":16,"@id":"PREGISTRY_SERVER_NAME_bind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326312,"/size":192,"@id":"PerfpAllocateCounterSetMultiInsts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269648,"/size":552,"@id":"ReportEventA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335920,"/size":144,"@id":"WmipConvertWADToAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340348,"/size":1036,"@id":"WmipRegistryToImagePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205460,"/size":300,"@id":"GetPackagePathForMoniker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181833,"/size":28,"@id":"LsaEnumeratePrivilegesOfAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96976,"/size":16,"@id":"PREGISTRY_SERVER_NAME_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326296,"/size":192,"@id":"PerfpAllocateCounterSetMultiInsts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269632,"/size":552,"@id":"ReportEventA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335904,"/size":144,"@id":"WmipConvertWADToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340332,"/size":1036,"@id":"WmipRegistryToImagePath"}

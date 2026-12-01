@@ -1,11 +1,11 @@
 {"/rva":503364,"/size":0,"/vaddr":6442954308,"@id":"??_C@_15IGNKAAHD@?$AAR?$AAC?$AA?$AA@"}
 {"/rva":511160,"/size":0,"/vaddr":6442962104,"@id":"??_C@_1BM@FJMGANEC@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
 {"/rva":465728,"/size":0,"/vaddr":6442916672,"@id":"??_C@_1EI@ELGCODIK@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?9?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?9?$AAl?$AA1?$AA?9@"}
-{"/rva":352368,"/size":652,"/vaddr":6442803312,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAPEAXPEAW4_WCT_OBJECT_TYPE@@@Z"}
-{"/rva":173840,"/size":16,"/vaddr":6442624784,"@id":"CredpEncodeCredentialStub"}
-{"/rva":312636,"/size":260,"/vaddr":6442763580,"@id":"KillPerflibFunctionTimer"}
-{"/rva":175104,"/size":16,"/vaddr":6442626048,"@id":"LsaLookupSids2Stub"}
-{"/rva":16944,"/size":80,"/vaddr":6442467888,"@id":"RegEnumKeyExAStub"}
+{"/rva":352352,"/size":652,"/vaddr":6442803296,"@id":"?WctGetObjectInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAXPEAPEAXPEAW4_WCT_OBJECT_TYPE@@@Z"}
+{"/rva":173824,"/size":16,"/vaddr":6442624768,"@id":"CredpEncodeCredentialStub"}
+{"/rva":312620,"/size":260,"/vaddr":6442763564,"@id":"KillPerflibFunctionTimer"}
+{"/rva":175088,"/size":16,"/vaddr":6442626032,"@id":"LsaLookupSids2Stub"}
+{"/rva":17840,"/size":80,"/vaddr":6442468784,"@id":"RegEnumKeyExAStub"}
 {"/rva":447496,"/size":0,"/vaddr":6442898440,"@id":"__imp_RegKrnGetHKEY_ClassesRootAddress"}
 {"/rva":451448,"/size":0,"/vaddr":6442902392,"@id":"__imp_RtlWaitOnAddress"}
 {"/rva":450000,"/size":0,"/vaddr":6442900944,"@id":"__imp_StartServiceCtrlDispatcherA"}

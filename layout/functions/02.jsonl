@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":242568,"/size":96,"@id":"?Insert@CSList@@QEAAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100688,"/size":224,"@id":"ElfGetLogInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174464,"/size":16,"@id":"ImpersonateAnonymousToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261984,"/size":504,"@id":"LookupAccountNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248064,"/size":32,"@id":"RegConnectRegistryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214656,"/size":64,"@id":"SaferiChangeRegistryScope"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113648,"/size":134,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242552,"/size":96,"@id":"?Insert@CSList@@QEAAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101584,"/size":224,"@id":"ElfGetLogInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174448,"/size":16,"@id":"ImpersonateAnonymousToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261968,"/size":504,"@id":"LookupAccountNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186634,"/size":28,"@id":"LsaSetInformationTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248048,"/size":32,"@id":"RegConnectRegistryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214640,"/size":64,"@id":"SaferiChangeRegistryScope"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114544,"/size":134,"@id":"__GSHandlerCheck_SEH"}
