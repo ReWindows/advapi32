@@ -1,8 +1,8 @@
-{"/rva":574496,"/size":0,"/vaddr":6443025440,"@id":"??_C@_0CA@DHIBLJBO@AccProvHandleRevokeAccessRights@"}
-{"/rva":519520,"/size":0,"/vaddr":6442970464,"@id":"??_C@_1BA@DOOOBNCO@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AA0?$AA4?$AAu@"}
-{"/rva":578216,"/size":0,"/vaddr":6443029160,"@id":"??_C@_1BA@NMDNJJOO@?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs@"}
-{"/rva":575376,"/size":0,"/vaddr":6443026320,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs@"}
-{"/rva":526328,"/size":0,"/vaddr":6442977272,"@id":"??_C@_1BG@DGJKGDAI@?$AAu?$AAs?$AAo?$AAs?$AAv?$AAc?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":574560,"/size":0,"/vaddr":6443025504,"@id":"??_C@_0CA@DHIBLJBO@AccProvHandleRevokeAccessRights@"}
+{"/rva":519552,"/size":0,"/vaddr":6442970496,"@id":"??_C@_1BA@DOOOBNCO@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AA0?$AA4?$AAu@"}
+{"/rva":578280,"/size":0,"/vaddr":6443029224,"@id":"??_C@_1BA@NMDNJJOO@?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs@"}
+{"/rva":575440,"/size":0,"/vaddr":6443026384,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs@"}
+{"/rva":526360,"/size":0,"/vaddr":6442977304,"@id":"??_C@_1BG@DGJKGDAI@?$AAu?$AAs?$AAo?$AAs?$AAv?$AAc?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":198192,"/size":176,"/vaddr":6442649136,"@id":"AccessCheckByTypeAndAuditAlarmWStub"}
 {"/rva":96816,"/size":0,"/vaddr":6442547760,"@id":"CryptVerifySignatureW"}
 {"/rva":415232,"/size":408,"/vaddr":6442866176,"@id":"ExtractClassKey"}
@@ -13,5 +13,5 @@
 {"/rva":97888,"/size":32,"/vaddr":6442548832,"@id":"RegisterServiceCtrlHandlerWStub"}
 {"/rva":93216,"/size":32,"/vaddr":6442544160,"@id":"RevertToSelfStub"}
 {"/rva":285712,"/size":64,"/vaddr":6442736656,"@id":"SafeBaseRegGetKeySecurity"}
-{"/rva":508792,"/size":0,"/vaddr":6442959736,"@id":"__imp__i64tow_s"}
-{"/rva":525168,"/size":0,"/vaddr":6442976112,"@id":"__sz_api_ms_win_security_credentials_l2_1_0_dll"}
+{"/rva":508824,"/size":0,"/vaddr":6442959768,"@id":"__imp__i64tow_s"}
+{"/rva":525200,"/size":0,"/vaddr":6442976144,"@id":"__sz_api_ms_win_security_credentials_l2_1_0_dll"}

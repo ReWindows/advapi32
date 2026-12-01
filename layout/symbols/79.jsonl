@@ -1,5 +1,5 @@
-{"/rva":526216,"/size":0,"/vaddr":6442977160,"@id":"??_C@_1DA@CFFJPNMO@?$AAT?$AAr?$AAa?$AAn?$AAs?$AAp?$AAo?$AAr?$AAt?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa@"}
-{"/rva":518344,"/size":0,"/vaddr":6442969288,"@id":"?ObjListValue@@3QBGB"}
+{"/rva":526248,"/size":0,"/vaddr":6442977192,"@id":"??_C@_1DA@CFFJPNMO@?$AAT?$AAr?$AAa?$AAn?$AAs?$AAp?$AAo?$AAr?$AAt?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa@"}
+{"/rva":518376,"/size":0,"/vaddr":6442969320,"@id":"?ObjListValue@@3QBGB"}
 {"/rva":248924,"/size":284,"/vaddr":6442699868,"@id":"CodeAuthzReloadCacheTables"}
 {"/rva":122528,"/size":16,"/vaddr":6442573472,"@id":"ControlTraceA"}
 {"/rva":201584,"/size":0,"/vaddr":6442652528,"@id":"CredWriteDomainCredentialsA"}
@@ -11,9 +11,9 @@
 {"/rva":350560,"/size":1216,"/vaddr":6442801504,"@id":"PerfRegSetValue"}
 {"/rva":93520,"/size":0,"/vaddr":6442544464,"@id":"RegCreateKeyExW"}
 {"/procedure_size":65,"/rva":21624,"/size":65,"/vaddr":6442472568,"@id":"StringLengthWorkerW"}
-{"/rva":640800,"/size":0,"/vaddr":6443091744,"@id":"SystemFunction014"}
-{"/rva":508504,"/size":0,"/vaddr":6442959448,"@id":"__imp_CreateServiceEx"}
-{"/rva":507632,"/size":0,"/vaddr":6442958576,"@id":"__imp_EqualPrefixSid"}
-{"/rva":506296,"/size":0,"/vaddr":6442957240,"@id":"__imp_I_RpcMapWin32Status"}
+{"/rva":640864,"/size":0,"/vaddr":6443091808,"@id":"SystemFunction014"}
+{"/rva":508536,"/size":0,"/vaddr":6442959480,"@id":"__imp_CreateServiceEx"}
+{"/rva":507664,"/size":0,"/vaddr":6442958608,"@id":"__imp_EqualPrefixSid"}
+{"/rva":506328,"/size":0,"/vaddr":6442957272,"@id":"__imp_I_RpcMapWin32Status"}
 {"/rva":682808,"/size":0,"/vaddr":6443133752,"@id":"gAreChangePasswordFunctionsInitialized"}
-{"/rva":612240,"/size":0,"/vaddr":6443063184,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}
+{"/rva":612304,"/size":0,"/vaddr":6443063248,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}

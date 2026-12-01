@@ -1,4 +1,4 @@
-{"/rva":572280,"/size":0,"/vaddr":6443023224,"@id":"??_C@_1BG@HGEFIHHK@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd@"}
+{"/rva":572344,"/size":0,"/vaddr":6443023288,"@id":"??_C@_1BG@HGEFIHHK@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd@"}
 {"/rva":38608,"/size":0,"/vaddr":6442489552,"@id":"?PerfOpenKey@@YAKPEAUHKEY__@@@Z"}
 {"/rva":78064,"/size":1056,"/vaddr":6442529008,"@id":"CodeAuthzpExpandWildcardList"}
 {"/procedure_size":34,"/rva":344792,"/size":34,"/vaddr":6442795736,"@id":"ElfOldestRecord$filt$0"}
@@ -8,9 +8,9 @@
 {"/rva":205360,"/size":0,"/vaddr":6442656304,"@id":"RegLoadAppKeyW"}
 {"/rva":245248,"/size":0,"/vaddr":6442696192,"@id":"SaferSetLevelInformation"}
 {"/rva":81456,"/size":1008,"/vaddr":6442532400,"@id":"__CodeAuthzpComputeAccessTokenFromCodeAuthzObject"}
-{"/rva":505544,"/size":0,"/vaddr":6442956488,"@id":"__imp_DeleteCriticalSection"}
-{"/rva":507768,"/size":0,"/vaddr":6442958712,"@id":"__imp_GetSecurityDescriptorLength"}
-{"/rva":506264,"/size":0,"/vaddr":6442957208,"@id":"__imp_RpcBindingSetAuthInfoA"}
-{"/rva":509648,"/size":0,"/vaddr":6442960592,"@id":"__imp_RtlAddAuditAccessAceEx"}
-{"/rva":508832,"/size":0,"/vaddr":6442959776,"@id":"__imp_wcsncmp"}
-{"/rva":608216,"/size":0,"/vaddr":6443059160,"@id":"WINTRUST_NULL_THUNK_DATA_DLN"}
+{"/rva":505576,"/size":0,"/vaddr":6442956520,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":507800,"/size":0,"/vaddr":6442958744,"@id":"__imp_GetSecurityDescriptorLength"}
+{"/rva":506296,"/size":0,"/vaddr":6442957240,"@id":"__imp_RpcBindingSetAuthInfoA"}
+{"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"__imp_RtlAddAuditAccessAceEx"}
+{"/rva":508864,"/size":0,"/vaddr":6442959808,"@id":"__imp_wcsncmp"}
+{"/rva":608280,"/size":0,"/vaddr":6443059224,"@id":"WINTRUST_NULL_THUNK_DATA_DLN"}

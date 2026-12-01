@@ -1,9 +1,9 @@
-{"/rva":567456,"/size":0,"/vaddr":6443018400,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL@"}
-{"/rva":571736,"/size":0,"/vaddr":6443022680,"@id":"??_C@_19GCONOECN@?$AA?5?$AAa?$AAs?$AA?5@"}
-{"/rva":579920,"/size":0,"/vaddr":6443030864,"@id":"??_C@_1HG@DJPIFFNN@?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
+{"/rva":567536,"/size":0,"/vaddr":6443018480,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL@"}
+{"/rva":571800,"/size":0,"/vaddr":6443022744,"@id":"??_C@_19GCONOECN@?$AA?5?$AAa?$AAs?$AA?5@"}
+{"/rva":579984,"/size":0,"/vaddr":6443030928,"@id":"??_C@_1HG@DJPIFFNN@?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
 {"/procedure_size":8246,"/rva":54384,"/size":8246,"/vaddr":6442505328,"@id":"AllocateAndInitializeExtObject"}
 {"/rva":199536,"/size":32,"/vaddr":6442650480,"@id":"AuditQueryGlobalSaclWStub"}
-{"/rva":504352,"/size":0,"/vaddr":6442955296,"@id":"ClassesStringKey"}
+{"/rva":504384,"/size":0,"/vaddr":6442955328,"@id":"ClassesStringKey"}
 {"/rva":201744,"/size":32,"/vaddr":6442652688,"@id":"CredpConvertTargetInfoStub"}
 {"/rva":202576,"/size":32,"/vaddr":6442653520,"@id":"CryptSignHashAStub"}
 {"/procedure_size":34,"/rva":346843,"/size":34,"/vaddr":6442797787,"@id":"ElfReadEventLogW$filt$0"}
@@ -16,4 +16,4 @@
 {"/rva":17696,"/size":32,"/vaddr":6442468640,"@id":"RegSetKeyValueWStub"}
 {"/rva":709184,"/size":0,"/vaddr":6443160128,"@id":"__imp_CredWriteW"}
 {"/rva":121809,"/size":18,"/vaddr":6442572753,"@id":"__imp_load_CryptHashSessionKey"}
-{"/rva":525120,"/size":0,"/vaddr":6442976064,"@id":"__sz_api_ms_win_security_credentials_l1_1_0_dll"}
+{"/rva":525152,"/size":0,"/vaddr":6442976096,"@id":"__sz_api_ms_win_security_credentials_l1_1_0_dll"}

@@ -5,8 +5,8 @@
 {"/rva":24656,"/size":200,"/vaddr":6442475600,"@id":"PerfEnumerateCounterSet"}
 {"/procedure_size":15,"/rva":374128,"/size":15,"/vaddr":6442825072,"@id":"PerflibFreeMemory"}
 {"/rva":430852,"/size":56,"/vaddr":6442881796,"@id":"Wow64pNtCreateKeyInternal"}
-{"/rva":507568,"/size":0,"/vaddr":6442958512,"@id":"__imp_AddAce"}
-{"/rva":507272,"/size":0,"/vaddr":6442958216,"@id":"__imp_AuditComputeEffectivePolicyBySid"}
-{"/rva":505832,"/size":0,"/vaddr":6442956776,"@id":"__imp_EncodePointer"}
-{"/rva":509992,"/size":0,"/vaddr":6442960936,"@id":"__imp_NtCreateFile"}
-{"/rva":508736,"/size":0,"/vaddr":6442959680,"@id":"__imp_wcstoul"}
+{"/rva":507600,"/size":0,"/vaddr":6442958544,"@id":"__imp_AddAce"}
+{"/rva":507304,"/size":0,"/vaddr":6442958248,"@id":"__imp_AuditComputeEffectivePolicyBySid"}
+{"/rva":505864,"/size":0,"/vaddr":6442956808,"@id":"__imp_EncodePointer"}
+{"/rva":510024,"/size":0,"/vaddr":6442960968,"@id":"__imp_NtCreateFile"}
+{"/rva":508768,"/size":0,"/vaddr":6442959712,"@id":"__imp_wcstoul"}

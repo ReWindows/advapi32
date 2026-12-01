@@ -4,12 +4,12 @@
 {"/rva":100872,"/size":40,"/vaddr":6442551816,"@id":"ElfGetTheRpcHandle"}
 {"/rva":94512,"/size":32,"/vaddr":6442545456,"@id":"FreeSidStub"}
 {"/rva":326508,"/size":428,"/vaddr":6442777452,"@id":"GetOperatorIndexByName"}
-{"/rva":630574,"/size":0,"/vaddr":6443081518,"@id":"I_QueryTagInformation"}
-{"/rva":503776,"/size":0,"/vaddr":6442954720,"@id":"Operators"}
+{"/rva":630638,"/size":0,"/vaddr":6443081582,"@id":"I_QueryTagInformation"}
+{"/rva":503808,"/size":0,"/vaddr":6442954752,"@id":"Operators"}
 {"/procedure_size":1352,"/rva":42240,"/size":1352,"/vaddr":6442493184,"@id":"PerflibciBuildCounterSet"}
 {"/rva":204896,"/size":0,"/vaddr":6442655840,"@id":"QueryServiceDynamicInformation"}
 {"/rva":104272,"/size":80,"/vaddr":6442555216,"@id":"RegOpenKeyA"}
 {"/rva":94176,"/size":32,"/vaddr":6442545120,"@id":"SetThreadTokenStub"}
 {"/rva":4104,"/size":172,"/vaddr":6442455048,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
 {"/rva":709656,"/size":0,"/vaddr":6443160600,"@id":"__imp_BCryptGenerateSymmetricKey"}
-{"/rva":505592,"/size":0,"/vaddr":6442956536,"@id":"__imp_GetComputerNameW"}
+{"/rva":505624,"/size":0,"/vaddr":6442956568,"@id":"__imp_GetComputerNameW"}
