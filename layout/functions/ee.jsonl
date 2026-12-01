@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7674,"/size":18,"@id":"__imp_load_SaferiSearchMatchingHashRules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251440,"/size":32,"@id":"EventAccessControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202928,"/size":32,"@id":"FreeSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285232,"/size":240,"@id":"LsaOpenAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232992,"/size":192,"@id":"RegisterWaitChainCOMCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308140,"/size":1332,"@id":"SaferpSetSingleIdentificationHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390272,"/size":240,"@id":"WmiQuerySingleInstanceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397384,"/size":64,"@id":"WmipCopyMRString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263355,"/size":18,"@id":"__imp_load_WTHelperGetProvCertFromChain"}

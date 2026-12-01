@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5555,"/size":18,"@id":"__imp_load_CloseEncryptedFileRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75520,"/size":324,"@id":"CodeAuthzpGetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275264,"/size":32,"@id":"CredReadDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205472,"/size":32,"@id":"CryptAcquireContextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234032,"/size":32,"@id":"CryptDuplicateHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375052,"/size":80,"@id":"ElfRpcRegisterEventSourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263920,"/size":16,"@id":"I_ScReparseServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261780,"/size":300,"@id":"__report_rangecheckfailure"}

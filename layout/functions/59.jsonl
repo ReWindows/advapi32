@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11728,"/size":112,"@id":"SaferIdentifyLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276128,"/size":32,"@id":"FindFirstFreeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271520,"/size":192,"@id":"OpenEncryptedFileRawA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332416,"/size":864,"@id":"SetSecurityInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214784,"/size":32,"@id":"SetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427432,"/size":40,"@id":"StateObjectListAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263337,"/size":18,"@id":"__imp_load_WTHelperGetProvSignerFromChain"}

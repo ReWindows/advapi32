@@ -1,6 +1,11 @@
-{"/rva":37814,"/size":0,"/vaddr":6442488758,"@id":"AuditSetPerUserPolicy"}
-{"/rva":50567,"/size":0,"/vaddr":6442501511,"@id":"EventWriteEx"}
-{"/rva":57810,"/size":0,"/vaddr":6442508754,"@id":"LsaEnableUserArso"}
-{"/rva":77491,"/size":0,"/vaddr":6442528435,"@id":"SetServiceStatus"}
-{"/rva":25584,"/size":0,"/vaddr":6442476528,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_eventlog_l1_1_2_dll"}
-{"/rva":7764,"/size":18,"/vaddr":6442458708,"@id":"__imp_load_SaferRecordEventLogEntry"}
+{"/rva":561392,"/size":0,"/vaddr":6443012336,"@id":"??_C@_1M@MAKFBKFH@?$AAh?$AAo?$AAs?$AAt?$AA?1@"}
+{"/rva":274160,"/size":0,"/vaddr":6442725104,"@id":"AuditSetPerUserPolicy"}
+{"/rva":197616,"/size":320,"/vaddr":6442648560,"@id":"EVENTLOG_HANDLE_W_bind"}
+{"/rva":644499,"/size":0,"/vaddr":6443095443,"@id":"EventWriteEx"}
+{"/rva":282896,"/size":112,"/vaddr":6442733840,"@id":"LsaEnableUserArso"}
+{"/rva":276896,"/size":16,"/vaddr":6442727840,"@id":"LsaQuerySecretStub"}
+{"/rva":206144,"/size":0,"/vaddr":6442657088,"@id":"SetServiceStatus"}
+{"/rva":214784,"/size":32,"/vaddr":6442665728,"@id":"SetTokenInformationStub"}
+{"/rva":659908,"/size":0,"/vaddr":6443110852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-2"}
+{"/rva":523456,"/size":0,"/vaddr":6442974400,"@id":"__imp_RegGetValueA"}
+{"/rva":526920,"/size":0,"/vaddr":6442977864,"@id":"__imp_RtlAcquireSRWLockShared"}
