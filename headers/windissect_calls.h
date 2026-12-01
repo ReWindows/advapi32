@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 302520801U || rva >= image_size) return nullptr;
+if (live_timestamp != 1094214964U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "b14f28422a917caa375f160f1e508b9840f4f081a76acfa713e44fce46ae1ccd"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "5b3ed19956537019c29aabc9df6b8669c8ef725090bb76dae46d5e093ab7ed09"; }
 
 // RVA 0x1A80; ?PerflibciInitDataProperties@@YAXPEAUPERFLIBCI_QUERY_PROVIDER_NODE@@PEAU_PERF_COUNTER_IDENTIFIER@@PEAUPERFLIBCI_DATABLOCK@@@Z; PDB internal.
 inline void global_PerflibciInitDataProperties(void* p0, void* p1, void* p2) {
