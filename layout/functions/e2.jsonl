@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":244096,"/size":368,"@id":"BuildSecurityDescriptorA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89632,"/size":16,"@id":"EtwClientDllInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90032,"/size":16,"@id":"ImpersonateLoggedOnUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72172,"/size":3056,"@id":"SaferpEnforceDefaultLevelDefinitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90016,"/size":16,"@id":"SetSecurityInfo"}

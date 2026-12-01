@@ -1,2 +1,9 @@
-{"/rva":54532,"/size":0,"/vaddr":6442505476,"@id":"CryptSetHashParam"}
-{"/rva":69569,"/size":0,"/vaddr":6442520513,"@id":"LsaRetrievePrivateData"}
+{"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"??_C@_1BK@NILCLPDE@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
+{"/rva":91312,"/size":0,"/vaddr":6442542256,"@id":"CryptSetHashParam"}
+{"/rva":394232,"/size":260,"/vaddr":6442845176,"@id":"LsaRetrievePrivateData"}
+{"/rva":192656,"/size":16,"/vaddr":6442643600,"@id":"RegLoadMUIStringWStub"}
+{"/procedure_size":82,"/rva":403436,"/size":82,"/vaddr":6442854380,"@id":"RtlStringCopyWorkerW"}
+{"/rva":609492,"/size":0,"/vaddr":6443060436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-service-private-l1-1-0"}
+{"/rva":672816,"/size":0,"/vaddr":6443123760,"@id":"__imp_BCryptOpenAlgorithmProvider"}
+{"/rva":476928,"/size":0,"/vaddr":6442927872,"@id":"__imp_RtlGetThreadPreferredUILanguages"}
+{"/rva":473848,"/size":0,"/vaddr":6442924792,"@id":"__imp_StopTraceW"}

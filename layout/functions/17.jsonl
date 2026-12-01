@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8096,"/size":304,"@id":"ReadEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13200,"/size":288,"@id":"SaferiSearchMatchingHashRules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318144,"/size":144,"@id":"ReadEventLogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192688,"/size":16,"@id":"RegQueryMultipleValuesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87488,"/size":144,"@id":"SaferiSearchMatchingHashRules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193024,"/size":16,"@id":"WaitServiceState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117506,"/size":18,"@id":"__imp_load_CryptEnumProviderTypesW"}
