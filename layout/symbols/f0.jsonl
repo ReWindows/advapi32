@@ -1,11 +1,3 @@
-{"/rva":541848,"/size":0,"/vaddr":6442992792,"@id":"??_C@_1BC@BELPDGGJ@?$AA?$EA?$AAD?$AAE?$AAV?$AAI?$AAC?$AAE?$AA?4?$AA?$AA@"}
-{"/rva":541640,"/size":0,"/vaddr":6442992584,"@id":"??_C@_1CE@IIEKAIJP@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
-{"/rva":192480,"/size":0,"/vaddr":6442643424,"@id":"LsaRetrievePrivateData#1"}
-{"/rva":82960,"/size":224,"/vaddr":6442533904,"@id":"McGenControlCallbackV2"}
-{"/rva":542528,"/size":0,"/vaddr":6442993472,"@id":"PERFLIB_BUFFER_OVERFLOW"}
-{"/rva":542560,"/size":0,"/vaddr":6442993504,"@id":"PERFLIB_LIBRARY_TEMP_DISABLED"}
-{"/rva":193120,"/size":0,"/vaddr":6442644064,"@id":"RegDeleteKeyValueW"}
-{"/rva":325960,"/size":40,"/vaddr":6442776904,"@id":"TraceLoggingUnregister"}
-{"/rva":328748,"/size":96,"/vaddr":6442779692,"@id":"WPP_SF_S"}
-{"/rva":610940,"/size":0,"/vaddr":6443061884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-1"}
-{"/rva":472672,"/size":0,"/vaddr":6442923616,"@id":"__imp_OutputDebugStringW"}
+{"/rva":17196,"/size":0,"/vaddr":6442468140,"@id":"IsOpenEncryptedFileRawWPresent"}
+{"/rva":78042,"/size":0,"/vaddr":6442528986,"@id":"RegDeleteKeyValueW"}
+{"/rva":102416,"/size":0,"/vaddr":6442553360,"@id":"__imp_ReadEncryptedFileRaw"}
