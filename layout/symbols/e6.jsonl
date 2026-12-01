@@ -1,7 +1,7 @@
-{"/rva":532464,"/size":0,"/vaddr":6442983408,"@id":"??_C@_15FGCPPBFC@?$AAO?$AAI?$AA?$AA@"}
-{"/rva":112160,"/size":48,"/vaddr":6442563104,"@id":"CloseEventLog"}
-{"/rva":190832,"/size":16,"/vaddr":6442641776,"@id":"CryptEnumProvidersAStub"}
-{"/rva":192608,"/size":16,"/vaddr":6442643552,"@id":"QueryAllTracesWStub"}
+{"/rva":532560,"/size":0,"/vaddr":6442983504,"@id":"??_C@_15FGCPPBFC@?$AAO?$AAI?$AA?$AA@"}
+{"/rva":112288,"/size":48,"/vaddr":6442563232,"@id":"CloseEventLog"}
+{"/rva":190464,"/size":16,"/vaddr":6442641408,"@id":"CryptEnumProvidersAStub"}
+{"/rva":192240,"/size":16,"/vaddr":6442643184,"@id":"QueryAllTracesWStub"}
 {"/rva":107488,"/size":16,"/vaddr":6442558432,"@id":"RegisterServiceCtrlHandlerExWStub"}
 {"/rva":97520,"/size":16,"/vaddr":6442548464,"@id":"SaferpIsAllowed"}
 {"/rva":642296,"/size":0,"/vaddr":6443093240,"@id":"__hmod__api_ms_win_security_credentials_l2_1_0_dll"}
@@ -9,6 +9,6 @@
 {"/rva":672040,"/size":0,"/vaddr":6443122984,"@id":"__imp_CryptGetUserKey"}
 {"/rva":474216,"/size":0,"/vaddr":6442925160,"@id":"__imp_DuplicateToken"}
 {"/rva":474496,"/size":0,"/vaddr":6442925440,"@id":"__imp_IsValidSid"}
-{"/rva":119005,"/size":18,"/vaddr":6442569949,"@id":"__imp_load_BCryptCloseAlgorithmProvider"}
-{"/rva":117396,"/size":18,"/vaddr":6442568340,"@id":"__imp_load_CryptSetProviderA"}
-{"/rva":470080,"/size":0,"/vaddr":6442921024,"@id":"conn_functions"}
+{"/rva":119133,"/size":18,"/vaddr":6442570077,"@id":"__imp_load_BCryptCloseAlgorithmProvider"}
+{"/rva":117524,"/size":18,"/vaddr":6442568468,"@id":"__imp_load_CryptSetProviderA"}
+{"/rva":455744,"/size":0,"/vaddr":6442906688,"@id":"conn_functions"}

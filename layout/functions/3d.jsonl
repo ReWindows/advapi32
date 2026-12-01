@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":382144,"/size":244,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263984,"/size":32,"@id":"FlushTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204325,"/size":28,"@id":"LsaSetInformationTrustedDomain$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381872,"/size":244,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263616,"/size":32,"@id":"FlushTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203957,"/size":28,"@id":"LsaSetInformationTrustedDomain$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21344,"/size":12,"@id":"RegisterIdleTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277904,"/size":16,"@id":"SVCCTL_HANDLEA_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277632,"/size":16,"@id":"SVCCTL_HANDLEA_bind"}

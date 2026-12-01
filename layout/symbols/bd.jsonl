@@ -1,9 +1,9 @@
-{"/rva":532372,"/size":0,"/vaddr":6442983316,"@id":"??_C@_15HNHIJDOI@?$AAK?$AAW?$AA?$AA@"}
-{"/rva":191008,"/size":0,"/vaddr":6442641952,"@id":"CryptSetProviderExA"}
-{"/procedure_size":28,"/rva":319864,"/size":28,"/vaddr":6442770808,"@id":"ElfBackupEventLogFileA$filt$0"}
-{"/rva":302100,"/size":1624,"/vaddr":6442753044,"@id":"GetOperandValue"}
-{"/procedure_size":28,"/rva":394439,"/size":28,"/vaddr":6442845383,"@id":"LsaQuerySecret_Old$filt$0"}
+{"/rva":532468,"/size":0,"/vaddr":6442983412,"@id":"??_C@_15HNHIJDOI@?$AAK?$AAW?$AA?$AA@"}
+{"/rva":190640,"/size":0,"/vaddr":6442641584,"@id":"CryptSetProviderExA"}
+{"/procedure_size":28,"/rva":319592,"/size":28,"/vaddr":6442770536,"@id":"ElfBackupEventLogFileA$filt$0"}
+{"/rva":301828,"/size":1624,"/vaddr":6442752772,"@id":"GetOperandValue"}
+{"/procedure_size":28,"/rva":394167,"/size":28,"/vaddr":6442845111,"@id":"LsaQuerySecret_Old$filt$0"}
 {"/rva":476848,"/size":0,"/vaddr":6442927792,"@id":"__imp_NtQueryMutant"}
 {"/rva":476568,"/size":0,"/vaddr":6442927512,"@id":"__imp_RtlDeleteBoundaryDescriptor"}
-{"/rva":116783,"/size":0,"/vaddr":6442567727,"@id":"__tailMerge_cryptsp_dll"}
-{"/rva":117642,"/size":0,"/vaddr":6442568586,"@id":"__tailMerge_wintrust_dll"}
+{"/rva":116911,"/size":0,"/vaddr":6442567855,"@id":"__tailMerge_cryptsp_dll"}
+{"/rva":117770,"/size":0,"/vaddr":6442568714,"@id":"__tailMerge_wintrust_dll"}
