@@ -4,11 +4,11 @@
 {"/rva":184544,"/size":352,"/vaddr":6442635488,"@id":"AccessCheckAndAuditAlarmA"}
 {"/procedure_size":28,"/rva":131871,"/size":28,"/vaddr":6442582815,"@id":"ElfGetLogInformation$filt$0"}
 {"/rva":94464,"/size":200,"/vaddr":6442545408,"@id":"LogonUserW"}
-{"/rva":315660,"/size":176,"/vaddr":6442766604,"@id":"LookupAceTypeInTable"}
-{"/procedure_size":28,"/rva":406995,"/size":28,"/vaddr":6442857939,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/rva":407724,"/size":271,"/vaddr":6442858668,"@id":"LsaStorePrivateData_Old"}
+{"/rva":315532,"/size":176,"/vaddr":6442766476,"@id":"LookupAceTypeInTable"}
+{"/procedure_size":28,"/rva":406907,"/size":28,"/vaddr":6442857851,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/rva":407776,"/size":271,"/vaddr":6442858720,"@id":"LsaStorePrivateData_Old"}
 {"/rva":98560,"/size":16,"/vaddr":6442549504,"@id":"OpenProcessTokenStub"}
 {"/rva":98480,"/size":80,"/vaddr":6442549424,"@id":"RegOpenKeyW"}
-{"/rva":368556,"/size":280,"/vaddr":6442819500,"@id":"WmipBuildMUIPath"}
+{"/rva":368444,"/size":280,"/vaddr":6442819388,"@id":"WmipBuildMUIPath"}
 {"/rva":424136,"/size":0,"/vaddr":6442875080,"@id":"__imp_CreatePrivateObjectSecurity"}
 {"/rva":425904,"/size":0,"/vaddr":6442876848,"@id":"__imp_RtlDestroyHandleTable"}

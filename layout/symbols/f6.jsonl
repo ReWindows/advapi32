@@ -1,6 +1,6 @@
 {"/rva":547976,"/size":0,"/vaddr":6442998920,"@id":"??_C@_1BC@MMHPLDLC@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAt?$AAe?$AA?$AA@"}
-{"/procedure_size":28,"/rva":212504,"/size":28,"/vaddr":6442663448,"@id":"LsaSetSecurityObject$filt$0"}
-{"/rva":624248,"/size":0,"/vaddr":6443075192,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/procedure_size":28,"/rva":212392,"/size":28,"/vaddr":6442663336,"@id":"LsaSetSecurityObject$filt$0"}
+{"/rva":624264,"/size":0,"/vaddr":6443075208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":425072,"/size":0,"/vaddr":6442876016,"@id":"__imp_ControlService"}
 {"/rva":422936,"/size":0,"/vaddr":6442873880,"@id":"__imp_RpcBindingFromStringBindingW"}
 {"/rva":426216,"/size":0,"/vaddr":6442877160,"@id":"__imp_RtlAddAuditAccessObjectAce"}

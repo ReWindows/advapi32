@@ -4,7 +4,7 @@
 {"/rva":122768,"/size":0,"/vaddr":6442573712,"@id":"CryptSignHashA"}
 {"/rva":105280,"/size":0,"/vaddr":6442556224,"@id":"ImpersonateSelf"}
 {"/rva":105280,"/size":16,"/vaddr":6442556224,"@id":"ImpersonateSelfStub"}
-{"/rva":119548,"/size":196,"/vaddr":6442570492,"@id":"LsapCreateBindingHandleForLocal"}
+{"/rva":119560,"/size":196,"/vaddr":6442570504,"@id":"LsapCreateBindingHandleForLocal"}
 {"/rva":22412,"/size":124,"/vaddr":6442473356,"@id":"PerflibciSetObjectsValidityState"}
 {"/rva":114952,"/size":280,"/vaddr":6442565896,"@id":"WsdpInitiateShutdown"}
 {"/rva":658920,"/size":0,"/vaddr":6443109864,"@id":"__hmod__WINTRUST_dll"}

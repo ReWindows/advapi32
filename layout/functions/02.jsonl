@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":271436,"/size":100,"@id":"?Insert@CSList@@QEAAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271324,"/size":100,"@id":"?Insert@CSList@@QEAAKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116252,"/size":228,"@id":"ElfGetLogInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277984,"/size":784,"@id":"EtwpGetOpticalMediaRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198784,"/size":16,"@id":"ImpersonateAnonymousToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277872,"/size":784,"@id":"EtwpGetOpticalMediaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198800,"/size":16,"@id":"ImpersonateAnonymousToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186288,"/size":492,"@id":"LookupAccountNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212048,"/size":28,"@id":"LsaSetInformationTrustedDomain$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293264,"/size":32,"@id":"RegConnectRegistryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243440,"/size":48,"@id":"SaferiChangeRegistryScope"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211936,"/size":28,"@id":"LsaSetInformationTrustedDomain$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293152,"/size":32,"@id":"RegConnectRegistryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243328,"/size":48,"@id":"SaferiChangeRegistryScope"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130480,"/size":156,"@id":"__GSHandlerCheck_SEH"}

@@ -1,10 +1,10 @@
 {"/rva":540868,"/size":0,"/vaddr":6442991812,"@id":"??_C@_15HPMIFLNA@?$AAG?$AAA?$AA?$AA@"}
-{"/rva":219984,"/size":2212,"/vaddr":6442670928,"@id":"?InstallApplicationInternal@@YAKPEAU_INSTALLDATA@@@Z"}
+{"/rva":219872,"/size":2212,"/vaddr":6442670816,"@id":"?InstallApplicationInternal@@YAKPEAU_INSTALLDATA@@@Z"}
 {"/rva":433664,"/size":0,"/vaddr":6442884608,"@id":"CollectTimeout"}
-{"/rva":198192,"/size":16,"/vaddr":6442649136,"@id":"CryptContextAddRefStub"}
+{"/rva":198208,"/size":16,"/vaddr":6442649152,"@id":"CryptContextAddRefStub"}
 {"/rva":105120,"/size":16,"/vaddr":6442556064,"@id":"GetSecurityDescriptorLengthStub"}
-{"/rva":329276,"/size":2208,"/vaddr":6442780220,"@id":"LocalGetStringForRelativeAttribute"}
-{"/procedure_size":28,"/rva":207461,"/size":28,"/vaddr":6442658405,"@id":"LsaGetQuotasForAccount$filt$0"}
+{"/rva":329148,"/size":2208,"/vaddr":6442780092,"@id":"LocalGetStringForRelativeAttribute"}
+{"/procedure_size":28,"/rva":207349,"/size":28,"/vaddr":6442658293,"@id":"LsaGetQuotasForAccount$filt$0"}
 {"/rva":688328,"/size":0,"/vaddr":6443139272,"@id":"__imp_CryptGenRandom"}
 {"/rva":422576,"/size":0,"/vaddr":6442873520,"@id":"__imp_ResetEvent"}
 {"/rva":426056,"/size":0,"/vaddr":6442877000,"@id":"__imp_RtlGetFullPathName_U"}
@@ -13,4 +13,4 @@
 {"/rva":126176,"/size":32,"/vaddr":6442577120,"@id":"__imp_load_SystemFunction002"}
 {"/rva":662488,"/size":0,"/vaddr":6443113432,"@id":"g_ObjectTree"}
 {"/rva":659744,"/size":0,"/vaddr":6443110688,"@id":"szPerflibSectionFile"}
-{"/rva":589360,"/size":0,"/vaddr":6443040304,"@id":"api-ms-win-devices-config-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":589376,"/size":0,"/vaddr":6443040320,"@id":"api-ms-win-devices-config-l1-1-1_NULL_THUNK_DATA_DLN"}

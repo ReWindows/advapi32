@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":385404,"/size":288,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385292,"/size":288,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97136,"/size":16,"@id":"AllocateAndInitializeSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309248,"/size":176,"@id":"ConvertStringSDToSDRootDomainA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403816,"/size":156,"@id":"LsaEnumerateAccountsWithUserRight#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211105,"/size":26,"@id":"LsaSetCAPs$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309120,"/size":176,"@id":"ConvertStringSDToSDRootDomainA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403672,"/size":156,"@id":"LsaEnumerateAccountsWithUserRight#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210993,"/size":26,"@id":"LsaSetCAPs$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406972,"/size":140,"@id":"LsaSetSecret#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28740,"/size":360,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124304,"/size":32,"@id":"__imp_load_CryptAcquireContextW"}

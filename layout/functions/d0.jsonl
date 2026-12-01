@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224160,"/size":128,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291424,"/size":32,"@id":"BaseRegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224048,"/size":128,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291312,"/size":32,"@id":"BaseRegCloseKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91456,"/size":80,"@id":"DllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278768,"/size":1088,"@id":"EtwpGetPhysicalDiskRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278656,"/size":1088,"@id":"EtwpGetPhysicalDiskRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104912,"/size":16,"@id":"GetSecurityDescriptorOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73848,"/size":188,"@id":"PerflibFindCounterFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112560,"/size":144,"@id":"RegCreateKeyTransactedW"}

@@ -1,11 +1,11 @@
 {"/rva":442144,"/size":0,"/vaddr":6442893088,"@id":"??_C@_1BK@LDJKOBFI@?$AAW?$AAL?$AAD?$AAP?$AAC?$AAO?$AAN?$AAF?$AAI?$AAG?$AAC?$AAI?$AA?$AA@"}
 {"/rva":554856,"/size":0,"/vaddr":6443005800,"@id":"??_C@_1BK@OGFIFIKJ@?$AAN?$AAo?$AAt?$AA_?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAs?$AA?$AA@"}
 {"/rva":558640,"/size":0,"/vaddr":6443009584,"@id":"??_C@_1FC@MNBJNKPF@?$AAL?$AAs?$AAa?$AAr?$AAp?$AAc?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAA?$AAl?$AAl?$AAo?$AAw?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAd?$AAS?$AAe?$AAc?$AAr?$AAe?$AAt?$AAO?$AAp@"}
-{"/rva":379184,"/size":100,"/vaddr":6442830128,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
-{"/rva":197088,"/size":0,"/vaddr":6442648032,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
-{"/procedure_size":28,"/rva":213429,"/size":28,"/vaddr":6442664373,"@id":"LsaDeleteTrustedDomain$filt$0"}
-{"/procedure_size":28,"/rva":401168,"/size":28,"/vaddr":6442852112,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/rva":292208,"/size":16,"/vaddr":6442743152,"@id":"PerfDeleteCounters"}
+{"/rva":379072,"/size":100,"/vaddr":6442830016,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/rva":197104,"/size":0,"/vaddr":6442648048,"@id":"CreatePrivateObjectSecurityWithMultipleInheritance"}
+{"/procedure_size":28,"/rva":213317,"/size":28,"/vaddr":6442664261,"@id":"LsaDeleteTrustedDomain$filt$0"}
+{"/procedure_size":28,"/rva":401024,"/size":28,"/vaddr":6442851968,"@id":"LsaICLookupNamesWithCreds$filt$0"}
+{"/rva":292096,"/size":16,"/vaddr":6442743040,"@id":"PerfDeleteCounters"}
 {"/rva":95840,"/size":96,"/vaddr":6442546784,"@id":"RegisterEventSourceW"}
 {"/rva":105328,"/size":576,"/vaddr":6442556272,"@id":"ReportEventW"}
 {"/rva":425000,"/size":0,"/vaddr":6442875944,"@id":"__imp_I_ScSetServiceBitsW"}

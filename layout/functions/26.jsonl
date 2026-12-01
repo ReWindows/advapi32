@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204958,"/size":28,"@id":"AuditpQueryGlobalSacl$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212544,"/size":84,"@id":"LsaSetSystemAccessAccount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415784,"/size":80,"@id":"LsapFreeAesClearValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204846,"/size":28,"@id":"AuditpQueryGlobalSacl$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212432,"/size":84,"@id":"LsaSetSystemAccessAccount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415984,"/size":112,"@id":"LsapFreeAesClearValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181840,"/size":208,"@id":"OpenBackupEventLogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358072,"/size":164,"@id":"PerfpConvertToCounterSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236392,"/size":308,"@id":"SaferpLoadV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357944,"/size":164,"@id":"PerfpConvertToCounterSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236280,"/size":308,"@id":"SaferpLoadV2"}

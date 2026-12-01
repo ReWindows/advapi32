@@ -1,10 +1,10 @@
 {"/rva":556624,"/size":0,"/vaddr":6443007568,"@id":"??_C@_19CEHGLHFH@?$AAp?$AAr?$AAf?$AAh?$AA?$AA@"}
-{"/rva":252804,"/size":96,"/vaddr":6442703748,"@id":"AipFreeFileSignature"}
-{"/rva":199024,"/size":16,"/vaddr":6442649968,"@id":"LsaEnumerateAccountRightsStub"}
+{"/rva":252692,"/size":96,"/vaddr":6442703636,"@id":"AipFreeFileSignature"}
+{"/rva":199040,"/size":16,"/vaddr":6442649984,"@id":"LsaEnumerateAccountRightsStub"}
 {"/rva":122960,"/size":16,"/vaddr":6442573904,"@id":"QueryServiceConfig2WStub"}
-{"/rva":230848,"/size":172,"/vaddr":6442681792,"@id":"SaferGetLevelInformation"}
-{"/rva":236700,"/size":200,"/vaddr":6442687644,"@id":"StringCchCatW"}
-{"/rva":588488,"/size":0,"/vaddr":6443039432,"@id":"__DELAY_IMPORT_DESCRIPTOR_USER32_dll"}
+{"/rva":230736,"/size":172,"/vaddr":6442681680,"@id":"SaferGetLevelInformation"}
+{"/rva":236588,"/size":200,"/vaddr":6442687532,"@id":"StringCchCatW"}
+{"/rva":588504,"/size":0,"/vaddr":6443039448,"@id":"__DELAY_IMPORT_DESCRIPTOR_USER32_dll"}
 {"/rva":426648,"/size":0,"/vaddr":6442877592,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
 {"/rva":425544,"/size":0,"/vaddr":6442876488,"@id":"__imp_RtlSubAuthorityCountSid"}
 {"/rva":440880,"/size":0,"/vaddr":6442891824,"@id":"__sz_USER32_dll"}

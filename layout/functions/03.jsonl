@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":228660,"/size":252,"@id":"CodeAuthzpGetTokenInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197920,"/size":16,"@id":"CredReadDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228548,"/size":252,"@id":"CodeAuthzpGetTokenInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197936,"/size":16,"@id":"CredReadDomainCredentialsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102672,"/size":16,"@id":"CryptAcquireContextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198224,"/size":16,"@id":"CryptDuplicateHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198240,"/size":16,"@id":"CryptDuplicateHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106720,"/size":64,"@id":"ElfDestroyReconnectionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275740,"/size":448,"@id":"EtwpGetDevicePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392368,"/size":16,"@id":"MIDL_user_free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275628,"/size":448,"@id":"EtwpGetDevicePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358448,"/size":16,"@id":"MIDL_user_free"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123592,"/size":254,"@id":"__report_rangecheckfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123846,"/size":14,"@id":"wcschr"}
