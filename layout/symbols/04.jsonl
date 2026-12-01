@@ -2,11 +2,11 @@
 {"/rva":515984,"/size":0,"/vaddr":6442966928,"@id":"??_C@_1BO@MLIOGHOC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAU?$AAs?$AAe?$AAr@"}
 {"/rva":578584,"/size":0,"/vaddr":6443029528,"@id":"??_C@_1M@JJBFPLJB@?$AAE?$AAv?$AAe?$AAn?$AAt@"}
 {"/rva":80080,"/size":0,"/vaddr":6442531024,"@id":"?AllocateAndInitializeExtObject@@YAPEAUEXT_OBJECT@@PEAUHKEY__@@0PEAU_UNICODE_STRING@@@Z"}
-{"/rva":406712,"/size":304,"/vaddr":6442857656,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
+{"/rva":406952,"/size":304,"/vaddr":6442857896,"@id":"?WctGetThreadInfo@@YAKKPEAU_SYSTEM_PROCESS_INFORMATION@@PEAU_WAITCHAIN_NODE_INFO@@PEAU_WCT_CLIENT_HANDLE@@@Z"}
 {"/rva":27632,"/size":0,"/vaddr":6442478576,"@id":"AllocateAndInitializeSid"}
-{"/rva":321216,"/size":224,"/vaddr":6442772160,"@id":"ConvertStringSDToSDRootDomainA"}
-{"/rva":200768,"/size":0,"/vaddr":6442651712,"@id":"LsaEnumerateAccountsWithUserRight#1"}
-{"/procedure_size":46,"/rva":215169,"/size":46,"/vaddr":6442666113,"@id":"LsaSetCAPs$fin$1"}
+{"/rva":321456,"/size":224,"/vaddr":6442772400,"@id":"ConvertStringSDToSDRootDomainA"}
+{"/rva":201008,"/size":0,"/vaddr":6442651952,"@id":"LsaEnumerateAccountsWithUserRight#1"}
+{"/procedure_size":46,"/rva":215409,"/size":46,"/vaddr":6442666353,"@id":"LsaSetCAPs$fin$1"}
 {"/rva":577128,"/size":0,"/vaddr":6443028072,"@id":"PERFLIB_BUFFER_POINTER_MISMATCH"}
 {"/rva":38448,"/size":32,"/vaddr":6442489392,"@id":"QueryServiceStatusStub"}
 {"/rva":55048,"/size":728,"/vaddr":6442505992,"@id":"SaferpPol_GetInfoCommon_DefaultLevelFlags"}

@@ -1,11 +1,11 @@
-{"/rva":206320,"/size":176,"/vaddr":6442657264,"@id":"AuditLookupSubCategoryNameA"}
+{"/rva":206560,"/size":176,"/vaddr":6442657504,"@id":"AuditLookupSubCategoryNameA"}
 {"/rva":68320,"/size":0,"/vaddr":6442519264,"@id":"IdentifyCodeAuthzLevelW"}
-{"/rva":208768,"/size":80,"/vaddr":6442659712,"@id":"LsaDisablePasswordLessCurrentUser"}
+{"/rva":209008,"/size":80,"/vaddr":6442659952,"@id":"LsaDisablePasswordLessCurrentUser"}
 {"/rva":29824,"/size":0,"/vaddr":6442480768,"@id":"MIDL_user_allocate"}
-{"/rva":204448,"/size":608,"/vaddr":6442655392,"@id":"MSChapSrvInitializeChangePasswordFunctions"}
+{"/rva":204688,"/size":608,"/vaddr":6442655632,"@id":"MSChapSrvInitializeChangePasswordFunctions"}
 {"/rva":12048,"/size":200,"/vaddr":6442462992,"@id":"PerfEnumerateCounterSet"}
-{"/procedure_size":15,"/rva":374512,"/size":15,"/vaddr":6442825456,"@id":"PerflibFreeMemory"}
-{"/rva":432956,"/size":56,"/vaddr":6442883900,"@id":"Wow64pNtCreateKeyInternal"}
+{"/procedure_size":15,"/rva":374752,"/size":15,"/vaddr":6442825696,"@id":"PerflibFreeMemory"}
+{"/rva":433196,"/size":56,"/vaddr":6442884140,"@id":"Wow64pNtCreateKeyInternal"}
 {"/rva":507640,"/size":0,"/vaddr":6442958584,"@id":"__imp_AddAce"}
 {"/rva":507368,"/size":0,"/vaddr":6442958312,"@id":"__imp_AuditComputeEffectivePolicyBySid"}
 {"/rva":505888,"/size":0,"/vaddr":6442956832,"@id":"__imp_EncodePointer"}

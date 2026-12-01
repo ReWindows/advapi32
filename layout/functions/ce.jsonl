@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97396,"/size":136,"@id":"?PerflibciGetKeyPerflib@@YAPEAUHKEY__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358332,"/size":252,"@id":"?PerfpDeleteErrorLogs@@YAXPEAUERROR_LOG@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132992,"/size":34,"@id":"ElfDeregisterEventSource$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234384,"/size":208,"@id":"GetInformationCodeAuthzLevelW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200160,"/size":32,"@id":"GetSecurityDescriptorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201168,"/size":16,"@id":"LsaLookupSids2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272512,"/size":64,"@id":"SetEntriesInAuditListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368968,"/size":132,"@id":"WPP_SF_sd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358572,"/size":252,"@id":"?PerfpDeleteErrorLogs@@YAXPEAUERROR_LOG@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133232,"/size":34,"@id":"ElfDeregisterEventSource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234624,"/size":208,"@id":"GetInformationCodeAuthzLevelW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200400,"/size":32,"@id":"GetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201408,"/size":16,"@id":"LsaLookupSids2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272752,"/size":64,"@id":"SetEntriesInAuditListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369208,"/size":132,"@id":"WPP_SF_sd"}

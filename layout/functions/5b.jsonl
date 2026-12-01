@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":228356,"/size":736,"@id":"?_DebugMsg@@YAXKKZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416852,"/size":268,"@id":"EndpointConn_np"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261520,"/size":176,"@id":"GetNamedSecurityInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228596,"/size":736,"@id":"?_DebugMsg@@YAXKKZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417092,"/size":268,"@id":"EndpointConn_np"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261760,"/size":176,"@id":"GetNamedSecurityInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121035,"/size":34,"@id":"LsaQueryForestTrustInformation2$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430860,"/size":60,"@id":"LsarCreateSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350048,"/size":416,"@id":"PerfRegEnumValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276432,"/size":624,"@id":"TrusteeAccessToObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396140,"/size":460,"@id":"WmipEnumerateGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431100,"/size":60,"@id":"LsarCreateSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350288,"/size":416,"@id":"PerfRegEnumValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276672,"/size":624,"@id":"TrusteeAccessToObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396380,"/size":460,"@id":"WmipEnumerateGuids"}

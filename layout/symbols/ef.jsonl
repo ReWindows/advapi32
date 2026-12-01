@@ -7,12 +7,12 @@
 {"/procedure_size":420,"/rva":17408,"/size":420,"/vaddr":6442468352,"@id":"CLoadMsi::CLoadMsi"}
 {"/rva":34464,"/size":32,"/vaddr":6442485408,"@id":"CryptDestroyKeyStub"}
 {"/rva":29952,"/size":0,"/vaddr":6442480896,"@id":"CryptExportKey"}
-{"/rva":138944,"/size":315,"/vaddr":6442589888,"@id":"ElfReadEventLogA"}
-{"/rva":200736,"/size":16,"/vaddr":6442651680,"@id":"LsaDeleteStub"}
+{"/rva":139184,"/size":315,"/vaddr":6442590128,"@id":"ElfReadEventLogA"}
+{"/rva":200976,"/size":16,"/vaddr":6442651920,"@id":"LsaDeleteStub"}
 {"/rva":577336,"/size":0,"/vaddr":6443028280,"@id":"PERFLIB_BUFFER_ALIGNMENT_ERROR"}
-{"/procedure_size":523,"/rva":362164,"/size":523,"/vaddr":6442813108,"@id":"PerflibRename004File"}
+{"/procedure_size":523,"/rva":362404,"/size":523,"/vaddr":6442813348,"@id":"PerflibRename004File"}
 {"/rva":569680,"/size":0,"/vaddr":6443020624,"@id":"WPP_ThisDir_CTLGUID_PerfLib"}
-{"/rva":607728,"/size":0,"/vaddr":6443058672,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcrypt_dll"}
+{"/rva":607776,"/size":0,"/vaddr":6443058720,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcrypt_dll"}
 {"/rva":510640,"/size":0,"/vaddr":6442961584,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":709208,"/size":0,"/vaddr":6443160152,"@id":"__imp_CredFindBestCredentialW"}
 {"/rva":510080,"/size":0,"/vaddr":6442961024,"@id":"__imp_NtReadFile"}

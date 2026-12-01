@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":366496,"/size":445,"@id":"?CloseExtObjectLibrary@@YAKPEAUEXT_OBJECT@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366736,"/size":445,"@id":"?CloseExtObjectLibrary@@YAKPEAUEXT_OBJECT@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18484,"/size":126,"@id":"?PerfGetLangId@@YAXKEPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300240,"/size":448,"@id":"AccessCheckAndAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132872,"/size":34,"@id":"ElfGetLogInformation$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316976,"/size":80,"@id":"LogonUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300480,"/size":448,"@id":"AccessCheckAndAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133112,"/size":34,"@id":"ElfGetLogInformation$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317216,"/size":80,"@id":"LogonUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112616,"/size":136,"@id":"LookupAceTypeInTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427456,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428184,"/size":302,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427696,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428424,"/size":302,"@id":"LsaStorePrivateData_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29424,"/size":112,"@id":"RegOpenKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386488,"/size":288,"@id":"WmipBuildMUIPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386728,"/size":288,"@id":"WmipBuildMUIPath"}

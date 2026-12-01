@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":406236,"/size":476,"@id":"?WctGetSocketInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196512,"/size":32,"@id":"AreAnyAccessesGranted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298838,"/size":34,"@id":"GetServiceDisplayNameA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213198,"/size":34,"@id":"LsaOpenAccount$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427933,"/size":34,"@id":"LsaSetSecret_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393008,"/size":112,"@id":"WmipInternalNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406476,"/size":476,"@id":"?WctGetSocketInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196752,"/size":32,"@id":"AreAnyAccessesGranted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299078,"/size":34,"@id":"GetServiceDisplayNameA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213438,"/size":34,"@id":"LsaOpenAccount$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428173,"/size":34,"@id":"LsaSetSecret_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393248,"/size":112,"@id":"WmipInternalNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115186,"/size":30,"@id":"__C_specific_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117300,"/size":18,"@id":"__imp_load_CryptCATAdminEnumCatalogFromHash"}

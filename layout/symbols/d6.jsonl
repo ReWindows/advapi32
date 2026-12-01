@@ -2,11 +2,11 @@
 {"/rva":524520,"/size":0,"/vaddr":6442975464,"@id":"??_C@_19DOLFOBJP@?$AA?4?$AAd?$AAa?$AAt@"}
 {"/rva":575400,"/size":0,"/vaddr":6443026344,"@id":"??_C@_1CG@JBLKCOHK@?$AAM?$AAS?$AAV?$AA1?$AA_?$AA0?$AA?3?$AAI?$AAn?$AAt?$AAe?$AAr?$AAa?$AAc?$AAt@"}
 {"/rva":685344,"/size":0,"/vaddr":6443136288,"@id":"?g_InitMutex@@3PEAXEA"}
-{"/rva":127292,"/size":248,"/vaddr":6442578236,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
-{"/procedure_size":34,"/rva":430356,"/size":34,"/vaddr":6442881300,"@id":"LspReadPrivateData$filt$0"}
+{"/rva":127268,"/size":248,"/vaddr":6442578212,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
+{"/procedure_size":34,"/rva":430596,"/size":34,"/vaddr":6442881540,"@id":"LspReadPrivateData$filt$0"}
 {"/rva":566528,"/size":0,"/vaddr":6443017472,"@id":"Microsoft_Windows_EventlogKeywords"}
-{"/rva":251712,"/size":1340,"/vaddr":6442702656,"@id":"SaferpBuildRestrictedToken"}
-{"/rva":374536,"/size":116,"/vaddr":6442825480,"@id":"StringCbPrintfA"}
+{"/rva":251952,"/size":1340,"/vaddr":6442702896,"@id":"SaferpBuildRestrictedToken"}
+{"/rva":374776,"/size":116,"/vaddr":6442825720,"@id":"StringCbPrintfA"}
 {"/rva":708760,"/size":0,"/vaddr":6443159704,"@id":"__imp_CryptHashSessionKey"}
 {"/rva":507496,"/size":0,"/vaddr":6442958440,"@id":"__imp_EqualSid"}
 {"/rva":525600,"/size":0,"/vaddr":6442976544,"@id":"__sz_CRYPTBASE_dll"}

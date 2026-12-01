@@ -1,12 +1,12 @@
 {"/rva":575864,"/size":0,"/vaddr":6443026808,"@id":"??_C@_15PEJIGKFD@?$AA?$DN?$AA?$DN@"}
 {"/rva":578960,"/size":0,"/vaddr":6443029904,"@id":"??_C@_1EG@HOBPNEJK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
-{"/rva":266592,"/size":192,"/vaddr":6442717536,"@id":"?SetEntriesInAListW@@YAKKPEAU_ACTRL_ACCESS_ENTRYW@@W4_ACCESS_MODE@@KPEBGPEAU_ACTRL_ALISTW@@PEAPEAU3@@Z"}
+{"/rva":266832,"/size":192,"/vaddr":6442717776,"@id":"?SetEntriesInAListW@@YAKKPEAU_ACTRL_ACCESS_ENTRYW@@W4_ACCESS_MODE@@KPEBGPEAU_ACTRL_ALISTW@@PEAPEAU3@@Z"}
 {"/rva":38256,"/size":32,"/vaddr":6442489200,"@id":"ControlTraceWStub"}
 {"/rva":34400,"/size":32,"/vaddr":6442485344,"@id":"CryptGetDefaultProviderWStub"}
 {"/rva":23040,"/size":1076,"/vaddr":6442473984,"@id":"ElfReportEventW"}
-{"/rva":200256,"/size":0,"/vaddr":6442651200,"@id":"GetSecurityDescriptorRMControl"}
-{"/rva":201792,"/size":0,"/vaddr":6442652736,"@id":"ObjectPrivilegeAuditAlarmW"}
-{"/rva":607888,"/size":0,"/vaddr":6443058832,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_devices_config_l1_1_1_dll"}
+{"/rva":200496,"/size":0,"/vaddr":6442651440,"@id":"GetSecurityDescriptorRMControl"}
+{"/rva":202032,"/size":0,"/vaddr":6442652976,"@id":"ObjectPrivilegeAuditAlarmW"}
+{"/rva":607936,"/size":0,"/vaddr":6443058880,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_devices_config_l1_1_1_dll"}
 {"/rva":511732,"/size":0,"/vaddr":6442962676,"@id":"__guard_fids_table"}
 {"/rva":507848,"/size":0,"/vaddr":6442958792,"@id":"__imp_AddAccessAllowedAce"}
 {"/rva":506656,"/size":0,"/vaddr":6442957600,"@id":"__imp_RegOpenKeyExW"}

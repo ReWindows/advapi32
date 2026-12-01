@@ -1,7 +1,8 @@
 {"/rva":566688,"/size":0,"/vaddr":6443017632,"@id":"?__midl_frag13@@3EB"}
-{"/rva":196832,"/size":32,"/vaddr":6442647776,"@id":"AuditSetPerUserPolicyStub"}
-{"/rva":202176,"/size":0,"/vaddr":6442653120,"@id":"RegDeleteTreeA"}
-{"/rva":640563,"/size":0,"/vaddr":6443091507,"@id":"SetTraceCallback"}
-{"/rva":641018,"/size":0,"/vaddr":6443091962,"@id":"SystemFunction006"}
-{"/rva":394464,"/size":196,"/vaddr":6442845408,"@id":"WmipRemoveFromGNList"}
+{"/rva":197072,"/size":32,"/vaddr":6442648016,"@id":"AuditSetPerUserPolicyStub"}
+{"/rva":128084,"/size":104,"/vaddr":6442579028,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabled"}
+{"/rva":202416,"/size":0,"/vaddr":6442653360,"@id":"RegDeleteTreeA"}
+{"/rva":640611,"/size":0,"/vaddr":6443091555,"@id":"SetTraceCallback"}
+{"/rva":641066,"/size":0,"/vaddr":6443092010,"@id":"SystemFunction006"}
+{"/rva":394704,"/size":196,"/vaddr":6442845648,"@id":"WmipRemoveFromGNList"}
 {"/rva":507472,"/size":0,"/vaddr":6442958416,"@id":"api-ms-win-security-audit-l1-1-1_NULL_THUNK_DATA"}
