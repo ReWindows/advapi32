@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":64,"@id":"EncryptFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12640,"/size":8,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289540,"/size":204,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93260,"/size":80,"@id":"CodeAuthzLevelObjpEntireTableFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183984,"/size":112,"@id":"EncryptFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131824,"/size":32,"@id":"FreeEncryptedFileMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109276,"/size":292,"@id":"ItCliRegisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390192,"/size":319,"@id":"LsaRetrievePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209652,"/size":20,"@id":"LsapApiReturnResult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117040,"/size":132,"@id":"LsapStorePrivateData2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190912,"/size":16,"@id":"RegSetKeyValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237300,"/size":184,"@id":"SaferpLoadUnicodeResourceString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131856,"/size":16,"@id":"_guard_dispatch_icall_nop"}
