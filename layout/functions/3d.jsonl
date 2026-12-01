@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16496,"/size":288,"@id":"RegisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227472,"/size":32,"@id":"FlushTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446928,"/size":34,"@id":"LsaSetInformationTrustedDomain$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259920,"/size":12,"@id":"RegisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348944,"/size":32,"@id":"SVCCTL_HANDLEA_bind"}
