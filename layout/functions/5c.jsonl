@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197820,"/size":180,"@id":"?Install@CEventsBase@@QEAAXKPEBG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172448,"/size":16,"@id":"AuditSetSystemPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265824,"/size":144,"@id":"ObjectDeleteAuditAlarmA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39152,"/size":816,"@id":"PerflibciBuildProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270200,"/size":264,"@id":"StringCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316612,"/size":96,"@id":"WPP_SF_qqd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197804,"/size":180,"@id":"?Install@CEventsBase@@QEAAXKPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172432,"/size":16,"@id":"AuditSetSystemPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259003,"/size":28,"@id":"LockServiceDatabase$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265808,"/size":144,"@id":"ObjectDeleteAuditAlarmA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40048,"/size":816,"@id":"PerflibciBuildProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270184,"/size":96,"@id":"StringCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316596,"/size":96,"@id":"WPP_SF_qqd"}

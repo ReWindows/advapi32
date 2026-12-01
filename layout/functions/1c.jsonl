@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174000,"/size":16,"@id":"CryptGetDefaultProviderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244240,"/size":32,"@id":"FlushTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38924,"/size":124,"@id":"LsaClose#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173984,"/size":16,"@id":"CryptGetDefaultProviderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244224,"/size":32,"@id":"FlushTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39820,"/size":124,"@id":"LsaClose#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10540,"/size":112,"@id":"PerflibciIsLocalQueryFromHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110357,"/size":12,"@id":"__imp_load_CryptDestroyHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111253,"/size":12,"@id":"__imp_load_CryptDestroyHash"}

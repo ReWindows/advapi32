@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":172336,"/size":16,"@id":"AuditLookupCategoryNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207348,"/size":556,"@id":"SaferpIsV2PolicyPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332496,"/size":576,"@id":"WmiQueryAllDataW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172320,"/size":16,"@id":"AuditLookupCategoryNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182345,"/size":28,"@id":"LsaGetAppliedCAPIDs$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184687,"/size":28,"@id":"LsaOpenPolicySce$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207332,"/size":556,"@id":"SaferpIsV2PolicyPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223792,"/size":195,"@id":"SaferpQueryCanonicalizedDriveLetterFromNtPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332480,"/size":576,"@id":"WmiQueryAllDataW"}

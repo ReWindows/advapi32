@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358024,"/size":240,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244272,"/size":32,"@id":"FlushTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88600,"/size":88,"@id":"PerflibciRotateLeft"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89040,"/size":8,"@id":"RegisterIdleTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259776,"/size":16,"@id":"SVCCTL_HANDLEA_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358008,"/size":240,"@id":"?WctCreateSystemSnapshot@@YAKPEAPEAU_SYSTEM_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244256,"/size":32,"@id":"FlushTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186662,"/size":28,"@id":"LsaSetInformationTrustedDomain$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89496,"/size":88,"@id":"PerflibciRotateLeft"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89936,"/size":8,"@id":"RegisterIdleTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259760,"/size":16,"@id":"SVCCTL_HANDLEA_bind"}

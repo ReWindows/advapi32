@@ -7,3 +7,5 @@
 {"@id":"LsapCrDecryptValue","symbol_ids":["LsapCrDecryptValue"]}
 {"@id":"MakeSelfRelativeSD","symbol_ids":["MakeSelfRelativeSD","MakeSelfRelativeSDStub"]}
 {"@id":"RegSaveKeyExA","symbol_ids":["RegSaveKeyExA","RegSaveKeyExAStub"]}
+{"@id":"TestSid","symbol_ids":["TestSid"]}
+{"@id":"WctSyscallCalibratorThreadProc","symbol_ids":["WctSyscallCalibratorThreadProc"]}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355300,"/size":160,"@id":"?WctGetWaitThreadOrProcInfo@@YAKPEAXW4_WCT_OBJECT_TYPE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172752,"/size":16,"@id":"ControlService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170576,"/size":32,"@id":"ReadEncryptedFileRaw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176000,"/size":16,"@id":"RegLoadMUIStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234880,"/size":80,"@id":"SetEntriesInAccessListW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88688,"/size":16,"@id":"SetSecurityDescriptorDacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341912,"/size":60,"@id":"WmipCloseNotifyee"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113856,"/size":48,"@id":"__guard_ss_verify_failure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355284,"/size":160,"@id":"?WctGetWaitThreadOrProcInfo@@YAKPEAXW4_WCT_OBJECT_TYPE@@PEAU_WAITCHAIN_NODE_INFO@@PEAK3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172736,"/size":16,"@id":"ControlService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170560,"/size":32,"@id":"ReadEncryptedFileRaw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175984,"/size":16,"@id":"RegLoadMUIStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234864,"/size":80,"@id":"SetEntriesInAccessListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89584,"/size":16,"@id":"SetSecurityDescriptorDacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341896,"/size":60,"@id":"WmipCloseNotifyee"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114752,"/size":48,"@id":"__guard_ss_verify_failure"}

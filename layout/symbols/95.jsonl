@@ -4,11 +4,11 @@
 {"/rva":617520,"/size":0,"/vaddr":6443068464,"@id":"?lValidateCode@?1??PerflibciValidateCode@@9@9"}
 {"/rva":602112,"/size":0,"/vaddr":6443053056,"@id":"AdvapiCriticalSections"}
 {"/rva":459904,"/size":0,"/vaddr":6442910848,"@id":"CounterValue"}
-{"/rva":173760,"/size":0,"/vaddr":6442624704,"@id":"CredWriteW"}
-{"/rva":105440,"/size":16,"/vaddr":6442556384,"@id":"CryptGenKeyStub"}
+{"/rva":173744,"/size":0,"/vaddr":6442624688,"@id":"CredWriteW"}
+{"/rva":106336,"/size":16,"/vaddr":6442557280,"@id":"CryptGenKeyStub"}
 {"/rva":456792,"/size":0,"/vaddr":6442907736,"@id":"EventLogLevel"}
-{"/rva":293304,"/size":3308,"/vaddr":6442744248,"@id":"LocalGetRelativeAttributeForString"}
-{"/rva":106960,"/size":96,"/vaddr":6442557904,"@id":"LogonUserExW"}
-{"/rva":90160,"/size":16,"/vaddr":6442541104,"@id":"StartServiceCtrlDispatcherWStub"}
-{"/rva":308816,"/size":80,"/vaddr":6442759760,"@id":"WppCleanupUm"}
+{"/rva":293288,"/size":3308,"/vaddr":6442744232,"@id":"LocalGetRelativeAttributeForString"}
+{"/rva":107856,"/size":96,"/vaddr":6442558800,"@id":"LogonUserExW"}
+{"/rva":91056,"/size":16,"/vaddr":6442542000,"@id":"StartServiceCtrlDispatcherWStub"}
+{"/rva":308800,"/size":80,"/vaddr":6442759744,"@id":"WppCleanupUm"}
 {"/rva":449264,"/size":0,"/vaddr":6442900208,"@id":"__imp_CopySid"}

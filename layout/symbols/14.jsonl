@@ -1,13 +1,14 @@
 {"/rva":509320,"/size":0,"/vaddr":6442960264,"@id":"??_C@_1BK@JMIEMGJG@?$AAI?$AAn?$AAv?$AAe?$AAr?$AAt?$AAG?$AAr?$AAo?$AAu?$AAp?$AAs?$AA?$AA@"}
 {"/rva":510296,"/size":0,"/vaddr":6442961240,"@id":"??_C@_1M@MAEIBGOC@?$AA?2?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":511600,"/size":0,"/vaddr":6442962544,"@id":"??_C@_1M@OEKLHGCN@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/rva":89504,"/size":16,"/vaddr":6442540448,"@id":"EqualSidStub"}
-{"/rva":360968,"/size":204,"/vaddr":6442811912,"@id":"LocalBaseRegQueryMultipleValues2"}
-{"/rva":29876,"/size":724,"/vaddr":6442480820,"@id":"PerflibciEnsureCounterSetList"}
+{"/rva":90400,"/size":16,"/vaddr":6442541344,"@id":"EqualSidStub"}
+{"/rva":360952,"/size":204,"/vaddr":6442811896,"@id":"LocalBaseRegQueryMultipleValues2"}
+{"/procedure_size":28,"/rva":371890,"/size":28,"/vaddr":6442822834,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/rva":30772,"/size":724,"/vaddr":6442481716,"@id":"PerflibciEnsureCounterSetList"}
 {"/rva":6860,"/size":244,"/vaddr":6442457804,"@id":"PerfpAddCounter"}
-{"/rva":99104,"/size":16,"/vaddr":6442550048,"@id":"SetSecurityDescriptorGroupStub"}
-{"/rva":170816,"/size":128,"/vaddr":6442621760,"@id":"SetUserFileEncryptionKeyEx"}
-{"/rva":334512,"/size":112,"/vaddr":6442785456,"@id":"WmiReceiveNotificationsW"}
+{"/rva":100000,"/size":16,"/vaddr":6442550944,"@id":"SetSecurityDescriptorGroupStub"}
+{"/rva":170800,"/size":128,"/vaddr":6442621744,"@id":"SetUserFileEncryptionKeyEx"}
+{"/rva":334496,"/size":112,"/vaddr":6442785440,"@id":"WmiReceiveNotificationsW"}
 {"/rva":643800,"/size":0,"/vaddr":6443094744,"@id":"__imp_CredMarshalCredentialW"}
 {"/rva":643760,"/size":0,"/vaddr":6443094704,"@id":"__imp_CredProtectW"}
 {"/rva":449440,"/size":0,"/vaddr":6442900384,"@id":"__imp_GetSidSubAuthorityCount"}
@@ -15,4 +16,4 @@
 {"/rva":450520,"/size":0,"/vaddr":6442901464,"@id":"__imp_RtlAllocateAndInitializeSid"}
 {"/rva":610272,"/size":0,"/vaddr":6443061216,"@id":"lEventLogLevel"}
 {"/rva":447856,"/size":0,"/vaddr":6442898800,"@id":"RPCRT4_NULL_THUNK_DATA"}
-{"/rva":544416,"/size":0,"/vaddr":6442995360,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}
+{"/rva":544376,"/size":0,"/vaddr":6442995320,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}

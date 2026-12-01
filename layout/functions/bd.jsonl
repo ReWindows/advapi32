@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174112,"/size":16,"@id":"CryptSetProviderExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286256,"/size":1596,"@id":"GetOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56164,"/size":148,"@id":"PerflibciOpenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174096,"/size":16,"@id":"CryptSetProviderExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300984,"/size":28,"@id":"ElfBackupEventLogFileA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286240,"/size":1596,"@id":"GetOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373379,"/size":28,"@id":"LsaQuerySecret_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57060,"/size":148,"@id":"PerflibciOpenKey"}

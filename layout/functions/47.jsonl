@@ -1,8 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":199964,"/size":208,"@id":"CodeAuthzpInvertPrivs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181552,"/size":208,"@id":"LsaEnumeratePrivileges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188640,"/size":224,"@id":"LsaQueryTrustedDomainInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87360,"/size":48,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199948,"/size":208,"@id":"CodeAuthzpInvertPrivs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181536,"/size":160,"@id":"LsaEnumeratePrivileges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367434,"/size":28,"@id":"LsaICLookupNames$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188624,"/size":176,"@id":"LsaQueryTrustedDomainInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188959,"/size":28,"@id":"LsaQueryTrustedDomainInfoByName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88256,"/size":48,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10944,"/size":192,"@id":"PerfEnumerateCounterSetInstances"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331984,"/size":512,"@id":"WmiQueryAllDataMultipleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208420,"/size":60,"@id":"__GetEffectiveLevelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112423,"/size":12,"@id":"__imp_load_CredFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331968,"/size":512,"@id":"WmiQueryAllDataMultipleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208404,"/size":60,"@id":"__GetEffectiveLevelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113319,"/size":12,"@id":"__imp_load_CredFree"}

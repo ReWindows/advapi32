@@ -1,5 +1,7 @@
 {"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorA","symbol_ids":["ConvertStringSecurityDescriptorToSecurityDescriptorA"]}
 {"@id":"GetOldestEventLogRecord","symbol_ids":["GetOldestEventLogRecord"]}
+{"@id":"LsaICLookupSids$filt$1","symbol_ids":["LsaICLookupSids$filt$1"]}
 {"@id":"PerfRegEnumKey","symbol_ids":["PerfRegEnumKey"]}
+{"@id":"PerfpInitializeCallback","symbol_ids":["PerfpInitializeCallback"]}
 {"@id":"RegSetValueA","symbol_ids":["RegSetValueA"]}
 {"@id":"WmiSetSingleInstanceA","symbol_ids":["WmiSetSingleInstanceA"]}

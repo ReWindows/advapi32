@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":98992,"/size":16,"@id":"GetKernelObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258608,"/size":160,"@id":"GetServiceDisplayNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55856,"/size":224,"@id":"StringCbCopyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99888,"/size":16,"@id":"GetKernelObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258592,"/size":121,"@id":"GetServiceDisplayNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178328,"/size":81,"@id":"ItCliUnregisterIdleTask$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56752,"/size":224,"@id":"StringCbCopyExA"}
