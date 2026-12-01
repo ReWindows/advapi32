@@ -1,0 +1,14 @@
+{"/rva":115888,"/size":192,"/vaddr":6442566832,"@id":"ConvertStringSDToSDDomainW"}
+{"/rva":66800,"/size":104,"/vaddr":6442517744,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/rva":207200,"/size":16,"/vaddr":6442658144,"@id":"CredUnmarshalCredentialAStub"}
+{"/rva":207392,"/size":0,"/vaddr":6442658336,"@id":"CredpEncodeCredential"}
+{"/rva":99232,"/size":0,"/vaddr":6442550176,"@id":"OpenSCManagerA"}
+{"/rva":639040,"/size":0,"/vaddr":6443089984,"@id":"PerfpCritSect"}
+{"/rva":117296,"/size":16,"/vaddr":6442568240,"@id":"RegDeleteKeyExWStub"}
+{"/rva":243500,"/size":552,"/vaddr":6442694444,"@id":"SaferpRecordEventLogEntryHelper"}
+{"/rva":119104,"/size":288,"/vaddr":6442570048,"@id":"SetEntriesInAclA"}
+{"/rva":412640,"/size":0,"/vaddr":6442863584,"@id":"__imp_ChangeServiceConfigW"}
+{"/rva":667784,"/size":0,"/vaddr":6443118728,"@id":"__imp_CryptSignHashW"}
+{"/rva":667976,"/size":0,"/vaddr":6443118920,"@id":"__imp_CryptVerifySignatureW"}
+{"/rva":414536,"/size":0,"/vaddr":6442865480,"@id":"__imp_NtSetSystemInformation"}
+{"/rva":411184,"/size":0,"/vaddr":6442862128,"@id":"__imp_RegGetValueW"}

@@ -1,0 +1,17 @@
+{"/rva":537088,"/size":0,"/vaddr":6442988032,"@id":"??_C@_0L@EEFLCHHA@WSAStartup?$AA@"}
+{"/rva":508984,"/size":0,"/vaddr":6442959928,"@id":"??_C@_1O@HECGKAIN@?$AAS?$AAH?$AAA?$AA2?$AA5?$AA6?$AA?$AA@"}
+{"/rva":205840,"/size":16,"/vaddr":6442656784,"@id":"AddAuditAccessAceStub"}
+{"/rva":205904,"/size":16,"/vaddr":6442656848,"@id":"AreAnyAccessesGrantedStub"}
+{"/rva":206992,"/size":16,"/vaddr":6442657936,"@id":"CredIsProtectedWStub"}
+{"/rva":207104,"/size":0,"/vaddr":6442658048,"@id":"CredProtectW"}
+{"/rva":207824,"/size":16,"/vaddr":6442658768,"@id":"EventAccessRemoveStub"}
+{"/rva":260304,"/size":112,"/vaddr":6442711248,"@id":"GetEffectiveRightsFromAclA"}
+{"/rva":99232,"/size":16,"/vaddr":6442550176,"@id":"OpenSCManagerAStub"}
+{"/rva":290672,"/size":396,"/vaddr":6442741616,"@id":"PerflibciBinding"}
+{"/rva":209136,"/size":16,"/vaddr":6442660080,"@id":"QueryServiceConfig2AStub"}
+{"/rva":394064,"/size":24,"/vaddr":6442845008,"@id":"RegConn_spx"}
+{"/rva":409800,"/size":0,"/vaddr":6442860744,"@id":"__imp_CreateEventW"}
+{"/rva":668448,"/size":0,"/vaddr":6443119392,"@id":"__imp_CredUnprotectW"}
+{"/rva":131776,"/size":128,"/vaddr":6442582720,"@id":"__tailMerge_WINTRUST_dll"}
+{"/rva":421768,"/size":0,"/vaddr":6442872712,"@id":"gMachineClassesName"}
+{"/rva":418752,"/size":0,"/vaddr":6442869696,"@id":"pszRegHwProfileGuid"}

@@ -1,0 +1,15 @@
+{"/rva":419504,"/size":0,"/vaddr":6442870448,"@id":"??_C@_1BI@HHOOHKAG@?$AAN?$AAe?$AAu?$AAt?$AAr?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":229040,"/size":56,"/vaddr":6442679984,"@id":"?AppmgmtGetHandleForCallingDll@@YAPEAUHINSTANCE__@@XZ"}
+{"/rva":206976,"/size":0,"/vaddr":6442657920,"@id":"CredIsProtectedA"}
+{"/procedure_size":28,"/rva":216969,"/size":28,"/vaddr":6442667913,"@id":"LsaGetRemoteUserName$filt$0"}
+{"/rva":403276,"/size":176,"/vaddr":6442854220,"@id":"LsapFallBackIsAllowed"}
+{"/rva":209056,"/size":16,"/vaddr":6442660000,"@id":"ObjectPrivilegeAuditAlarmWStub"}
+{"/rva":96672,"/size":0,"/vaddr":6442547616,"@id":"RegGetValueW"}
+{"/procedure_size":147,"/rva":14424,"/size":147,"/vaddr":6442465368,"@id":"StartInfo_To_SECL_STARTUPINFOW"}
+{"/rva":10224,"/size":16,"/vaddr":6442461168,"@id":"StopTraceWStub"}
+{"/rva":362784,"/size":112,"/vaddr":6442813728,"@id":"WmiReceiveNotificationsA"}
+{"/rva":363856,"/size":452,"/vaddr":6442814800,"@id":"WmiSetSingleItemW"}
+{"/rva":667728,"/size":0,"/vaddr":6443118672,"@id":"__imp_CryptDuplicateHash"}
+{"/rva":667744,"/size":0,"/vaddr":6443118688,"@id":"__imp_CryptGetKeyParam"}
+{"/rva":135376,"/size":32,"/vaddr":6442586320,"@id":"__imp_load_CredBackupCredentials"}
+{"/rva":413032,"/size":0,"/vaddr":6442863976,"@id":"__imp_wcsrchr"}

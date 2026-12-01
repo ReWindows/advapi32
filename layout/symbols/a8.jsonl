@@ -1,0 +1,15 @@
+{"/rva":420144,"/size":0,"/vaddr":6442871088,"@id":"??_C@_1BA@BJEHFCHC@?$AAW?$AAL?$AAD?$AAP?$AAM?$AAS?$AAI?$AA?$AA@"}
+{"/rva":194160,"/size":400,"/vaddr":6442645104,"@id":"AccessCheckByTypeAndAuditAlarmA"}
+{"/rva":205856,"/size":0,"/vaddr":6442656800,"@id":"AddAuditAccessObjectAce"}
+{"/rva":206160,"/size":0,"/vaddr":6442657104,"@id":"ChangeServiceConfigA"}
+{"/rva":207616,"/size":16,"/vaddr":6442658560,"@id":"CryptSetKeyParamStub"}
+{"/rva":287504,"/size":416,"/vaddr":6442738448,"@id":"EtwpSendWithSenseParse"}
+{"/rva":207872,"/size":16,"/vaddr":6442658816,"@id":"GetExplicitEntriesFromAclWStub"}
+{"/procedure_size":28,"/rva":396773,"/size":28,"/vaddr":6442847717,"@id":"LsaICLookupNames$filt$2"}
+{"/rva":68592,"/size":1684,"/vaddr":6442519536,"@id":"PerfRegQueryValue"}
+{"/rva":412352,"/size":0,"/vaddr":6442863296,"@id":"__imp_CheckTokenMembership"}
+{"/rva":411512,"/size":0,"/vaddr":6442862456,"@id":"__imp_EnumerateTraceGuidsEx"}
+{"/rva":412880,"/size":0,"/vaddr":6442863824,"@id":"__imp_NotifyServiceStatusChangeA"}
+{"/rva":131456,"/size":32,"/vaddr":6442582400,"@id":"__imp_load_CryptDestroyKey"}
+{"/rva":636640,"/size":0,"/vaddr":6443087584,"@id":"pbServiceSidByte"}
+{"/rva":668056,"/size":0,"/vaddr":6443119000,"@id":"SspiCli_NULL_THUNK_DATA_DLA"}
