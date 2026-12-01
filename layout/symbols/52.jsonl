@@ -1,10 +1,10 @@
-{"/rva":36040,"/size":36,"/vaddr":6442486984,"@id":"?PerflibciLocalWaitForMutex@@YAKPEAX@Z"}
-{"/rva":91088,"/size":32,"/vaddr":6442542032,"@id":"AllocateAndInitializeSidStub"}
-{"/rva":259760,"/size":0,"/vaddr":6442710704,"@id":"ConvertSecurityDescriptorToAccessA"}
-{"/rva":193328,"/size":32,"/vaddr":6442644272,"@id":"CredpConvertCredentialStub"}
-{"/rva":187568,"/size":96,"/vaddr":6442638512,"@id":"FileEncryptionStatusW"}
-{"/rva":114112,"/size":80,"/vaddr":6442565056,"@id":"RegEnumKeyA"}
-{"/rva":17440,"/size":32,"/vaddr":6442468384,"@id":"StartTraceWStub"}
+{"/rva":35992,"/size":36,"/vaddr":6442486936,"@id":"?PerflibciLocalWaitForMutex@@YAKPEAX@Z"}
+{"/rva":90224,"/size":32,"/vaddr":6442541168,"@id":"AllocateAndInitializeSidStub"}
+{"/rva":261104,"/size":0,"/vaddr":6442712048,"@id":"ConvertSecurityDescriptorToAccessA"}
+{"/rva":194672,"/size":32,"/vaddr":6442645616,"@id":"CredpConvertCredentialStub"}
+{"/rva":188912,"/size":96,"/vaddr":6442639856,"@id":"FileEncryptionStatusW"}
+{"/rva":113776,"/size":80,"/vaddr":6442564720,"@id":"RegEnumKeyA"}
+{"/rva":17392,"/size":32,"/vaddr":6442468336,"@id":"StartTraceWStub"}
 {"/rva":657200,"/size":0,"/vaddr":6443108144,"@id":"WmipGNHead"}
 {"/rva":697032,"/size":0,"/vaddr":6443147976,"@id":"__imp_CredUnprotectA"}
 {"/rva":498768,"/size":0,"/vaddr":6442949712,"@id":"__imp_NtDeviceIoControlFile"}
