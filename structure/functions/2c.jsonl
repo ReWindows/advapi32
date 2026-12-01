@@ -1,1 +1,5 @@
-{"@id":"IsCloseEventLogPresent","symbol_ids":["IsCloseEventLogPresent","IsOpenEventLogWPresent"]}
+{"@id":"ElfGetTheRpcHandle","symbol_ids":["ElfGetTheRpcHandle"]}
+{"@id":"GetOperatorIndexByName","symbol_ids":["GetOperatorIndexByName"]}
+{"@id":"PerflibciBuildCounterSet","symbol_ids":["PerflibciBuildCounterSet"]}
+{"@id":"QueryServiceDynamicInformation","symbol_ids":["QueryServiceDynamicInformation","QueryServiceDynamicInformationStub"]}
+{"@id":"RegOpenKeyA","symbol_ids":["RegOpenKeyA"]}

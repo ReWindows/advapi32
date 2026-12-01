@@ -1,1 +1,9 @@
-{"/rva":10400,"/size":32,"/vaddr":6442461344,"@id":"__imp_load_ReadEventLogA"}
+{"/rva":92964,"/size":76,"/vaddr":6442543908,"@id":"AccProvUnload"}
+{"/rva":220184,"/size":376,"/vaddr":6442671128,"@id":"IsSystemProcessOrService"}
+{"/rva":121984,"/size":16,"/vaddr":6442572928,"@id":"LsaQueryInformationPolicyStub"}
+{"/rva":395396,"/size":216,"/vaddr":6442846340,"@id":"LsapCrEncryptValue"}
+{"/rva":474704,"/size":0,"/vaddr":6442925648,"@id":"__imp_AccessCheckByType"}
+{"/rva":672416,"/size":0,"/vaddr":6443123360,"@id":"__imp_CredUnmarshalCredentialA"}
+{"/rva":473280,"/size":0,"/vaddr":6442924224,"@id":"__imp_NdrClientCall3"}
+{"/rva":127008,"/size":32,"/vaddr":6442577952,"@id":"__imp_load_CryptCATAdminCalcHashFromFileHandle"}
+{"/rva":127664,"/size":32,"/vaddr":6442578608,"@id":"__imp_load_GetUserNameExA"}

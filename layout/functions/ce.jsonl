@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11488,"/size":16,"@id":"GetCurrentHwProfileW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133072,"/size":28,"@id":"ElfDeregisterEventSource$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320488,"/size":28,"@id":"ElfFlushEventLog$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221168,"/size":172,"@id":"GetInformationCodeAuthzLevelW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121328,"/size":16,"@id":"GetSecurityDescriptorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190032,"/size":16,"@id":"LsaLookupSids2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210356,"/size":32,"@id":"RtlULongAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253920,"/size":64,"@id":"SetEntriesInAuditListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339340,"/size":120,"@id":"WPP_SF_sd"}
