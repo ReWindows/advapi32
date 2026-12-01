@@ -3,8 +3,8 @@
 {"/rva":116464,"/size":32,"/vaddr":6442567408,"@id":"QueryServiceConfig2WStub"}
 {"/rva":240240,"/size":208,"/vaddr":6442691184,"@id":"SaferGetLevelInformation"}
 {"/rva":246504,"/size":212,"/vaddr":6442697448,"@id":"StringCchCatW"}
-{"/rva":510816,"/size":0,"/vaddr":6442961760,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
-{"/rva":511000,"/size":0,"/vaddr":6442961944,"@id":"__imp_RtlSubAuthorityCountSid"}
-{"/rva":525712,"/size":0,"/vaddr":6442976656,"@id":"__sz_USER32_dll"}
+{"/rva":510880,"/size":0,"/vaddr":6442961824,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
+{"/rva":511064,"/size":0,"/vaddr":6442962008,"@id":"__imp_RtlSubAuthorityCountSid"}
+{"/rva":525776,"/size":0,"/vaddr":6442976720,"@id":"__sz_USER32_dll"}
 {"/rva":681192,"/size":0,"/vaddr":6443132136,"@id":"g_pAdminSid"}
 {"/rva":681208,"/size":0,"/vaddr":6443132152,"@id":"g_pServiceSid"}

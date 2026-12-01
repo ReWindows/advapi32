@@ -1,4 +1,4 @@
-{"/rva":571824,"/size":0,"/vaddr":6443022768,"@id":"??_C@_17GBGHEJOA@?$AA?$CF?$AAh?$AAx@"}
+{"/rva":571952,"/size":0,"/vaddr":6443022896,"@id":"??_C@_17GBGHEJOA@?$AA?$CF?$AAh?$AAx@"}
 {"/rva":305584,"/size":496,"/vaddr":6442756528,"@id":"AccessCheckByTypeResultListAndAuditAlarmByHandleA"}
 {"/rva":137392,"/size":32,"/vaddr":6442588336,"@id":"CreatePrivateObjectSecurityWithMultipleInheritanceStub"}
 {"/rva":302816,"/size":134,"/vaddr":6442753760,"@id":"GetServiceKeyNameA"}
@@ -9,10 +9,10 @@
 {"/rva":141440,"/size":142,"/vaddr":6442592384,"@id":"ReadEventLogW"}
 {"/rva":368312,"/size":196,"/vaddr":6442819256,"@id":"WPP_SF_Ssd"}
 {"/rva":679376,"/size":0,"/vaddr":6443130320,"@id":"__hmod__CRYPTSP_dll"}
-{"/rva":507704,"/size":0,"/vaddr":6442958648,"@id":"__imp_GetTickCount"}
-{"/rva":506736,"/size":0,"/vaddr":6442957680,"@id":"__imp_MapPredefinedHandleInternal"}
-{"/rva":507120,"/size":0,"/vaddr":6442958064,"@id":"__imp_PcwCreateQuery"}
-{"/rva":507088,"/size":0,"/vaddr":6442958032,"@id":"__imp_PcwRemoveQueryItem"}
-{"/rva":509600,"/size":0,"/vaddr":6442960544,"@id":"__imp_memmove"}
-{"/rva":571464,"/size":0,"/vaddr":6443022408,"@id":"pszRegDockState"}
-{"/rva":507024,"/size":0,"/vaddr":6442957968,"@id":"SECHOST_NULL_THUNK_DATA"}
+{"/rva":507768,"/size":0,"/vaddr":6442958712,"@id":"__imp_GetTickCount"}
+{"/rva":506800,"/size":0,"/vaddr":6442957744,"@id":"__imp_MapPredefinedHandleInternal"}
+{"/rva":507184,"/size":0,"/vaddr":6442958128,"@id":"__imp_PcwCreateQuery"}
+{"/rva":507152,"/size":0,"/vaddr":6442958096,"@id":"__imp_PcwRemoveQueryItem"}
+{"/rva":509664,"/size":0,"/vaddr":6442960608,"@id":"__imp_memmove"}
+{"/rva":571592,"/size":0,"/vaddr":6443022536,"@id":"pszRegDockState"}
+{"/rva":507088,"/size":0,"/vaddr":6442958032,"@id":"SECHOST_NULL_THUNK_DATA"}

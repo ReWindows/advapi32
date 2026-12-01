@@ -6,7 +6,7 @@
 {"/procedure_size":34,"/rva":215317,"/size":34,"/vaddr":6442666261,"@id":"LsaProfileDeleted$filt$0"}
 {"/rva":119168,"/size":16,"/vaddr":6442570112,"@id":"NotifyServiceStatusChangeW"}
 {"/rva":353564,"/size":92,"/vaddr":6442804508,"@id":"WPP_SF_dD"}
-{"/rva":508840,"/size":0,"/vaddr":6442959784,"@id":"__imp_SetPrivateObjectSecurity"}
-{"/rva":508192,"/size":0,"/vaddr":6442959136,"@id":"__imp_SetSecurityDescriptorOwner"}
+{"/rva":508904,"/size":0,"/vaddr":6442959848,"@id":"__imp_SetPrivateObjectSecurity"}
+{"/rva":508256,"/size":0,"/vaddr":6442959200,"@id":"__imp_SetSecurityDescriptorOwner"}
 {"/rva":119911,"/size":18,"/vaddr":6442570855,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
 {"/rva":120567,"/size":18,"/vaddr":6442571511,"@id":"__imp_load_CredUnmarshalCredentialA"}

@@ -1,4 +1,4 @@
-{"/rva":525160,"/size":0,"/vaddr":6442976104,"@id":"?CounterValue@@3QBGB"}
+{"/rva":525224,"/size":0,"/vaddr":6442976168,"@id":"?CounterValue@@3QBGB"}
 {"/rva":234416,"/size":224,"/vaddr":6442685360,"@id":"?OpenUnicodeLogFile@@YAPEAXPEBG@Z"}
 {"/rva":684032,"/size":0,"/vaddr":6443134976,"@id":"?gpfnMsiIsProductElevated@@3P6AIPEBGPEAH@ZEA"}
 {"/rva":201184,"/size":32,"/vaddr":6442652128,"@id":"CredProfileLoadedExStub"}
@@ -9,7 +9,7 @@
 {"/rva":13628,"/size":292,"/vaddr":6442464572,"@id":"PerflibciOpenLocalQueryHandle"}
 {"/procedure_size":34,"/rva":303469,"/size":34,"/vaddr":6442754413,"@id":"QueryServiceLockStatusA$filt$0"}
 {"/rva":365976,"/size":212,"/vaddr":6442816920,"@id":"WPP_SF_SSdd"}
-{"/rva":507928,"/size":0,"/vaddr":6442958872,"@id":"__imp_EventWriteTransfer"}
-{"/rva":510952,"/size":0,"/vaddr":6442961896,"@id":"__imp_NtSaveMergedKeys"}
+{"/rva":507992,"/size":0,"/vaddr":6442958936,"@id":"__imp_EventWriteTransfer"}
+{"/rva":511016,"/size":0,"/vaddr":6442961960,"@id":"__imp_NtSaveMergedKeys"}
 {"/rva":118301,"/size":18,"/vaddr":6442569245,"@id":"__imp_load_CryptSetProvParam"}
 {"/procedure_size":33,"/rva":134348,"/size":33,"/vaddr":6442585292,"@id":"`PerflibCreateSD'::`1'::filt$0"}

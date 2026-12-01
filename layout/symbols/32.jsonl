@@ -1,5 +1,5 @@
-{"/rva":571856,"/size":0,"/vaddr":6443022800,"@id":"??_C@_0BA@LIPPODFA@ShellExecuteExW@"}
-{"/rva":539416,"/size":0,"/vaddr":6442990360,"@id":"??_C@_1O@JABJGAKP@?$AAL?$AAe?$AAv?$AAe?$AAl?$AAs@"}
+{"/rva":571984,"/size":0,"/vaddr":6443022928,"@id":"??_C@_0BA@LIPPODFA@ShellExecuteExW@"}
+{"/rva":539480,"/size":0,"/vaddr":6442990424,"@id":"??_C@_1O@JABJGAKP@?$AAL?$AAe?$AAv?$AAe?$AAl?$AAs@"}
 {"/rva":200672,"/size":0,"/vaddr":6442651616,"@id":"CredBackupCredentials"}
 {"/rva":137712,"/size":0,"/vaddr":6442588656,"@id":"CryptGetKeyParam"}
 {"/rva":310208,"/size":416,"/vaddr":6442761152,"@id":"LookupPrivilegeDisplayNameW"}
@@ -11,6 +11,6 @@
 {"/rva":245280,"/size":88,"/vaddr":6442696224,"@id":"SaferiRegisterExtensionDll"}
 {"/rva":326120,"/size":620,"/vaddr":6442777064,"@id":"SddlAddAccessFilterAce"}
 {"/rva":372008,"/size":200,"/vaddr":6442822952,"@id":"StringCchCatA"}
-{"/rva":506280,"/size":0,"/vaddr":6442957224,"@id":"__imp_AreFileApisANSI"}
-{"/rva":509224,"/size":0,"/vaddr":6442960168,"@id":"__imp_RegisterServiceCtrlHandlerW"}
-{"/rva":509880,"/size":0,"/vaddr":6442960824,"@id":"__imp_RtlValidSid"}
+{"/rva":506344,"/size":0,"/vaddr":6442957288,"@id":"__imp_AreFileApisANSI"}
+{"/rva":509288,"/size":0,"/vaddr":6442960232,"@id":"__imp_RegisterServiceCtrlHandlerW"}
+{"/rva":509944,"/size":0,"/vaddr":6442960888,"@id":"__imp_RtlValidSid"}

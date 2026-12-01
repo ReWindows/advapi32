@@ -1,5 +1,5 @@
-{"/rva":573640,"/size":0,"/vaddr":6443024584,"@id":"??_C@_1BC@DNHGCMLG@?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2@"}
-{"/rva":577456,"/size":0,"/vaddr":6443028400,"@id":"??_C@_1DI@IDODLLLE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?5?$AAN?$AAe?$AAt?$AAw@"}
+{"/rva":573768,"/size":0,"/vaddr":6443024712,"@id":"??_C@_1BC@DNHGCMLG@?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2@"}
+{"/rva":577584,"/size":0,"/vaddr":6443028528,"@id":"??_C@_1DI@IDODLLLE@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?5?$AAN?$AAe?$AAt?$AAw@"}
 {"/rva":400328,"/size":152,"/vaddr":6442851272,"@id":"?WctGetComServerActivationInfo@@YAKPEAU_WCT_CLIENT_HANDLE@@PEAU_WCT_LOCK_CONTEXT@@PEAU_WAITCHAIN_NODE_INFO@@PEAK@Z"}
 {"/rva":321536,"/size":736,"/vaddr":6442772480,"@id":"AddConditionalAce"}
 {"/rva":47184,"/size":32,"/vaddr":6442498128,"@id":"CreateWellKnownSidStub"}
@@ -11,8 +11,8 @@
 {"/rva":205040,"/size":32,"/vaddr":6442655984,"@id":"TraceSetInformationStub"}
 {"/rva":393904,"/size":364,"/vaddr":6442844848,"@id":"WmipGetDevInstInfo"}
 {"/rva":708816,"/size":0,"/vaddr":6443159760,"@id":"__imp_CryptEncrypt"}
-{"/rva":507168,"/size":0,"/vaddr":6442958112,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":507232,"/size":0,"/vaddr":6442958176,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":121066,"/size":18,"/vaddr":6442572010,"@id":"__imp_load_CredEncryptAndMarshalBinaryBlob"}
 {"/rva":120333,"/size":18,"/vaddr":6442571277,"@id":"__imp_load_CredMarshalCredentialW"}
-{"/rva":509392,"/size":0,"/vaddr":6442960336,"@id":"__imp_tolower"}
+{"/rva":509456,"/size":0,"/vaddr":6442960400,"@id":"__imp_tolower"}
 {"/rva":680800,"/size":0,"/vaddr":6443131744,"@id":"g_CodeLevelObjTable"}

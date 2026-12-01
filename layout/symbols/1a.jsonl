@@ -1,4 +1,4 @@
-{"/rva":578256,"/size":0,"/vaddr":6443029200,"@id":"??_C@_1CK@GKLPGIJI@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
+{"/rva":578384,"/size":0,"/vaddr":6443029328,"@id":"??_C@_1CK@GKLPGIJI@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
 {"/rva":12528,"/size":44,"/vaddr":6442463472,"@id":"?PerflibciWildcardInstance@@YAEPEBG@Z"}
 {"/rva":290992,"/size":64,"/vaddr":6442741936,"@id":"BaseRegSaveKeyEx"}
 {"/rva":54976,"/size":432,"/vaddr":6442505920,"@id":"ConvertStringSidToSidW"}
@@ -8,8 +8,8 @@
 {"/rva":130192,"/size":220,"/vaddr":6442581136,"@id":"LsapCrPrepareDataForHMACSignature"}
 {"/rva":360972,"/size":88,"/vaddr":6442811916,"@id":"WPP_SF_id"}
 {"/rva":375696,"/size":144,"/vaddr":6442826640,"@id":"WmiNotificationRegistrationA"}
-{"/rva":507720,"/size":0,"/vaddr":6442958664,"@id":"__imp_GetSystemWindowsDirectoryW"}
+{"/rva":507784,"/size":0,"/vaddr":6442958728,"@id":"__imp_GetSystemWindowsDirectoryW"}
 {"/rva":709552,"/size":0,"/vaddr":6443160496,"@id":"__imp_LookupAccountSidLocalW"}
-{"/rva":509944,"/size":0,"/vaddr":6442960888,"@id":"__imp_NtCreateKey"}
-{"/rva":507544,"/size":0,"/vaddr":6442958488,"@id":"__imp_RegDeleteValueW"}
+{"/rva":510008,"/size":0,"/vaddr":6442960952,"@id":"__imp_NtCreateKey"}
+{"/rva":507608,"/size":0,"/vaddr":6442958552,"@id":"__imp_RegDeleteValueW"}
 {"/procedure_size":12,"/rva":125229,"/size":12,"/vaddr":6442576173,"@id":"`WctGetObjectInfo'::`1'::dtor$0"}

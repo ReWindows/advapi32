@@ -1,5 +1,5 @@
-{"/rva":578420,"/size":0,"/vaddr":6443029364,"@id":"??_C@_13EFKPHINO@?$AA?$EA@"}
-{"/rva":569032,"/size":0,"/vaddr":6443019976,"@id":"??_C@_15CBONDBCJ@?$AAC?$AAI@"}
+{"/rva":578548,"/size":0,"/vaddr":6443029492,"@id":"??_C@_13EFKPHINO@?$AA?$EA@"}
+{"/rva":569128,"/size":0,"/vaddr":6443020072,"@id":"??_C@_15CBONDBCJ@?$AAC?$AAI@"}
 {"/rva":354580,"/size":464,"/vaddr":6442805524,"@id":"?PerflibciFindOutputInstance@@YAPEAUPERFLIBCI_RED_BLACK_NODE@@PEAUPERFLIBCI_MULTI_INSTS@@PEAU_PERF_INSTANCE_HEADER@@PEAU_PERF_COUNTER_DATA@@KH@Z"}
 {"/rva":125460,"/size":235,"/vaddr":6442576404,"@id":"?WctRemoveEntry@@YA?AV?$unique_ptr@UWCT_ENTRY@@U?$default_delete@UWCT_ENTRY@@@utl@@@utl@@PEAX@Z"}
 {"/rva":32928,"/size":44,"/vaddr":6442483872,"@id":"CloseEventLog"}
@@ -11,8 +11,8 @@
 {"/rva":679448,"/size":0,"/vaddr":6443130392,"@id":"__hmod__api_ms_win_security_credentials_l2_1_0_dll"}
 {"/rva":708800,"/size":0,"/vaddr":6443159744,"@id":"__imp_CryptDuplicateKey"}
 {"/rva":708904,"/size":0,"/vaddr":6443159848,"@id":"__imp_CryptGetUserKey"}
-{"/rva":508376,"/size":0,"/vaddr":6442959320,"@id":"__imp_DuplicateToken"}
-{"/rva":508256,"/size":0,"/vaddr":6442959200,"@id":"__imp_IsValidSid"}
+{"/rva":508440,"/size":0,"/vaddr":6442959384,"@id":"__imp_DuplicateToken"}
+{"/rva":508320,"/size":0,"/vaddr":6442959264,"@id":"__imp_IsValidSid"}
 {"/rva":119821,"/size":18,"/vaddr":6442570765,"@id":"__imp_load_BCryptCloseAlgorithmProvider"}
 {"/rva":118211,"/size":18,"/vaddr":6442569155,"@id":"__imp_load_CryptSetProviderA"}
-{"/rva":475000,"/size":0,"/vaddr":6442925944,"@id":"conn_functions"}
+{"/rva":475128,"/size":0,"/vaddr":6442926072,"@id":"conn_functions"}

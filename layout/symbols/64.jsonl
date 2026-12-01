@@ -7,7 +7,7 @@
 {"/rva":129656,"/size":536,"/vaddr":6442580600,"@id":"LsapCrGenerateHMACWithSHA512"}
 {"/procedure_size":896,"/rva":8240,"/size":896,"/vaddr":6442459184,"@id":"PerfpAddInstance"}
 {"/rva":391212,"/size":532,"/vaddr":6442842156,"@id":"WmipReceiveNotifications"}
-{"/rva":508832,"/size":0,"/vaddr":6442959776,"@id":"__imp_AdjustTokenPrivileges"}
-{"/rva":506560,"/size":0,"/vaddr":6442957504,"@id":"__imp_DeviceIoControl"}
-{"/rva":511232,"/size":0,"/vaddr":6442962176,"@id":"__imp_RtlFreeAnsiString"}
-{"/rva":509592,"/size":0,"/vaddr":6442960536,"@id":"__imp_memcpy"}
+{"/rva":508896,"/size":0,"/vaddr":6442959840,"@id":"__imp_AdjustTokenPrivileges"}
+{"/rva":506624,"/size":0,"/vaddr":6442957568,"@id":"__imp_DeviceIoControl"}
+{"/rva":511296,"/size":0,"/vaddr":6442962240,"@id":"__imp_RtlFreeAnsiString"}
+{"/rva":509656,"/size":0,"/vaddr":6442960600,"@id":"__imp_memcpy"}

@@ -9,6 +9,6 @@
 {"/rva":138608,"/size":32,"/vaddr":6442589552,"@id":"QueryServiceConfigAStub"}
 {"/rva":238240,"/size":220,"/vaddr":6442689184,"@id":"SaferCreateLevel"}
 {"/rva":709720,"/size":0,"/vaddr":6443160664,"@id":"__imp_BCryptGenRandom"}
-{"/rva":509120,"/size":0,"/vaddr":6442960064,"@id":"__imp_WaitServiceState"}
+{"/rva":509184,"/size":0,"/vaddr":6442960128,"@id":"__imp_WaitServiceState"}
 {"/rva":116676,"/size":60,"/vaddr":6442567620,"@id":"__raise_securityfailure"}
 {"/rva":681252,"/size":0,"/vaddr":6443132196,"@id":"gbDomainSidCached"}

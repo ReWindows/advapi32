@@ -1,4 +1,4 @@
-{"/rva":568720,"/size":0,"/vaddr":6443019664,"@id":"??_C@_13BFLGCPEB@?$AAP@"}
+{"/rva":568816,"/size":0,"/vaddr":6443019760,"@id":"??_C@_13BFLGCPEB@?$AAP@"}
 {"/rva":358444,"/size":544,"/vaddr":6442809388,"@id":"?PerfpFindError@@YAPEAUERROR_LOG@@KPEAU1@@Z"}
 {"/rva":104872,"/size":0,"/vaddr":6442555816,"@id":"?ScConvertOffsets64@@YAHW4SC_API_NUMBER@@PEAUSC_HANDLE__@@KKPEAEKPEAK33PEAX3@Z"}
 {"/rva":199744,"/size":32,"/vaddr":6442650688,"@id":"AuditLookupSubCategoryNameWStub"}
@@ -7,12 +7,12 @@
 {"/rva":412192,"/size":584,"/vaddr":6442863136,"@id":"LocalBaseRegSaveKey"}
 {"/procedure_size":34,"/rva":127489,"/size":34,"/vaddr":6442578433,"@id":"LsaStorePrivateDataAes$filt$0"}
 {"/rva":48784,"/size":0,"/vaddr":6442499728,"@id":"NotifyServiceStatusChangeW#1"}
-{"/rva":578936,"/size":0,"/vaddr":6443029880,"@id":"PERFLIB_ACCESS_DENIED"}
+{"/rva":579064,"/size":0,"/vaddr":6443030008,"@id":"PERFLIB_ACCESS_DENIED"}
 {"/rva":709312,"/size":0,"/vaddr":6443160256,"@id":"__imp_CredDeleteW"}
-{"/rva":509928,"/size":0,"/vaddr":6442960872,"@id":"__imp_EtwEventRegister"}
-{"/rva":510888,"/size":0,"/vaddr":6442961832,"@id":"__imp_RtlCreateQueryDebugBuffer"}
+{"/rva":509992,"/size":0,"/vaddr":6442960936,"@id":"__imp_EtwEventRegister"}
+{"/rva":510952,"/size":0,"/vaddr":6442961896,"@id":"__imp_RtlCreateQueryDebugBuffer"}
 {"/rva":121680,"/size":20,"/vaddr":6442572624,"@id":"__imp_load_CM_Get_DevNode_Registry_PropertyW"}
 {"/rva":119399,"/size":18,"/vaddr":6442570343,"@id":"__imp_load_GetUserObjectInformationW"}
 {"/rva":680536,"/size":0,"/vaddr":6443131480,"@id":"g_DefaultCodeLevelFlags"}
-{"/rva":615424,"/size":0,"/vaddr":6443066368,"@id":"api-ms-win-security-credentials-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":509024,"/size":0,"/vaddr":6442959968,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":615552,"/size":0,"/vaddr":6443066496,"@id":"api-ms-win-security-credentials-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"api-ms-win-service-management-l1-1-0_NULL_THUNK_DATA"}
