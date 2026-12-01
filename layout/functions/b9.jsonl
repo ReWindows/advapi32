@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12192,"/size":112,"@id":"SaferiCompareTokenLevels"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189072,"/size":96,"@id":"AppmgmtInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341088,"/size":48,"@id":"BaseRegFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445613,"/size":34,"@id":"LsaICLookupSids$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428504,"/size":88,"@id":"MapSAToRpcSA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217232,"/size":256,"@id":"RemoteRegQueryInfoKeyWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365812,"/size":116,"@id":"RtlStringCbLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72208,"/size":400,"@id":"SaferiCompareTokenLevels"}

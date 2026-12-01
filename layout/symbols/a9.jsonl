@@ -1,2 +1,15 @@
-{"/rva":42260,"/size":0,"/vaddr":6442493204,"@id":"CopySid"}
-{"/rva":52315,"/size":0,"/vaddr":6442503259,"@id":"GetNamedSecurityInfoW"}
+{"/rva":270576,"/size":0,"/vaddr":6442721520,"@id":"?I_ScGetCurrentGroupStateW@@YAKPEAUSC_HANDLE__@@PEAGPEAK@Z"}
+{"/rva":699928,"/size":0,"/vaddr":6443150872,"@id":"?gpfnMsiReinstallProduct@@3P6AIPEBGK@ZEA"}
+{"/rva":194656,"/size":0,"/vaddr":6442645600,"@id":"CopySid"}
+{"/rva":694672,"/size":0,"/vaddr":6443145616,"@id":"DefaultGuestMachine"}
+{"/rva":178000,"/size":0,"/vaddr":6442628944,"@id":"GetNamedSecurityInfoW"}
+{"/procedure_size":34,"/rva":447111,"/size":34,"/vaddr":6442898055,"@id":"LsaGetDeviceRegistrationInfo$filt$0"}
+{"/rva":197140,"/size":44,"/vaddr":6442648084,"@id":"LsarClose"}
+{"/rva":428352,"/size":32,"/vaddr":6442879296,"@id":"RegConn_nb_tcp"}
+{"/rva":276800,"/size":32,"/vaddr":6442727744,"@id":"RegDeleteTreeAStub"}
+{"/rva":401596,"/size":124,"/vaddr":6442852540,"@id":"WmipMakeEventCallbacks"}
+{"/rva":523192,"/size":0,"/vaddr":6442974136,"@id":"__imp_GetCurrentProcess"}
+{"/rva":522912,"/size":0,"/vaddr":6442973856,"@id":"__imp_I_RpcSNCHOption"}
+{"/rva":523544,"/size":0,"/vaddr":6442974488,"@id":"__imp_RegEnumKeyExA"}
+{"/rva":264200,"/size":139,"/vaddr":6442715144,"@id":"__imp_load_LookupAccountSidLocalA"}
+{"/rva":267684,"/size":124,"/vaddr":6442718628,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
